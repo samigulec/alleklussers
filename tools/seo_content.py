@@ -373,6 +373,20 @@ PAGES = [
 <div class="note-box"><p><strong>Huis van voor 1994?</strong> Dan kan de aftimmering van de meterkast, of de bekleding van de deur en het bovenlicht, asbesthoudend karton of plaat bevatten. Twijfelt u, zeg het ons vooraf of stuur een foto. We boren of zagen daar niet in zolang niet duidelijk is wat het is.</p></div>
 <p>Huurt u? De groepenkast hoort bij de woning, dus vraag eerst uw verhuurder of woningcorporatie. Verhuurders en VvE's helpen we ook rechtstreeks, zie <a href="/elektricien-verhuurders-vve-rotterdam/">elektricien voor verhuurders en VvE's</a>.</p>
 
+<h2 id="kosten">Groepenkast vervangen: <em>waar hangen de kosten van af?</em></h2>
+<p>Er bestaat geen standaardprijs voor een nieuwe groepenkast, want geen twee meterkasten zijn hetzelfde. Een richtprijs van internet zegt daarom weinig over uw situatie. Dit zijn de dingen die het verschil maken:</p>
+<ul class="checks">
+  <li>{check}<span><strong>Uitbreiden of vervangen.</strong> Een of twee groepen bijplaatsen in een kast die verder in orde is, is een veel kleinere klus dan een complete nieuwe kast. Kan <a href="/groep-bijplaatsen-rotterdam/">uitbreiden</a> veilig, dan zeggen we dat.</span></li>
+  <li>{check}<span><strong>Het aantal groepen.</strong> Hoe meer groepen, hoe groter de kast en hoe meer aardlekschakelaars of aardlekautomaten erin komen. Een rij aardlekautomaten kost meer dan groepen achter een gedeelde aardlekschakelaar, maar bij een storing valt dan maar één groep uit.</span></li>
+  <li>{check}<span><strong>1-fase of 3-fase.</strong> Een kast die nu al op 3-fase is aangesloten, of klaar is om later te verzwaren, vraagt andere onderdelen dan een eenvoudige 1-fase kast.</span></li>
+  <li>{check}<span><strong>De staat van de bedrading.</strong> Is de bedrading goed, dan sluiten we die op de nieuwe kast aan. Zitten er nog draden zonder aarde of met stoffen isolatie, dan komt er werk bij. Dat bespreken we apart, zodat u zelf kiest wat u nu en wat later laat doen.</span></li>
+  <li>{check}<span><strong>Ruimte in de meterkast.</strong> In een kleine meterkast onder de trap of in een smalle gang, zoals in veel vooroorlogse Rotterdamse woningen, is meer passen en meten nodig dan in een ruime kast in een nieuwere woning.</span></li>
+  <li>{check}<span><strong>Netbeheerder en zegels.</strong> Moet er een zegel van Stedin open, bijvoorbeeld voor de kabel tussen meter en groepenkast, dan moet dat worden afgestemd. U hoort vooraf of dat bij u speelt.</span></li>
+  <li>{check}<span><strong>Wat er nog bij komt.</strong> Een kookgroep, een groep voor de laadpaal of een omvormergroep in dezelfde ronde aanleggen is meestal voordeliger dan later apart. Ook de <a href="https://www.consumentenbond.nl/inductiekookplaat/inductiekookplaat-aansluiten" target="_blank" rel="noopener noreferrer">Consumentenbond</a> noemt het gunstiger om zulk werk te combineren met een andere verbouwing.</span></li>
+</ul>
+<p>Vergelijkt u offertes? Kijk dan of het aantal groepen, het soort aardlekbeveiliging, de hoofdschakelaar, de groepenverklaring en eventuele voorrijkosten erin staan. Pas dan vergelijkt u echt hetzelfde. Bij ons staat dat allemaal in de prijs die u vooraf krijgt.</p>
+<div class="note-box"><p><strong>Snel een prijs?</strong> Stuur via WhatsApp een foto van de open meterkast (met de deur open en alle groepen zichtbaar), het bouwjaar van de woning en wat u de komende jaren van plan bent. Dan krijgt u binnen 24 uur reactie.</p></div>
+
 <h2>Zo <em>pakken we het aan.</em></h2>
 <ol class="steps-list">
   <li><strong>Stuur een foto</strong> van uw open meterkast via WhatsApp en vertel wat u van plan bent, nu en de komende jaren.</li>
@@ -403,7 +417,9 @@ PAGES = [
             ("Wie betaalt een nieuwe groepenkast in een huurwoning?",
              "De groepenkast staat niet in het Besluit kleine herstellingen. Vervanging hoort daarom in de regel bij de verhuurder. Overleg altijd eerst met uw verhuurder of woningcorporatie."),
             ("Wat kost een nieuwe groepenkast?",
-             "Dat hangt af van het aantal groepen en wat er verder moet gebeuren. U krijgt eerst een offerte met een vaste prijs."),
+             "Dat hangt vooral af van het aantal groepen, het soort aardlekbeveiliging, of de kast 1-fase of 3-fase wordt, de staat van de bedrading en de ruimte in uw meterkast. Uitbreiden is vaak een stuk kleiner dan vervangen. Stuur een foto van de open meterkast, dan krijgt u eerst een offerte met een vaste prijs."),
+            ("Waar moet ik op letten als ik offertes voor een groepenkast vergelijk?",
+             "Kijk of in elke offerte hetzelfde staat: het aantal groepen, aardlekschakelaars of aardlekautomaten, de hoofdschakelaar, de groepenverklaring, het aansluiten en testen van alle groepen en eventuele voorrijkosten. Ontbreekt iets, vraag het dan na. Zo vergelijkt u eerlijk."),
         ],
     },
     # ------------------------------------------------------ GROEP BIJPLAATSEN
@@ -553,6 +569,19 @@ PAGES = [
   <li>{check}<span><strong>Oven en vaatwasser apart.</strong> Een inbouwoven, combimagnetron of vaatwasser in dezelfde keuken krijgt liefst een eigen gewone groep, los van de kookgroep. Ontbreken die stopcontacten, dan <a href="/stopcontact-plaatsen-rotterdam/">plaatsen we ze</a> in dezelfde ronde.</span></li>
 </ul>
 
+<h2 id="kosten">Inductie aansluiten: <em>waar hangen de kosten van af?</em></h2>
+<p>Het verschil tussen een kleine en een grote klus zit bijna nooit in de kookplaat zelf, maar in wat er al in uw meterkast en keuken zit. Zo ziet u vooraf in welke situatie u zit:</p>
+<ul class="checks">
+  <li>{check}<span><strong>Er is al een kookgroep en een perilex.</strong> Dan is het vooral de kookplaat monteren, een perilex-stekker aan het snoer zetten en testen. Dit is de kleinste klus.</span></li>
+  <li>{check}<span><strong>Er moet een kookgroep bij, en er is plek in de kast.</strong> Dan komt er een kookgroep in de groepenkast en een nieuwe kabel naar de keuken.</span></li>
+  <li>{check}<span><strong>De kast is vol of verouderd.</strong> Dan moet de groepenkast eerst worden <a href="/groep-bijplaatsen-rotterdam/">uitgebreid</a> of <a href="/groepenkast-vervangen-rotterdam/">vervangen</a>. Dat is het grootste verschil in werk.</span></li>
+  <li>{check}<span><strong>De kabelroute.</strong> Een korte route via bestaande buizen is snel gedaan. Een lange route, een betonnen wand of plafond (veel voorkomend in Rotterdamse flats) of een keuken die al helemaal af is, kost meer tijd. Ligt de keuken nog open, dan is het eenvoudiger.</span></li>
+  <li>{check}<span><strong>2-fase of 3-fase.</strong> Volgens de <a href="https://www.consumentenbond.nl/inductiekookplaat/inductiekookplaat-aansluiten" target="_blank" rel="noopener noreferrer">Consumentenbond</a> is een 2-fase kookgroep goedkoper aan te leggen dan een 3-fase krachtgroep. Kan uw kookplaat op twee fasen, dan is dat meestal de voordeligste keuze.</span></li>
+  <li>{check}<span><strong>Wat er nog meer in de keuken komt.</strong> Een eigen groep voor de oven of vaatwasser, extra stopcontacten of het verplaatsen van de perilex naar een kookeiland: in één ronde is dat meestal voordeliger dan los.</span></li>
+</ul>
+<p>Het afkoppelen van de gasleiding zit niet in onze prijs; dat laat u doen door een gasinstallateur. Vraag bij elke offerte of voorrijkosten en het aansluiten van de kookplaat zelf erbij zitten, dan vergelijkt u eerlijk.</p>
+<div class="note-box"><p><strong>Snel een prijs?</strong> Stuur via WhatsApp een foto van de open meterkast, een foto van de plek van de kookplaat en het typenummer of de productpagina van de kookplaat. Dan krijgt u binnen 24 uur reactie.</p></div>
+
 <h2>Wat wij <em>doen.</em></h2>
 <ol class="steps-list">
   <li><strong>Meterkast en kookplaat beoordelen</strong> aan de hand van uw foto's, zodat u vooraf een duidelijke prijs krijgt.</li>
@@ -576,7 +605,7 @@ PAGES = [
             ("Moet de keuken open voor een nieuwe kabel?",
              "Niet altijd. Vaak kan de kabel via bestaande leidingen of langs een verborgen route. Kan dat niet, dan bespreken we vooraf met u hoe en waar de kabel komt."),
             ("Wat kost het aansluiten van een inductiekookplaat?",
-             "Dat hangt af van wat er al is. Met een bestaande kookgroep is het een kleine klus; moet er een groep en een nieuwe kabel bij, dan is het meer werk. Stuur een foto van uw meterkast, dan krijgt u vooraf een duidelijke prijs."),
+             "Dat hangt af van wat er al is. Met een bestaande kookgroep en perilex is het een kleine klus. Moet er een kookgroep en een nieuwe kabel bij, dan is het meer werk, en moet de groepenkast eerst worden uitgebreid of vervangen, dan nog meer. Ook de kabelroute en 2-fase of 3-fase maken uit. Stuur een foto van uw meterkast, dan krijgt u vooraf een duidelijke prijs."),
         ],
     },
     # ---------------------------------------------------------- PERILEX
@@ -1702,6 +1731,20 @@ PAGES = [
   <li>{check}<span><strong>Een oude groepenkast</strong> met draaizekeringen of zonder goede aardlekbeveiliging moet eerst op orde. Zie <a href="/groepenkast-vervangen-rotterdam/">groepenkast vervangen</a>.</span></li>
 </ul>
 
+<h2 id="kosten">Laadpaal laten installeren: <em>waar hangen de kosten van af?</em></h2>
+<p>Naast de laadpaal zelf bepaalt vooral de situatie bij uw woning hoeveel werk de installatie is. De <a href="https://www.anwb.nl/auto/elektrisch-rijden/laadpalen/wat-kost-een-laadpaal" target="_blank" rel="noopener noreferrer">ANWB</a> noemt dezelfde punten die wij in de praktijk zien:</p>
+<ul class="checks">
+  <li>{check}<span><strong>De afstand tot de meterkast.</strong> Volgens de ANWB maakt het verschil of de laadpaal naast de meterkast aan de buitenmuur komt, of aan de andere kant van het perceel. Hoe verder, hoe langer en vaak ook dikker de kabel.</span></li>
+  <li>{check}<span><strong>Waar de kabel doorheen moet.</strong> Door de tuin in de grond, onder bestrating, of door een betonnen of stenen muur: de ANWB noemt het type ondergrond ook prijsbepalend. Een garage of carport tegen het huis is meestal het eenvoudigst.</span></li>
+  <li>{check}<span><strong>Ruimte in de groepenkast.</strong> Is er plek voor een eigen groep, dan is het een kleine aanpassing. Is de kast vol of oud, dan moet hij eerst worden uitgebreid of vervangen. Ook volgens de ANWB hangt dit af van de leeftijd en het type meterkast.</span></li>
+  <li>{check}<span><strong>Het soort aardlekbeveiliging.</strong> Heeft de laadpaal zelf DC-lekstroomdetectie, dan volstaat vaak een gewone aardlekautomaat. Zonder die detectie is een aardlekschakelaar type B nodig, en die is duurder.</span></li>
+  <li>{check}<span><strong>1-fase of 3-fase.</strong> Heeft u al 3-fase, dan kan de laadpaal daar meestal direct op. Moet de aansluiting nog worden verzwaard, dan komen daar kosten en wachttijd van de netbeheerder bij. Met loadbalancing is dat vaak niet nodig.</span></li>
+  <li>{check}<span><strong>Loadbalancing en slim laden.</strong> Een meetklem of koppeling met de slimme meter is extra werk, maar voorkomt vaak dat u moet verzwaren. Na het einde van het salderen in 2027 maakt slim laden op zonnestroom het ook interessanter.</span></li>
+  <li>{check}<span><strong>VvE of parkeergarage.</strong> Loopt de kabel door gemeenschappelijke ruimte, dan zijn er afspraken met de VvE nodig en is de route vaak langer.</span></li>
+</ul>
+<p>Koopt u de laadpaal zelf, dan installeren wij hem; heeft u er nog geen, dan adviseren we wat bij uw auto en meterkast past. In de prijs vooraf ziet u apart wat de groep in de meterkast, de kabel en het monteren en instellen zijn.</p>
+<div class="note-box"><p><strong>Snel een prijs?</strong> Stuur via WhatsApp een foto van de open meterkast, een foto van de plek van de laadpaal, ongeveer hoeveel meter dat van de meterkast is en welk merk en type laadpaal u heeft of wilt. Dan krijgt u binnen 24 uur reactie.</p></div>
+
 <h2>Slim laden <em>en zonnepanelen na 2027.</em></h2>
 <p>Op 1 januari 2027 stopt de salderingsregeling (<a href="https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>). Zonnestroom die u teruglevert, kunt u dan niet meer wegstrepen tegen de stroom die u 's avonds gebruikt. Het wordt dus interessanter om uw eigen zonnestroom direct te gebruiken, bijvoorbeeld door overdag te laden als de panelen leveren. Met een slimme laadpaal kunt u dat instellen, of laden op de uren dat stroom goedkoop is als u een dynamisch contract heeft. We helpen ook met andere slimme schakelingen voor licht en apparaten. Meer uitleg staat in <a href="/salderen-stopt-2027/">salderen stopt in 2027: wat moet er in uw meterkast?</a></p>
 
@@ -1733,6 +1776,8 @@ PAGES = [
              "Loadbalancing zorgt dat de laadpaal minder vermogen gebruikt als andere apparaten veel stroom vragen. Zo slaat uw hoofdzekering niet door, en is een zwaardere aansluiting vaak niet nodig."),
             ("Welke laadpaal moet ik kiezen?",
              "Dat hangt af van uw auto, uw aansluiting en of u slim wilt laden, bijvoorbeeld op zonnestroom na het einde van de salderingsregeling in 2027. Let op loadbalancing en DC-lekstroomdetectie. We adviseren u graag."),
+            ("Wat kost het installeren van een laadpaal?",
+             "Dat hangt vooral af van de afstand tussen meterkast en laadpaal, waar de kabel doorheen moet, of er ruimte is voor een eigen groep, welke aardlekbeveiliging de laadpaal nodig heeft en of u loadbalancing wilt. Stuur foto's van de meterkast en de plek, met de afstand en het type laadpaal, dan krijgt u vooraf een duidelijke prijs."),
         ],
     },
     # ------------------------------------------------- VERHUURDERS / VVE
