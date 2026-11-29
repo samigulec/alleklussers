@@ -31,6 +31,29 @@
   }
 
   /* ---------- Banner ---------- */
+  // Text per language of the page (<html lang>); the homepage switches language
+  // with JS, so the banner follows changes of the lang attribute.
+  var TEXT = {
+    nl: ['Wij gebruiken analytische cookies (Google Analytics) om de website te verbeteren, alleen met uw toestemming.', 'Privacyverklaring', 'Weigeren', 'Accepteren'],
+    en: ['We use analytics cookies (Google Analytics) to improve the website, only with your consent.', 'Privacy statement', 'Decline', 'Accept'],
+    tr: ['Web sitesini geliştirmek için analiz çerezleri (Google Analytics) kullanıyoruz, yalnızca izninizle.', 'Gizlilik bildirimi', 'Reddet', 'Kabul et'],
+    ar: ['نستخدم ملفات تعريف الارتباط التحليلية (Google Analytics) لتحسين الموقع، وذلك بموافقتكم فقط.', 'بيان الخصوصية', 'رفض', 'قبول'],
+    pl: ['Używamy analitycznych plików cookie (Google Analytics), aby ulepszać stronę, wyłącznie za Twoją zgodą.', 'Polityka prywatności', 'Odrzuć', 'Akceptuję'],
+    de: ['Wir verwenden Analyse-Cookies (Google Analytics), um die Website zu verbessern, nur mit Ihrer Zustimmung.', 'Datenschutzerklärung', 'Ablehnen', 'Akzeptieren']
+  };
+  function render() {
+    if (!banner) return;
+    var tx = TEXT[(document.documentElement.lang || 'nl').slice(0, 2)] || TEXT.nl;
+    banner.innerHTML =
+      '<p>' + tx[0] + ' <a href="/privacy/">' + tx[1] + '</a></p>' +
+      '<div class="consent__btns">' +
+      '<button type="button" class="btn btn--ghost btn--sm" data-consent="denied">' + tx[2] + '</button>' +
+      '<button type="button" class="btn btn--amber btn--sm" data-consent="granted">' + tx[3] + '</button>' +
+      '</div>';
+  }
+  if (window.MutationObserver) {
+    new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  }
   var banner = null;
   function closeBanner() { if (banner) { banner.remove(); banner = null; } }
   function decide(v) {
@@ -45,13 +68,7 @@
     banner.className = 'consent';
     banner.setAttribute('role', 'region');
     banner.setAttribute('aria-label', 'Cookies');
-    banner.innerHTML =
-      '<p>Wij gebruiken analytische cookies (Google Analytics) om de website te verbeteren, ' +
-      'alleen met uw toestemming. <a href="/privacy/">Privacyverklaring</a></p>' +
-      '<div class="consent__btns">' +
-      '<button type="button" class="btn btn--ghost btn--sm" data-consent="denied">Weigeren</button>' +
-      '<button type="button" class="btn btn--amber btn--sm" data-consent="granted">Accepteren</button>' +
-      '</div>';
+    render();
     banner.addEventListener('click', function (e) {
       var b = e.target.closest('[data-consent]');
       if (b) decide(b.getAttribute('data-consent'));

@@ -499,7 +499,7 @@ textarea.field { height: 120px; padding: 14px 16px; resize: vertical; line-heigh
 .qform__error { display: none; font-size: 14px; font-weight: 700; color: #fca5a5; }
 .qform__error.is-shown { display: block; }
 .qform__fail { font-size: 14px; font-weight: 700; color: #fca5a5; }
-.qform__hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.qform__hp { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .qform .btn[disabled] { opacity: .65; cursor: progress; }
 .qform.is-done > :not(.qform__done) { display: none; }
 .qform__done { text-align: center; padding-block: 18px; outline: none; }
