@@ -29,7 +29,7 @@ WA_TEXT = {
     "groep-bijplaatsen-rotterdam": "Hallo AlleKlussers, ik wil mijn groepenkast laten uitbreiden met een extra groep." + FOTO + " Het is voor: ",
     "inductiekookplaat-aansluiten-rotterdam": "Hallo AlleKlussers, ik wil graag een inductiekookplaat laten aansluiten." + FOTO,
     "perilex-aansluiten-rotterdam": "Hallo AlleKlussers, ik wil graag een perilex laten aansluiten of verplaatsen." + FOTO + " Het gaat om: ",
-    "thuisbatterij-aansluiten-rotterdam": "Hallo AlleKlussers, ik wil graag een thuisbatterij laten aansluiten." + FOTO,
+    "thuisbatterij-aansluiten-rotterdam": "Hallo AlleKlussers, ik wil mijn meterkast laten klaarmaken voor een thuisbatterij." + FOTO,
     "vrije-groep-stekkerbatterij-rotterdam": "Hallo AlleKlussers, ik wil graag een vrije groep voor mijn stekkerbatterij." + FOTO,
     "lampen-ophangen-rotterdam": "Hallo AlleKlussers, ik wil graag lampen laten ophangen. Het gaat om: ",
     "elektra-badkamer-rotterdam": "Hallo AlleKlussers, ik ga mijn badkamer verbouwen en zoek een elektricien." + FOTO + " In de badkamer komt: ",
@@ -155,6 +155,7 @@ PAGES = [
     # ------------------------------------------------------------- STORING
     {
         "slug": "storing-elektra-rotterdam",
+        "spoed": True,  # hero + mobile bar get a "Bel direct" button
         "short": "Storing verhelpen",
         "sub": "Stroomuitval en een aardlekschakelaar die steeds doorslaat.",
         "title": "Storing elektra Rotterdam | Stroom uitgevallen? AlleKlussers",
@@ -1053,15 +1054,15 @@ PAGES = [
     # -------------------------------------------------------- THUISBATTERIJ
     {
         "slug": "thuisbatterij-aansluiten-rotterdam",
-        "short": "Thuisbatterij aansluiten",
+        "short": "Meterkast voor thuisbatterij",
         "sub": "Eigen groep en meterkast klaar voor 2027.",
-        "title": "Thuisbatterij Rotterdam: meterkast en eigen groep | AlleKlussers",
+        "title": "Meterkast klaar voor thuisbatterij Rotterdam | AlleKlussers",
         "desc": "Thuisbatterij in Rotterdam? Salderen stopt op 1 januari 2027. Wij maken uw meterkast klaar: eigen groep, aardlekbeveiliging en bekabeling naar de batterij.",
-        "service": "Thuisbatterij aansluiten",
+        "service": "Meterkast klaarmaken voor een thuisbatterij",
         "char": "laadie",
-        "say": "“Zonnestroom bewaren? Ik sluit hem aan.”",
+        "say": "“Zonnestroom bewaren? Ik maak de meterkast klaar.”",
         "eyebrow": "Thuisbatterij en meterkast",
-        "h1": "Thuisbatterij aansluiten in <em>Rotterdam.</em>",
+        "h1": "Meterkast klaar voor uw <em>thuisbatterij.</em>",
         "lede": "Op 1 januari 2027 stopt de salderingsregeling. Met een thuisbatterij gebruikt u meer van uw eigen zonnestroom. Wij zorgen dat uw meterkast er klaar voor is: een eigen groep, de juiste beveiliging en de bekabeling naar de plek van de batterij.",
         "body": """
 <h2>Waarom nu <em>een thuisbatterij?</em></h2>
@@ -1126,7 +1127,7 @@ PAGES = [
   <li>{check}<span><strong>Testen en uitleg,</strong> zodat u weet welke groep bij de batterij hoort.</span></li>
 </ul>
 
-<div class="note-box"><p><strong>Groepenkast vol?</strong> Dan breiden we hem uit of adviseren we een nieuwe. Lees meer over <a href="/groepenkast-vervangen-rotterdam/">groepenkast vervangen</a>. Overweegt u een grotere, vaste batterij? Kijk dan bij <a href="/thuisbatterij-aansluiten-rotterdam/">thuisbatterij aansluiten</a>.</p></div>
+<div class="note-box"><p><strong>Groepenkast vol?</strong> Dan breiden we hem uit of adviseren we een nieuwe. Lees meer over <a href="/groepenkast-vervangen-rotterdam/">groepenkast vervangen</a>. Overweegt u een grotere, vaste batterij? Kijk dan bij <a href="/thuisbatterij-aansluiten-rotterdam/">meterkast klaar voor een thuisbatterij</a>.</p></div>
 
 <h2>Zo <em>werkt het.</em></h2>
 <p>Stuur ons via WhatsApp een foto van uw meterkast en vertel waar de batterij komt te staan. U krijgt binnen 24 uur reactie en een duidelijke prijs vooraf. Meestal is het werk binnen een dagdeel klaar.</p>
@@ -2258,7 +2259,7 @@ INFO_PAGES = [
 
 <h2>Google Analytics <em>en cookies.</em></h2>
 <p>We gebruiken Google Analytics om te zien hoe bezoekers onze website gebruiken, bijvoorbeeld welke pagina's worden bekeken en hoe vaak er op de WhatsApp-knop wordt gedrukt. Google Analytics plaatst daarvoor cookies. We gebruiken die cijfers alleen om de website te verbeteren.</p>
-<p>U kunt cookies weigeren of verwijderen in de instellingen van uw browser. Google biedt ook een <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">browser-add-on</a> om Google Analytics uit te zetten.</p>
+<p>Google Analytics wordt pas geladen nadat u daar in de cookiemelding toestemming voor geeft. Weigert u, dan worden er geen analytische cookies geplaatst. U kunt uw keuze altijd wijzigen via <a href="#cookies" data-consent-open>Cookie-instellingen</a> onderaan elke pagina. U kunt cookies ook weigeren of verwijderen in de instellingen van uw browser. Google biedt ook een <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">browser-add-on</a> om Google Analytics uit te zetten.</p>
 <p>De lettertypen van de website worden geladen van Google Fonts. Daarbij ziet Google het IP-adres van uw apparaat. De website zelf staat bij Vercel; zoals elke webserver registreren hun servers technische gegevens, zoals uw IP-adres en het tijdstip van een bezoek.</p>
 
 <h2>Uw <em>rechten.</em></h2>
