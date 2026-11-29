@@ -8,7 +8,6 @@
   var VIEWS = ['home', 'services', 'references', 'about', 'contact'];
   var WHATSAPP = '31685484000';
   var EMAIL = 'alleklussers@gmail.com';
-  var GOOGLE_TAG_ID = 'G-BS4BHXX0XL';
   var root = document.documentElement;
   var lang = 'nl';
 
@@ -20,17 +19,7 @@
     return row[LANGS.indexOf(lang)] || row[0];
   }
 
-  /* ---------- Analytics (unchanged from the old site) ---------- */
-  (function loadGoogleTag() {
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag('js', new Date());
-    window.gtag('config', GOOGLE_TAG_ID);
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GOOGLE_TAG_ID;
-    document.head.appendChild(s);
-  })();
+  /* Analytics: loaded by assets/track.js, only after cookie consent. */
 
   /* ---------- Templates ---------- */
   function fill(selector, tplId, prefixAttr) {
@@ -62,8 +51,20 @@
     renderChips();
   }
 
+  // The Arabic font is only downloaded when a visitor actually picks Arabic.
+  var arabicFont = false;
+  function loadArabicFont() {
+    if (arabicFont) return;
+    arabicFont = true;
+    var l = document.createElement('link');
+    l.rel = 'stylesheet';
+    l.href = 'https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap';
+    document.head.appendChild(l);
+  }
+
   function setLang(next) {
     lang = LANGS.indexOf(next) > -1 ? next : 'nl';
+    if (lang === 'ar') loadArabicFont();
     root.setAttribute('lang', lang);
     root.setAttribute('dir', RTL.indexOf(lang) > -1 ? 'rtl' : 'ltr');
     var code = $('[data-lang-code]');
@@ -144,7 +145,7 @@
       window.scrollTo(0, 0);
     }
     if (focus) {
-      var h = $('#view-' + id + ' h1');
+      var h = $('#view-' + id + ' .view-title');
       if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
     }
     if (focus && window.gtag) window.gtag('event', 'page_view', { page_title: id, page_location: location.href });
@@ -253,9 +254,14 @@
   /* ---------- Quote form → WhatsApp or e-mail ---------- */
   var SERVICES = ['svc.1', 'svc.2', 'svc.3', 'svc.4', 'svc.5', 'svc.6', 'svc.7', 'other'];
   var forms = $$('.qform');
-  forms.forEach(function (f) { f._service = 'svc.1'; });
+  // No service is preselected: a service card or button sets it (data-service),
+  // otherwise the visitor picks one. Unpicked requests say "Niet gekozen".
+  forms.forEach(function (f) { f._service = null; });
 
-  function chipLabel(key) { return key === 'other' ? t('form.other') : t(key); }
+  function chipLabel(key) {
+    if (!key) return 'Niet gekozen';
+    return key === 'other' ? t('form.other') : t(key);
+  }
 
   function renderChips() {
     forms.forEach(function (form) {

@@ -103,6 +103,18 @@
     font-weight: 800; font-size: 16px; text-decoration: none; color: var(--on-dark); border: 1.5px solid rgba(250,250,247,.25);
   }
   .mbar__btn--wa { background: #25d366; border-color: #25d366; color: #0c0c0d; }
+  .mbar--two { grid-template-columns: 1fr 1fr; }
+  .mbar__btn--call { background: var(--amber); border-color: var(--amber); color: #0c0c0d; }
   body.seo .fab { display: none; }
   body.seo { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
 }
+
+/* ---------- Spoed: call button and note (storing page, form section) ---------- */
+.seo-spoed { margin-top: 20px; display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: var(--on-dark-2); }
+.seo-spoed svg { flex: none; margin-top: 2px; color: var(--amber); }
+#offerte { scroll-margin-top: 72px; }
+.seo-spoed a { color: var(--amber); font-weight: 800; text-decoration: none; }
+.seo-spoed a:hover { text-decoration: underline; }
+.seo-card .seo-card__spoed { font-size: 14px; margin-top: 4px; }
+.seo-card .seo-card__spoed a { font-weight: 800; }
+.address { font-style: normal; }

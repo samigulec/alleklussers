@@ -1,14 +1,27 @@
-// AlleKlussers: measure clicks on WhatsApp, phone and e-mail links.
-// Sends a GA4 event "contact_click" with method (whatsapp/phone/email),
-// cta (where on the page) and the page path. On the landing pages it
-// also loads the same Google tag the homepage uses.
+// AlleKlussers: cookie consent, Google Analytics and contact-click tracking.
+// - Google Analytics (gtag.js) is only loaded after the visitor accepts in the
+//   cookie banner (AVG / Telecommunicatiewet). The choice is kept in
+//   localStorage under "ak_consent" ("granted" or "denied").
+// - Until then window.gtag is a stub that only queues events locally, so the
+//   rest of the site can call gtag() without checking for consent.
+// - Clicks on WhatsApp, phone and e-mail links send a GA4 "contact_click"
+//   event with method (whatsapp/phone/email), cta (where on the page) and page.
+// - Any element with [data-consent-open] reopens the banner.
 (function () {
   'use strict';
   var GOOGLE_TAG_ID = 'G-BS4BHXX0XL';
+  var KEY = 'ak_consent';
+  var loaded = false;
 
-  if (!window.gtag) {
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
+  window.dataLayer = window.dataLayer || [];
+  if (!window.gtag) window.gtag = function () { window.dataLayer.push(arguments); };
+
+  function getChoice() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function setChoice(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+
+  function loadAnalytics() {
+    if (loaded) return;
+    loaded = true;
     window.gtag('js', new Date());
     window.gtag('config', GOOGLE_TAG_ID);
     var s = document.createElement('script');
@@ -17,6 +30,48 @@
     document.head.appendChild(s);
   }
 
+  /* ---------- Banner ---------- */
+  var banner = null;
+  function closeBanner() { if (banner) { banner.remove(); banner = null; } }
+  function decide(v) {
+    setChoice(v);
+    closeBanner();
+    if (v === 'granted') loadAnalytics();
+    else if (loaded) location.reload(); // stop a running tag after a withdrawal
+  }
+  function openBanner() {
+    if (banner) return;
+    banner = document.createElement('div');
+    banner.className = 'consent';
+    banner.setAttribute('role', 'region');
+    banner.setAttribute('aria-label', 'Cookies');
+    banner.innerHTML =
+      '<p>Wij gebruiken analytische cookies (Google Analytics) om de website te verbeteren, ' +
+      'alleen met uw toestemming. <a href="/privacy/">Privacyverklaring</a></p>' +
+      '<div class="consent__btns">' +
+      '<button type="button" class="btn btn--ghost btn--sm" data-consent="denied">Weigeren</button>' +
+      '<button type="button" class="btn btn--amber btn--sm" data-consent="granted">Accepteren</button>' +
+      '</div>';
+    banner.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-consent]');
+      if (b) decide(b.getAttribute('data-consent'));
+    });
+    document.body.appendChild(banner);
+  }
+
+  document.addEventListener('click', function (e) {
+    var o = e.target && e.target.closest ? e.target.closest('[data-consent-open]') : null;
+    if (o) { e.preventDefault(); openBanner(); }
+  });
+
+  var choice = getChoice();
+  if (choice === 'granted') loadAnalytics();
+  else if (choice !== 'denied') {
+    if (document.body) openBanner();
+    else document.addEventListener('DOMContentLoaded', openBanner);
+  }
+
+  /* ---------- Contact clicks ---------- */
   function methodOf(href) {
     if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(href)) return 'whatsapp';
     if (href.indexOf('tel:') === 0) return 'phone';
