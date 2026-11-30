@@ -118,3 +118,9 @@
 .seo-card .seo-card__spoed { font-size: 14px; margin-top: 4px; }
 .seo-card .seo-card__spoed a { font-weight: 800; }
 .address { font-style: normal; }
+
+/* ---------- Language menu on landing pages (no JS: <details>) ---------- */
+.lang--details > summary { list-style: none; cursor: pointer; }
+.lang--details > summary::-webkit-details-marker { display: none; }
+.lang--details[open] .lang__menu { display: block; }
+.lang--details .lang__btn span { font-weight: 800; font-size: 13px; }

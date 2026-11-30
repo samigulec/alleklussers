@@ -1822,5 +1822,229 @@
   "ar": "البريد الإلكتروني",
   "pl": "E-mail",
   "de": "E-Mail"
+ },
+ "lp.crumbs": {
+  "nl": "Kruimelpad",
+  "en": "Breadcrumb",
+  "tr": "İçerik yolu",
+  "ar": "مسار التنقل",
+  "pl": "Ścieżka nawigacji",
+  "de": "Brotkrümelnavigation"
+ },
+ "lp.hint": {
+  "nl": "Stuur gerust een foto van uw meterkast of de klus mee. Dan krijgt u sneller een duidelijke prijs.",
+  "en": "Feel free to send a photo of your fuse box or the job. That way you get a clear price sooner.",
+  "tr": "Elektrik panonuzun ya da yapılacak işin fotoğrafını göndermekten çekinmeyin. Böylece net fiyatı daha hızlı alırsınız.",
+  "ar": "لا تترددوا في إرسال صورة لعلبة الكهرباء أو للعمل المطلوب، فبذلك تحصلون على سعر واضح بشكل أسرع.",
+  "pl": "Śmiało wyślij zdjęcie skrzynki elektrycznej albo samej usterki. Wtedy szybciej dostaniesz jasną cenę.",
+  "de": "Schicken Sie gern ein Foto Ihres Zählerschranks oder der Arbeit mit. Dann bekommen Sie schneller einen klaren Preis."
+ },
+ "lp.call": {
+  "nl": "Bel direct",
+  "en": "Call now",
+  "tr": "Hemen arayın",
+  "ar": "اتصلوا الآن",
+  "pl": "Zadzwoń teraz",
+  "de": "Jetzt anrufen"
+ },
+ "lp.waUs": {
+  "nl": "WhatsApp ons",
+  "en": "WhatsApp us",
+  "tr": "WhatsApp'tan yazın",
+  "ar": "راسلونا على واتساب",
+  "pl": "Napisz na WhatsApp",
+  "de": "Per WhatsApp schreiben"
+ },
+ "lp.quick": {
+  "nl": "Snel contact",
+  "en": "Quick contact",
+  "tr": "Hızlı iletişim",
+  "ar": "تواصل سريع",
+  "pl": "Szybki kontakt",
+  "de": "Schnellkontakt"
+ },
+ "lp.mbarWa": {
+  "nl": "Stuur ons een WhatsApp",
+  "en": "Send us a WhatsApp",
+  "tr": "Bize WhatsApp'tan yazın",
+  "ar": "أرسلوا لنا رسالة واتساب",
+  "pl": "Wyślij nam WhatsApp",
+  "de": "Schreiben Sie uns per WhatsApp"
+ },
+ "lp.cardTitle": {
+  "nl": "Offerte of advies <em>nodig?</em>",
+  "en": "Need a quote <em>or advice?</em>",
+  "tr": "Teklif veya tavsiye <em>mi lazım?</em>",
+  "ar": "تحتاجون عرض سعر <em>أو نصيحة؟</em>",
+  "pl": "Potrzebujesz wyceny <em>lub porady?</em>",
+  "de": "Angebot oder Rat <em>nötig?</em>"
+ },
+ "lp.cardText": {
+  "nl": "Stuur een berichtje met wat er moet gebeuren, eventueel met een foto. U krijgt binnen 24 uur een prijs.",
+  "en": "Send a short message about what needs doing, with a photo if you like. You get a price within 24 hours.",
+  "tr": "Ne yapılması gerektiğini kısaca yazın, isterseniz bir fotoğraf ekleyin. 24 saat içinde fiyat alırsınız.",
+  "ar": "أرسلوا رسالة قصيرة بما يلزم عمله، ومعها صورة إن أمكن. ستحصلون على السعر خلال 24 ساعة.",
+  "pl": "Napisz krótko, co trzeba zrobić, najlepiej ze zdjęciem. Cenę dostaniesz w ciągu 24 godzin.",
+  "de": "Schreiben Sie kurz, was zu tun ist, gern mit Foto. Sie bekommen innerhalb von 24 Stunden einen Preis."
+ },
+ "lp.spoedQ": {
+  "nl": "Spoed?",
+  "en": "Urgent?",
+  "tr": "Acil mi?",
+  "ar": "حالة طارئة؟",
+  "pl": "Pilne?",
+  "de": "Notfall?"
+ },
+ "lp.b1": {
+  "nl": "Duidelijke prijs vooraf",
+  "en": "Clear price up front",
+  "tr": "Önceden net fiyat",
+  "ar": "سعر واضح مسبقاً",
+  "pl": "Jasna cena z góry",
+  "de": "Klarer Preis vorab"
+ },
+ "lp.b3": {
+  "nl": "Verzekerd, volgens NEN 1010",
+  "en": "Insured, to NEN 1010",
+  "tr": "Sigortalı, NEN 1010'a uygun",
+  "ar": "مؤمَّن ووفق معيار NEN 1010",
+  "pl": "Ubezpieczeni, zgodnie z NEN 1010",
+  "de": "Versichert, nach NEN 1010"
+ },
+ "lp.faq": {
+  "nl": "Veelgestelde <em>vragen.</em>",
+  "en": "Frequently asked <em>questions.</em>",
+  "tr": "Sık sorulan <em>sorular.</em>",
+  "ar": "الأسئلة <em>الشائعة.</em>",
+  "pl": "Najczęstsze <em>pytania.</em>",
+  "de": "Häufige <em>Fragen.</em>"
+ },
+ "lp.other": {
+  "nl": "Andere diensten <em>in Rotterdam.</em>",
+  "en": "Other services <em>in Rotterdam.</em>",
+  "tr": "Rotterdam'daki <em>diğer hizmetler.</em>",
+  "ar": "خدمات أخرى <em>في روتردام.</em>",
+  "pl": "Inne usługi <em>w Rotterdamie.</em>",
+  "de": "Weitere Leistungen <em>in Rotterdam.</em>"
+ },
+ "lp.area": {
+  "nl": "Werkgebied",
+  "en": "Service area",
+  "tr": "Hizmet bölgesi",
+  "ar": "منطقة العمل",
+  "pl": "Obszar działania",
+  "de": "Einsatzgebiet"
+ },
+ "lp.areaText": {
+  "nl": "We werken in heel Rotterdam en de gemeenten eromheen.",
+  "en": "We work all over Rotterdam and the surrounding towns.",
+  "tr": "Rotterdam'ın tamamında ve çevresindeki belediyelerde çalışıyoruz.",
+  "ar": "نعمل في كل أنحاء روتردام والبلديات المحيطة بها.",
+  "pl": "Pracujemy w całym Rotterdamie i okolicznych gminach.",
+  "de": "Wir arbeiten in ganz Rotterdam und den umliegenden Gemeinden."
+ },
+ "lp.ourSvc": {
+  "nl": "Onze <em>diensten.</em>",
+  "en": "Our <em>services.</em>",
+  "tr": "<em>Hizmetlerimiz.</em>",
+  "ar": "<em>خدماتنا.</em>",
+  "pl": "Nasze <em>usługi.</em>",
+  "de": "Unsere <em>Leistungen.</em>"
+ },
+ "lp.nearby": {
+  "nl": "Ook in <em>de buurt.</em>",
+  "en": "Also <em>nearby.</em>",
+  "tr": "Yakın <em>bölgelerde de.</em>",
+  "ar": "وفي <em>المناطق القريبة.</em>",
+  "pl": "Także <em>w okolicy.</em>",
+  "de": "Auch <em>in der Nähe.</em>"
+ },
+ "lp.cta": {
+  "nl": "Elektra geregeld, <em>zonder gedoe.</em>",
+  "en": "Electrics sorted, <em>no hassle.</em>",
+  "tr": "Elektrik işleriniz, <em>dertsiz.</em>",
+  "ar": "الكهرباء جاهزة، <em>بلا عناء.</em>",
+  "pl": "Elektryka załatwiona, <em>bez kłopotu.</em>",
+  "de": "Elektrik erledigt, <em>ohne Stress.</em>"
+ },
+ "lp.footSvc": {
+  "nl": "Diensten in Rotterdam",
+  "en": "Services in Rotterdam",
+  "tr": "Rotterdam'daki hizmetler",
+  "ar": "الخدمات في روتردام",
+  "pl": "Usługi w Rotterdamie",
+  "de": "Leistungen in Rotterdam"
+ },
+ "lp.ogAlt": {
+  "nl": "Elektricien van AlleKlussers aan het werk",
+  "en": "AlleKlussers electrician at work",
+  "tr": "İş başındaki bir AlleKlussers elektrikçisi",
+  "ar": "كهربائي من AlleKlussers أثناء العمل",
+  "pl": "Elektryk AlleKlussers przy pracy",
+  "de": "Elektriker von AlleKlussers bei der Arbeit"
+ },
+ "lp.formLede": {
+  "nl": "Vertel kort wat er moet gebeuren, eventueel met een foto via WhatsApp. U krijgt binnen 24 uur een duidelijke prijs.",
+  "en": "Tell us briefly what needs doing, with a photo via WhatsApp if you like. You get a clear price within 24 hours.",
+  "tr": "Ne yapılması gerektiğini kısaca anlatın, isterseniz WhatsApp'tan fotoğraf gönderin. 24 saat içinde net bir fiyat alırsınız.",
+  "ar": "أخبرونا باختصار بما يلزم عمله، ويمكنكم إرسال صورة عبر واتساب. ستحصلون على سعر واضح خلال 24 ساعة.",
+  "pl": "Napisz krótko, co trzeba zrobić, możesz dołączyć zdjęcie przez WhatsApp. Jasną cenę dostaniesz w ciągu 24 godzin.",
+  "de": "Beschreiben Sie kurz, was zu tun ist, gern mit Foto per WhatsApp. Sie bekommen innerhalb von 24 Stunden einen klaren Preis."
+ },
+ "lp.formSpoed": {
+  "nl": "Spoed of stroom uitgevallen?",
+  "en": "Emergency or power cut?",
+  "tr": "Acil bir durum mu, elektrik mi kesildi?",
+  "ar": "حالة طارئة أو انقطاع في الكهرباء؟",
+  "pl": "Awaria albo brak prądu?",
+  "de": "Notfall oder Stromausfall?"
+ },
+ "lp.formPick": {
+  "nl": "Kies het soort werk",
+  "en": "Choose the type of work",
+  "tr": "İşin türünü seçin",
+  "ar": "اختاروا نوع العمل",
+  "pl": "Wybierz rodzaj prac",
+  "de": "Art der Arbeit wählen"
+ },
+ "lp.formOther": {
+  "nl": "Iets anders",
+  "en": "Something else",
+  "tr": "Başka bir şey",
+  "ar": "شيء آخر",
+  "pl": "Coś innego",
+  "de": "Etwas anderes"
+ },
+ "lp.formNote": {
+  "nl": "Uw aanvraag komt direct bij ons binnen. U krijgt binnen 24 uur een offerte.",
+  "en": "Your request reaches us straight away. You get a quote within 24 hours.",
+  "tr": "Talebiniz doğrudan bize ulaşır. 24 saat içinde teklif alırsınız.",
+  "ar": "يصلنا طلبكم مباشرة، وتحصلون على عرض السعر خلال 24 ساعة.",
+  "pl": "Twoje zapytanie trafia prosto do nas. Wycenę dostaniesz w ciągu 24 godzin.",
+  "de": "Ihre Anfrage kommt direkt bei uns an. Sie erhalten innerhalb von 24 Stunden ein Angebot."
+ },
+ "lp.formDone": {
+  "nl": "Wij nemen binnen 24 uur contact met u op. Spoed? Bel {phone}.",
+  "en": "We'll get back to you within 24 hours. Urgent? Call {phone}.",
+  "tr": "24 saat içinde sizinle iletişime geçeceğiz. Acil mi? {phone} numarasını arayın.",
+  "ar": "سنتواصل معكم خلال 24 ساعة. حالة طارئة؟ اتصلوا على {phone}.",
+  "pl": "Odezwiemy się w ciągu 24 godzin. Pilne? Zadzwoń: {phone}.",
+  "de": "Wir melden uns innerhalb von 24 Stunden. Notfall? Rufen Sie {phone} an."
+ },
+ "lp.hp": {
+  "nl": "Laat dit veld leeg",
+  "en": "Leave this field empty",
+  "tr": "Bu alanı boş bırakın",
+  "ar": "اتركوا هذا الحقل فارغاً",
+  "pl": "Zostaw to pole puste",
+  "de": "Dieses Feld leer lassen"
+ },
+ "lp.lang": {
+  "nl": "Taal",
+  "en": "Language",
+  "tr": "Dil",
+  "ar": "اللغة",
+  "pl": "Język",
+  "de": "Sprache"
  }
 }

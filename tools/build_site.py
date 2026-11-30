@@ -61,13 +61,10 @@ def landing_paths():
     sys.path.insert(0, os.path.join(ROOT, "tools"))
     from seo_content import CITY_PAGES, INFO_PAGES, PAGES
     out = {p["slug"]: {"nl": f"/{p['slug']}/"} for p in PAGES + CITY_PAGES + INFO_PAGES}
-    for lang in LANGS[1:]:
-        try:
-            mod = __import__(f"seo_content_{lang}")
-        except ImportError:
-            continue
-        for p in mod.PAGES:
-            out[p["nl_slug"]][lang] = f"/{lang}/{p['slug']}/"
+    from seo_pages import load_translations
+    for lang, pages in load_translations().items():
+        for nl_slug, p in pages.items():
+            out[nl_slug][lang] = f"/{lang}/{p['slug']}/"
     return out
 
 
