@@ -1484,7 +1484,7 @@ PAGES = [
         "short": "Bedrading en aansluitingen",
         "sub": "Oude bedrading vervangen, aansluitingen voor de keuken.",
         "title": "Bedrading vervangen Rotterdam, ook bedrijfspand | AlleKlussers",
-        "desc": "Oude bedrading vervangen in Rotterdam, in huis of in uw bedrijfspand: signalen, alles of een deel vervangen, punten uit een keuringsrapport herstellen. Prijs vooraf.",
+        "desc": "Oude bedrading vervangen in Rotterdam, in huis of bedrijfspand: signalen, alles of een deel vervangen, punten uit een keuringsrapport herstellen. Prijs vooraf.",
         "service": "Bedrading vervangen en aansluitingen maken",
         "char": "stekkie",
         "say": "“Oude draden? Ik maak het weer veilig.”",
