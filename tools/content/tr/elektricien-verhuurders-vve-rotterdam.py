@@ -3,7 +3,7 @@ PAGE = {
     "slug": "ev-sahipleri-ve-site-yonetimleri-icin-elektrikci",
     "short": "Ev sahipleri ve site yönetimleri için",
     "sub": "Arıza, kiracı değişimi ve bakım için tek muhatap.",
-    "title": "Rotterdam'da ev sahipleri ve siteler için elektrikçi | AlleKlussers",
+    "title": "Ev sahipleri ve siteler için elektrikçi Rotterdam | AlleKlussers",
     "desc": "Rotterdam'da ev sahibi, yönetici ya da site yönetimi misiniz? Kiracılardaki arızaları, kiracı değişiminde kontrolü, panoları ve aydınlatmayı hallederiz. 7/24.",
     "service": "Ev sahipleri, yöneticiler ve site yönetimleri için elektrikçi",
     "say": "“Kiracınız yazar, biz hallederiz.”",
