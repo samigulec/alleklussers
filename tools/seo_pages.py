@@ -46,7 +46,7 @@ ICONS = ["i-wa", "i-arrow", "i-check", "i-tag", "i-chat", "i-shield", "i-clock",
 
 
 def sprite():
-    src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    src = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
     out = []
     for m in re.finditer(r'<symbol id="([a-z0-9-]+)".*?</symbol>', src, re.S):
         sid = m.group(1)
@@ -271,7 +271,7 @@ def page(p, sprite_svg):
     notfound = p.get("notfound")
     spoed = p.get("spoed")
     has_form = p["slug"] not in ("privacy",) and not notfound
-    quote = "#offerte" if has_form else "/#contact"
+    quote = "#offerte" if has_form else "/contact/"
     form_section = quote_section(p) if has_form else ""
     if notfound:
         head_meta = '<meta name="robots" content="noindex" />'
@@ -352,8 +352,8 @@ def page(p, sprite_svg):
     <nav class="nav" aria-label="Hoofdmenu">
       <a class="nav__link" href="/">Home</a>
       <a class="nav__link" href="/elektricien-rotterdam/">Diensten</a>
-      <a class="nav__link" href="/#references">Projecten</a>
-      <a class="nav__link" href="/#about">Over ons</a>
+      <a class="nav__link" href="/projecten/">Projecten</a>
+      <a class="nav__link" href="/over-ons/">Over ons</a>
       <a class="nav__link" href="{quote}">Contact</a>
     </nav>
     <div class="header__actions">
@@ -426,9 +426,9 @@ def page(p, sprite_svg):
       <h2 id="f-co">Bedrijf</h2>
       <ul>
         <li><a href="/">Home</a></li>
-        <li><a href="/#references">Projecten</a></li>
-        <li><a href="/#about">Over ons</a></li>
-        <li><a href="/#contact">Contact</a></li>
+        <li><a href="/projecten/">Projecten</a></li>
+        <li><a href="/over-ons/">Over ons</a></li>
+        <li><a href="/contact/">Contact</a></li>
         <li><a href="/privacy/">Privacyverklaring</a></li>
         <li><a href="#cookies" data-consent-open>Cookie-instellingen</a></li>
       </ul>
@@ -470,7 +470,7 @@ def main():
     if os.path.exists(sm_path):
         for loc, mod in re.findall(r"<loc>(.*?)</loc><lastmod>(.*?)</lastmod>", open(sm_path).read()):
             old_lastmod[loc] = mod
-    lastmod = {f"{BASE}/": old_lastmod.get(f"{BASE}/", today)}
+    lastmod = {}
     for p in ALL_PAGES:
         d = os.path.join(ROOT, p["slug"])
         os.makedirs(d, exist_ok=True)
@@ -491,9 +491,13 @@ def main():
         open(nf_path, "w", encoding="utf-8").write(nf)
         print("wrote /404.html")
 
-    stamp_index()
+    # Homepage, /projecten/, /over-ons/, /contact/ in every language (tools/build_site.py)
+    import build_site
+    core = build_site.build(av)
+    for u, changed in core.items():
+        lastmod[u] = today if changed else old_lastmod.get(u, today)
 
-    urls = [f"{BASE}/"] + [f"{BASE}/{p['slug']}/" for p in ALL_PAGES]
+    urls = list(core) + [f"{BASE}/{p['slug']}/" for p in ALL_PAGES]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
@@ -526,17 +530,6 @@ NOT_FOUND = {
 """,
     "faq": [],
 }
-
-
-def stamp_index():
-    """Put the current asset hashes in index.html's ?v= query strings."""
-    path = os.path.join(ROOT, "index.html")
-    src = open(path, encoding="utf-8").read()
-    new = re.sub(r'(assets/([A-Za-z0-9_.-]+\.(?:js|css)))\?v=[^"\']*',
-                 lambda m: f"{m.group(1)}?v={av(m.group(2))}", src)
-    if new != src:
-        open(path, "w", encoding="utf-8").write(new)
-        print("stamped asset versions in /index.html")
 
 
 def llms_txt():

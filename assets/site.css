@@ -179,13 +179,13 @@ html[dir='rtl'] .link-arrow:hover svg { transform: scaleX(-1) translateX(3px); }
   box-shadow: 0 24px 60px rgba(12,12,13,.14); display: none;
 }
 .lang.is-open .lang__menu { display: block; }
-.lang__menu button {
+.lang__menu button, .lang__menu a {
   display: flex; width: 100%; align-items: center; gap: 12px; min-height: 44px; padding: 0 12px;
   border: 0; background: transparent; border-radius: 12px; cursor: pointer; font-size: 15px; font-weight: 600; text-align: start;
 }
-.lang__menu button span { width: 28px; font-size: 12px; font-weight: 800; color: var(--muted); }
-.lang__menu button:hover { background: var(--sand); }
-.lang__menu button[aria-checked='true'] { background: var(--amber-soft); }
+.lang__menu button span, .lang__menu a span { width: 28px; font-size: 12px; font-weight: 800; color: var(--muted); }
+.lang__menu button:hover, .lang__menu a:hover { background: var(--sand); }
+.lang__menu button[aria-checked='true'], .lang__menu a[aria-current='true'] { background: var(--amber-soft); }
 
 .burger { display: none; width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid var(--line-2); background: transparent; cursor: pointer; align-items: center; justify-content: center; }
 .burger span, .burger span::before, .burger span::after { display: block; width: 18px; height: 2px; background: var(--ink); border-radius: 2px; position: relative; transition: transform .25s ease, background-color .25s ease; }
@@ -745,4 +745,16 @@ select.field {
    solid header scrolls much smoother and looks the same. */
 @media (max-width: 720px) {
   .header { background: #fafaf7; -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+
+/* ---------- Language menu links + offer bar (tools/build_site.py, site.js) ---------- */
+.lang__menu a { color: var(--ink); text-decoration: none; }
+.lang-offer {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 14px;
+  padding: 10px 48px 10px 16px; background: var(--amber-soft); color: var(--ink); font-size: 14px; position: relative;
+}
+.lang-offer p { margin: 0; font-weight: 600; }
+.lang-offer__x {
+  position: absolute; inset-inline-end: 8px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px;
+  border: 0; background: transparent; font-size: 22px; line-height: 1; cursor: pointer; color: var(--ink);
 }

@@ -1,29 +1,32 @@
-// AlleKlussers — language, views, menu, gallery and quote form.
+// AlleKlussers — menus, gallery, quote form, language offer.
+// Every language has its own pages (built by tools/build_site.py), so there is
+// no language switching here. window.AK (inlined per page) holds the page's
+// language, the strings the form needs and the other language versions.
 (function () {
   'use strict';
 
-  var LANGS = window.AK_LANGS || ['nl'];
-  var DICT = window.AK_I18N || {};
-  var RTL = ['ar'];
-  var VIEWS = ['home', 'services', 'references', 'about', 'contact'];
+  var AK = window.AK || { lang: 'nl', t: {}, alt: {} };
   var WHATSAPP = '31685484000';
   var EMAIL = 'alleklussers@gmail.com';
   var root = document.documentElement;
-  var lang = 'nl';
+  var lang = AK.lang;
 
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
   function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
-  function t(key) {
-    var row = DICT[key];
-    if (!row) return '';
-    return row[LANGS.indexOf(lang)] || row[0];
-  }
+  function t(key) { return AK.t[key] || ''; }
 
   /* Analytics: loaded by assets/track.js, only after cookie consent. */
+
+  /* ---------- Old one-page links (/#about, /#contact ...) -> their own pages ---------- */
+  if (AK.hash) {
+    var h = location.hash.slice(1);
+    if (AK.hash[h]) { location.replace(AK.hash[h]); return; }
+  }
 
   /* ---------- Templates ---------- */
   function fill(selector, tplId, prefixAttr) {
     var tpl = document.getElementById(tplId);
+    if (!tpl) return;
     $$(selector).forEach(function (host) {
       var html = tpl.innerHTML;
       if (prefixAttr) html = html.replace(/\{p\}/g, 'q-' + host.getAttribute(prefixAttr));
@@ -35,52 +38,7 @@
   fill('[data-reviews]', 'tpl-reviews');
   fill('[data-qform]', 'tpl-qform', 'data-qform');
 
-  /* ---------- Language ---------- */
-  function applyLang() {
-    // Only touch what really changes. The Dutch text is already in the HTML,
-    // so a Dutch visitor gets no DOM writes (and no full relayout) on load.
-    var cache = applyLang.cache || (applyLang.cache = document.createElement('div'));
-    $$('[data-i18n]').forEach(function (el) {
-      var v = t(el.getAttribute('data-i18n'));
-      if (!v) return;
-      cache.innerHTML = v;
-      if (el.innerHTML !== cache.innerHTML) el.innerHTML = v;
-    });
-    $$('[data-i18n-attr]').forEach(function (el) {
-      el.getAttribute('data-i18n-attr').split(',').forEach(function (pair) {
-        var p = pair.split(':');
-        var v = t(p[1]);
-        if (v && el.getAttribute(p[0]) !== v) el.setAttribute(p[0], v);
-      });
-    });
-    renderChips();
-  }
-
-  // The Arabic font is only downloaded when a visitor actually picks Arabic.
-  var arabicFont = false;
-  function loadArabicFont() {
-    if (arabicFont) return;
-    arabicFont = true;
-    var l = document.createElement('link');
-    l.rel = 'stylesheet';
-    l.href = 'https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap';
-    document.head.appendChild(l);
-  }
-
-  function setLang(next) {
-    lang = LANGS.indexOf(next) > -1 ? next : 'nl';
-    if (lang === 'ar') loadArabicFont();
-    root.setAttribute('lang', lang);
-    root.setAttribute('dir', RTL.indexOf(lang) > -1 ? 'rtl' : 'ltr');
-    var code = $('[data-lang-code]');
-    if (code) code.textContent = lang.toUpperCase();
-    $$('[data-set-lang]').forEach(function (b) {
-      b.setAttribute('aria-checked', b.getAttribute('data-set-lang') === lang ? 'true' : 'false');
-    });
-    applyLang();
-    try { localStorage.setItem('ak_lang', lang); } catch (e) {}
-  }
-
+  /* ---------- Language menu (links to the other language pages) ---------- */
   var langBox = $('[data-lang]');
   var langBtn = langBox && $('.lang__btn', langBox);
   function closeLang() {
@@ -94,15 +52,40 @@
       var open = langBox.classList.toggle('is-open');
       langBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
-    $$('[data-set-lang]').forEach(function (b) {
-      b.addEventListener('click', function (e) {
-        setLang(b.getAttribute('data-set-lang'));
-        closeLang();
-        if (e.detail === 0) langBtn.focus(); // keyboard: keep focus on the switcher
+    $$('.lang__menu a', langBox).forEach(function (a) {
+      a.addEventListener('click', function () {
+        try { localStorage.setItem('ak_lang', a.getAttribute('hreflang')); } catch (e) {}
       });
     });
     document.addEventListener('click', function (e) { if (!langBox.contains(e.target)) closeLang(); });
   }
+
+  /* ---------- Offer the visitor's own language (never redirect) ---------- */
+  (function offerLanguage() {
+    var want = null;
+    try { want = localStorage.getItem('ak_lang'); } catch (e) {}
+    var dismissed = false;
+    try { dismissed = sessionStorage.getItem('ak_offer') === '1'; } catch (e) {}
+    if (!want) want = (navigator.language || '').slice(0, 2).toLowerCase();
+    if (dismissed || !want || want === lang || !AK.alt[want]) return;
+    var o = AK.alt[want];
+    var bar = document.createElement('div');
+    bar.className = 'lang-offer';
+    bar.setAttribute('lang', want);
+    bar.setAttribute('dir', want === 'ar' ? 'rtl' : 'ltr');
+    bar.innerHTML = '<p></p><a class="btn btn--amber btn--sm"></a><button type="button" class="lang-offer__x" aria-label="×">×</button>';
+    $('p', bar).textContent = o.text;
+    var a = $('a', bar);
+    a.textContent = o.btn;
+    a.href = o.url + location.hash;
+    a.setAttribute('hreflang', want);
+    a.addEventListener('click', function () { try { localStorage.setItem('ak_lang', want); } catch (e) {} });
+    $('button', bar).addEventListener('click', function () {
+      bar.remove();
+      try { sessionStorage.setItem('ak_offer', '1'); localStorage.setItem('ak_lang', lang); } catch (e) {}
+    });
+    document.body.insertBefore(bar, document.body.firstChild);
+  })();
 
   /* ---------- Mobile menu ---------- */
   var header = $('#header');
@@ -124,53 +107,13 @@
       burger.setAttribute('aria-expanded', open ? 'true' : 'false');
       document.body.classList.toggle('no-scroll', open);
     });
+    $$('a', menu).forEach(function (a) { a.addEventListener('click', closeMenu); });
   }
   var scrolled = false;
   window.addEventListener('scroll', function () {
     var s = window.scrollY > 8;
     if (s !== scrolled) { scrolled = s; header.classList.toggle('is-scrolled', s); }
   }, { passive: true });
-
-  /* ---------- Views (hash routing, keeps the old #services etc. links working) ---------- */
-  var pendingScroll = null;
-  function showView(id, focus) {
-    if (VIEWS.indexOf(id) < 0) id = 'home';
-    $$('.view').forEach(function (v) { v.classList.toggle('is-active', v.id === 'view-' + id); });
-    $$('[data-nav]').forEach(function (a) {
-      var on = a.getAttribute('data-nav') === id;
-      a.classList.toggle('is-active', on);
-      if (a.classList.contains('nav__link')) {
-        if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-      }
-    });
-    closeMenu();
-    var target = pendingScroll && document.getElementById(pendingScroll);
-    pendingScroll = null;
-    if (target) {
-      setTimeout(function () { target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30);
-    } else {
-      window.scrollTo(0, 0);
-    }
-    if (focus) {
-      var h = $('#view-' + id + ' .view-title');
-      if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
-    }
-    if (focus && window.gtag) window.gtag('event', 'page_view', { page_title: id, page_location: location.href });
-  }
-
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest('[data-nav]');
-    if (!a) return;
-    e.preventDefault();
-    var id = a.getAttribute('data-nav');
-    pendingScroll = a.getAttribute('data-scroll');
-    var svc = a.getAttribute('data-service');
-    if (svc) preselect(svc);
-    if (location.hash !== '#' + id) history.pushState(null, '', '#' + id);
-    showView(id, true);
-  });
-  window.addEventListener('popstate', function () { showView(location.hash.slice(1)); });
-  window.addEventListener('hashchange', function () { showView(location.hash.slice(1)); });
 
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
@@ -258,12 +201,13 @@
     });
   }
 
-  /* ---------- Quote form → WhatsApp or e-mail ---------- */
+  /* ---------- Quote form → FormSubmit or WhatsApp ---------- */
   var SERVICES = ['svc.1', 'svc.2', 'svc.3', 'svc.4', 'svc.5', 'svc.6', 'svc.7', 'other'];
   var forms = $$('.qform');
-  // No service is preselected: a service card or button sets it (data-service),
-  // otherwise the visitor picks one. Unpicked requests say "Niet gekozen".
-  forms.forEach(function (f) { f._service = null; });
+  // No service is preselected unless a card, a button (data-service) or the
+  // link (?dienst=svc.3) says so. Unpicked requests say "Niet gekozen".
+  var preset = (location.search.match(/[?&]dienst=([a-z0-9.]+)/) || [])[1];
+  forms.forEach(function (f) { f._service = SERVICES.indexOf(preset) > -1 ? preset : null; });
 
   function chipLabel(key) {
     if (!key) return 'Niet gekozen';
@@ -293,6 +237,11 @@
     forms.forEach(function (f) { f._service = SERVICES.indexOf(key) > -1 ? key : 'other'; });
     renderChips();
   }
+  renderChips();
+  // A card or button on the same page (href="#offerte" data-service="...")
+  $$('[data-service]').forEach(function (a) {
+    a.addEventListener('click', function () { preselect(a.getAttribute('data-service')); });
+  });
 
   // Direct send: the request goes by FormSubmit to our mailbox, so the visitor
   // does not have to press send again in WhatsApp or a mail app.
@@ -361,7 +310,7 @@
         Plaats: city,
         'Soort werk': chipLabel(form._service),
         Omschrijving: desc.value.trim(),
-        Taal: document.documentElement.lang || 'nl',
+        Taal: lang,
         Pagina: location.pathname + location.hash
       };
       if (c.indexOf('@') > 0) payload._replyto = c;
@@ -392,29 +341,7 @@
     });
   });
 
-  /* ---------- Talking cast ---------- */
-  $$('[data-cast]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      $$('[data-cast]').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-    });
-  });
-
   /* ---------- Start ---------- */
   var year = $('[data-year]');
   if (year) year.textContent = new Date().getFullYear();
-
-  var initial = 'nl';
-  try {
-    var saved = localStorage.getItem('ak_lang');
-    if (LANGS.indexOf(saved) > -1) initial = saved;
-    else if (navigator.language) {
-      // Auto-switch only for tr/ar/pl/de browsers. English browsers (and
-      // Googlebot, which renders as en-US) keep Dutch, so Google indexes the
-      // Dutch homepage. Visitors can still pick English in the menu.
-      var nav = navigator.language.slice(0, 2).toLowerCase();
-      if (nav !== 'en' && LANGS.indexOf(nav) > -1) initial = nav;
-    }
-  } catch (e) {}
-  setLang(initial);
-  showView(location.hash.slice(1));
 })();
