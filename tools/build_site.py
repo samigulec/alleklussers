@@ -261,6 +261,12 @@ def out_path(pid, lang):
 def build(av):
     """Write every core page in every language. Returns {url: changed}."""
     T = load_i18n()
+    # A translated landing page's own short name wins over pg.<slug>, so links to it read the same everywhere.
+    from seo_pages import load_translations
+    for lang, pages in load_translations().items():
+        for nl_slug, p in pages.items():
+            if "pg." + nl_slug in T:
+                T["pg." + nl_slug][lang] = p["short"]
     landing = landing_paths()
     urls = {}
     for pid in CORE:
