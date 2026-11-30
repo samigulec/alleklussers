@@ -37,15 +37,20 @@
 
   /* ---------- Language ---------- */
   function applyLang() {
+    // Only touch what really changes. The Dutch text is already in the HTML,
+    // so a Dutch visitor gets no DOM writes (and no full relayout) on load.
+    var cache = applyLang.cache || (applyLang.cache = document.createElement('div'));
     $$('[data-i18n]').forEach(function (el) {
       var v = t(el.getAttribute('data-i18n'));
-      if (v) el.innerHTML = v;
+      if (!v) return;
+      cache.innerHTML = v;
+      if (el.innerHTML !== cache.innerHTML) el.innerHTML = v;
     });
     $$('[data-i18n-attr]').forEach(function (el) {
       el.getAttribute('data-i18n-attr').split(',').forEach(function (pair) {
         var p = pair.split(':');
         var v = t(p[1]);
-        if (v) el.setAttribute(p[0], v);
+        if (v && el.getAttribute(p[0]) !== v) el.setAttribute(p[0], v);
       });
     });
     renderChips();
@@ -120,8 +125,10 @@
       document.body.classList.toggle('no-scroll', open);
     });
   }
+  var scrolled = false;
   window.addEventListener('scroll', function () {
-    header.classList.toggle('is-scrolled', window.scrollY > 8);
+    var s = window.scrollY > 8;
+    if (s !== scrolled) { scrolled = s; header.classList.toggle('is-scrolled', s); }
   }, { passive: true });
 
   /* ---------- Views (hash routing, keeps the old #services etc. links working) ---------- */

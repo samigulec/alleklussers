@@ -306,8 +306,8 @@ def page(p, sprite_svg):
   <title>{title}</title>
   <meta name="description" content="{desc}" />
   {head_meta}
-  <link rel="icon" href="/icon.png" type="image/png" sizes="any" />
-  <link rel="apple-touch-icon" href="/icon.png" />
+  <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="{BASE + "/" if notfound else url}" />
   <meta property="og:locale" content="nl_NL" />
@@ -318,10 +318,9 @@ def page(p, sprite_svg):
   <meta property="og:image:alt" content="Elektricien van AlleKlussers aan het werk" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#0c0c0d" />
-{ld}  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700;800&display=swap" /></noscript>
+{ld}  <script type="speculationrules">{{"prefetch":[{{"where":{{"and":[{{"href_matches":"/*"}},{{"not":{{"href_matches":"/"}}}},{{"not":{{"selector_matches":"[target=_blank]"}}}}]}},"eagerness":"moderate"}}]}}</script>
+  <link rel="preload" as="style" href="/assets/fonts.css?v={av("fonts.css")}" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="/assets/fonts.css?v={av("fonts.css")}" /></noscript>
   <link rel="stylesheet" href="/assets/site.css?v={av("site.css")}" />
   <link rel="stylesheet" href="/assets/seo.css?v={av("seo.css")}" />
 </head>
