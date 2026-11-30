@@ -5,7 +5,7 @@ PAGE = {
     "title": "Datenschutzerklärung | AlleKlussers",
     "desc": "Wie AlleKlussers (Boss Tech VOF) mit Ihren Daten umgeht: Angebotsanfragen per Formular, WhatsApp oder E-Mail, Analytics, Speicherfristen und Ihre Rechte.",
     "eyebrow": "Datenschutz",
-    "h1": "Datenschutz<em>erklärung.</em>",
+    "h1": "Datenschutz\u00ad<em>erklärung.</em>",
     "lede": "Welche Daten wir von Ihnen bekommen, wofür wir sie nutzen und welche Rechte Sie haben. Kurz und in verständlicher Sprache.",
     "wa": "Hallo AlleKlussers, ich habe eine Frage zum Datenschutz: ",
     "body": """
