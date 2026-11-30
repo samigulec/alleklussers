@@ -23,6 +23,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 BASE = "https://www.alleklussers.nl"
 PHONE_DISPLAY = "+31 6 8548 4000"
+PHONE_HTML = '<bdi dir="ltr">' + PHONE_DISPLAY + "</bdi>"  # keeps digit order in RTL
 PHONE_TEL = "+31685484000"
 WA = "https://wa.me/31685484000"
 EMAIL = "alleklussers@gmail.com"
@@ -289,7 +290,7 @@ def quote_section(p, site):
         opts += f'<option value="{html.escape(nl["short"])}"{sel}>{html.escape(q["short"])}</option>'
     opts += f'<option value="Iets anders">{html.escape(t("lp.formOther"))}</option>'
     spoed = (f'<p class="seo-spoed">{icon("i-phone", 18)}<span>{t("lp.formSpoed")} '
-             f'<a href="tel:{PHONE_TEL}" data-cta="form">{t("lp.call")} {PHONE_DISPLAY}</a></span></p>')
+             f'<a href="tel:{PHONE_TEL}" data-cta="form">{t("lp.call")} {PHONE_HTML}</a></span></p>')
     return f"""
   <section class="section section--dark on-dark" id="offerte" aria-labelledby="offerte-title">
     <div class="wrap contact">
@@ -320,7 +321,7 @@ def quote_section(p, site):
         <p class="qform__note">{t("lp.formNote")}</p>
         <div class="qform__done" role="status" data-done hidden>
           <p class="qform__done-title">{t("form.doneTitle")}</p>
-          <p>{t("lp.formDone").replace("{phone}", PHONE_DISPLAY)}</p>
+          <p>{t("lp.formDone").replace("{phone}", PHONE_HTML)}</p>
         </div>
       </form>
     </div>
@@ -418,7 +419,7 @@ def page(p, sprite_svg, site=None):
 '''
     call = f'{t("lp.call")}'
     if spoed:
-        hero_actions = (f'<a class="btn btn--amber" href="tel:{PHONE_TEL}" data-cta="hero">{icon("i-phone")}{call} {PHONE_DISPLAY}</a>\n'
+        hero_actions = (f'<a class="btn btn--amber" href="tel:{PHONE_TEL}" data-cta="hero">{icon("i-phone")}{call} {PHONE_HTML}</a>\n'
                         f'        <a class="btn btn--ghost" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="hero">{icon("i-wa")}{t("lp.waUs")}</a>')
         mbar = (f'<nav class="mbar mbar--two" aria-label="{t("lp.quick")}">\n'
                 f'  <a class="mbar__btn mbar__btn--call" href="tel:{PHONE_TEL}" data-cta="mbar">{icon("i-phone")}{call}</a>\n'
@@ -480,7 +481,7 @@ def page(p, sprite_svg, site=None):
       <span class="topbar__item topbar__hide-sm">{t("top.nen")}</span>
     </div>
     <div class="topbar__group">
-      <a href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="topbar">WhatsApp {PHONE_DISPLAY}</a>
+      <a href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="topbar"><bdi dir="ltr">WhatsApp {PHONE_DISPLAY}</bdi></a>
       <a class="topbar__hide-sm" href="mailto:{EMAIL}">{EMAIL}</a>
     </div>
   </div>
@@ -528,7 +529,7 @@ def page(p, sprite_svg, site=None):
       <aside class="seo-card" aria-label="{t("nav.contact")}">
         <h2>{t("lp.cardTitle")}</h2>
         <p>{t("lp.cardText")}</p>
-        <p class="seo-card__spoed">{t("lp.spoedQ")} <a href="tel:{PHONE_TEL}" data-cta="card">{call} {PHONE_DISPLAY}</a></p>
+        <p class="seo-card__spoed">{t("lp.spoedQ")} <a href="tel:{PHONE_TEL}" data-cta="card">{call} {PHONE_HTML}</a></p>
         <a class="btn btn--amber btn--block" href="{wa}" data-cta="card" target="_blank" rel="noopener noreferrer">{icon("i-wa")}{t("lp.waUs")}</a>
         <a class="btn btn--ghost btn--block" href="mailto:{EMAIL}" data-cta="card">{icon("i-mail")}{EMAIL}</a>
         <ul>
@@ -579,8 +580,8 @@ def page(p, sprite_svg, site=None):
       <h2>{t("nav.contact")}</h2>
       <ul>
         <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
-        <li><a href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="footer">WhatsApp {PHONE_DISPLAY}</a></li>
-        <li><a href="tel:{PHONE_TEL}" data-cta="footer">{t("foot.spoed")} {PHONE_DISPLAY}</a></li>
+        <li><a href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="footer"><bdi dir="ltr">WhatsApp {PHONE_DISPLAY}</bdi></a></li>
+        <li><a href="tel:{PHONE_TEL}" data-cta="footer">{t("foot.spoed")} {PHONE_HTML}</a></li>
         <li><address class="address">{ADDRESS_HTML}</address></li>
       </ul>
     </div>
