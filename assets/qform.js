@@ -7,6 +7,9 @@
   var EMAIL = 'alleklussers@gmail.com';
   var WHATSAPP = '31685484000';
   var ENDPOINT = 'https://formsubmit.co/ajax/' + EMAIL;
+  // Translated pages inline window.AKF with their strings; Dutch is the default.
+  var S = window.AKF || {};
+  function s(key, nl) { return S[key] || nl; }
 
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
   function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
@@ -48,10 +51,12 @@
       var desc = el.desc.value.trim();
 
       if (via === 'wa') {
-        var lines = ['Hallo AlleKlussers, ik wil graag een offerte aanvragen.', '', 'Naam: ' + name];
-        if (contact) lines.push('Telefoon of e-mail: ' + contact);
-        if (pc || city) lines.push('Postcode / Plaats: ' + [pc, city].filter(Boolean).join(' '));
-        lines.push('Soort werk: ' + service, '', desc);
+        var opt = el.service.options[el.service.selectedIndex];
+        var shown = el.service.value ? opt.text : service;
+        var lines = [s('msg.intro', 'Hallo AlleKlussers, ik wil graag een offerte aanvragen.'), '', s('form.name', 'Naam') + ': ' + name];
+        if (contact) lines.push(s('form.contact', 'Telefoon of e-mail') + ': ' + contact);
+        if (pc || city) lines.push(s('form.postcode', 'Postcode') + ' / ' + s('form.city', 'Plaats') + ': ' + [pc, city].filter(Boolean).join(' '));
+        lines.push(s('form.type', 'Soort werk') + ': ' + shown, '', desc);
         track('generate_lead', { method: 'wa', service: service, page_path: location.pathname });
         window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
         return;
@@ -60,7 +65,7 @@
       var btn = $('[data-send="form"]', form);
       var label = btn ? $('[data-label]', btn) : null;
       if (btn) btn.disabled = true;
-      if (label) label.textContent = 'Bezig met versturen…';
+      if (label) label.textContent = s('form.sending', 'Bezig met versturen…');
       var payload = {
         _subject: 'Offerteaanvraag website: ' + service + ' (' + name + ')',
         _template: 'table',
@@ -71,14 +76,14 @@
         Plaats: city,
         'Soort werk': service,
         Omschrijving: desc,
-        Taal: 'nl',
+        Taal: document.documentElement.lang || 'nl',
         Pagina: location.pathname
       };
       if (contact.indexOf('@') > 0) payload._replyto = contact;
 
       function finish(success) {
         if (btn) btn.disabled = false;
-        if (label) label.textContent = 'Verstuur aanvraag';
+        if (label) label.textContent = s('form.send', 'Verstuur aanvraag');
         if (success) {
           track('generate_lead', { method: 'form', service: service, page_path: location.pathname });
           form.reset();

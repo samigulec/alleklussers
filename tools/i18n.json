@@ -1,0 +1,2050 @@
+{
+ "nav.home": {
+  "nl": "Home",
+  "en": "Home",
+  "tr": "Ana sayfa",
+  "ar": "الرئيسية",
+  "pl": "Strona główna",
+  "de": "Startseite"
+ },
+ "nav.services": {
+  "nl": "Diensten",
+  "en": "Services",
+  "tr": "Hizmetler",
+  "ar": "الخدمات",
+  "pl": "Usługi",
+  "de": "Leistungen"
+ },
+ "nav.projects": {
+  "nl": "Projecten",
+  "en": "Projects",
+  "tr": "Projeler",
+  "ar": "المشاريع",
+  "pl": "Projekty",
+  "de": "Projekte"
+ },
+ "nav.about": {
+  "nl": "Over ons",
+  "en": "About us",
+  "tr": "Hakkımızda",
+  "ar": "من نحن",
+  "pl": "O nas",
+  "de": "Über uns"
+ },
+ "nav.contact": {
+  "nl": "Contact",
+  "en": "Contact",
+  "tr": "İletişim",
+  "ar": "اتصل بنا",
+  "pl": "Kontakt",
+  "de": "Kontakt"
+ },
+ "nav.menu": {
+  "nl": "Menu",
+  "en": "Menu",
+  "tr": "Menü",
+  "ar": "القائمة",
+  "pl": "Menu",
+  "de": "Menü"
+ },
+ "nav.lang": {
+  "nl": "Taal kiezen",
+  "en": "Choose language",
+  "tr": "Dil seçin",
+  "ar": "اختر اللغة",
+  "pl": "Wybierz język",
+  "de": "Sprache wählen"
+ },
+ "nav.skip": {
+  "nl": "Naar de inhoud",
+  "en": "Skip to content",
+  "tr": "İçeriğe geç",
+  "ar": "انتقل إلى المحتوى",
+  "pl": "Przejdź do treści",
+  "de": "Zum Inhalt"
+ },
+ "nav.close": {
+  "nl": "Sluiten",
+  "en": "Close",
+  "tr": "Kapat",
+  "ar": "إغلاق",
+  "pl": "Zamknij",
+  "de": "Schließen"
+ },
+ "nav.prev": {
+  "nl": "Vorige",
+  "en": "Previous",
+  "tr": "Önceki",
+  "ar": "السابق",
+  "pl": "Poprzednie",
+  "de": "Zurück"
+ },
+ "nav.next": {
+  "nl": "Volgende",
+  "en": "Next",
+  "tr": "Sonraki",
+  "ar": "التالي",
+  "pl": "Następne",
+  "de": "Weiter"
+ },
+ "rev.google": {
+  "nl": "Bekijk onze reviews op Google",
+  "en": "See our reviews on Google",
+  "tr": "Google yorumlarımızı görün",
+  "ar": "شاهدوا تقييماتنا على Google",
+  "pl": "Zobacz nasze opinie w Google",
+  "de": "Unsere Bewertungen auf Google ansehen"
+ },
+ "contact.spoed": {
+  "nl": "Spoed? Bel direct, 24/7",
+  "en": "Urgent? Call us, 24/7",
+  "tr": "Acil mi? Hemen arayın, 7/24",
+  "ar": "طارئ؟ اتصلوا بنا، 24/7",
+  "pl": "Pilne? Zadzwoń, 24/7",
+  "de": "Notfall? Rufen Sie an, 24/7"
+ },
+ "foot.spoed": {
+  "nl": "Spoed, bel:",
+  "en": "Urgent, call:",
+  "tr": "Acil, arayın:",
+  "ar": "للطوارئ، اتصلوا:",
+  "pl": "Pilne, zadzwoń:",
+  "de": "Notfall, anrufen:"
+ },
+ "nav.cookies": {
+  "nl": "Cookie-instellingen",
+  "en": "Cookie settings",
+  "tr": "Çerez ayarları",
+  "ar": "إعدادات ملفات تعريف الارتباط",
+  "pl": "Ustawienia cookies",
+  "de": "Cookie-Einstellungen"
+ },
+ "top.247": {
+  "nl": "Spoed 24/7 bereikbaar",
+  "en": "Emergencies 24/7",
+  "tr": "Acil durumlar için 7/24",
+  "ar": "الطوارئ على مدار 24/7",
+  "pl": "Awarie 24/7",
+  "de": "Notdienst 24/7"
+ },
+ "top.insured": {
+  "nl": "Verzekerde vakmensen",
+  "en": "Insured professionals",
+  "tr": "Sigortalı ustalar",
+  "ar": "فنيون مؤمَّنون",
+  "pl": "Ubezpieczeni fachowcy",
+  "de": "Versicherte Fachkräfte"
+ },
+ "top.nen": {
+  "nl": "Werken volgens NEN 1010",
+  "en": "Work according to NEN 1010",
+  "tr": "NEN 1010’a uygun çalışma",
+  "ar": "نعمل وفق معيار NEN 1010",
+  "pl": "Praca zgodna z NEN 1010",
+  "de": "Arbeiten nach NEN 1010"
+ },
+ "trust.certified": {
+  "nl": "Verzekerde vakmensen",
+  "en": "Insured professionals",
+  "tr": "Sigortalı ustalar",
+  "ar": "فنيون مؤمَّنون",
+  "pl": "Ubezpieczeni fachowcy",
+  "de": "Versicherte Fachkräfte"
+ },
+ "wa.href": {
+  "nl": "https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20",
+  "en": "https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20",
+  "tr": "https://wa.me/31685484000?text=Merhaba%20AlleKlussers%2C%20elektrikle%20ilgili%20bir%20sorum%20var.%20Konu%3A%20",
+  "ar": "https://wa.me/31685484000?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20AlleKlussers%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1.%20%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9%3A%20",
+  "pl": "https://wa.me/31685484000?text=Dzie%C5%84%20dobry%20AlleKlussers%2C%20mam%20pytanie%20dotycz%C4%85ce%20elektryki.%20Chodzi%20o%3A%20",
+  "de": "https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ich%20habe%20eine%20Frage%20zur%20Elektrik.%20Es%20geht%20um%3A%20"
+ },
+ "nav.privacy": {
+  "nl": "Privacyverklaring",
+  "en": "Privacy policy",
+  "tr": "Gizlilik politikası",
+  "ar": "سياسة الخصوصية",
+  "pl": "Polityka prywatności",
+  "de": "Datenschutzerklärung"
+ },
+ "trust.viaMail": {
+  "nl": "Via mail of WhatsApp",
+  "en": "Via e-mail or WhatsApp",
+  "tr": "E-posta veya WhatsApp ile",
+  "ar": "عبر البريد الإلكتروني أو واتساب",
+  "pl": "Przez e-mail lub WhatsApp",
+  "de": "Per E-Mail oder WhatsApp"
+ },
+ "trust.reply24": {
+  "nl": "Offerte binnen 24 uur",
+  "en": "Quote within 24 hours",
+  "tr": "24 saat içinde teklif",
+  "ar": "عرض سعر خلال 24 ساعة",
+  "pl": "Wycena w ciągu 24 godzin",
+  "de": "Angebot innerhalb von 24 Std."
+ },
+ "trust.reply24Sub": {
+  "nl": "Spoed? Bel of app direct",
+  "en": "Urgent? Call or message us right away",
+  "tr": "Acil mi? Hemen arayın veya yazın",
+  "ar": "طارئ؟ اتصلوا أو راسلونا فوراً",
+  "pl": "Pilne? Zadzwoń lub napisz od razu",
+  "de": "Notfall? Sofort anrufen oder schreiben"
+ },
+ "trust.talk": {
+  "nl": "Vrijblijvend gesprek",
+  "en": "No-obligation consultation",
+  "tr": "Bağlayıcı olmayan görüşme",
+  "ar": "استشارة دون التزام",
+  "pl": "Niezobowiązująca rozmowa",
+  "de": "Unverbindliches Gespräch"
+ },
+ "trust.talkSub": {
+  "nl": "Bij u thuis",
+  "en": "At your home",
+  "tr": "Evinizde",
+  "ar": "في منزلكم",
+  "pl": "U Ciebie w domu",
+  "de": "Bei Ihnen zu Hause"
+ },
+ "trust.onTime": {
+  "nl": "Op tijd opgeleverd",
+  "en": "Completed on time",
+  "tr": "Zamanında teslim",
+  "ar": "إنجاز في الموعد",
+  "pl": "Wykonane na czas",
+  "de": "Termingerecht fertiggestellt"
+ },
+ "trust.onTimeSub": {
+  "nl": "Zoals afgesproken",
+  "en": "As agreed",
+  "tr": "Anlaştığımız gibi",
+  "ar": "كما هو متفق عليه",
+  "pl": "Zgodnie z umową",
+  "de": "Wie vereinbart"
+ },
+ "trust.prices": {
+  "nl": "Transparante prijzen",
+  "en": "Transparent pricing",
+  "tr": "Şeffaf fiyatlar",
+  "ar": "أسعار شفافة",
+  "pl": "Przejrzyste ceny",
+  "de": "Transparente Preise"
+ },
+ "trust.pricesSub": {
+  "nl": "Geen verrassingen achteraf.",
+  "en": "No surprises afterwards.",
+  "tr": "Sonradan sürpriz yok.",
+  "ar": "لا مفاجآت لاحقاً.",
+  "pl": "Bez niespodzianek na koniec.",
+  "de": "Keine Überraschungen im Nachhinein."
+ },
+ "trust.advice": {
+  "nl": "Advies via WhatsApp",
+  "en": "Advice via WhatsApp",
+  "tr": "WhatsApp üzerinden danışma",
+  "ar": "استشارة عبر واتساب",
+  "pl": "Porada przez WhatsApp",
+  "de": "Beratung per WhatsApp"
+ },
+ "trust.adviceSub": {
+  "nl": "Snel antwoord op al uw vragen.",
+  "en": "Quick answers to all your questions.",
+  "tr": "Tüm sorularınıza hızlı yanıt.",
+  "ar": "إجابة سريعة على كل أسئلتكم.",
+  "pl": "Szybka odpowiedź na wszystkie pytania.",
+  "de": "Schnelle Antwort auf alle Fragen."
+ },
+ "trust.install": {
+  "nl": "Vakkundige installatie",
+  "en": "Expert installation",
+  "tr": "Uzman montaj",
+  "ar": "تركيب احترافي",
+  "pl": "Fachowy montaż",
+  "de": "Fachgerechte Installation"
+ },
+ "trust.installSub": {
+  "nl": "Veilig, netjes en volgens de norm.",
+  "en": "Safe, neat and up to standard.",
+  "tr": "Güvenli, temiz ve standartlara uygun.",
+  "ar": "آمن ومرتّب ووفق المعايير.",
+  "pl": "Bezpieczny, staranny i zgodny z normą.",
+  "de": "Sicher, sauber und nach Norm."
+ },
+ "trust.247Sub": {
+  "nl": "Hulp wanneer u het nodig hebt.",
+  "en": "Help when you need it.",
+  "tr": "İhtiyacınız olduğunda yanınızda.",
+  "ar": "مساعدة وقتما تحتاجونها.",
+  "pl": "Pomoc, gdy jej potrzebujesz.",
+  "de": "Hilfe, wann immer Sie sie brauchen."
+ },
+ "cta.quote": {
+  "nl": "Offerte aanvragen",
+  "en": "Request a quote",
+  "tr": "Teklif al",
+  "ar": "اطلب عرض سعر",
+  "pl": "Poproś o wycenę",
+  "de": "Angebot anfordern"
+ },
+ "cta.whatsapp": {
+  "nl": "Direct WhatsAppen",
+  "en": "WhatsApp us",
+  "tr": "WhatsApp'tan yazın",
+  "ar": "راسلنا على واتساب",
+  "pl": "Napisz na WhatsApp",
+  "de": "Per WhatsApp schreiben"
+ },
+ "cta.projects": {
+  "nl": "Projecten bekijken",
+  "en": "View projects",
+  "tr": "Projeleri gör",
+  "ar": "عرض المشاريع",
+  "pl": "Zobacz projekty",
+  "de": "Projekte ansehen"
+ },
+ "cta.viewProject": {
+  "nl": "Bekijk project",
+  "en": "View project",
+  "tr": "Projeyi gör",
+  "ar": "عرض المشروع",
+  "pl": "Zobacz projekt",
+  "de": "Projekt ansehen"
+ },
+ "cta.allProjects": {
+  "nl": "Alle projecten bekijken",
+  "en": "View all projects",
+  "tr": "Tüm projeleri gör",
+  "ar": "عرض جميع المشاريع",
+  "pl": "Zobacz wszystkie projekty",
+  "de": "Alle Projekte ansehen"
+ },
+ "cta.allServices": {
+  "nl": "Alle diensten bekijken",
+  "en": "View all services",
+  "tr": "Tüm hizmetleri gör",
+  "ar": "عرض جميع الخدمات",
+  "pl": "Zobacz wszystkie usługi",
+  "de": "Alle Leistungen ansehen"
+ },
+ "cta.moreAbout": {
+  "nl": "Meer over ons",
+  "en": "More about us",
+  "tr": "Hakkımızda daha fazla bilgi",
+  "ar": "المزيد عنا",
+  "pl": "Więcej o nas",
+  "de": "Mehr über uns"
+ },
+ "cta.sendMail": {
+  "nl": "Stuur een mail",
+  "en": "Send an e-mail",
+  "tr": "E-posta gönder",
+  "ar": "أرسل بريداً إلكترونياً",
+  "pl": "Wyślij e-mail",
+  "de": "E-Mail senden"
+ },
+ "cta.sendMessage": {
+  "nl": "Stuur een bericht",
+  "en": "Send a message",
+  "tr": "Mesaj gönder",
+  "ar": "أرسل رسالة",
+  "pl": "Wyślij wiadomość",
+  "de": "Nachricht senden"
+ },
+ "hero.eyebrow": {
+  "nl": "Elektricien in Rotterdam",
+  "en": "Electrician in Rotterdam",
+  "tr": "Rotterdam'da elektrikçi",
+  "ar": "كهربائي في روتردام",
+  "pl": "Elektryk w Rotterdamie",
+  "de": "Elektriker in Rotterdam"
+ },
+ "hero.title": {
+  "nl": "Uw elektra, <em>zonder gedoe.</em>",
+  "en": "Your electrics, <em>hassle-free.</em>",
+  "tr": "Elektrik işleriniz, <em>sorunsuz.</em>",
+  "ar": "أعمال الكهرباء لديكم، <em>دون عناء.</em>",
+  "pl": "Twoja elektryka <em>bez kłopotów.</em>",
+  "de": "Ihre Elektrik, <em>ohne Stress.</em>"
+ },
+ "hero.lede": {
+  "nl": "Storingen, groepenkasten, verlichting, bedrading en veilige installaties — snel, veilig en netjes afgewerkt.",
+  "en": "Faults, fuse boxes, lighting, wiring and safe installations — fast, safe and neatly finished.",
+  "tr": "Arızalar, sigorta panoları, aydınlatma, kablolama ve güvenli tesisat — hızlı, güvenli ve temiz işçilik.",
+  "ar": "أعطال، لوحات توزيع، إضاءة، تمديدات وتركيبات آمنة — بسرعة وأمان وإتقان.",
+  "pl": "Awarie, rozdzielnice, oświetlenie, okablowanie i bezpieczne instalacje — szybko, bezpiecznie i starannie wykonane.",
+  "de": "Störungen, Sicherungskästen, Beleuchtung, Verkabelung und sichere Installationen — schnell, sicher und sauber ausgeführt."
+ },
+ "hero.photoAlt": {
+  "nl": "Elektricien van AlleKlussers aan het werk",
+  "en": "AlleKlussers electrician at work",
+  "tr": "AlleKlussers elektrikçisi çalışırken",
+  "ar": "كهربائي AlleKlussers أثناء العمل",
+  "pl": "Elektryk AlleKlussers przy pracy",
+  "de": "Elektriker von AlleKlussers bei der Arbeit"
+ },
+ "stat.reach": {
+  "nl": "Bereikbaar",
+  "en": "Available",
+  "tr": "Ulaşılabilir",
+  "ar": "متاحون",
+  "pl": "Dostępni",
+  "de": "Erreichbar"
+ },
+ "stat.reachSub": {
+  "nl": "Spoed: bel of WhatsApp",
+  "en": "Urgent: call or WhatsApp",
+  "tr": "Acil: arayın veya WhatsApp",
+  "ar": "للطوارئ: اتصال أو واتساب",
+  "pl": "Pilne: telefon lub WhatsApp",
+  "de": "Notfall: Anruf oder WhatsApp"
+ },
+ "stat.projects": {
+  "nl": "Projecten",
+  "en": "Projects",
+  "tr": "Projeler",
+  "ar": "المشاريع",
+  "pl": "Projekty",
+  "de": "Projekte"
+ },
+ "stat.projectsSub": {
+  "nl": "Succesvol opgeleverd",
+  "en": "Successfully completed",
+  "tr": "Başarıyla tamamlandı",
+  "ar": "أُنجزت بنجاح",
+  "pl": "Pomyślnie zrealizowane",
+  "de": "Erfolgreich abgeschlossen"
+ },
+ "stat.rating": {
+  "nl": "Beoordeling",
+  "en": "Rating",
+  "tr": "Değerlendirme",
+  "ar": "التقييم",
+  "pl": "Ocena",
+  "de": "Bewertung"
+ },
+ "stat.ratingSub": {
+  "nl": "Op basis van reviews",
+  "en": "Based on reviews",
+  "tr": "Yorumlara göre",
+  "ar": "استناداً إلى المراجعات",
+  "pl": "Na podstawie opinii",
+  "de": "Basierend auf Bewertungen"
+ },
+ "stat.insured": {
+  "nl": "Verzekerd",
+  "en": "Insured",
+  "tr": "Sigortalı",
+  "ar": "مؤمَّن",
+  "pl": "Ubezpieczeni",
+  "de": "Versichert"
+ },
+ "stat.insuredSub": {
+  "nl": "Werken volgens NEN 1010",
+  "en": "Work according to NEN 1010",
+  "tr": "NEN 1010’a uygun çalışma",
+  "ar": "نعمل وفق معيار NEN 1010",
+  "pl": "Praca zgodna z NEN 1010",
+  "de": "Arbeiten nach NEN 1010"
+ },
+ "svc.eyebrow": {
+  "nl": "Onze diensten",
+  "en": "Our services",
+  "tr": "Hizmetlerimiz",
+  "ar": "خدماتنا",
+  "pl": "Nasze usługi",
+  "de": "Unsere Leistungen"
+ },
+ "svc.title": {
+  "nl": "Onze elektrische <em>diensten.</em>",
+  "en": "Our electrical <em>services.</em>",
+  "tr": "Elektrik <em>hizmetlerimiz.</em>",
+  "ar": "خدماتنا <em>الكهربائية.</em>",
+  "pl": "Nasze usługi <em>elektryczne.</em>",
+  "de": "Unsere <em>Elektro-Leistungen.</em>"
+ },
+ "svc.lede": {
+  "nl": "Voor particulieren en bedrijven. Van een storing tot een complete installatie.",
+  "en": "For homes and businesses. From a fault to a complete installation.",
+  "tr": "Ev ve iş yerleri için. Bir arızadan komple tesisata kadar.",
+  "ar": "للمنازل والشركات. من عطل بسيط إلى تركيب كامل.",
+  "pl": "Dla domów i firm. Od awarii po kompletną instalację.",
+  "de": "Für Privat- und Geschäftskunden. Von der Störung bis zur kompletten Installation."
+ },
+ "svc.1": {
+  "nl": "Storingen en spoed",
+  "en": "Faults and urgent help",
+  "tr": "Arıza ve acil destek",
+  "ar": "الأعطال والطوارئ",
+  "pl": "Awarie i pilna pomoc",
+  "de": "Störungen und Notdienst"
+ },
+ "svc.1.desc": {
+  "nl": "Snelle hulp bij stroomuitval, kortsluiting en urgente elektrische problemen.",
+  "en": "Fast help with power outages, short circuits and urgent electrical issues.",
+  "tr": "Elektrik kesintisi, kısa devre ve acil elektrik sorunlarında hızlı destek.",
+  "ar": "مساعدة سريعة عند انقطاع الكهرباء، القصر الكهربائي والمشاكل العاجلة.",
+  "pl": "Szybka pomoc przy awarii prądu, zwarciu i pilnych problemach elektrycznych.",
+  "de": "Schnelle Hilfe bei Stromausfall, Kurzschluss und dringenden Elektroproblemen."
+ },
+ "svc.2": {
+  "nl": "Groepenkasten",
+  "en": "Fuse boxes",
+  "tr": "Sigorta panoları",
+  "ar": "لوحات التوزيع",
+  "pl": "Rozdzielnice",
+  "de": "Sicherungskästen"
+ },
+ "svc.2.desc": {
+  "nl": "Vervangen, uitbreiden en veilig aanpassen van groepenkasten en zekeringen.",
+  "en": "Replacement, expansion and safe adjustment of fuse boxes and circuits.",
+  "tr": "Sigorta panosu yenileme, genişletme ve güvenli devre düzenlemeleri.",
+  "ar": "استبدال وتوسيع وضبط لوحات التوزيع والقواطع بأمان.",
+  "pl": "Wymiana, rozbudowa i bezpieczne dostosowanie rozdzielnic.",
+  "de": "Austausch, Erweiterung und sichere Anpassung von Sicherungskästen."
+ },
+ "svc.3": {
+  "nl": "Verlichting",
+  "en": "Lighting",
+  "tr": "Aydınlatma",
+  "ar": "الإضاءة",
+  "pl": "Oświetlenie",
+  "de": "Beleuchtung"
+ },
+ "svc.3.desc": {
+  "nl": "Binnen- en buitenverlichting, spots, dimmers en nette montage.",
+  "en": "Indoor and outdoor lighting, spots, dimmers and neat installation.",
+  "tr": "İç ve dış aydınlatma, spot, dimmer ve temiz montaj.",
+  "ar": "إضاءة داخلية وخارجية، سبوتات، مخفتات وتركيب نظيف.",
+  "pl": "Oświetlenie wewnętrzne i zewnętrzne, spoty, ściemniacze i staranny montaż.",
+  "de": "Innen- und Außenbeleuchtung, Spots, Dimmer und saubere Montage."
+ },
+ "svc.4": {
+  "nl": "Stopcontacten en schakelaars",
+  "en": "Sockets and switches",
+  "tr": "Prizler ve anahtarlar",
+  "ar": "المقابس والمفاتيح",
+  "pl": "Gniazdka i przełączniki",
+  "de": "Steckdosen und Schalter"
+ },
+ "svc.4.desc": {
+  "nl": "Extra stopcontacten, schakelaars en aansluitpunten veilig geplaatst.",
+  "en": "Extra sockets, switches and connection points safely installed.",
+  "tr": "Ek priz, anahtar ve bağlantı noktaları güvenli şekilde kurulur.",
+  "ar": "تركيب مقابس ومفاتيح ونقاط توصيل إضافية بأمان.",
+  "pl": "Dodatkowe gniazdka, przełączniki i punkty podłączeń montowane bezpiecznie.",
+  "de": "Zusätzliche Steckdosen, Schalter und Anschlüsse sicher installiert."
+ },
+ "svc.5": {
+  "nl": "Bedrading en aansluitingen",
+  "en": "Wiring and connections",
+  "tr": "Kablolama ve bağlantılar",
+  "ar": "التمديدات والتوصيلات",
+  "pl": "Okablowanie i podłączenia",
+  "de": "Verkabelung und Anschlüsse"
+ },
+ "svc.5.desc": {
+  "nl": "Nieuwe leidingen en aansluitingen voor keuken, wasmachine en apparatuur.",
+  "en": "New wiring and connections for kitchen, washing machine and appliances.",
+  "tr": "Mutfak, çamaşır makinesi ve cihazlar için yeni kablolama ve bağlantılar.",
+  "ar": "تمديدات وتوصيلات جديدة للمطبخ والغسالة والأجهزة.",
+  "pl": "Nowe przewody i podłączenia do kuchni, pralki i innych urządzeń.",
+  "de": "Neue Leitungen und Anschlüsse für Küche, Waschmaschine und Geräte."
+ },
+ "svc.6": {
+  "nl": "Keuring en veiligheid",
+  "en": "Inspection and safety",
+  "tr": "Kontrol ve güvenlik",
+  "ar": "الفحص والسلامة",
+  "pl": "Kontrola i bezpieczeństwo",
+  "de": "Prüfung und Sicherheit"
+ },
+ "svc.6.desc": {
+  "nl": "Controle van uw elektrische installatie, veilig en volgens de norm.",
+  "en": "Inspection of your electrical installation, safe and up to standard.",
+  "tr": "Elektrik tesisatınızın güvenli ve standartlara uygun kontrolü.",
+  "ar": "فحص تركيباتكم الكهربائية بأمان ووفق المعايير.",
+  "pl": "Kontrola instalacji elektrycznej, bezpiecznie i zgodnie z normą.",
+  "de": "Prüfung Ihrer Elektroinstallation, sicher und nach Norm."
+ },
+ "svc.7": {
+  "nl": "Laadpalen en slimme elektra",
+  "en": "EV chargers and smart electrics",
+  "tr": "Şarj istasyonu ve akıllı elektrik",
+  "ar": "شواحن السيارات والكهرباء الذكية",
+  "pl": "Ładowarki i smart elektryka",
+  "de": "Ladestationen und Smart-Elektro"
+ },
+ "svc.7.desc": {
+  "nl": "Een laadpaal bij uw woning en slimme schakelingen voor licht en apparaten.",
+  "en": "An EV charger at your home and smart switching for lights and appliances.",
+  "tr": "Evinize şarj istasyonu ve ışıklar ile cihazlar için akıllı kontrol.",
+  "ar": "شاحن سيارات كهربائية في منزلكم وتحكّم ذكي بالإضاءة والأجهزة.",
+  "pl": "Ładowarka przy domu i inteligentne sterowanie oświetleniem i urządzeniami.",
+  "de": "Eine Ladestation an Ihrem Zuhause und smarte Schaltungen für Licht und Geräte."
+ },
+ "svc.other.title": {
+  "nl": "Staat uw klus er niet bij?",
+  "en": "Not seeing your job?",
+  "tr": "İşiniz listede yok mu?",
+  "ar": "لا تجدون عملكم في القائمة؟",
+  "pl": "Nie widzisz swojego zlecenia?",
+  "de": "Ihr Auftrag ist nicht dabei?"
+ },
+ "svc.other.desc": {
+  "nl": "Alles wat met elektra te maken heeft: vertel ons wat er moet gebeuren en wij denken mee.",
+  "en": "Anything electrical: tell us what needs doing and we’ll think along with you.",
+  "tr": "Elektrikle ilgili her şey: ne yapılması gerektiğini anlatın, birlikte çözüm bulalım.",
+  "ar": "كل ما يتعلق بالكهرباء: أخبرونا بما يلزم وسنساعدكم في إيجاد الحل.",
+  "pl": "Wszystko, co dotyczy elektryki: powiedz, co trzeba zrobić, a my doradzimy.",
+  "de": "Alles rund um Elektrik: Sagen Sie uns, was zu tun ist, und wir denken mit."
+ },
+ "proj.eyebrow": {
+  "nl": "Projecten",
+  "en": "Projects",
+  "tr": "Projeler",
+  "ar": "المشاريع",
+  "pl": "Projekty",
+  "de": "Projekte"
+ },
+ "proj.title": {
+  "nl": "Projecten die <em>netjes zijn afgewerkt.</em>",
+  "en": "Projects, <em>neatly finished.</em>",
+  "tr": "<em>Özenle tamamlanan</em> projeler.",
+  "ar": "مشاريع <em>منجزة بإتقان.</em>",
+  "pl": "Projekty <em>starannie wykończone.</em>",
+  "de": "Projekte, <em>sauber abgeschlossen.</em>"
+ },
+ "proj.lede": {
+  "nl": "Bij AlleKlussers leveren we strak afgewerkt elektrawerk, van een extra stopcontact tot een compleet verlichtingsplan. We denken mee, werken netjes en zorgen voor veilige, duurzame resultaten met oog voor detail.",
+  "en": "At AlleKlussers we deliver neatly finished electrical work, from an extra socket to a complete lighting plan. We think along with you, work tidily and ensure safe, lasting results with an eye for detail.",
+  "tr": "AlleKlussers olarak tek bir prizden komple aydınlatma planına kadar özenli elektrik işleri yapıyoruz. Birlikte çözüm üretiyor, temiz çalışıyor ve detaylara önem vererek güvenli, uzun ömürlü sonuçlar sunuyoruz.",
+  "ar": "في AlleKlussers نقدّم أعمالاً كهربائية متقنة، من مقبس إضافي إلى خطة إضاءة متكاملة. نشارككم الرأي، نعمل بترتيب ونحرص على نتائج آمنة وطويلة الأمد مع الاهتمام بأدق التفاصيل.",
+  "pl": "W AlleKlussers wykonujemy staranne prace elektryczne — od dodatkowego gniazdka po kompletny plan oświetlenia. Doradzamy, pracujemy czysto i dbamy o bezpieczne, trwałe efekty z dbałością o detale.",
+  "de": "Bei AlleKlussers liefern wir sauber ausgeführte Elektroarbeiten, von der zusätzlichen Steckdose bis zum kompletten Lichtplan. Wir denken mit, arbeiten ordentlich und sorgen für sichere, langlebige Ergebnisse mit Blick fürs Detail."
+ },
+ "proj.photos": {
+  "nl": "foto's",
+  "en": "photos",
+  "tr": "fotoğraf",
+  "ar": "صور",
+  "pl": "zdj.",
+  "de": "Fotos"
+ },
+ "proj.bath.title": {
+  "nl": "Elektra en LED-verlichting in een badkamer",
+  "en": "Electrics and LED lighting in a bathroom",
+  "tr": "Banyoda elektrik tesisatı ve LED aydınlatma",
+  "ar": "كهرباء وإضاءة LED في حمّام",
+  "pl": "Elektryka i oświetlenie LED w łazience",
+  "de": "Elektrik und LED-Beleuchtung im Badezimmer"
+ },
+ "proj.bath.tag": {
+  "nl": "Badkamer",
+  "en": "Bathroom",
+  "tr": "Banyo",
+  "ar": "حمّام",
+  "pl": "Łazienka",
+  "de": "Badezimmer"
+ },
+ "proj.bath.desc": {
+  "nl": "Nieuwe elektra, LED-spiegelverlichting en een verlichtingsplan voor de hele badkamer, strak afgewerkt.",
+  "en": "New electrics, LED mirror lighting and a lighting plan for the whole bathroom, neatly finished.",
+  "tr": "Yeni elektrik tesisatı, LED ayna aydınlatması ve tüm banyo için aydınlatma planı, özenle tamamlandı.",
+  "ar": "كهرباء جديدة، إضاءة مرآة LED وخطة إضاءة للحمّام بالكامل، بتشطيب أنيق.",
+  "pl": "Nowa elektryka, oświetlenie LED lustra i plan oświetlenia całej łazienki, starannie wykończone.",
+  "de": "Neue Elektrik, LED-Spiegelbeleuchtung und ein Lichtplan für das ganze Bad, sauber ausgeführt."
+ },
+ "proj.bath.h1": {
+  "nl": "LED spiegelverlichting",
+  "en": "LED mirror lighting",
+  "tr": "LED ayna aydınlatması",
+  "ar": "إضاءة مرآة LED",
+  "pl": "Oświetlenie LED lustra",
+  "de": "LED-Spiegelbeleuchtung"
+ },
+ "proj.bath.h2": {
+  "nl": "Nieuwe aansluitpunten",
+  "en": "New connection points",
+  "tr": "Yeni bağlantı noktaları",
+  "ar": "نقاط توصيل جديدة",
+  "pl": "Nowe punkty podłączeń",
+  "de": "Neue Anschlusspunkte"
+ },
+ "proj.bath.h3": {
+  "nl": "Strakke afwerking",
+  "en": "Neat finish",
+  "tr": "Özenli işçilik",
+  "ar": "تشطيب أنيق",
+  "pl": "Staranne wykończenie",
+  "de": "Saubere Ausführung"
+ },
+ "proj.dine.title": {
+  "nl": "Eettafelverlichting en aansluitpunten",
+  "en": "Dining-table lighting and connections",
+  "tr": "Yemek masası aydınlatması ve bağlantılar",
+  "ar": "إضاءة طاولة الطعام والتوصيلات",
+  "pl": "Oświetlenie nad stołem i przyłącza",
+  "de": "Esstisch-Beleuchtung und Anschlüsse"
+ },
+ "proj.dine.desc": {
+  "nl": "Hanglampen op maat geplaatst met nieuwe bedrading en dimbare schakeling.",
+  "en": "Custom pendant lights installed with new wiring and dimmable switching.",
+  "tr": "Yeni kablolama ve dimmerli anahtarla özel sarkıt aydınlatma.",
+  "ar": "إنارة معلّقة مخصّصة مع تمديدات جديدة وإمكانية تعتيم الإضاءة.",
+  "pl": "Lampy wiszące na wymiar z nową instalacją i ściemnianiem.",
+  "de": "Maßgefertigte Pendelleuchten mit neuer Verkabelung und Dimmer."
+ },
+ "proj.dine.h1": {
+  "nl": "Hanglampen op maat",
+  "en": "Custom pendants",
+  "tr": "Özel sarkıt",
+  "ar": "إنارة معلّقة مخصّصة",
+  "pl": "Lampy na wymiar",
+  "de": "Pendel nach Maß"
+ },
+ "proj.dine.h2": {
+  "nl": "Nieuwe bedrading",
+  "en": "New wiring",
+  "tr": "Yeni kablolama",
+  "ar": "تمديدات جديدة",
+  "pl": "Nowa instalacja",
+  "de": "Neue Verkabelung"
+ },
+ "proj.dine.h3": {
+  "nl": "Dimbare schakeling",
+  "en": "Dimmable switching",
+  "tr": "Dimmerli anahtar",
+  "ar": "إضاءة قابلة للتعتيم",
+  "pl": "Ściemnianie",
+  "de": "Dimmer-Schaltung"
+ },
+ "proj.gym.title": {
+  "nl": "Verlichting voor fitnessruimte",
+  "en": "Lighting for a home gym",
+  "tr": "Fitness odası aydınlatması",
+  "ar": "إضاءة غرفة لياقة",
+  "pl": "Oświetlenie siłowni domowej",
+  "de": "Beleuchtung für Fitnessraum"
+ },
+ "proj.gym.desc": {
+  "nl": "Sfeervolle LED-verlichting en extra groepen voor apparatuur.",
+  "en": "Ambient LED lighting and extra circuits for equipment.",
+  "tr": "Ortam LED aydınlatması ve cihazlar için ek hatlar.",
+  "ar": "إضاءة LED مريحة ودوائر إضافية للأجهزة.",
+  "pl": "Klimatyczne oświetlenie LED i dodatkowe obwody dla sprzętu.",
+  "de": "Stimmungsvolle LED-Beleuchtung und Extra-Stromkreise für Geräte."
+ },
+ "proj.gym.h1": {
+  "nl": "Sfeer-LED",
+  "en": "Ambient LED",
+  "tr": "Ambiyans LED",
+  "ar": "إضاءة LED مريحة",
+  "pl": "Klimatyczne LED",
+  "de": "Ambiente-LED"
+ },
+ "proj.gym.h2": {
+  "nl": "Extra groepen",
+  "en": "Extra circuits",
+  "tr": "Ek hatlar",
+  "ar": "دوائر إضافية",
+  "pl": "Dodatkowe obwody",
+  "de": "Extra-Stromkreise"
+ },
+ "proj.gym.h3": {
+  "nl": "Veilige montage",
+  "en": "Safe installation",
+  "tr": "Güvenli montaj",
+  "ar": "تركيب آمن",
+  "pl": "Bezpieczny montaż",
+  "de": "Sichere Montage"
+ },
+ "step.eyebrow": {
+  "nl": "Werkwijze",
+  "en": "Process",
+  "tr": "Çalışma şeklimiz",
+  "ar": "منهجية العمل",
+  "pl": "Proces",
+  "de": "Vorgehen"
+ },
+ "step.title": {
+  "nl": "In vier stappen <em>van vraag naar oplevering.</em>",
+  "en": "Four steps <em>from question to handover.</em>",
+  "tr": "Sorudan teslime <em>dört adımda.</em>",
+  "ar": "أربع خطوات <em>من الطلب إلى التسليم.</em>",
+  "pl": "Cztery kroki <em>od pytania do odbioru.</em>",
+  "de": "In vier Schritten <em>von der Anfrage zur Übergabe.</em>"
+ },
+ "step.1": {
+  "nl": "Kennismaking",
+  "en": "First contact",
+  "tr": "Tanışma",
+  "ar": "تعارف",
+  "pl": "Zapoznanie",
+  "de": "Kennenlernen"
+ },
+ "step.1.desc": {
+  "nl": "U vertelt wat er moet gebeuren, telefonisch of vrijblijvend bij u thuis.",
+  "en": "You tell us what needs doing, by phone or in a no-obligation visit at your home.",
+  "tr": "Ne yapılması gerektiğini telefonla ya da evinizde bağlayıcı olmayan bir görüşmede anlatırsınız.",
+  "ar": "تخبروننا بما يلزم، عبر الهاتف أو خلال زيارة دون التزام في منزلكم.",
+  "pl": "Powiesz nam, co trzeba zrobić — telefonicznie lub podczas niezobowiązującej wizyty u Ciebie w domu.",
+  "de": "Sie erzählen uns, was zu tun ist, telefonisch oder unverbindlich bei Ihnen zu Hause."
+ },
+ "step.2": {
+  "nl": "Voorstel",
+  "en": "Proposal",
+  "tr": "Teklif",
+  "ar": "عرض",
+  "pl": "Propozycja",
+  "de": "Angebot"
+ },
+ "step.2.desc": {
+  "nl": "Binnen 24 uur een heldere offerte op maat. Geen verrassingen achteraf.",
+  "en": "A clear, tailored quote within 24 hours. No surprises afterwards.",
+  "tr": "24 saat içinde net ve size özel bir teklif. Sonradan sürpriz yok.",
+  "ar": "عرض سعر واضح ومخصّص خلال 24 ساعة. لا مفاجآت لاحقاً.",
+  "pl": "Jasna, indywidualna wycena w ciągu 24 godzin. Bez niespodzianek na koniec.",
+  "de": "Innerhalb von 24 Stunden ein klares, individuelles Angebot. Keine Überraschungen im Nachhinein."
+ },
+ "step.3": {
+  "nl": "Uitvoering",
+  "en": "Execution",
+  "tr": "Uygulama",
+  "ar": "تنفيذ",
+  "pl": "Realizacja",
+  "de": "Ausführung"
+ },
+ "step.3.desc": {
+  "nl": "Verzekerde vakmensen werken veilig, netjes en volgens NEN 1010.",
+  "en": "Insured professionals work safely, neatly and according to NEN 1010.",
+  "tr": "Sigortalı ustalar güvenli, temiz ve NEN 1010’a uygun çalışır.",
+  "ar": "فنيون مؤمَّنون يعملون بأمان وترتيب ووفق معيار NEN 1010.",
+  "pl": "Ubezpieczeni fachowcy pracują bezpiecznie, starannie i zgodnie z NEN 1010.",
+  "de": "Versicherte Fachkräfte arbeiten sicher, sauber und nach NEN 1010."
+ },
+ "step.4": {
+  "nl": "Oplevering",
+  "en": "Handover",
+  "tr": "Teslim",
+  "ar": "تسليم",
+  "pl": "Odbiór",
+  "de": "Übergabe"
+ },
+ "step.4.desc": {
+  "nl": "We lopen alles samen na en laten de ruimte netjes achter. Zoals afgesproken.",
+  "en": "We go through everything together and leave the space tidy. As agreed.",
+  "tr": "Her şeyi birlikte kontrol eder, alanı temiz bırakırız. Anlaştığımız gibi.",
+  "ar": "نراجع كل شيء معاً ونترك المكان مرتباً. كما هو متفق عليه.",
+  "pl": "Wspólnie wszystko sprawdzamy i zostawiamy porządek. Zgodnie z umową.",
+  "de": "Wir gehen alles gemeinsam durch und hinterlassen alles ordentlich. Wie vereinbart."
+ },
+ "about.eyebrow": {
+  "nl": "Over ons",
+  "en": "About us",
+  "tr": "Hakkımızda",
+  "ar": "من نحن",
+  "pl": "O nas",
+  "de": "Über uns"
+ },
+ "about.title": {
+  "nl": "Wij regelen uw elektra. <em>U blijft zorgeloos.</em>",
+  "en": "We handle your electrics. <em>You stay worry-free.</em>",
+  "tr": "Elektrik işlerinizi biz hallederiz. <em>İçiniz rahat olsun.</em>",
+  "ar": "نتولى أعمال الكهرباء لديكم. <em>وأنتم مطمئنون.</em>",
+  "pl": "Zajmiemy się Twoją elektryką. <em>Ty masz spokój.</em>",
+  "de": "Wir regeln Ihre Elektroarbeiten. <em>Sie bleiben sorgenfrei.</em>"
+ },
+ "about.lede": {
+  "nl": "Wij zijn uw betrouwbare elektrotechnisch specialist voor particulieren en bedrijven. Met veilige installaties, snelle communicatie en netjes werk zorgen wij voor zekerheid in elke situatie.",
+  "en": "We are your reliable electrical specialist for homes and businesses. With safe installations, fast communication and neat workmanship, we give you peace of mind in every situation.",
+  "tr": "Ev ve iş yerleri için güvenilir elektrik uzmanınızız. Güvenli tesisat, hızlı iletişim ve temiz işçilikle her durumda içinizin rahat olmasını sağlıyoruz.",
+  "ar": "نحن خبراؤكم الموثوقون في أعمال الكهرباء للمنازل والشركات. بتركيبات آمنة وتواصل سريع وعمل متقن، نمنحكم الاطمئنان في كل موقف.",
+  "pl": "Jesteśmy zaufanym specjalistą od elektryki dla domów i firm. Dzięki bezpiecznym instalacjom, szybkiej komunikacji i starannemu wykonaniu zapewniamy pewność w każdej sytuacji.",
+  "de": "Wir sind Ihr zuverlässiger Elektrotechnik-Spezialist für Privat- und Geschäftskunden. Mit sicheren Installationen, schneller Kommunikation und sauberer Ausführung sorgen wir in jeder Situation für Sicherheit."
+ },
+ "about.approach": {
+  "nl": "Aanpak",
+  "en": "Approach",
+  "tr": "Yaklaşım",
+  "ar": "نهجنا",
+  "pl": "Podejście",
+  "de": "Ansatz"
+ },
+ "about.approachSub": {
+  "nl": "Eén aanspreekpunt voor uw elektra.",
+  "en": "One point of contact for your electrics.",
+  "tr": "Elektrik işleriniz için tek muhatap.",
+  "ar": "نقطة اتصال واحدة لكل أعمال الكهرباء لديكم.",
+  "pl": "Jedna osoba kontaktowa do Twojej elektryki.",
+  "de": "Ein Ansprechpartner für Ihre Elektrik."
+ },
+ "about.projectsSub": {
+  "nl": "Afgeronde elektra-opdrachten.",
+  "en": "Completed electrical projects.",
+  "tr": "Tamamlanan elektrik işleri.",
+  "ar": "أعمال كهربائية مكتملة.",
+  "pl": "Ukończone zlecenia elektryczne.",
+  "de": "Abgeschlossene Elektroaufträge."
+ },
+ "about.langs": {
+  "nl": "Talen",
+  "en": "Languages",
+  "tr": "Diller",
+  "ar": "اللغات",
+  "pl": "Języki",
+  "de": "Sprachen"
+ },
+ "about.langsSub": {
+  "nl": "Duidelijke communicatie voor elke klant.",
+  "en": "Clear communication for every client.",
+  "tr": "Her müşteri için net iletişim.",
+  "ar": "تواصل واضح مع كل عميل.",
+  "pl": "Przejrzysta komunikacja z każdym klientem.",
+  "de": "Klare Kommunikation für jeden Kunden."
+ },
+ "about.photoAlt": {
+  "nl": "Elektricien van AlleKlussers bij een groepenkast",
+  "en": "AlleKlussers electrician at a fuse box",
+  "tr": "Sigorta panosunda çalışan AlleKlussers elektrikçisi",
+  "ar": "كهربائي AlleKlussers عند لوحة التوزيع",
+  "pl": "Elektryk AlleKlussers przy rozdzielnicy",
+  "de": "Elektriker von AlleKlussers am Sicherungskasten"
+ },
+ "rev.eyebrow": {
+  "nl": "Klanten",
+  "en": "Clients",
+  "tr": "Müşteriler",
+  "ar": "العملاء",
+  "pl": "Klienci",
+  "de": "Kunden"
+ },
+ "rev.title": {
+  "nl": "Wat zij <em>zeggen.</em>",
+  "en": "What they <em>say.</em>",
+  "tr": "Ne <em>diyorlar.</em>",
+  "ar": "ما <em>يقولونه.</em>",
+  "pl": "Co <em>mówią.</em>",
+  "de": "Was sie <em>sagen.</em>"
+ },
+ "rev.1": {
+  "nl": "“Snel geholpen bij een storing. Rustige communicatie, nette afwerking en geen verrassingen achteraf.”",
+  "en": "“Quick help with an electrical fault. Calm communication, tidy work and no surprises afterwards.”",
+  "tr": "“Elektrik arızasında hızlı yardımcı oldular. Sakin iletişim, temiz işçilik ve sonradan sürpriz yok.”",
+  "ar": "”ساعدونا بسرعة عند حدوث عطل كهربائي. تواصل واضح، عمل مرتب ولا مفاجآت لاحقاً.“",
+  "pl": "„Szybka pomoc przy awarii elektrycznej. Spokojna komunikacja, staranne wykonanie i bez niespodzianek.”",
+  "de": "„Schnelle Hilfe bei einer Störung. Ruhige Kommunikation, saubere Arbeit und keine Überraschungen im Nachhinein.“"
+ },
+ "rev.1.tag": {
+  "nl": "Storingen",
+  "en": "Electrical fault",
+  "tr": "Arıza",
+  "ar": "أعطال كهربائية",
+  "pl": "Awarie",
+  "de": "Störung"
+ },
+ "rev.2": {
+  "nl": "“Groepenkast netjes vervangen en alles duidelijk uitgelegd. Binnen één dag geregeld.”",
+  "en": "“The fuse box was replaced neatly and everything was explained clearly. All sorted within one day.”",
+  "tr": "“Sigorta panosu temiz şekilde değiştirildi ve her şey net anlatıldı. Bir gün içinde tamamlandı.”",
+  "ar": "”تم استبدال لوحة التوزيع بشكل مرتب وشرحوا كل شيء بوضوح. أُنجز العمل خلال يوم واحد.“",
+  "pl": "„Rozdzielnica została starannie wymieniona, a wszystko jasno wyjaśniono. Załatwione w jeden dzień.”",
+  "de": "„Der Sicherungskasten wurde sauber ersetzt und alles klar erklärt. Innerhalb eines Tages erledigt.“"
+ },
+ "rev.2.tag": {
+  "nl": "Groepenkast",
+  "en": "Fuse box",
+  "tr": "Sigorta panosu",
+  "ar": "لوحة التوزيع",
+  "pl": "Rozdzielnica",
+  "de": "Sicherungskasten"
+ },
+ "rev.3": {
+  "nl": "“Nieuwe stopcontacten en verlichting laten plaatsen. Alles strak afgewerkt en schoon achtergelaten.”",
+  "en": "“We had new sockets and lighting installed. Everything was neatly finished and left spotless.”",
+  "tr": "“Yeni prizler ve aydınlatma yaptırdık. Her şey özenli tamamlandı ve temiz bırakıldı.”",
+  "ar": "”ركّبوا مقابس جديدة وإضاءة. كان التشطيب أنيقاً وتركوا المكان نظيفاً.“",
+  "pl": "„Zamontowano nowe gniazdka i oświetlenie. Wszystko starannie wykończone i zostawione w czystości.”",
+  "de": "„Neue Steckdosen und Beleuchtung montieren lassen. Alles sauber ausgeführt und ordentlich hinterlassen.“"
+ },
+ "rev.3.tag": {
+  "nl": "Verlichting",
+  "en": "Lighting",
+  "tr": "Aydınlatma",
+  "ar": "إضاءة",
+  "pl": "Oświetlenie",
+  "de": "Beleuchtung"
+ },
+ "partners": {
+  "nl": "Onze partners",
+  "en": "Our partners",
+  "tr": "Birlikte çalıştıklarımız",
+  "ar": "شركاؤنا",
+  "pl": "Nasi partnerzy",
+  "de": "Unsere Partner"
+ },
+ "contact.title": {
+  "nl": "Vraag een <em>offerte</em> aan.",
+  "en": "Request a <em>quote.</em>",
+  "tr": "<em>Teklif</em> isteyin.",
+  "ar": "اطلبوا <em>عرض سعر.</em>",
+  "pl": "Poproś o <em>wycenę.</em>",
+  "de": "Fordern Sie ein <em>Angebot</em> an."
+ },
+ "contact.pageTitle": {
+  "nl": "Stuur een <em>bericht.</em>",
+  "en": "Send a <em>message.</em>",
+  "tr": "Bir <em>mesaj</em> gönderin.",
+  "ar": "أرسلوا <em>رسالةً.</em>",
+  "pl": "Wyślij <em>wiadomość.</em>",
+  "de": "Senden Sie eine <em>Nachricht.</em>"
+ },
+ "contact.lede": {
+  "nl": "Vertel kort wat er moet gebeuren. U krijgt binnen 24 uur reactie, inclusief offerte op maat.",
+  "en": "Tell us briefly what needs doing. You'll get a reply within 24 hours, including a tailored quote.",
+  "tr": "Ne yapılması gerektiğini kısaca anlatın. 24 saat içinde size özel teklifle birlikte yanıt alırsınız.",
+  "ar": "أخبرونا باختصار بما يلزم. ستتلقون رداً خلال 24 ساعة مع عرض سعر مخصّص.",
+  "pl": "Opisz krótko, co trzeba zrobić. Odpowiemy w ciągu 24 godzin, wraz z indywidualną wyceną.",
+  "de": "Beschreiben Sie kurz, was zu tun ist. Sie erhalten innerhalb von 24 Stunden eine Antwort inkl. individuellem Angebot."
+ },
+ "contact.direct": {
+  "nl": "Of neem direct contact op",
+  "en": "Or contact us directly",
+  "tr": "Ya da doğrudan ulaşın",
+  "ar": "أو تواصلوا معنا مباشرة",
+  "pl": "Lub skontaktuj się bezpośrednio",
+  "de": "Oder direkt Kontakt aufnehmen"
+ },
+ "contact.strip": {
+  "nl": "Hulp nodig met uw elektra?",
+  "en": "Need help with your electrics?",
+  "tr": "Elektrik işlerinizde yardıma mı ihtiyacınız var?",
+  "ar": "هل تحتاجون مساعدة في الكهرباء؟",
+  "pl": "Potrzebujesz pomocy z elektryką?",
+  "de": "Brauchen Sie Hilfe bei Ihrer Elektrik?"
+ },
+ "form.name": {
+  "nl": "Naam",
+  "en": "Name",
+  "tr": "Adınız",
+  "ar": "الاسم",
+  "pl": "Imię i nazwisko",
+  "de": "Name"
+ },
+ "form.postcode": {
+  "nl": "Postcode",
+  "en": "Postcode",
+  "tr": "Posta kodu",
+  "ar": "الرمز البريدي",
+  "pl": "Kod pocztowy",
+  "de": "Postleitzahl"
+ },
+ "form.city": {
+  "nl": "Plaats",
+  "en": "City",
+  "tr": "Şehir",
+  "ar": "المدينة",
+  "pl": "Miejscowość",
+  "de": "Ort"
+ },
+ "form.type": {
+  "nl": "Soort werk",
+  "en": "Type of work",
+  "tr": "İş türü",
+  "ar": "نوع العمل",
+  "pl": "Rodzaj pracy",
+  "de": "Art der Arbeit"
+ },
+ "form.other": {
+  "nl": "Anders",
+  "en": "Other",
+  "tr": "Diğer",
+  "ar": "أخرى",
+  "pl": "Inne",
+  "de": "Sonstiges"
+ },
+ "form.desc": {
+  "nl": "Omschrijving",
+  "en": "Description",
+  "tr": "Açıklama",
+  "ar": "الوصف",
+  "pl": "Opis",
+  "de": "Beschreibung"
+ },
+ "form.descPh": {
+  "nl": "Beschrijf kort wat er moet gebeuren",
+  "en": "Briefly describe what needs doing",
+  "tr": "Ne yapılması gerektiğini kısaca yazın",
+  "ar": "صفوا باختصار ما يلزم",
+  "pl": "Opisz krótko, co trzeba zrobić",
+  "de": "Beschreiben Sie kurz, was zu tun ist"
+ },
+ "form.sendWa": {
+  "nl": "Verstuur via WhatsApp",
+  "en": "Send via WhatsApp",
+  "tr": "WhatsApp ile gönder",
+  "ar": "إرسال عبر واتساب",
+  "pl": "Wyślij przez WhatsApp",
+  "de": "Per WhatsApp senden"
+ },
+ "form.sendMail": {
+  "nl": "Verstuur via e-mail",
+  "en": "Send via e-mail",
+  "tr": "E-posta ile gönder",
+  "ar": "إرسال عبر البريد الإلكتروني",
+  "pl": "Wyślij e-mailem",
+  "de": "Per E-Mail senden"
+ },
+ "form.note": {
+  "nl": "Uw aanvraag komt direct bij ons binnen. Wij antwoorden binnen 24 uur.",
+  "en": "Your request comes straight to us. We reply within 24 hours.",
+  "tr": "Talebiniz doğrudan bize ulaşır. 24 saat içinde yanıt veririz.",
+  "ar": "يصلنا طلبكم مباشرة. نرد خلال 24 ساعة.",
+  "pl": "Zapytanie trafia bezpośrednio do nas. Odpowiadamy w ciągu 24 godzin.",
+  "de": "Ihre Anfrage kommt direkt bei uns an. Wir antworten innerhalb von 24 Stunden."
+ },
+ "form.error": {
+  "nl": "Vul uw naam, telefoon of e-mail en een korte omschrijving in.",
+  "en": "Please fill in your name, phone or e-mail and a short description.",
+  "tr": "Lütfen adınızı, telefon veya e-postanızı ve kısa bir açıklama yazın.",
+  "ar": "يرجى إدخال الاسم والهاتف أو البريد الإلكتروني ووصف قصير.",
+  "pl": "Podaj swoje imię, telefon lub e-mail oraz krótki opis.",
+  "de": "Bitte Namen, Telefon oder E-Mail und eine kurze Beschreibung angeben."
+ },
+ "form.contact": {
+  "nl": "Telefoon of e-mail",
+  "en": "Phone or e-mail",
+  "tr": "Telefon veya e-posta",
+  "ar": "الهاتف أو البريد الإلكتروني",
+  "pl": "Telefon lub e-mail",
+  "de": "Telefon oder E-Mail"
+ },
+ "form.send": {
+  "nl": "Verstuur aanvraag",
+  "en": "Send request",
+  "tr": "Talebi gönder",
+  "ar": "إرسال الطلب",
+  "pl": "Wyślij zapytanie",
+  "de": "Anfrage senden"
+ },
+ "form.sending": {
+  "nl": "Bezig met versturen…",
+  "en": "Sending…",
+  "tr": "Gönderiliyor…",
+  "ar": "جارٍ الإرسال…",
+  "pl": "Wysyłanie…",
+  "de": "Wird gesendet…"
+ },
+ "form.doneTitle": {
+  "nl": "Bedankt, uw aanvraag is verstuurd.",
+  "en": "Thank you, your request has been sent.",
+  "tr": "Teşekkürler, talebiniz gönderildi.",
+  "ar": "شكراً، تم إرسال طلبكم.",
+  "pl": "Dziękujemy, zapytanie zostało wysłane.",
+  "de": "Danke, Ihre Anfrage wurde gesendet."
+ },
+ "form.doneText": {
+  "nl": "Wij nemen binnen 24 uur contact met u op. Heeft u haast? Stuur ons een WhatsApp-bericht.",
+  "en": "We will contact you within 24 hours. In a hurry? Send us a WhatsApp message.",
+  "tr": "24 saat içinde sizinle iletişime geçeceğiz. Acil mi? Bize WhatsApp’tan yazın.",
+  "ar": "سنتواصل معكم خلال 24 ساعة. مستعجلون؟ أرسلوا لنا رسالة واتساب.",
+  "pl": "Skontaktujemy się w ciągu 24 godzin. Pilne? Napisz do nas na WhatsApp.",
+  "de": "Wir melden uns innerhalb von 24 Stunden. Eilig? Schicken Sie uns eine WhatsApp-Nachricht."
+ },
+ "form.fail": {
+  "nl": "Versturen is niet gelukt. Stuur uw bericht via WhatsApp of mail naar alleklussers@gmail.com.",
+  "en": "Sending failed. Please send your message via WhatsApp or e-mail alleklussers@gmail.com.",
+  "tr": "Gönderilemedi. Mesajınızı WhatsApp ile gönderin veya alleklussers@gmail.com adresine yazın.",
+  "ar": "تعذّر الإرسال. أرسلوا رسالتكم عبر واتساب أو إلى alleklussers@gmail.com.",
+  "pl": "Nie udało się wysłać. Napisz przez WhatsApp lub na alleklussers@gmail.com.",
+  "de": "Das Senden ist fehlgeschlagen. Bitte schreiben Sie uns per WhatsApp oder an alleklussers@gmail.com."
+ },
+ "msg.intro": {
+  "nl": "Hallo AlleKlussers, ik wil graag een offerte aanvragen.",
+  "en": "Hello AlleKlussers, I would like to request a quote.",
+  "tr": "Merhaba AlleKlussers, teklif almak istiyorum.",
+  "ar": "مرحباً AlleKlussers، أود طلب عرض سعر.",
+  "pl": "Dzień dobry AlleKlussers, proszę o wycenę.",
+  "de": "Hallo AlleKlussers, ich möchte gerne ein Angebot anfordern."
+ },
+ "msg.subject": {
+  "nl": "Offerteaanvraag",
+  "en": "Quote request",
+  "tr": "Teklif talebi",
+  "ar": "طلب عرض سعر",
+  "pl": "Prośba o wycenę",
+  "de": "Angebotsanfrage"
+ },
+ "cast.eyebrow": {
+  "nl": "De Stroomploeg",
+  "en": "The Power Crew",
+  "tr": "Akım Ekibi",
+  "ar": "فريق الكهرباء",
+  "pl": "Ekipa Prądu",
+  "de": "Die Stromtruppe"
+ },
+ "cast.title": {
+  "nl": "Maak kennis met <em>de Stroomploeg.</em>",
+  "en": "Meet <em>the Power Crew.</em>",
+  "tr": "<em>Akım Ekibi</em> ile tanışın.",
+  "ar": "تعرّفوا على <em>فريق الكهرباء.</em>",
+  "pl": "Poznaj <em>Ekipę Prądu.</em>",
+  "de": "Lernen Sie <em>die Stromtruppe</em> kennen."
+ },
+ "cast.lede": {
+  "nl": "Onze kleine helpers wijzen u de weg op de site. Het echte werk doen onze verzekerde vakmensen.",
+  "en": "Our little helpers guide you around the site. The real work is done by our insured professionals.",
+  "tr": "Küçük yardımcılarımız size sitede yol gösterir. Asıl işi sigortalı ustalarımız yapar.",
+  "ar": "مساعدونا الصغار يرشدونكم في الموقع. أما العمل الحقيقي فيقوم به فنيونا المؤمَّنون.",
+  "pl": "Nasi mali pomocnicy oprowadzą Cię po stronie. Prawdziwą pracę wykonują nasi ubezpieczeni fachowcy.",
+  "de": "Unsere kleinen Helfer zeigen Ihnen die Seite. Die echte Arbeit machen unsere versicherten Fachkräfte."
+ },
+ "ch.stekkie": {
+  "nl": "De regelaar",
+  "en": "The fixer",
+  "tr": "İş bitirici",
+  "ar": "المنظِّم",
+  "pl": "Złota rączka",
+  "de": "Der Macher"
+ },
+ "ch.vonk": {
+  "nl": "Spoedhulp, 24/7",
+  "en": "Urgent help, 24/7",
+  "tr": "Acil destek, 7/24",
+  "ar": "مساعدة عاجلة، 24/7",
+  "pl": "Pilna pomoc, 24/7",
+  "de": "Notdienst, 24/7"
+ },
+ "ch.kastje": {
+  "nl": "Groepenkast-kenner",
+  "en": "Fuse box expert",
+  "tr": "Sigorta panosu uzmanı",
+  "ar": "خبير لوحات التوزيع",
+  "pl": "Znawca rozdzielnic",
+  "de": "Sicherungskasten-Profi"
+ },
+ "ch.lampje": {
+  "nl": "Lichtexpert",
+  "en": "Lighting expert",
+  "tr": "Aydınlatma uzmanı",
+  "ar": "خبير الإضاءة",
+  "pl": "Ekspert od światła",
+  "de": "Lichtexperte"
+ },
+ "ch.dosie": {
+  "nl": "Stopcontact-maatje",
+  "en": "Socket buddy",
+  "tr": "Priz dostu",
+  "ar": "صديق المقابس",
+  "pl": "Kumpel od gniazdek",
+  "de": "Steckdosen-Kumpel"
+ },
+ "ch.schildje": {
+  "nl": "Veiligheidscheck",
+  "en": "Safety check",
+  "tr": "Güvenlik kontrolü",
+  "ar": "فحص السلامة",
+  "pl": "Kontrola bezpieczeństwa",
+  "de": "Sicherheitscheck"
+ },
+ "ch.laadie": {
+  "nl": "Laadpaal-specialist",
+  "en": "EV charger specialist",
+  "tr": "Şarj istasyonu uzmanı",
+  "ar": "خبير شواحن السيارات",
+  "pl": "Specjalista od ładowarek",
+  "de": "Ladestation-Profi"
+ },
+ "say.hero": {
+  "nl": "“Even appen? Wij regelen het.”",
+  "en": "“Just send a WhatsApp. We’ll handle it.”",
+  "tr": "“Bir mesaj atın, gerisini biz hallederiz.”",
+  "ar": "”أرسلوا رسالة، ونحن نتولى الباقي.“",
+  "pl": "„Napisz do nas — resztą się zajmiemy.”",
+  "de": "„Kurz schreiben? Wir regeln das.“"
+ },
+ "say.services": {
+  "nl": "“Stroom uit? Wij zijn 24/7 bereikbaar.”",
+  "en": "“Power out? We’re available 24/7.”",
+  "tr": "“Elektrik mi kesildi? 7/24 ulaşılabiliriz.”",
+  "ar": "”انقطعت الكهرباء؟ نحن متاحون 24/7.“",
+  "pl": "„Brak prądu? Jesteśmy dostępni 24/7.”",
+  "de": "„Strom weg? Wir sind 24/7 erreichbar.“"
+ },
+ "say.projects": {
+  "nl": "“Kijk gerust rond!”",
+  "en": "“Have a look around!”",
+  "tr": "“Rahatça göz atın!”",
+  "ar": "”تفضّلوا بالاطلاع!“",
+  "pl": "„Rozejrzyj się!”",
+  "de": "„Schauen Sie sich um!“"
+ },
+ "say.about": {
+  "nl": "“Veilig, netjes en volgens de norm.”",
+  "en": "“Safe, neat and up to standard.”",
+  "tr": "“Güvenli, temiz ve standartlara uygun.”",
+  "ar": "”آمن ومرتّب ووفق المعايير.“",
+  "pl": "„Bezpiecznie, starannie i zgodnie z normą.”",
+  "de": "„Sicher, sauber und nach Norm.“"
+ },
+ "say.steps": {
+  "nl": "“Eerst kijken, dan pas klussen.”",
+  "en": "“First we look, then we work.”",
+  "tr": "“Önce bakarız, sonra işe koyuluruz.”",
+  "ar": "”ننظر أولاً، ثم نبدأ العمل.“",
+  "pl": "„Najpierw patrzymy, potem działamy.”",
+  "de": "„Erst schauen, dann loslegen.“"
+ },
+ "say.contact": {
+  "nl": "“Vertel het maar. Binnen 24 uur hoort u van ons.”",
+  "en": "“Tell us all about it. You’ll hear from us within 24 hours.”",
+  "tr": "“Anlatın, 24 saat içinde size dönüyoruz.”",
+  "ar": "”أخبرونا، وسنرد عليكم خلال 24 ساعة.“",
+  "pl": "„Opowiedz nam — odezwiemy się w ciągu 24 godzin.”",
+  "de": "„Erzählen Sie es uns. Innerhalb von 24 Stunden hören Sie von uns.“"
+ },
+ "say.stekkie": {
+  "nl": "“Eén aanspreekpunt voor al uw elektra.”",
+  "en": "“One point of contact for all your electrics.”",
+  "tr": "“Tüm elektrik işleriniz için tek muhatap.”",
+  "ar": "”نقطة اتصال واحدة لكل أعمال الكهرباء.“",
+  "pl": "„Jedna osoba kontaktowa do całej elektryki.”",
+  "de": "„Ein Ansprechpartner für Ihre ganze Elektrik.“"
+ },
+ "say.kastje": {
+  "nl": "“Slaan de stoppen door? Ik kijk even.”",
+  "en": "“Fuses keep tripping? Let me take a look.”",
+  "tr": "“Sigortalar mı atıyor? Bir bakayım.”",
+  "ar": "”القواطع تفصل باستمرار؟ دعوني أتحقق.“",
+  "pl": "„Wywala korki? Zaraz sprawdzę.”",
+  "de": "„Fliegt die Sicherung raus? Ich schaue mal.“"
+ },
+ "say.lampje": {
+  "nl": "“Spots, dimmers of een hanglamp? Ik zorg voor sfeer.”",
+  "en": "“Spots, dimmers or a pendant? I bring the mood.”",
+  "tr": "“Spot, dimmer ya da sarkıt? Ortamı ben ayarlarım.”",
+  "ar": "”سبوتات أو مخفتات أو إنارة معلّقة؟ أنا أصنع الأجواء.“",
+  "pl": "„Spoty, ściemniacze czy lampa wisząca? Zadbam o klimat.”",
+  "de": "„Spots, Dimmer oder Pendelleuchte? Ich sorge für Stimmung.“"
+ },
+ "say.dosie": {
+  "nl": "“Een stopcontact erbij? Komt goed.”",
+  "en": "“An extra socket? No problem.”",
+  "tr": "“Bir priz daha mı? Hallederiz.”",
+  "ar": "”مقبس إضافي؟ لا مشكلة.“",
+  "pl": "„Dodatkowe gniazdko? Nie ma sprawy.”",
+  "de": "„Eine Steckdose mehr? Kein Problem.“"
+ },
+ "say.laadie": {
+  "nl": "“Thuis laden? Ik regel de laadpaal.”",
+  "en": "“Charging at home? I’ll sort the charger.”",
+  "tr": "“Evde şarj mı? Şarj istasyonunu ben hallederim.”",
+  "ar": "”الشحن في المنزل؟ أتولى أمر الشاحن.“",
+  "pl": "„Ładowanie w domu? Zajmę się ładowarką.”",
+  "de": "„Zu Hause laden? Ich kümmere mich um die Ladestation.“"
+ },
+ "cast.tap": {
+  "nl": "Tik op een helper",
+  "en": "Tap a helper",
+  "tr": "Bir yardımcıya dokunun",
+  "ar": "اضغطوا على أحد المساعدين",
+  "pl": "Kliknij pomocnika",
+  "de": "Tippen Sie auf einen Helfer"
+ },
+ "foot.company": {
+  "nl": "Bedrijf",
+  "en": "Company",
+  "tr": "Şirket",
+  "ar": "الشركة",
+  "pl": "Firma",
+  "de": "Unternehmen"
+ },
+ "foot.part": {
+  "nl": "Onderdeel van Boss Tech VOF",
+  "en": "Part of Boss Tech VOF",
+  "tr": "Boss Tech VOF bünyesindedir",
+  "ar": "جزء من Boss Tech VOF",
+  "pl": "Część Boss Tech VOF",
+  "de": "Teil der Boss Tech VOF"
+ },
+ "pg.elektricien-rotterdam": {
+  "nl": "Elektricien Rotterdam",
+  "en": "Electrician Rotterdam",
+  "tr": "Rotterdam elektrikçi",
+  "ar": "كهربائي في روتردام",
+  "pl": "Elektryk Rotterdam",
+  "de": "Elektriker Rotterdam"
+ },
+ "pg.storing-elektra-rotterdam": {
+  "nl": "Storing verhelpen",
+  "en": "Fixing electrical faults",
+  "tr": "Arıza giderme",
+  "ar": "إصلاح الأعطال",
+  "pl": "Usuwanie awarii",
+  "de": "Störungen beheben"
+ },
+ "pg.groepenkast-vervangen-rotterdam": {
+  "nl": "Groepenkast vervangen",
+  "en": "Replacing a fuse box",
+  "tr": "Sigorta panosu değişimi",
+  "ar": "استبدال لوحة التوزيع",
+  "pl": "Wymiana rozdzielnicy",
+  "de": "Sicherungskasten austauschen"
+ },
+ "pg.groep-bijplaatsen-rotterdam": {
+  "nl": "Groepenkast uitbreiden",
+  "en": "Extending a fuse box",
+  "tr": "Sigorta panosu genişletme",
+  "ar": "توسيع لوحة التوزيع",
+  "pl": "Rozbudowa rozdzielnicy",
+  "de": "Sicherungskasten erweitern"
+ },
+ "pg.inductiekookplaat-aansluiten-rotterdam": {
+  "nl": "Inductiekookplaat aansluiten",
+  "en": "Connecting an induction hob",
+  "tr": "İndüksiyon ocak bağlantısı",
+  "ar": "توصيل موقد الحث",
+  "pl": "Podłączenie płyty indukcyjnej",
+  "de": "Induktionskochfeld anschließen"
+ },
+ "pg.perilex-aansluiten-rotterdam": {
+  "nl": "Perilex aansluiten",
+  "en": "Perilex connection",
+  "tr": "Perilex bağlantısı",
+  "ar": "توصيل مقبس Perilex",
+  "pl": "Podłączenie gniazda Perilex",
+  "de": "Perilex-Anschluss"
+ },
+ "pg.meterkast-verzwaren-rotterdam": {
+  "nl": "Meterkast verzwaren",
+  "en": "Upgrading the main connection",
+  "tr": "Ana bağlantı gücünü artırma",
+  "ar": "رفع قدرة توصيل الكهرباء",
+  "pl": "Zwiększenie mocy przyłącza",
+  "de": "Hausanschluss verstärken"
+ },
+ "pg.warmtepomp-aansluiten-rotterdam": {
+  "nl": "Warmtepomp aansluiten",
+  "en": "Connecting a heat pump",
+  "tr": "Isı pompası bağlantısı",
+  "ar": "توصيل المضخة الحرارية",
+  "pl": "Podłączenie pompy ciepła",
+  "de": "Wärmepumpe anschließen"
+ },
+ "pg.krachtstroom-aansluiten-rotterdam": {
+  "nl": "Krachtstroom aansluiten",
+  "en": "Three-phase power connection",
+  "tr": "Trifaze elektrik bağlantısı",
+  "ar": "توصيل كهرباء ثلاثية الطور",
+  "pl": "Podłączenie prądu siłowego",
+  "de": "Starkstrom anschließen"
+ },
+ "pg.infraroodpanelen-aansluiten-rotterdam": {
+  "nl": "Infraroodpanelen aansluiten",
+  "en": "Connecting infrared panels",
+  "tr": "Kızılötesi panel bağlantısı",
+  "ar": "توصيل ألواح الأشعة تحت الحمراء",
+  "pl": "Podłączenie paneli na podczerwień",
+  "de": "Infrarotpaneele anschließen"
+ },
+ "pg.aardlekschakelaar-rotterdam": {
+  "nl": "Aardlekschakelaar",
+  "en": "Residual current device (RCD)",
+  "tr": "Kaçak akım rölesi",
+  "ar": "قاطع التسرب الأرضي",
+  "pl": "Wyłącznik różnicowoprądowy",
+  "de": "FI-Schutzschalter"
+ },
+ "pg.thuisbatterij-aansluiten-rotterdam": {
+  "nl": "Meterkast voor thuisbatterij",
+  "en": "Fuse box ready for a home battery",
+  "tr": "Ev bataryası için pano hazırlığı",
+  "ar": "تجهيز اللوحة لبطارية منزلية",
+  "pl": "Rozdzielnica pod magazyn energii",
+  "de": "Zählerschrank für Heimspeicher"
+ },
+ "pg.vrije-groep-stekkerbatterij-rotterdam": {
+  "nl": "Vrije groep stekkerbatterij",
+  "en": "Dedicated circuit for a plug-in battery",
+  "tr": "Fişli batarya için ayrı hat",
+  "ar": "دائرة مستقلة لبطارية بالقابس",
+  "pl": "Osobny obwód dla baterii wtykowej",
+  "de": "Eigener Stromkreis für Steckerspeicher"
+ },
+ "pg.salderen-stopt-2027": {
+  "nl": "Salderen stopt in 2027",
+  "en": "Net metering ends in 2027",
+  "tr": "Net mahsuplaşma 2027'de bitiyor",
+  "ar": "انتهاء نظام المقاصة في 2027",
+  "pl": "Koniec net meteringu w 2027",
+  "de": "Saldierung endet 2027"
+ },
+ "pg.lampen-ophangen-rotterdam": {
+  "nl": "Lampen ophangen",
+  "en": "Hanging lights",
+  "tr": "Lamba montajı",
+  "ar": "تركيب المصابيح",
+  "pl": "Montaż lamp",
+  "de": "Lampen aufhängen"
+ },
+ "pg.elektra-badkamer-rotterdam": {
+  "nl": "Elektra badkamer",
+  "en": "Bathroom electrics",
+  "tr": "Banyo elektriği",
+  "ar": "كهرباء الحمام",
+  "pl": "Elektryka w łazience",
+  "de": "Elektrik im Badezimmer"
+ },
+ "pg.stopcontact-plaatsen-rotterdam": {
+  "nl": "Stopcontact plaatsen",
+  "en": "Installing sockets",
+  "tr": "Priz montajı",
+  "ar": "تركيب المقابس",
+  "pl": "Montaż gniazdek",
+  "de": "Steckdosen setzen"
+ },
+ "pg.bedrading-vervangen-rotterdam": {
+  "nl": "Bedrading vervangen",
+  "en": "Replacing wiring",
+  "tr": "Kablo yenileme",
+  "ar": "استبدال التمديدات",
+  "pl": "Wymiana okablowania",
+  "de": "Verkabelung erneuern"
+ },
+ "pg.elektra-keuring-rotterdam": {
+  "nl": "Elektra keuring",
+  "en": "Electrical inspection",
+  "tr": "Elektrik kontrolü",
+  "ar": "فحص الكهرباء",
+  "pl": "Kontrola instalacji elektrycznej",
+  "de": "Elektroprüfung"
+ },
+ "pg.laadpaal-installeren-rotterdam": {
+  "nl": "Laadpaal installeren",
+  "en": "Installing an EV charger",
+  "tr": "Şarj istasyonu kurulumu",
+  "ar": "تركيب شاحن السيارة",
+  "pl": "Montaż ładowarki EV",
+  "de": "Ladestation installieren"
+ },
+ "pg.buitenverlichting-tuinstopcontact-rotterdam": {
+  "nl": "Buitenverlichting en tuinstopcontact",
+  "en": "Outdoor lighting and garden sockets",
+  "tr": "Dış aydınlatma ve bahçe prizi",
+  "ar": "الإضاءة الخارجية ومقبس الحديقة",
+  "pl": "Oświetlenie zewnętrzne i gniazdko ogrodowe",
+  "de": "Außenbeleuchtung und Gartensteckdose"
+ },
+ "pg.elektricien-verhuurders-vve-rotterdam": {
+  "nl": "Voor verhuurders en VvE's",
+  "en": "For landlords and owners' associations",
+  "tr": "Ev sahipleri ve site yönetimleri için",
+  "ar": "للمؤجرين وجمعيات الملاك",
+  "pl": "Dla wynajmujących i wspólnot",
+  "de": "Für Vermieter und Eigentümergemeinschaften"
+ },
+ "more.svc": {
+  "nl": "Meer per dienst:",
+  "en": "More per service:",
+  "tr": "Hizmete göre daha fazlası:",
+  "ar": "المزيد حسب الخدمة:",
+  "pl": "Więcej o usługach:",
+  "de": "Mehr pro Leistung:"
+ },
+ "more.area": {
+  "nl": "Ook in de regio:",
+  "en": "Also in the region:",
+  "tr": "Bölgede de:",
+  "ar": "أيضاً في المنطقة:",
+  "pl": "Również w regionie:",
+  "de": "Auch in der Region:"
+ },
+ "nav.main": {
+  "nl": "Hoofdmenu",
+  "en": "Main menu",
+  "tr": "Ana menü",
+  "ar": "القائمة الرئيسية",
+  "pl": "Menu główne",
+  "de": "Hauptmenü"
+ },
+ "aria.svc": {
+  "nl": "Elektra",
+  "en": "Electrical work",
+  "tr": "Elektrik işleri",
+  "ar": "الأعمال الكهربائية",
+  "pl": "Prace elektryczne",
+  "de": "Elektroarbeiten"
+ },
+ "aria.work": {
+  "nl": "Werk",
+  "en": "Our work",
+  "tr": "Çalışmalarımız",
+  "ar": "أعمالنا",
+  "pl": "Nasza praca",
+  "de": "Unsere Arbeit"
+ },
+ "aria.why": {
+  "nl": "Waarom AlleKlussers",
+  "en": "Why AlleKlussers",
+  "tr": "Neden AlleKlussers",
+  "ar": "لماذا AlleKlussers",
+  "pl": "Dlaczego AlleKlussers",
+  "de": "Warum AlleKlussers"
+ },
+ "alt.bath": {
+  "nl": "Badkamer met LED-spiegelverlichting",
+  "en": "Bathroom with LED mirror lighting",
+  "tr": "LED ayna aydınlatmalı banyo",
+  "ar": "حمام بإضاءة مرآة LED",
+  "pl": "Łazienka z podświetlanym lustrem LED",
+  "de": "Badezimmer mit LED-Spiegelbeleuchtung"
+ },
+ "alt.dine": {
+  "nl": "Hanglampen boven een eettafel",
+  "en": "Pendant lights above a dining table",
+  "tr": "Yemek masası üzerinde sarkıt lambalar",
+  "ar": "مصابيح معلقة فوق طاولة الطعام",
+  "pl": "Lampy wiszące nad stołem",
+  "de": "Pendelleuchten über einem Esstisch"
+ },
+ "alt.gym": {
+  "nl": "Fitnessruimte met sfeervolle LED-verlichting",
+  "en": "Gym with atmospheric LED lighting",
+  "tr": "Ambiyans LED aydınlatmalı spor salonu",
+  "ar": "صالة رياضية بإضاءة LED هادئة",
+  "pl": "Siłownia z nastrojowym oświetleniem LED",
+  "de": "Fitnessraum mit stimmungsvoller LED-Beleuchtung"
+ },
+ "alt.werk": {
+  "nl": "Elektricien van AlleKlussers monteert een stopcontact",
+  "en": "AlleKlussers electrician installing a socket",
+  "tr": "AlleKlussers elektrikçisi priz monte ediyor",
+  "ar": "كهربائي من AlleKlussers يركّب مقبساً",
+  "pl": "Elektryk AlleKlussers montuje gniazdko",
+  "de": "Elektriker von AlleKlussers montiert eine Steckdose"
+ },
+ "gal.bath.0": {
+  "nl": "Badkamer met LED-verlichting — overzicht",
+  "en": "Bathroom with LED lighting — overview",
+  "tr": "LED aydınlatmalı banyo — genel görünüm",
+  "ar": "حمام بإضاءة LED — نظرة عامة",
+  "pl": "Łazienka z oświetleniem LED — widok ogólny",
+  "de": "Badezimmer mit LED-Beleuchtung — Übersicht"
+ },
+ "gal.bath.1": {
+  "nl": "Badkamer met LED-verlichting — detail 1",
+  "en": "Bathroom with LED lighting — detail 1",
+  "tr": "LED aydınlatmalı banyo — detay 1",
+  "ar": "حمام بإضاءة LED — تفاصيل 1",
+  "pl": "Łazienka z oświetleniem LED — szczegół 1",
+  "de": "Badezimmer mit LED-Beleuchtung — Detail 1"
+ },
+ "gal.bath.2": {
+  "nl": "Badkamer met LED-verlichting — detail 2",
+  "en": "Bathroom with LED lighting — detail 2",
+  "tr": "LED aydınlatmalı banyo — detay 2",
+  "ar": "حمام بإضاءة LED — تفاصيل 2",
+  "pl": "Łazienka z oświetleniem LED — szczegół 2",
+  "de": "Badezimmer mit LED-Beleuchtung — Detail 2"
+ },
+ "gal.bath.3": {
+  "nl": "Badkamer met LED-verlichting — detail 3",
+  "en": "Bathroom with LED lighting — detail 3",
+  "tr": "LED aydınlatmalı banyo — detay 3",
+  "ar": "حمام بإضاءة LED — تفاصيل 3",
+  "pl": "Łazienka z oświetleniem LED — szczegół 3",
+  "de": "Badezimmer mit LED-Beleuchtung — Detail 3"
+ },
+ "gal.bath.4": {
+  "nl": "Badkamer met LED-verlichting — detail 4",
+  "en": "Bathroom with LED lighting — detail 4",
+  "tr": "LED aydınlatmalı banyo — detay 4",
+  "ar": "حمام بإضاءة LED — تفاصيل 4",
+  "pl": "Łazienka z oświetleniem LED — szczegół 4",
+  "de": "Badezimmer mit LED-Beleuchtung — Detail 4"
+ },
+ "gal.dine.0": {
+  "nl": "Eettafelverlichting — overzicht",
+  "en": "Dining table lighting — overview",
+  "tr": "Yemek masası aydınlatması — genel görünüm",
+  "ar": "إضاءة طاولة الطعام — نظرة عامة",
+  "pl": "Oświetlenie stołu — widok ogólny",
+  "de": "Esstischbeleuchtung — Übersicht"
+ },
+ "gal.dine.1": {
+  "nl": "Eettafelverlichting — detail 1",
+  "en": "Dining table lighting — detail 1",
+  "tr": "Yemek masası aydınlatması — detay 1",
+  "ar": "إضاءة طاولة الطعام — تفاصيل 1",
+  "pl": "Oświetlenie stołu — szczegół 1",
+  "de": "Esstischbeleuchtung — Detail 1"
+ },
+ "gal.dine.2": {
+  "nl": "Eettafelverlichting — detail 2",
+  "en": "Dining table lighting — detail 2",
+  "tr": "Yemek masası aydınlatması — detay 2",
+  "ar": "إضاءة طاولة الطعام — تفاصيل 2",
+  "pl": "Oświetlenie stołu — szczegół 2",
+  "de": "Esstischbeleuchtung — Detail 2"
+ },
+ "gal.dine.3": {
+  "nl": "Eettafelverlichting — detail 3",
+  "en": "Dining table lighting — detail 3",
+  "tr": "Yemek masası aydınlatması — detay 3",
+  "ar": "إضاءة طاولة الطعام — تفاصيل 3",
+  "pl": "Oświetlenie stołu — szczegół 3",
+  "de": "Esstischbeleuchtung — Detail 3"
+ },
+ "gal.dine.4": {
+  "nl": "Eettafelverlichting — detail 4",
+  "en": "Dining table lighting — detail 4",
+  "tr": "Yemek masası aydınlatması — detay 4",
+  "ar": "إضاءة طاولة الطعام — تفاصيل 4",
+  "pl": "Oświetlenie stołu — szczegół 4",
+  "de": "Esstischbeleuchtung — Detail 4"
+ },
+ "gal.gym.0": {
+  "nl": "Fitnessruimte — LED-verlichting",
+  "en": "Gym — LED lighting",
+  "tr": "Spor salonu — LED aydınlatma",
+  "ar": "صالة رياضية — إضاءة LED",
+  "pl": "Siłownia — oświetlenie LED",
+  "de": "Fitnessraum — LED-Beleuchtung"
+ },
+ "gal.gym.1": {
+  "nl": "Fitnessruimte — detail",
+  "en": "Gym — detail",
+  "tr": "Spor salonu — detay",
+  "ar": "صالة رياضية — تفاصيل",
+  "pl": "Siłownia — szczegół",
+  "de": "Fitnessraum — Detail"
+ },
+ "meta.home.title": {
+  "nl": "AlleKlussers | Elektricien in Rotterdam en omgeving",
+  "en": "AlleKlussers | Electrician in Rotterdam and surroundings",
+  "tr": "AlleKlussers | Rotterdam ve çevresinde elektrikçi",
+  "ar": "AlleKlussers | كهربائي في روتردام والمناطق المحيطة",
+  "pl": "AlleKlussers | Elektryk w Rotterdamie i okolicach",
+  "de": "AlleKlussers | Elektriker in Rotterdam und Umgebung"
+ },
+ "meta.home.desc": {
+  "nl": "Elektricien in Rotterdam en omgeving voor storingen, groepenkasten, verlichting, stopcontacten en laadpalen. Spoed 24/7, offerte binnen 24 uur, prijs vooraf.",
+  "en": "Electrician in Rotterdam for faults, fuse boxes, lighting, sockets and EV chargers. Emergencies 24/7, a quote within 24 hours and a clear price up front.",
+  "tr": "Rotterdam ve çevresinde arıza, sigorta panosu, aydınlatma, priz ve şarj istasyonu için elektrikçi. Acil durumlarda 7/24, 24 saat içinde teklif, net fiyat.",
+  "ar": "كهربائي في روتردام وما حولها للأعطال ولوحات التوزيع والإضاءة والمقابس وشواحن السيارات. طوارئ على مدار الساعة، وعرض سعر خلال 24 ساعة بسعر واضح مسبقاً.",
+  "pl": "Elektryk w Rotterdamie i okolicach: awarie, rozdzielnice, oświetlenie, gniazdka i ładowarki EV. Awarie 24/7, wycena w ciągu 24 godzin i jasna cena z góry.",
+  "de": "Elektriker in Rotterdam und Umgebung: Störungen, Sicherungskästen, Licht, Steckdosen und Ladestationen. Notdienst 24/7, Angebot in 24 Std., klarer Preis vorab."
+ },
+ "meta.proj.title": {
+  "nl": "Projecten | Elektra netjes afgewerkt | AlleKlussers",
+  "en": "Projects | Electrical work, neatly finished | AlleKlussers",
+  "tr": "Projeler | Özenle tamamlanan elektrik işleri | AlleKlussers",
+  "ar": "المشاريع | أعمال كهربائية منجزة بإتقان | AlleKlussers",
+  "pl": "Projekty | Starannie wykonana elektryka | AlleKlussers",
+  "de": "Projekte | Sauber ausgeführte Elektroarbeiten | AlleKlussers"
+ },
+ "meta.proj.desc": {
+  "nl": "Projecten van AlleKlussers in Rotterdam: LED-verlichting in een badkamer, hanglampen boven de eettafel en sfeervolle verlichting voor een fitnessruimte.",
+  "en": "AlleKlussers projects in Rotterdam: LED lighting in a bathroom, pendant lights above a dining table and atmospheric lighting for a fitness room.",
+  "tr": "AlleKlussers'ın Rotterdam'daki projeleri: banyoda LED aydınlatma, yemek masası üzerinde sarkıt lambalar ve spor salonu için ambiyans aydınlatması.",
+  "ar": "مشاريع AlleKlussers في روتردام: إضاءة LED في حمام، ومصابيح معلقة فوق طاولة الطعام، وإضاءة هادئة لصالة رياضية.",
+  "pl": "Projekty AlleKlussers w Rotterdamie: oświetlenie LED w łazience, lampy wiszące nad stołem i nastrojowe oświetlenie siłowni.",
+  "de": "Projekte von AlleKlussers in Rotterdam: LED-Licht im Badezimmer, Pendelleuchten über dem Esstisch und stimmungsvolles Licht für einen Fitnessraum."
+ },
+ "meta.about.title": {
+  "nl": "Over ons | Verzekerde elektriciens in Rotterdam | AlleKlussers",
+  "en": "About us | Insured electricians in Rotterdam | AlleKlussers",
+  "tr": "Hakkımızda | Rotterdam'da sigortalı elektrikçiler | AlleKlussers",
+  "ar": "من نحن | كهربائيون مؤمَّنون في روتردام | AlleKlussers",
+  "pl": "O nas | Ubezpieczeni elektrycy w Rotterdamie | AlleKlussers",
+  "de": "Über uns | Versicherte Elektriker in Rotterdam | AlleKlussers"
+ },
+ "meta.about.desc": {
+  "nl": "AlleKlussers is uw elektrotechnisch specialist in Rotterdam: één aanspreekpunt, verzekerde vakmensen, werk volgens NEN 1010 en duidelijke prijzen vooraf.",
+  "en": "AlleKlussers is your electrical specialist in Rotterdam: one point of contact, insured professionals, work to NEN 1010 and clear prices up front.",
+  "tr": "AlleKlussers, Rotterdam'daki elektrik uzmanınız: tek muhatap, sigortalı ustalar, NEN 1010'a uygun işçilik ve önceden net fiyat.",
+  "ar": "AlleKlussers متخصصكم في الكهرباء في روتردام: جهة تواصل واحدة، وفنيون مؤمَّنون، وعمل وفق معيار NEN 1010، وأسعار واضحة مسبقاً.",
+  "pl": "AlleKlussers to Twój specjalista od elektryki w Rotterdamie: jedna osoba kontaktowa, ubezpieczeni fachowcy, praca zgodna z NEN 1010 i jasne ceny z góry.",
+  "de": "AlleKlussers ist Ihr Elektro-Fachbetrieb in Rotterdam: ein Ansprechpartner, versicherte Fachkräfte, Arbeit nach NEN 1010 und klare Preise vorab."
+ },
+ "meta.contact.title": {
+  "nl": "Contact | Offerte aanvragen | AlleKlussers Rotterdam",
+  "en": "Contact | Request a quote | AlleKlussers Rotterdam",
+  "tr": "İletişim | Teklif isteyin | AlleKlussers Rotterdam",
+  "ar": "اتصل بنا | اطلب عرض سعر | AlleKlussers روتردام",
+  "pl": "Kontakt | Poproś o wycenę | AlleKlussers Rotterdam",
+  "de": "Kontakt | Angebot anfordern | AlleKlussers Rotterdam"
+ },
+ "meta.contact.desc": {
+  "nl": "Vraag een offerte aan bij AlleKlussers via het formulier, WhatsApp of telefoon. Offerte binnen 24 uur, bij spoed 24/7 bereikbaar. Walravenstraat 17, Rotterdam.",
+  "en": "Request a quote from AlleKlussers by form, WhatsApp or phone. A quote within 24 hours, available 24/7 for emergencies. Walravenstraat 17, Rotterdam.",
+  "tr": "AlleKlussers'tan form, WhatsApp veya telefonla teklif isteyin. 24 saat içinde teklif, acil durumlarda 7/24 ulaşılabiliriz. Walravenstraat 17, Rotterdam.",
+  "ar": "اطلبوا عرض سعر من AlleKlussers عبر النموذج أو واتساب أو الهاتف. عرض سعر خلال 24 ساعة، ومتاحون على مدار الساعة للطوارئ. Walravenstraat 17، روتردام.",
+  "pl": "Poproś AlleKlussers o wycenę przez formularz, WhatsApp lub telefon. Wycena w ciągu 24 godzin, w nagłych przypadkach dostępni 24/7. Walravenstraat 17, Rotterdam.",
+  "de": "Angebot bei AlleKlussers anfordern: per Formular, WhatsApp oder Telefon. Angebot in 24 Std., im Notfall rund um die Uhr da. Walravenstraat 17, Rotterdam."
+ },
+ "nav.mobile": {
+  "nl": "Mobiel menu",
+  "en": "Mobile menu",
+  "tr": "Mobil menü",
+  "ar": "قائمة الجوال",
+  "pl": "Menu mobilne",
+  "de": "Mobiles Menü"
+ },
+ "lang.offer": {
+  "nl": "Deze website is ook in het Nederlands beschikbaar.",
+  "en": "This website is also available in English.",
+  "tr": "Bu web sitesi Türkçe olarak da mevcut.",
+  "ar": "هذا الموقع متاح أيضاً باللغة العربية.",
+  "pl": "Ta strona jest dostępna również po polsku.",
+  "de": "Diese Website gibt es auch auf Deutsch."
+ },
+ "lang.offerBtn": {
+  "nl": "Naar Nederlands",
+  "en": "Switch to English",
+  "tr": "Türkçe'ye geç",
+  "ar": "الانتقال إلى العربية",
+  "pl": "Przejdź na polski",
+  "de": "Auf Deutsch wechseln"
+ },
+ "rev.num": {
+  "nl": "4,9",
+  "en": "4.9",
+  "tr": "4,9",
+  "ar": "4.9",
+  "pl": "4,9",
+  "de": "4,9"
+ },
+ "contact.email": {
+  "nl": "E-mail",
+  "en": "Email",
+  "tr": "E-posta",
+  "ar": "البريد الإلكتروني",
+  "pl": "E-mail",
+  "de": "E-Mail"
+ },
+ "lp.crumbs": {
+  "nl": "Kruimelpad",
+  "en": "Breadcrumb",
+  "tr": "İçerik yolu",
+  "ar": "مسار التنقل",
+  "pl": "Ścieżka nawigacji",
+  "de": "Brotkrümelnavigation"
+ },
+ "lp.hint": {
+  "nl": "Stuur gerust een foto van uw meterkast of de klus mee. Dan krijgt u sneller een duidelijke prijs.",
+  "en": "Feel free to send a photo of your fuse box or the job. That way you get a clear price sooner.",
+  "tr": "Elektrik panonuzun ya da yapılacak işin fotoğrafını göndermekten çekinmeyin. Böylece net fiyatı daha hızlı alırsınız.",
+  "ar": "لا تترددوا في إرسال صورة لعلبة الكهرباء أو للعمل المطلوب، فبذلك تحصلون على سعر واضح بشكل أسرع.",
+  "pl": "Śmiało wyślij zdjęcie skrzynki elektrycznej albo samej usterki. Wtedy szybciej dostaniesz jasną cenę.",
+  "de": "Schicken Sie gern ein Foto Ihres Zählerschranks oder der Arbeit mit. Dann bekommen Sie schneller einen klaren Preis."
+ },
+ "lp.call": {
+  "nl": "Bel direct",
+  "en": "Call now",
+  "tr": "Hemen arayın",
+  "ar": "اتصلوا الآن",
+  "pl": "Zadzwoń teraz",
+  "de": "Jetzt anrufen"
+ },
+ "lp.waUs": {
+  "nl": "WhatsApp ons",
+  "en": "WhatsApp us",
+  "tr": "WhatsApp'tan yazın",
+  "ar": "راسلونا على واتساب",
+  "pl": "Napisz na WhatsApp",
+  "de": "Per WhatsApp schreiben"
+ },
+ "lp.quick": {
+  "nl": "Snel contact",
+  "en": "Quick contact",
+  "tr": "Hızlı iletişim",
+  "ar": "تواصل سريع",
+  "pl": "Szybki kontakt",
+  "de": "Schnellkontakt"
+ },
+ "lp.mbarWa": {
+  "nl": "Stuur ons een WhatsApp",
+  "en": "Send us a WhatsApp",
+  "tr": "Bize WhatsApp'tan yazın",
+  "ar": "أرسلوا لنا رسالة واتساب",
+  "pl": "Wyślij nam WhatsApp",
+  "de": "Schreiben Sie uns per WhatsApp"
+ },
+ "lp.cardTitle": {
+  "nl": "Offerte of advies <em>nodig?</em>",
+  "en": "Need a quote <em>or advice?</em>",
+  "tr": "Teklif veya tavsiye <em>mi lazım?</em>",
+  "ar": "تحتاجون عرض سعر <em>أو نصيحة؟</em>",
+  "pl": "Potrzebujesz wyceny <em>lub porady?</em>",
+  "de": "Angebot oder Rat <em>nötig?</em>"
+ },
+ "lp.cardText": {
+  "nl": "Stuur een berichtje met wat er moet gebeuren, eventueel met een foto. U krijgt binnen 24 uur een prijs.",
+  "en": "Send a short message about what needs doing, with a photo if you like. You get a price within 24 hours.",
+  "tr": "Ne yapılması gerektiğini kısaca yazın, isterseniz bir fotoğraf ekleyin. 24 saat içinde fiyat alırsınız.",
+  "ar": "أرسلوا رسالة قصيرة بما يلزم عمله، ومعها صورة إن أمكن. ستحصلون على السعر خلال 24 ساعة.",
+  "pl": "Napisz krótko, co trzeba zrobić, najlepiej ze zdjęciem. Cenę dostaniesz w ciągu 24 godzin.",
+  "de": "Schreiben Sie kurz, was zu tun ist, gern mit Foto. Sie bekommen innerhalb von 24 Stunden einen Preis."
+ },
+ "lp.spoedQ": {
+  "nl": "Spoed?",
+  "en": "Urgent?",
+  "tr": "Acil mi?",
+  "ar": "حالة طارئة؟",
+  "pl": "Pilne?",
+  "de": "Notfall?"
+ },
+ "lp.b1": {
+  "nl": "Duidelijke prijs vooraf",
+  "en": "Clear price up front",
+  "tr": "Önceden net fiyat",
+  "ar": "سعر واضح مسبقاً",
+  "pl": "Jasna cena z góry",
+  "de": "Klarer Preis vorab"
+ },
+ "lp.b3": {
+  "nl": "Verzekerd, volgens NEN 1010",
+  "en": "Insured, to NEN 1010",
+  "tr": "Sigortalı, NEN 1010'a uygun",
+  "ar": "مؤمَّن ووفق معيار NEN 1010",
+  "pl": "Ubezpieczeni, zgodnie z NEN 1010",
+  "de": "Versichert, nach NEN 1010"
+ },
+ "lp.faq": {
+  "nl": "Veelgestelde <em>vragen.</em>",
+  "en": "Frequently asked <em>questions.</em>",
+  "tr": "Sık sorulan <em>sorular.</em>",
+  "ar": "الأسئلة <em>الشائعة.</em>",
+  "pl": "Najczęstsze <em>pytania.</em>",
+  "de": "Häufige <em>Fragen.</em>"
+ },
+ "lp.other": {
+  "nl": "Andere diensten <em>in Rotterdam.</em>",
+  "en": "Other services <em>in Rotterdam.</em>",
+  "tr": "Rotterdam'daki <em>diğer hizmetler.</em>",
+  "ar": "خدمات أخرى <em>في روتردام.</em>",
+  "pl": "Inne usługi <em>w Rotterdamie.</em>",
+  "de": "Weitere Leistungen <em>in Rotterdam.</em>"
+ },
+ "lp.area": {
+  "nl": "Werkgebied",
+  "en": "Service area",
+  "tr": "Hizmet bölgesi",
+  "ar": "منطقة العمل",
+  "pl": "Obszar działania",
+  "de": "Einsatzgebiet"
+ },
+ "lp.areaText": {
+  "nl": "We werken in heel Rotterdam en de gemeenten eromheen.",
+  "en": "We work all over Rotterdam and the surrounding towns.",
+  "tr": "Rotterdam'ın tamamında ve çevresindeki belediyelerde çalışıyoruz.",
+  "ar": "نعمل في كل أنحاء روتردام والبلديات المحيطة بها.",
+  "pl": "Pracujemy w całym Rotterdamie i okolicznych gminach.",
+  "de": "Wir arbeiten in ganz Rotterdam und den umliegenden Gemeinden."
+ },
+ "lp.ourSvc": {
+  "nl": "Onze <em>diensten.</em>",
+  "en": "Our <em>services.</em>",
+  "tr": "<em>Hizmetlerimiz.</em>",
+  "ar": "<em>خدماتنا.</em>",
+  "pl": "Nasze <em>usługi.</em>",
+  "de": "Unsere <em>Leistungen.</em>"
+ },
+ "lp.nearby": {
+  "nl": "Ook in <em>de buurt.</em>",
+  "en": "Also <em>nearby.</em>",
+  "tr": "Yakın <em>bölgelerde de.</em>",
+  "ar": "وفي <em>المناطق القريبة.</em>",
+  "pl": "Także <em>w okolicy.</em>",
+  "de": "Auch <em>in der Nähe.</em>"
+ },
+ "lp.cta": {
+  "nl": "Elektra geregeld, <em>zonder gedoe.</em>",
+  "en": "Electrics sorted, <em>no hassle.</em>",
+  "tr": "Elektrik işleriniz, <em>dertsiz.</em>",
+  "ar": "الكهرباء جاهزة، <em>بلا عناء.</em>",
+  "pl": "Elektryka załatwiona, <em>bez kłopotu.</em>",
+  "de": "Elektrik erledigt, <em>ohne Stress.</em>"
+ },
+ "lp.footSvc": {
+  "nl": "Diensten in Rotterdam",
+  "en": "Services in Rotterdam",
+  "tr": "Rotterdam'daki hizmetler",
+  "ar": "الخدمات في روتردام",
+  "pl": "Usługi w Rotterdamie",
+  "de": "Leistungen in Rotterdam"
+ },
+ "lp.ogAlt": {
+  "nl": "Elektricien van AlleKlussers aan het werk",
+  "en": "AlleKlussers electrician at work",
+  "tr": "İş başındaki bir AlleKlussers elektrikçisi",
+  "ar": "كهربائي من AlleKlussers أثناء العمل",
+  "pl": "Elektryk AlleKlussers przy pracy",
+  "de": "Elektriker von AlleKlussers bei der Arbeit"
+ },
+ "lp.formLede": {
+  "nl": "Vertel kort wat er moet gebeuren, eventueel met een foto via WhatsApp. U krijgt binnen 24 uur een duidelijke prijs.",
+  "en": "Tell us briefly what needs doing, with a photo via WhatsApp if you like. You get a clear price within 24 hours.",
+  "tr": "Ne yapılması gerektiğini kısaca anlatın, isterseniz WhatsApp'tan fotoğraf gönderin. 24 saat içinde net bir fiyat alırsınız.",
+  "ar": "أخبرونا باختصار بما يلزم عمله، ويمكنكم إرسال صورة عبر واتساب. ستحصلون على سعر واضح خلال 24 ساعة.",
+  "pl": "Napisz krótko, co trzeba zrobić, możesz dołączyć zdjęcie przez WhatsApp. Jasną cenę dostaniesz w ciągu 24 godzin.",
+  "de": "Beschreiben Sie kurz, was zu tun ist, gern mit Foto per WhatsApp. Sie bekommen innerhalb von 24 Stunden einen klaren Preis."
+ },
+ "lp.formSpoed": {
+  "nl": "Spoed of stroom uitgevallen?",
+  "en": "Emergency or power cut?",
+  "tr": "Acil bir durum mu, elektrik mi kesildi?",
+  "ar": "حالة طارئة أو انقطاع في الكهرباء؟",
+  "pl": "Awaria albo brak prądu?",
+  "de": "Notfall oder Stromausfall?"
+ },
+ "lp.formPick": {
+  "nl": "Kies het soort werk",
+  "en": "Choose the type of work",
+  "tr": "İşin türünü seçin",
+  "ar": "اختاروا نوع العمل",
+  "pl": "Wybierz rodzaj prac",
+  "de": "Art der Arbeit wählen"
+ },
+ "lp.formOther": {
+  "nl": "Iets anders",
+  "en": "Something else",
+  "tr": "Başka bir şey",
+  "ar": "شيء آخر",
+  "pl": "Coś innego",
+  "de": "Etwas anderes"
+ },
+ "lp.formNote": {
+  "nl": "Uw aanvraag komt direct bij ons binnen. U krijgt binnen 24 uur een offerte.",
+  "en": "Your request reaches us straight away. You get a quote within 24 hours.",
+  "tr": "Talebiniz doğrudan bize ulaşır. 24 saat içinde teklif alırsınız.",
+  "ar": "يصلنا طلبكم مباشرة، وتحصلون على عرض السعر خلال 24 ساعة.",
+  "pl": "Twoje zapytanie trafia prosto do nas. Wycenę dostaniesz w ciągu 24 godzin.",
+  "de": "Ihre Anfrage kommt direkt bei uns an. Sie erhalten innerhalb von 24 Stunden ein Angebot."
+ },
+ "lp.formDone": {
+  "nl": "Wij nemen binnen 24 uur contact met u op. Spoed? Bel {phone}.",
+  "en": "We'll get back to you within 24 hours. Urgent? Call {phone}.",
+  "tr": "24 saat içinde sizinle iletişime geçeceğiz. Acil mi? {phone} numarasını arayın.",
+  "ar": "سنتواصل معكم خلال 24 ساعة. حالة طارئة؟ اتصلوا على {phone}.",
+  "pl": "Odezwiemy się w ciągu 24 godzin. Pilne? Zadzwoń: {phone}.",
+  "de": "Wir melden uns innerhalb von 24 Stunden. Notfall? Rufen Sie {phone} an."
+ },
+ "lp.hp": {
+  "nl": "Laat dit veld leeg",
+  "en": "Leave this field empty",
+  "tr": "Bu alanı boş bırakın",
+  "ar": "اتركوا هذا الحقل فارغاً",
+  "pl": "Zostaw to pole puste",
+  "de": "Dieses Feld leer lassen"
+ },
+ "lp.lang": {
+  "nl": "Taal",
+  "en": "Language",
+  "tr": "Dil",
+  "ar": "اللغة",
+  "pl": "Język",
+  "de": "Sprache"
+ }
+}

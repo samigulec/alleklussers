@@ -1,0 +1,290 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Build the homepage, /projecten/, /over-ons/ and /contact/ in every language.
+
+    python3 tools/seo_pages.py      (runs this too)
+
+Sources:
+  tools/templates/shell.html   header, footer, menus, form templates (shared)
+  tools/templates/<page>.html  the page body
+  tools/i18n.json              all interface text, {key: {nl, en, tr, ar, pl, de}}
+
+Every element with data-i18n="key" gets the text of that key in the page's
+language; data-i18n-attr="attr:key,..." does the same for attributes. Links
+are written as {{url:<page>}} or {{url:svc:<landing slug>}} (plain href="/<slug>/"
+to a landing page works too) and resolve to that page in the same language,
+or to the Dutch page while a translation does not exist yet.
+
+Each language has its own URL (/, /en/, /tr/, ...) with hreflang links, so
+Google indexes every language separately. There is no language switching in
+the browser any more: the language menu links to the other language's page.
+"""
+import html
+import json
+import os
+import re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE = "https://www.alleklussers.nl"
+LANGS = ["nl", "en", "tr", "ar", "pl", "de"]
+RTL = {"ar"}
+LANG_NAMES = {"nl": "Nederlands", "en": "English", "tr": "Türkçe", "ar": "العربية", "pl": "Polski", "de": "Deutsch"}
+OG_LOCALE = {"nl": "nl_NL", "en": "en_GB", "tr": "tr_TR", "ar": "ar", "pl": "pl_PL", "de": "de_DE"}
+
+# Page id -> path per language
+CORE = {
+    "home":      {"nl": "/", "en": "/en/", "tr": "/tr/", "ar": "/ar/", "pl": "/pl/", "de": "/de/"},
+    "projecten": {"nl": "/projecten/", "en": "/en/projects/", "tr": "/tr/projeler/", "ar": "/ar/projects/",
+                  "pl": "/pl/projekty/", "de": "/de/projekte/"},
+    "over-ons":  {"nl": "/over-ons/", "en": "/en/about/", "tr": "/tr/hakkimizda/", "ar": "/ar/about/",
+                  "pl": "/pl/o-nas/", "de": "/de/ueber-uns/"},
+    "contact":   {"nl": "/contact/", "en": "/en/contact/", "tr": "/tr/iletisim/", "ar": "/ar/contact/",
+                  "pl": "/pl/kontakt/", "de": "/de/kontakt/"},
+}
+META = {"home": "meta.home", "projecten": "meta.proj", "over-ons": "meta.about", "contact": "meta.contact"}
+SCHEMA_TYPE = {"projecten": "CollectionPage", "over-ons": "AboutPage", "contact": "ContactPage"}
+CRUMB = {"projecten": "nav.projects", "over-ons": "nav.about", "contact": "nav.contact"}
+
+# Keys site.js needs at run time (form chips and messages)
+JS_KEYS = ["svc.1", "svc.2", "svc.3", "svc.4", "svc.5", "svc.6", "svc.7", "form.other", "form.name",
+           "form.contact", "form.postcode", "form.city", "form.type", "form.sending", "form.send", "msg.intro"]
+
+
+def load_i18n():
+    with open(os.path.join(ROOT, "tools", "i18n.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def landing_paths():
+    """{dutch slug: {lang: path}} for landing pages; translations add their language."""
+    import sys
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    from seo_content import CITY_PAGES, INFO_PAGES, PAGES
+    out = {p["slug"]: {"nl": f"/{p['slug']}/"} for p in PAGES + CITY_PAGES + INFO_PAGES}
+    from seo_pages import load_translations
+    for lang, pages in load_translations().items():
+        for nl_slug, p in pages.items():
+            out[nl_slug][lang] = f"/{lang}/{p['slug']}/"
+    return out
+
+
+# ---------------------------------------------------------------- i18n in HTML
+TAG_RE = re.compile(r'<([a-zA-Z][a-zA-Z0-9]*)\b([^>]*?)\sdata-i18n="([^"]+)"([^>]*)>')
+
+
+def _close_of(s, name, start):
+    """Index of the closing tag that matches the element opened just before `start`."""
+    depth = 1
+    pat = re.compile(r'<(/?)%s\b[^>]*?(/?)>' % name)
+    for m in pat.finditer(s, start):
+        if m.group(1):
+            depth -= 1
+            if depth == 0:
+                return m.start()
+        elif not m.group(2):
+            depth += 1
+    raise ValueError("unclosed <%s>" % name)
+
+
+def apply_i18n(s, T, lang):
+    def val(k):
+        if k not in T:
+            raise KeyError("i18n key missing: " + k)
+        return T[k][lang]
+    # innerHTML, last element first so earlier offsets stay valid
+    for m in reversed(list(TAG_RE.finditer(s))):
+        name, key = m.group(1), m.group(3)
+        end = _close_of(s, name, m.end())
+        s = s[:m.end()] + val(key) + s[end:]
+
+    def attrs(m):
+        tag = m.group(0)
+        for pair in m.group(1).split(","):
+            a, k = pair.split(":")
+            v = html.escape(val(k), quote=True)
+            if re.search(r'\s%s="[^"]*"' % re.escape(a), tag):
+                tag = re.sub(r'(\s%s=)"[^"]*"' % re.escape(a), lambda mm: mm.group(1) + '"' + v + '"', tag, count=1)
+            else:
+                tag = tag[:-1].rstrip("/").rstrip() + ' %s="%s"' % (a, v) + (" />" if tag.endswith("/>") else ">")
+        return tag
+    s = re.sub(r'<[^<>]*\sdata-i18n-attr="([^"]+)"[^<>]*>', attrs, s)
+    return s
+
+
+# ---------------------------------------------------------------- pages
+def page_url(pid, lang):
+    return CORE[pid][lang]
+
+
+def build_head(pid, lang, T, av):
+    m = META[pid]
+    title = html.escape(T[m + ".title"][lang])
+    desc = html.escape(T[m + ".desc"][lang])
+    url = BASE + page_url(pid, lang)
+    alts = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{BASE}{page_url(pid, l)}" />' for l in LANGS)
+    alts += f'\n  <link rel="alternate" hreflang="x-default" href="{BASE}{page_url(pid, "nl")}" />'
+    og_alt = "\n".join(f'  <meta property="og:locale:alternate" content="{OG_LOCALE[l]}" />' for l in LANGS if l != lang)
+    return f"""  <title>{title}</title>
+  <meta name="description" content="{desc}" />
+  <link rel="canonical" href="{url}" />
+{alts}
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="{url}" />
+  <meta property="og:locale" content="{OG_LOCALE[lang]}" />
+{og_alt}
+  <meta property="og:site_name" content="AlleKlussers" />
+  <meta property="og:title" content="{title}" />
+  <meta property="og:description" content="{desc}" />
+  <meta property="og:image" content="{BASE}/img/hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+{json_ld(pid, lang, T)}
+  </script>""" + (f"""
+  <link rel="preload" as="style" href="/assets/fonts-ar.css?v={av('fonts-ar.css')}" onload="this.onload=null;this.rel='stylesheet'" />""" if lang in RTL else "")
+
+
+def json_ld(pid, lang, T):
+    business = {
+        "@type": "Electrician",
+        "@id": f"{BASE}/#business",
+        "name": "AlleKlussers",
+        "url": f"{BASE}/",
+        "logo": f"{BASE}/logo.png",
+        "image": f"{BASE}/img/hero.jpg",
+        "description": T["meta.home.desc"][lang],
+        "hasMap": "https://maps.google.com/?cid=4191167344034971887",
+        "sameAs": ["https://maps.google.com/?cid=4191167344034971887", "https://www.facebook.com/alleklussers",
+                   "https://nl.nextdoor.com/page/alleklussers-rotterdam-zh/"],
+        "telephone": "+31 6 8548 4000",
+        "email": "alleklussers@gmail.com",
+        "knowsLanguage": LANGS,
+        "openingHoursSpecification": [{"@type": "OpeningHoursSpecification",
+                                       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                                       "opens": "00:00", "closes": "23:59"}],
+        "areaServed": ["Rotterdam", "Schiedam", "Vlaardingen", "Capelle aan den IJssel", "Barendrecht", "Ridderkerk",
+                       "Krimpen aan den IJssel", "Albrandswaard"],
+        "address": {"@type": "PostalAddress", "streetAddress": "Walravenstraat 17", "postalCode": "3074 NL",
+                    "addressLocality": "Rotterdam", "addressRegion": "Zuid-Holland", "addressCountry": "NL"},
+        "parentOrganization": {"@type": "Organization", "name": "Boss Tech VOF", "identifier": "KvK 99149680",
+                               "vatID": "NL868827885B01"},
+    }
+    url = BASE + page_url(pid, lang)
+    if pid == "home":
+        graph = [business, {"@type": "WebSite", "url": url, "name": "AlleKlussers", "inLanguage": lang,
+                            "publisher": {"@id": f"{BASE}/#business"}}]
+    else:
+        graph = [business,
+                 {"@type": SCHEMA_TYPE[pid], "url": url, "name": T[META[pid] + ".title"][lang],
+                  "description": T[META[pid] + ".desc"][lang], "inLanguage": lang,
+                  "publisher": {"@id": f"{BASE}/#business"}},
+                 {"@type": "BreadcrumbList", "itemListElement": [
+                     {"@type": "ListItem", "position": 1, "name": T["nav.home"][lang], "item": BASE + page_url("home", lang)},
+                     {"@type": "ListItem", "position": 2, "name": T[CRUMB[pid]][lang], "item": url}]}]
+    return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=2)
+
+
+def lang_menu(pid, lang):
+    rows = []
+    for l in LANGS:
+        cur = ' aria-current="true"' if l == lang else ""
+        rows.append(f'          <a role="menuitem" href="{page_url(pid, l)}" hreflang="{l}" lang="{l}"{cur}>'
+                    f'<span>{l.upper()}</span>{LANG_NAMES[l]}</a>')
+    return "\n".join(rows)
+
+
+def runtime(pid, lang, T, landing):
+    """Inline script: strings for the form, other-language pages, legacy hash links."""
+    data = {
+        "lang": lang,
+        "t": {k: T[k][lang] for k in JS_KEYS},
+        # other language versions of this page, offered to visitors whose browser uses that language
+        "alt": {l: {"url": page_url(pid, l), "text": T["lang.offer"][l], "btn": T["lang.offerBtn"][l]} for l in LANGS},
+    }
+    if pid == "home":
+        # old one-page links (/#about etc.) -> the new pages
+        data["hash"] = {"services": resolve_svc("elektricien-rotterdam", lang, landing),
+                        "references": page_url("projecten", lang), "about": page_url("over-ons", lang),
+                        "contact": page_url("contact", lang)}
+    return "<script>window.AK=" + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + ";</script>"
+
+
+def resolve_svc(slug, lang, landing):
+    paths = landing.get(slug)
+    if not paths:
+        return f"/{slug}/"
+    return paths.get(lang, paths["nl"])
+
+
+def resolve_links(s, lang, landing):
+    s = re.sub(r"\{\{url:svc:([a-z0-9-]+)\}\}", lambda m: resolve_svc(m.group(1), lang, landing), s)
+    s = re.sub(r"\{\{url:([a-z-]+)\}\}", lambda m: page_url(m.group(1), lang), s)
+    # plain links to landing pages -> same page in this language when it exists
+    s = re.sub(r'href="/([a-z0-9-]+)/(#[^"]*)?"',
+               lambda m: f'href="{resolve_svc(m.group(1), lang, landing)}{m.group(2) or ""}"' if m.group(1) in landing else m.group(0), s)
+    return s
+
+
+def render(pid, lang, T, landing, av):
+    shell = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
+    body = open(os.path.join(ROOT, "tools", "templates", f"{pid}.html"), encoding="utf-8").read()
+    s = shell.replace("{{BODY}}", body.rstrip("\n"))
+    s = apply_i18n(s, T, lang)
+    s = s.replace("{{HEAD}}", build_head(pid, lang, T, av))
+    s = s.replace("{{LANG}}", lang).replace("{{DIR}}", "rtl" if lang in RTL else "ltr")
+    s = s.replace("{{LANGCODE}}", lang.upper()).replace("{{LANGMENU}}", lang_menu(pid, lang))
+    s = s.replace("{{I18N}}", runtime(pid, lang, T, landing))
+    s = resolve_links(s, lang, landing)
+    # mark the current page in the main menu and the mobile menu
+    here = page_url(pid, lang)
+    s = s.replace(f'<a class="nav__link" href="{here}"', f'<a class="nav__link is-active" aria-current="page" href="{here}"', 1)
+    mm = s.index('<div class="mobile-menu"')
+    s = s[:mm] + s[mm:].replace(f'<a href="{here}">', f'<a class="is-active" aria-current="page" href="{here}">', 1)
+    # cache-busting hashes on /assets/*
+    s = re.sub(r'(/assets/([A-Za-z0-9_.-]+\.(?:js|css)))\?v=[^"\']*', lambda m: f"{m.group(1)}?v={av(m.group(2))}", s)
+    left = re.findall(r"\{\{[^}]*\}\}", s)
+    if left:
+        raise ValueError(f"unresolved placeholders in {pid}/{lang}: {left[:5]}")
+    return s
+
+
+def out_path(pid, lang):
+    p = page_url(pid, lang).strip("/")
+    return os.path.join(ROOT, p, "index.html") if p else os.path.join(ROOT, "index.html")
+
+
+def build(av):
+    """Write every core page in every language. Returns {url: changed}."""
+    T = load_i18n()
+    # A translated landing page's own short name wins over pg.<slug>, so links to it read the same everywhere.
+    from seo_pages import load_translations
+    for lang, pages in load_translations().items():
+        for nl_slug, p in pages.items():
+            if "pg." + nl_slug in T:
+                T["pg." + nl_slug][lang] = p["short"]
+    landing = landing_paths()
+    urls = {}
+    for pid in CORE:
+        for lang in LANGS:
+            s = render(pid, lang, T, landing, av)
+            path = out_path(pid, lang)
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
+            if old != s:
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(s)
+                print("wrote", page_url(pid, lang))
+            urls[BASE + page_url(pid, lang)] = old != s
+    return urls
+
+
+if __name__ == "__main__":
+    import sys
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    from seo_pages import av as _av
+    build(_av)

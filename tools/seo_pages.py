@@ -20,13 +20,10 @@ import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
-from seo_content import AREAS_REGION, AREAS_ROTTERDAM, CITY_PAGES, INFO_PAGES, PAGES, WA_TEXT  # noqa: E402
-
-ALL_PAGES = PAGES + CITY_PAGES + INFO_PAGES
-CITY_LINKS = {p["city"]: p["slug"] for p in CITY_PAGES}
 
 BASE = "https://www.alleklussers.nl"
 PHONE_DISPLAY = "+31 6 8548 4000"
+PHONE_HTML = '<bdi dir="ltr">' + PHONE_DISPLAY + "</bdi>"  # keeps digit order in RTL
 PHONE_TEL = "+31685484000"
 WA = "https://wa.me/31685484000"
 EMAIL = "alleklussers@gmail.com"
@@ -42,11 +39,11 @@ def av(name):
     with open(os.path.join(ROOT, "assets", name), "rb") as f:
         return hashlib.sha1(f.read()).hexdigest()[:10]
 
-ICONS = ["i-wa", "i-arrow", "i-check", "i-tag", "i-chat", "i-shield", "i-clock", "i-pin", "i-mail", "i-phone"]
+ICONS = ["i-wa", "i-arrow", "i-check", "i-tag", "i-chat", "i-shield", "i-clock", "i-pin", "i-mail", "i-phone", "i-globe"]
 
 
 def sprite():
-    src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    src = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
     out = []
     for m in re.finditer(r'<symbol id="([a-z0-9-]+)".*?</symbol>', src, re.S):
         sid = m.group(1)
@@ -67,21 +64,128 @@ def icon(name, size=18):
 CHECK = icon("i-check", 18)
 
 
-def tiles(exclude=None):
+from seo_content import AREAS_REGION, AREAS_ROTTERDAM, CITY_PAGES, INFO_PAGES, PAGES, WA_TEXT  # noqa: E402
+
+ALL_PAGES = PAGES + CITY_PAGES + INFO_PAGES
+CITY_LINKS = {p["city"]: p["slug"] for p in CITY_PAGES}
+LANGS = ["nl", "en", "tr", "ar", "pl", "de"]
+RTL = {"ar"}
+LANG_NAMES = {"nl": "Nederlands", "en": "English", "tr": "Türkçe", "ar": "العربية", "pl": "Polski", "de": "Deutsch"}
+OG_LOCALE = {"nl": "nl_NL", "en": "en_GB", "tr": "tr_TR", "ar": "ar", "pl": "pl_PL", "de": "de_DE"}
+# Fields a translation never changes: they are taken from the Dutch page.
+INHERIT = ("char", "spoed", "hub", "city", "plain")
+
+
+def _load_i18n():
+    with open(os.path.join(ROOT, "tools", "i18n.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def load_translations():
+    """{lang: {nl_slug: page}} from tools/content/<lang>/*.py (each defines PAGE with "nl_slug")."""
+    out = {l: {} for l in LANGS[1:]}
+    import importlib.util
+    for lang in LANGS[1:]:
+        d = os.path.join(ROOT, "tools", "content", lang)
+        if not os.path.isdir(d):
+            continue
+        for fn in sorted(os.listdir(d)):
+            if not fn.endswith(".py") or fn.startswith("_"):
+                continue
+            spec = importlib.util.spec_from_file_location(f"content_{lang}_{fn[:-3]}", os.path.join(d, fn))
+            mod = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(mod)
+            p = mod.PAGE
+            out[lang][p["nl_slug"]] = p
+    return out
+
+
+SITES = {}
+
+
+class Site:
+    """One language: its pages (Dutch where no translation exists yet), URLs and interface text."""
+
+    def __init__(self, lang, T, translations):
+        self.lang = lang
+        self.T = T
+        self.tr = translations.get(lang, {}) if lang != "nl" else {}
+        self.all_tr = translations
+        self.pages = [self.page(p) for p in PAGES]
+        self.city_pages = [self.page(p) for p in CITY_PAGES]
+        self.info_pages = [self.page(p) for p in INFO_PAGES]
+
+    def t(self, key):
+        return self.T[key][self.lang]
+
+    def page(self, nl):
+        """The page in this language: the Dutch dict with the translated fields on top."""
+        if self.lang == "nl" or nl["slug"] not in self.tr:
+            return dict(nl, nl_slug=nl["slug"], translated=self.lang == "nl")
+        p = dict(self.tr[nl["slug"]])
+        for k in INHERIT:
+            if k in nl:
+                p[k] = nl[k]
+        p["translated"] = True
+        return p
+
+    def url(self, nl_slug, lang=None):
+        lang = lang or self.lang
+        if lang == "nl":
+            return f"/{nl_slug}/"
+        tr = self.all_tr.get(lang, {}).get(nl_slug)
+        return f"/{lang}/{tr['slug']}/" if tr else f"/{nl_slug}/"
+
+    def page_url(self, p):
+        return self.url(p["nl_slug"])
+
+    def core(self, pid, lang=None):
+        import build_site
+        return build_site.CORE[pid][lang or self.lang]
+
+    def alternates(self, p):
+        """{lang: url} for every language this page really exists in."""
+        out = {"nl": f"/{p['nl_slug']}/"}
+        for l in LANGS[1:]:
+            if p["nl_slug"] in self.all_tr.get(l, {}):
+                out[l] = self.url(p["nl_slug"], l)
+        return out
+
+    def resolve(self, s):
+        """Links written with Dutch slugs (href="/groepenkast-vervangen-rotterdam/") -> this language."""
+        if self.lang == "nl":
+            return s
+        known = {p["slug"] for p in ALL_PAGES}
+        core_nl = {"/projecten/": "projecten", "/over-ons/": "over-ons", "/contact/": "contact"}
+
+        def fix(m):
+            path, rest = m.group(1), m.group(2) or ""
+            if path == "/":
+                return f'href="{self.core("home")}{rest}"'
+            if path in core_nl:
+                return f'href="{self.core(core_nl[path])}{rest}"'
+            slug = path.strip("/")
+            if slug in known:
+                return f'href="{self.url(slug)}{rest}"'
+            return m.group(0)
+        return re.sub(r'href="(/[a-z0-9-]*/?)(#[^"]*)?"', fix, s)
+
+
+def tiles(site, exclude=None):
     items = []
-    for p in PAGES:
-        if p.get("hub") or p.get("city") or p["slug"] == exclude:
+    for p in site.pages:
+        if p.get("hub") or p.get("city") or p["nl_slug"] == exclude:
             continue
         items.append(
-            f'<a class="tile" href="/{p["slug"]}/"><span class="ch-tile ch-tile--{p["char"]}">'
+            f'<a class="tile" href="{site.page_url(p)}"><span class="ch-tile ch-tile--{p["char"]}">'
             f'<svg class="ch" aria-hidden="true"><use href="#ch-{p["char"]}"/></svg></span>'
             f'<span><strong>{p["short"]}</strong><span class="tile__sub">{p["sub"]}</span></span></a>')
     return '<div class="tiles">' + "".join(items) + "</div>"
 
 
-def areas():
+def areas(site):
     lis = "".join(
-        f'<li><a href="/{CITY_LINKS[a]}/">{a}</a></li>' if a in CITY_LINKS else f"<li>{a}</li>"
+        f'<li><a href="{site.url(CITY_LINKS[a])}">{a}</a></li>' if a in CITY_LINKS else f"<li>{a}</li>"
         for a in AREAS_ROTTERDAM + AREAS_REGION)
     return f'<ul class="areas">{lis}</ul>'
 
@@ -98,8 +202,8 @@ SAME_AS = [
 ]
 
 
-def jsonld(p):
-    url = f"{BASE}/{p['slug']}/"
+def jsonld(p, site):
+    url = f"{BASE}{site.page_url(p)}"
     business = {
         "@type": "Electrician",
         "@id": f"{BASE}/#business",
@@ -140,15 +244,18 @@ def jsonld(p):
             "provider": {"@id": f"{BASE}/#business"},
             "areaServed": {"@type": "City", "name": p.get("city", "Rotterdam")},
         })
+    if site.lang != "nl":
+        graph[-1]["inLanguage"] = site.lang
     if p["faq"]:
         graph.append({
         "@type": "FAQPage",
         "mainEntity": [{"@type": "Question", "name": q,
                         "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]],
         })
-    crumbs = [("Home", f"{BASE}/")]
+    crumbs = [(site.t("nav.home"), f"{BASE}{site.core('home')}")]
     if not p.get("hub") and not p.get("city") and not p.get("plain"):
-        crumbs.append(("Elektricien Rotterdam", f"{BASE}/elektricien-rotterdam/"))
+        hub = site.pages[0]
+        crumbs.append((hub["short"], f"{BASE}{site.page_url(hub)}"))
     crumbs.append((p["short"], url))
     graph.append({
         "@type": "BreadcrumbList",
@@ -158,8 +265,8 @@ def jsonld(p):
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=2)
 
 
-def footer_services():
-    return "".join(f'<li><a href="/{p["slug"]}/">{p["short"]}</a></li>' for p in PAGES)
+def footer_services(site):
+    return "".join(f'<li><a href="{site.page_url(p)}">{p["short"]}</a></li>' for p in site.pages)
 
 
 def wa_link(p):
@@ -169,65 +276,87 @@ def wa_link(p):
     return WA + "?text=" + urllib.parse.quote(text)
 
 
-def service_options():
-    return [q["short"] for q in PAGES if not q.get("hub")] + ["Iets anders"]
+def quote_section(p, site):
+    """Quote form on the page itself, with this page's service preselected.
 
-
-def quote_section(p):
-    """Quote form on the page itself, with this page's service preselected."""
-    own = p["short"] if p in PAGES and not p.get("hub") else ""
-    opts = '<option value=""' + ("" if own else " selected") + '>Kies het soort werk</option>'
-    for o in service_options():
-        sel = " selected" if o == own else ""
-        opts += f'<option value="{html.escape(o)}"{sel}>{html.escape(o)}</option>'
-    spoed = (f'<p class="seo-spoed">{icon("i-phone", 18)}<span>Spoed of stroom uitgevallen? '
-             f'<a href="tel:{PHONE_TEL}" data-cta="form">Bel direct {PHONE_DISPLAY}</a></span></p>')
+    Option values stay Dutch (the owner reads the request); the visible text is translated."""
+    t = site.t
+    own = p["nl_slug"] if not p.get("hub") and not p.get("city") and not p.get("plain") else ""
+    opts = '<option value=""' + ("" if own else " selected") + f'>{t("lp.formPick")}</option>'
+    for nl, q in zip(PAGES, site.pages):
+        if nl.get("hub"):
+            continue
+        sel = " selected" if nl["slug"] == own else ""
+        opts += f'<option value="{html.escape(nl["short"])}"{sel}>{html.escape(q["short"])}</option>'
+    opts += f'<option value="Iets anders">{html.escape(t("lp.formOther"))}</option>'
+    spoed = (f'<p class="seo-spoed">{icon("i-phone", 18)}<span>{t("lp.formSpoed")} '
+             f'<a href="tel:{PHONE_TEL}" data-cta="form">{t("lp.call")} {PHONE_HTML}</a></span></p>')
     return f"""
   <section class="section section--dark on-dark" id="offerte" aria-labelledby="offerte-title">
     <div class="wrap contact">
       <div>
-        <p class="eyebrow">Offerte aanvragen</p>
-        <h2 class="h-section" id="offerte-title">Vraag een <em>offerte</em> aan.</h2>
-        <p class="lede">Vertel kort wat er moet gebeuren, eventueel met een foto via WhatsApp. U krijgt binnen 24 uur een duidelijke prijs.</p>
+        <p class="eyebrow">{t("cta.quote")}</p>
+        <h2 class="h-section" id="offerte-title">{t("contact.title")}</h2>
+        <p class="lede">{t("lp.formLede")}</p>
         {spoed}
       </div>
       <form class="qform" data-lform novalidate>
         <div class="qform__row">
-          <div><label for="lf-name">Naam</label><input type="text" class="field" id="lf-name" name="name" autocomplete="name" required /></div>
-          <div><label for="lf-contact">Telefoon of e-mail</label><input type="text" class="field" id="lf-contact" name="contact" autocomplete="tel" required /></div>
+          <div><label for="lf-name">{t("form.name")}</label><input type="text" class="field" id="lf-name" name="name" autocomplete="name" required /></div>
+          <div><label for="lf-contact">{t("form.contact")}</label><input type="text" class="field" id="lf-contact" name="contact" autocomplete="tel" required /></div>
         </div>
         <div class="qform__row">
-          <div><label for="lf-postcode">Postcode</label><input type="text" class="field" id="lf-postcode" name="postcode" autocomplete="postal-code" placeholder="3011 AD" /></div>
-          <div><label for="lf-city">Plaats</label><input type="text" class="field" id="lf-city" name="city" autocomplete="address-level2" /></div>
+          <div><label for="lf-postcode">{t("form.postcode")}</label><input type="text" class="field" id="lf-postcode" name="postcode" autocomplete="postal-code" placeholder="3011 AD" /></div>
+          <div><label for="lf-city">{t("form.city")}</label><input type="text" class="field" id="lf-city" name="city" autocomplete="address-level2" /></div>
         </div>
-        <div class="qform__hp" aria-hidden="true"><label for="lf-hp">Laat dit veld leeg</label><input type="text" id="lf-hp" name="_honey" tabindex="-1" autocomplete="off" /></div>
-        <div><label for="lf-service">Soort werk</label><select class="field" id="lf-service" name="service">{opts}</select></div>
-        <div><label for="lf-desc">Omschrijving</label><textarea class="field" id="lf-desc" name="desc" required placeholder="Beschrijf kort wat er moet gebeuren"></textarea></div>
-        <p class="qform__error" role="alert" data-error>Vul uw naam, telefoon of e-mail en een korte omschrijving in.</p>
+        <div class="qform__hp" aria-hidden="true"><label for="lf-hp">{t("lp.hp")}</label><input type="text" id="lf-hp" name="_honey" tabindex="-1" autocomplete="off" /></div>
+        <div><label for="lf-service">{t("form.type")}</label><select class="field" id="lf-service" name="service">{opts}</select></div>
+        <div><label for="lf-desc">{t("form.desc")}</label><textarea class="field" id="lf-desc" name="desc" required placeholder="{t("form.descPh")}"></textarea></div>
+        <p class="qform__error" role="alert" data-error>{t("form.error")}</p>
         <div class="qform__send">
-          <button type="submit" class="btn btn--amber" data-send="form"><span data-label>Verstuur aanvraag</span>{icon("i-arrow", 18)}</button>
-          <button type="submit" class="btn btn--ghost" data-send="wa">{icon("i-wa", 18)}<span>Verstuur via WhatsApp</span></button>
+          <button type="submit" class="btn btn--amber" data-send="form"><span data-label>{t("form.send")}</span>{icon("i-arrow", 18)}</button>
+          <button type="submit" class="btn btn--ghost" data-send="wa">{icon("i-wa", 18)}<span>{t("form.sendWa")}</span></button>
         </div>
-        <p class="qform__fail" role="alert" data-fail hidden>Versturen is niet gelukt. Stuur uw bericht via WhatsApp of mail naar {EMAIL}.</p>
-        <p class="qform__note">Uw aanvraag komt direct bij ons binnen. U krijgt binnen 24 uur een offerte.</p>
+        <p class="qform__fail" role="alert" data-fail hidden>{t("form.fail")}</p>
+        <p class="qform__note">{t("lp.formNote")}</p>
         <div class="qform__done" role="status" data-done hidden>
-          <p class="qform__done-title">Bedankt, uw aanvraag is verstuurd.</p>
-          <p>Wij nemen binnen 24 uur contact met u op. Spoed? Bel {PHONE_DISPLAY}.</p>
+          <p class="qform__done-title">{t("form.doneTitle")}</p>
+          <p>{t("lp.formDone").replace("{phone}", PHONE_HTML)}</p>
         </div>
       </form>
     </div>
   </section>"""
 
 
-def page(p, sprite_svg):
-    url = f"{BASE}/{p['slug']}/"
+def lang_menu(p, site):
+    """No-JS language menu: the page in each language, else that language's homepage."""
+    alts = site.alternates(p)
+    rows = []
+    for l in LANGS:
+        href = alts.get(l) or site.core("home", l)
+        cur = ' aria-current="true"' if l == site.lang else ""
+        rows.append(f'<a href="{href}" hreflang="{l}" lang="{l}"{cur}><span>{l.upper()}</span>{LANG_NAMES[l]}</a>')
+    return (f'<details class="lang lang--details"><summary class="lang__btn" aria-label="{site.t("lp.lang")}">'
+            f'{icon("i-globe", 16)}<span>{site.lang.upper()}</span></summary>'
+            f'<div class="lang__menu">' + "".join(rows) + "</div></details>")
+
+
+def page(p, sprite_svg, site=None):
+    site = site or SITES["nl"]
+    p = dict(p)
+    p.setdefault("nl_slug", p["slug"])
+    t = site.t
+    lang = site.lang
+    url = f"{BASE}{site.page_url(p)}"
     wa = html.escape(wa_link(p))
-    body = p["body"].format(check=CHECK, tiles=tiles(), areas=areas())
+    body = site.resolve(p["body"].format(check=CHECK, tiles=tiles(site), areas=areas(site)))
     faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in p["faq"])
 
-    crumbs = '<a href="/">Home</a> <span aria-hidden="true">/</span> '
+    home = site.core("home")
+    crumbs = f'<a href="{home}">{t("nav.home")}</a> <span aria-hidden="true">/</span> '
     if not p.get("hub") and not p.get("city") and not p.get("plain"):
-        crumbs += '<a href="/elektricien-rotterdam/">Elektricien Rotterdam</a> <span aria-hidden="true">/</span> '
+        hub = site.pages[0]
+        crumbs += f'<a href="{site.page_url(hub)}">{hub["short"]}</a> <span aria-hidden="true">/</span> '
     crumbs += f'<span aria-current="page">{p["short"]}</span>'
 
     extra = ""
@@ -237,32 +366,32 @@ def page(p, sprite_svg):
         extra = f"""
   <section class="section" style="padding-top: 0">
     <div class="wrap prose">
-      <h2>Onze <em>diensten.</em></h2>
-      {tiles()}
-      <h2>Ook in <em>de buurt.</em></h2>
-      <p>We werken in heel Rotterdam en de gemeenten eromheen.</p>
-      {areas()}
+      <h2>{t("lp.ourSvc")}</h2>
+      {tiles(site)}
+      <h2>{t("lp.nearby")}</h2>
+      <p>{t("lp.areaText")}</p>
+      {areas(site)}
     </div>
   </section>"""
     elif not p.get("hub"):
         extra = f"""
   <section class="section" style="padding-top: 0">
     <div class="wrap prose">
-      <h2>Andere diensten <em>in Rotterdam.</em></h2>
-      {tiles(exclude=p["slug"])}
-      <h2>Werkgebied</h2>
-      <p>We werken in heel Rotterdam en de gemeenten eromheen.</p>
-      {areas()}
+      <h2>{t("lp.other")}</h2>
+      {tiles(site, exclude=p["nl_slug"])}
+      <h2>{t("lp.area")}</h2>
+      <p>{t("lp.areaText")}</p>
+      {areas(site)}
     </div>
   </section>"""
 
     hint_buddy = "" if p.get("plain") else (
-        '      <p class="seo-hint">Stuur gerust een foto van uw meterkast of de klus mee. Dan krijgt u sneller een duidelijke prijs.</p>\n'
+        f'      <p class="seo-hint">{t("lp.hint")}</p>\n'
         f'      <div class="speaker page-head__buddy"><p class="say">{p["say"]}</p><svg class="ch ch-float speaker__ch ch-badge ch-badge--{p["char"]}" aria-hidden="true"><use href="#ch-{p["char"]}"/></svg></div>')
     faq_section = "" if not p["faq"] else f"""
   <section class="section section--sand">
     <div class="wrap prose">
-      <h2>Veelgestelde <em>vragen.</em></h2>
+      <h2>{t("lp.faq")}</h2>
       <div class="faq">{faq}</div>
     </div>
   </section>"""
@@ -270,57 +399,73 @@ def page(p, sprite_svg):
     desc = html.escape(p["desc"])
     notfound = p.get("notfound")
     spoed = p.get("spoed")
-    has_form = p["slug"] not in ("privacy",) and not notfound
-    quote = "#offerte" if has_form else "/#contact"
-    form_section = quote_section(p) if has_form else ""
+    has_form = p["nl_slug"] not in ("privacy",) and not notfound
+    contact = site.core("contact")
+    quote = "#offerte" if has_form else contact
+    form_section = quote_section(p, site) if has_form else ""
+    alt_links = ""
     if notfound:
         head_meta = '<meta name="robots" content="noindex" />'
+        if lang == "nl":
+            head_meta += NOT_FOUND_SWAP.replace("LANGS", "|".join(LANGS[1:]))
         ld = ""
     else:
         head_meta = f'<link rel="canonical" href="{url}" />'
+        alts = site.alternates(p)
+        if len(alts) > 1:
+            alt_links = "".join(f'\n  <link rel="alternate" hreflang="{l}" href="{BASE}{u}" />' for l, u in alts.items())
+            alt_links += f'\n  <link rel="alternate" hreflang="x-default" href="{BASE}{alts["nl"]}" />'
         ld = f'''  <script type="application/ld+json">
-{jsonld(p)}
+{jsonld(p, site)}
   </script>
 '''
+    call = f'{t("lp.call")}'
     if spoed:
-        hero_actions = (f'<a class="btn btn--amber" href="tel:{PHONE_TEL}" data-cta="hero">{icon("i-phone")}Bel direct {PHONE_DISPLAY}</a>\n'
-                        f'        <a class="btn btn--ghost" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="hero">{icon("i-wa")}WhatsApp ons</a>')
-        mbar = (f'<nav class="mbar mbar--two" aria-label="Snel contact">\n'
-                f'  <a class="mbar__btn mbar__btn--call" href="tel:{PHONE_TEL}" data-cta="mbar">{icon("i-phone")}Bel direct</a>\n'
+        hero_actions = (f'<a class="btn btn--amber" href="tel:{PHONE_TEL}" data-cta="hero">{icon("i-phone")}{call} {PHONE_HTML}</a>\n'
+                        f'        <a class="btn btn--ghost" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="hero">{icon("i-wa")}{t("lp.waUs")}</a>')
+        mbar = (f'<nav class="mbar mbar--two" aria-label="{t("lp.quick")}">\n'
+                f'  <a class="mbar__btn mbar__btn--call" href="tel:{PHONE_TEL}" data-cta="mbar">{icon("i-phone")}{call}</a>\n'
                 f'  <a class="mbar__btn mbar__btn--wa" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="mbar">{icon("i-wa")}WhatsApp</a>\n'
                 f'</nav>')
     else:
-        hero_actions = (f'<a class="btn btn--amber" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="hero">{icon("i-wa")}WhatsApp ons</a>\n'
-                        f'        <a class="btn btn--ghost" href="{quote}" data-cta="hero">Offerte aanvragen {icon("i-arrow", 16)}</a>')
-        mbar = (f'<nav class="mbar" aria-label="Snel contact">\n'
-                f'  <a class="mbar__btn mbar__btn--wa" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="mbar">{icon("i-wa")}Stuur ons een WhatsApp</a>\n'
+        hero_actions = (f'<a class="btn btn--amber" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="hero">{icon("i-wa")}{t("lp.waUs")}</a>\n'
+                        f'        <a class="btn btn--ghost" href="{quote}" data-cta="hero">{t("cta.quote")} {icon("i-arrow", 16)}</a>')
+        mbar = (f'<nav class="mbar" aria-label="{t("lp.quick")}">\n'
+                f'  <a class="mbar__btn mbar__btn--wa" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="mbar">{icon("i-wa")}{t("lp.mbarWa")}</a>\n'
                 f'</nav>')
     scripts = f'<script src="/assets/track.js?v={av("track.js")}" defer></script>'
     if has_form:
+        if lang != "nl":
+            strings = {k: t(k) for k in ("form.sending", "form.send", "msg.intro", "form.name", "form.contact",
+                                         "form.postcode", "form.city", "form.type")}
+            scripts += "\n<script>window.AKF=" + json.dumps(strings, ensure_ascii=False) + ";</script>"
         scripts += f'\n<script src="/assets/qform.js?v={av("qform.js")}" defer></script>'
-    return f"""<!DOCTYPE html>
-<html lang="nl" dir="ltr">
+    langmenu = "" if notfound else "\n      " + lang_menu(p, site)
+    ar_font = (f'\n  <link rel="preload" as="style" href="/assets/fonts-ar.css?v={av("fonts-ar.css")}" '
+               f'onload="this.onload=null;this.rel=\'stylesheet\'" />') if lang in RTL else ""
+    out = f"""<!DOCTYPE html>
+<html lang="{lang}" dir="{'rtl' if lang in RTL else 'ltr'}">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
   <meta name="description" content="{desc}" />
-  {head_meta}
+  {head_meta}{alt_links}
   <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="{BASE + "/" if notfound else url}" />
-  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:locale" content="{OG_LOCALE[lang]}" />
   <meta property="og:site_name" content="AlleKlussers" />
   <meta property="og:title" content="{title}" />
   <meta property="og:description" content="{desc}" />
   <meta property="og:image" content="{BASE}/img/hero.jpg" />
-  <meta property="og:image:alt" content="Elektricien van AlleKlussers aan het werk" />
+  <meta property="og:image:alt" content="{t("lp.ogAlt")}" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#0c0c0d" />
 {ld}  <script type="speculationrules">{{"prefetch":[{{"where":{{"and":[{{"href_matches":"/*"}},{{"not":{{"href_matches":"/"}}}},{{"not":{{"selector_matches":"[target=_blank]"}}}}]}},"eagerness":"moderate"}}]}}</script>
   <link rel="preload" as="style" href="/assets/fonts.css?v={av("fonts.css")}" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link rel="stylesheet" href="/assets/fonts.css?v={av("fonts.css")}" /></noscript>
+  <noscript><link rel="stylesheet" href="/assets/fonts.css?v={av("fonts.css")}" /></noscript>{ar_font}
   <link rel="stylesheet" href="/assets/site.css?v={av("site.css")}" />
   <link rel="stylesheet" href="/assets/seo.css?v={av("seo.css")}" />
 </head>
@@ -328,17 +473,17 @@ def page(p, sprite_svg):
 
 {sprite_svg}
 
-<a class="skip" href="#main">Naar de inhoud</a>
+<a class="skip" href="#main">{t("nav.skip")}</a>
 
 <div class="topbar">
   <div class="wrap">
     <div class="topbar__group">
-      <span class="topbar__item"><span class="dot dot--pulse" aria-hidden="true"></span><span>Spoed 24/7 bereikbaar</span></span>
-      <span class="topbar__item topbar__hide-sm">Verzekerde vakmensen</span>
-      <span class="topbar__item topbar__hide-sm">Werken volgens NEN 1010</span>
+      <span class="topbar__item"><span class="dot dot--pulse" aria-hidden="true"></span><span>{t("top.247")}</span></span>
+      <span class="topbar__item topbar__hide-sm">{t("top.insured")}</span>
+      <span class="topbar__item topbar__hide-sm">{t("top.nen")}</span>
     </div>
     <div class="topbar__group">
-      <a href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="topbar">WhatsApp {PHONE_DISPLAY}</a>
+      <a href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="topbar"><bdi dir="ltr">WhatsApp {PHONE_DISPLAY}</bdi></a>
       <a class="topbar__hide-sm" href="mailto:{EMAIL}">{EMAIL}</a>
     </div>
   </div>
@@ -346,18 +491,18 @@ def page(p, sprite_svg):
 
 <header class="header" id="header">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="AlleKlussers — Home">
+    <a class="brand" href="{home}" aria-label="AlleKlussers — Home">
       <img src="/img/logo-dark.png" alt="AlleKlussers" width="360" height="90" />
     </a>
-    <nav class="nav" aria-label="Hoofdmenu">
-      <a class="nav__link" href="/">Home</a>
-      <a class="nav__link" href="/elektricien-rotterdam/">Diensten</a>
-      <a class="nav__link" href="/#references">Projecten</a>
-      <a class="nav__link" href="/#about">Over ons</a>
-      <a class="nav__link" href="{quote}">Contact</a>
+    <nav class="nav" aria-label="{t("nav.main")}">
+      <a class="nav__link" href="{home}">{t("nav.home")}</a>
+      <a class="nav__link" href="{site.page_url(site.pages[0])}">{t("nav.services")}</a>
+      <a class="nav__link" href="{site.core("projecten")}">{t("nav.projects")}</a>
+      <a class="nav__link" href="{site.core("over-ons")}">{t("nav.about")}</a>
+      <a class="nav__link" href="{quote}">{t("nav.contact")}</a>
     </nav>
-    <div class="header__actions">
-      <a class="btn btn--ink btn--sm header__cta" href="{quote}">Offerte aanvragen</a>
+    <div class="header__actions">{langmenu}
+      <a class="btn btn--ink btn--sm header__cta" href="{quote}">{t("cta.quote")}</a>
       <a class="btn btn--ink btn--sm header__wa" href="{wa}" data-cta="header" target="_blank" rel="noopener noreferrer">{icon("i-wa", 16)}WhatsApp</a>
     </div>
   </div>
@@ -367,7 +512,7 @@ def page(p, sprite_svg):
 
   <div class="page-head on-dark">
     <div class="wrap">
-      <nav class="crumbs" aria-label="Kruimelpad">{crumbs}</nav>
+      <nav class="crumbs" aria-label="{t("lp.crumbs")}">{crumbs}</nav>
       <p class="eyebrow eyebrow--dash" style="margin-top: 28px">{p["eyebrow"]}</p>
       <h1 class="h-page">{p["h1"]}</h1>
       <p class="lede">{p["lede"]}</p>
@@ -383,16 +528,16 @@ def page(p, sprite_svg):
       <div class="prose">
 {body}
       </div>
-      <aside class="seo-card" aria-label="Contact">
-        <h2>Offerte of advies <em>nodig?</em></h2>
-        <p>Stuur een berichtje met wat er moet gebeuren, eventueel met een foto. U krijgt binnen 24 uur een prijs.</p>
-        <p class="seo-card__spoed">Spoed? <a href="tel:{PHONE_TEL}" data-cta="card">Bel direct {PHONE_DISPLAY}</a></p>
-        <a class="btn btn--amber btn--block" href="{wa}" data-cta="card" target="_blank" rel="noopener noreferrer">{icon("i-wa")}WhatsApp ons</a>
+      <aside class="seo-card" aria-label="{t("nav.contact")}">
+        <h2>{t("lp.cardTitle")}</h2>
+        <p>{t("lp.cardText")}</p>
+        <p class="seo-card__spoed">{t("lp.spoedQ")} <a href="tel:{PHONE_TEL}" data-cta="card">{call} {PHONE_HTML}</a></p>
+        <a class="btn btn--amber btn--block" href="{wa}" data-cta="card" target="_blank" rel="noopener noreferrer">{icon("i-wa")}{t("lp.waUs")}</a>
         <a class="btn btn--ghost btn--block" href="mailto:{EMAIL}" data-cta="card">{icon("i-mail")}{EMAIL}</a>
         <ul>
-          <li>{icon("i-tag")}Duidelijke prijs vooraf</li>
-          <li>{icon("i-clock")}Offerte binnen 24 uur</li>
-          <li>{icon("i-shield")}Verzekerd, volgens NEN 1010</li>
+          <li>{icon("i-tag")}{t("lp.b1")}</li>
+          <li>{icon("i-clock")}{t("trust.reply24")}</li>
+          <li>{icon("i-shield")}{t("lp.b3")}</li>
         </ul>
       </aside>
     </div>
@@ -402,10 +547,10 @@ def page(p, sprite_svg):
 {extra}
   <section class="section section--dark on-dark">
     <div class="wrap seo-cta">
-      <h2 class="h-section">Elektra geregeld, <em>zonder gedoe.</em></h2>
+      <h2 class="h-section">{t("lp.cta")}</h2>
       <div class="seo-actions" style="margin-top: 0">
-        <a class="btn btn--amber" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="bottom">{icon("i-wa")}WhatsApp ons</a>
-        <a class="btn btn--ghost" href="{quote}">Offerte aanvragen {icon("i-arrow", 16)}</a>
+        <a class="btn btn--amber" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="bottom">{icon("i-wa")}{t("lp.waUs")}</a>
+        <a class="btn btn--ghost" href="{quote}">{t("cta.quote")} {icon("i-arrow", 16)}</a>
       </div>
     </div>
   </section>
@@ -416,35 +561,35 @@ def page(p, sprite_svg):
   <div class="wrap footer__grid">
     <div class="footer__brand">
       <img src="/img/logo-light.png" alt="AlleKlussers" width="360" height="90" loading="lazy" />
-      <p>Storingen, groepenkasten, verlichting, bedrading en veilige installaties — snel, veilig en netjes afgewerkt.</p>
+      <p>{t("hero.lede")}</p>
     </div>
     <nav aria-labelledby="f-svc">
-      <h2 id="f-svc">Diensten in Rotterdam</h2>
-      <ul>{footer_services()}</ul>
+      <h2 id="f-svc">{t("lp.footSvc")}</h2>
+      <ul>{footer_services(site)}</ul>
     </nav>
     <nav aria-labelledby="f-co">
-      <h2 id="f-co">Bedrijf</h2>
+      <h2 id="f-co">{t("foot.company")}</h2>
       <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/#references">Projecten</a></li>
-        <li><a href="/#about">Over ons</a></li>
-        <li><a href="/#contact">Contact</a></li>
-        <li><a href="/privacy/">Privacyverklaring</a></li>
-        <li><a href="#cookies" data-consent-open>Cookie-instellingen</a></li>
+        <li><a href="{home}">{t("nav.home")}</a></li>
+        <li><a href="{site.core("projecten")}">{t("nav.projects")}</a></li>
+        <li><a href="{site.core("over-ons")}">{t("nav.about")}</a></li>
+        <li><a href="{contact}">{t("nav.contact")}</a></li>
+        <li><a href="{site.url("privacy")}">{t("nav.privacy")}</a></li>
+        <li><a href="#cookies" data-consent-open>{t("nav.cookies")}</a></li>
       </ul>
     </nav>
     <div>
-      <h2>Contact</h2>
+      <h2>{t("nav.contact")}</h2>
       <ul>
         <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
-        <li><a href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="footer">WhatsApp {PHONE_DISPLAY}</a></li>
-        <li><a href="tel:{PHONE_TEL}" data-cta="footer">Spoed, bel: {PHONE_DISPLAY}</a></li>
+        <li><a href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="footer"><bdi dir="ltr">WhatsApp {PHONE_DISPLAY}</bdi></a></li>
+        <li><a href="tel:{PHONE_TEL}" data-cta="footer">{t("foot.spoed")} {PHONE_HTML}</a></li>
         <li><address class="address">{ADDRESS_HTML}</address></li>
       </ul>
     </div>
   </div>
   <div class="wrap footer__bottom">
-    <span>© {datetime.date.today().year} AlleKlussers · Onderdeel van Boss Tech VOF</span>
+    <span>© {datetime.date.today().year} AlleKlussers · {t("foot.part")}</span>
     <span>KvK 99149680 · BTW NL868827885B01</span>
   </div>
 </footer>
@@ -458,6 +603,7 @@ def page(p, sprite_svg):
 </body>
 </html>
 """
+    return out
 
 
 def main():
@@ -470,30 +616,51 @@ def main():
     if os.path.exists(sm_path):
         for loc, mod in re.findall(r"<loc>(.*?)</loc><lastmod>(.*?)</lastmod>", open(sm_path).read()):
             old_lastmod[loc] = mod
-    lastmod = {f"{BASE}/": old_lastmod.get(f"{BASE}/", today)}
-    for p in ALL_PAGES:
-        d = os.path.join(ROOT, p["slug"])
-        os.makedirs(d, exist_ok=True)
-        path = os.path.join(d, "index.html")
-        new = page(p, svg)
-        old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
-        url = f"{BASE}/{p['slug']}/"
-        lastmod[url] = old_lastmod.get(url, today) if old == new else today
-        if old != new:
-            with open(path, "w", encoding="utf-8") as f:
-                f.write(new)
-            print("wrote", f"/{p['slug']}/")
+    lastmod = {}
+    T = _load_i18n()
+    translations = load_translations()
+    for lang in LANGS:
+        SITES[lang] = Site(lang, T, translations)
+    landing_urls = []
+    for lang in LANGS:
+        site = SITES[lang]
+        for p in site.pages + site.city_pages + site.info_pages:
+            if not p["translated"]:
+                continue  # Dutch page not translated yet: links go to the Dutch page
+            rel = site.page_url(p)
+            d = os.path.join(ROOT, rel.strip("/"))
+            os.makedirs(d, exist_ok=True)
+            path = os.path.join(d, "index.html")
+            new = page(p, svg, site)
+            old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
+            url = f"{BASE}{rel}"
+            landing_urls.append(url)
+            lastmod[url] = old_lastmod.get(url, today) if old == new else today
+            if old != new:
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(new)
+                print("wrote", rel)
 
-    # Custom 404 (Vercel serves /404.html for unknown URLs). Not in the sitemap.
-    nf = page(NOT_FOUND, svg)
-    nf_path = os.path.join(ROOT, "404.html")
-    if not os.path.exists(nf_path) or open(nf_path, encoding="utf-8").read() != nf:
-        open(nf_path, "w", encoding="utf-8").write(nf)
-        print("wrote /404.html")
+    # Custom 404 (Vercel serves /404.html for every unknown URL). Not in the sitemap.
+    # One file per language: /404.html (Dutch) and /<lang>/404.html. The Dutch file
+    # carries a small script that swaps in the right language for /<lang>/... URLs.
+    for lang in LANGS:
+        nf_page = NOT_FOUND if lang == "nl" else dict(NOT_FOUND, **NOT_FOUND_TR[lang])
+        nf = page(nf_page, svg, SITES[lang])
+        rel = "404.html" if lang == "nl" else f"{lang}/404.html"
+        nf_path = os.path.join(ROOT, rel)
+        os.makedirs(os.path.dirname(nf_path), exist_ok=True)
+        if not os.path.exists(nf_path) or open(nf_path, encoding="utf-8").read() != nf:
+            open(nf_path, "w", encoding="utf-8").write(nf)
+            print("wrote /" + rel)
 
-    stamp_index()
+    # Homepage, /projecten/, /over-ons/, /contact/ in every language (tools/build_site.py)
+    import build_site
+    core = build_site.build(av)
+    for u, changed in core.items():
+        lastmod[u] = today if changed else old_lastmod.get(u, today)
 
-    urls = [f"{BASE}/"] + [f"{BASE}/{p['slug']}/" for p in ALL_PAGES]
+    urls = list(core) + landing_urls
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
@@ -528,15 +695,82 @@ NOT_FOUND = {
 }
 
 
-def stamp_index():
-    """Put the current asset hashes in index.html's ?v= query strings."""
-    path = os.path.join(ROOT, "index.html")
-    src = open(path, encoding="utf-8").read()
-    new = re.sub(r'(assets/([A-Za-z0-9_.-]+\.(?:js|css)))\?v=[^"\']*',
-                 lambda m: f"{m.group(1)}?v={av(m.group(2))}", src)
-    if new != src:
-        open(path, "w", encoding="utf-8").write(new)
-        print("stamped asset versions in /index.html")
+# Runs only on the Dutch /404.html: for /en/..., /de/... etc. it loads /<lang>/404.html
+# and writes it into the page, so the visitor keeps the URL (and the 404 status).
+NOT_FOUND_SWAP = """
+  <script>(function(){var m=location.pathname.match(/^\\/(LANGS)\\//);if(!m)return;var d=document.documentElement,u=function(){d.style.visibility=""};d.style.visibility="hidden";setTimeout(u,3000);fetch("/"+m[1]+"/404.html").then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){document.open();document.write(h);document.close()}).catch(u)})();</script>"""
+
+_NF_BODY = """
+<h2>{q}</h2>
+<p>{choose}</p>
+{{tiles}}
+<h2>{area}</h2>
+<p>{area_text}</p>
+{{areas}}
+"""
+
+NOT_FOUND_TR = {
+    "en": {
+        "short": "Page not found",
+        "title": "Page not found | AlleKlussers",
+        "desc": "This page does not exist (any more). See our services or send us a message directly.",
+        "eyebrow": "Error 404",
+        "h1": "This page <em>does not exist.</em>",
+        "lede": "Maybe the link is out of date or has a typo in it. No problem: below you will find all our services. Or send us a WhatsApp and we will help you further.",
+        "body": _NF_BODY.format(
+            q="What are you <em>looking for?</em>",
+            choose='Choose the type of work below, or go to the <a href="/">homepage</a> or the <a href="/elektricien-rotterdam/">overview of all services</a>.',
+            area="Service area", area_text="We work throughout Rotterdam and the surrounding municipalities."),
+    },
+    "tr": {
+        "short": "Sayfa bulunamadı",
+        "title": "Sayfa bulunamadı | AlleKlussers",
+        "desc": "Bu sayfa yok ya da artık yayında değil. Hizmetlerimize göz atın veya bize doğrudan mesaj gönderin.",
+        "eyebrow": "Hata 404",
+        "h1": "Bu sayfa <em>bulunamadı.</em>",
+        "lede": "Bağlantı eskimiş ya da adreste bir yazım hatası olabilir. Sorun değil: aşağıda tüm hizmetlerimizi bulabilirsiniz. Ya da bize WhatsApp'tan yazın, size yardımcı olalım.",
+        "body": _NF_BODY.format(
+            q="Ne <em>arıyorsunuz?</em>",
+            choose='Aşağıdan iş türünü seçin ya da <a href="/">ana sayfaya</a> veya <a href="/elektricien-rotterdam/">tüm hizmetlerin listesine</a> gidin.',
+            area="Hizmet bölgesi", area_text="Rotterdam'ın tamamında ve çevre belediyelerde çalışıyoruz."),
+    },
+    "de": {
+        "short": "Seite nicht gefunden",
+        "title": "Seite nicht gefunden | AlleKlussers",
+        "desc": "Diese Seite gibt es nicht (mehr). Sehen Sie sich unsere Leistungen an oder schreiben Sie uns direkt.",
+        "eyebrow": "Fehler 404",
+        "h1": "Diese Seite <em>gibt es nicht.</em>",
+        "lede": "Vielleicht ist der Link veraltet oder enthält einen Tippfehler. Kein Problem: Unten finden Sie alle unsere Leistungen. Oder schreiben Sie uns per WhatsApp, dann helfen wir Ihnen weiter.",
+        "body": _NF_BODY.format(
+            q="Was <em>suchen Sie?</em>",
+            choose='Wählen Sie unten die Art der Arbeit oder gehen Sie zur <a href="/">Startseite</a> oder zur <a href="/elektricien-rotterdam/">Übersicht aller Leistungen</a>.',
+            area="Einsatzgebiet", area_text="Wir arbeiten in ganz Rotterdam und den umliegenden Gemeinden."),
+    },
+    "pl": {
+        "short": "Nie znaleziono strony",
+        "title": "Nie znaleziono strony | AlleKlussers",
+        "desc": "Ta strona nie istnieje (już). Zobacz nasze usługi albo napisz do nas bezpośrednio.",
+        "eyebrow": "Błąd 404",
+        "h1": "Ta strona <em>nie istnieje.</em>",
+        "lede": "Może link jest nieaktualny albo ma literówkę. Nic nie szkodzi: poniżej znajdziesz wszystkie nasze usługi. Możesz też napisać do nas na WhatsAppie, a pomożemy.",
+        "body": _NF_BODY.format(
+            q="Czego <em>szukasz?</em>",
+            choose='Wybierz poniżej rodzaj pracy albo przejdź na <a href="/">stronę główną</a> lub do <a href="/elektricien-rotterdam/">przeglądu wszystkich usług</a>.',
+            area="Obszar działania", area_text="Pracujemy w całym Rotterdamie i w okolicznych gminach."),
+    },
+    "ar": {
+        "short": "الصفحة غير موجودة",
+        "title": "الصفحة غير موجودة | AlleKlussers",
+        "desc": "هذه الصفحة غير موجودة (أو لم تعد موجودة). اطّلعوا على خدماتنا أو راسلونا مباشرة.",
+        "eyebrow": "خطأ 404",
+        "h1": "هذه الصفحة <em>غير موجودة.</em>",
+        "lede": "ربما الرابط قديم أو فيه خطأ في الكتابة. لا مشكلة: تجدون أدناه جميع خدماتنا. أو راسلونا عبر واتساب وسنساعدكم.",
+        "body": _NF_BODY.format(
+            q="عمّ <em>تبحثون؟</em>",
+            choose='اختاروا نوع العمل أدناه، أو انتقلوا إلى <a href="/">الصفحة الرئيسية</a> أو إلى <a href="/elektricien-rotterdam/">قائمة جميع الخدمات</a>.',
+            area="منطقة الخدمة", area_text="نعمل في كل أنحاء روتردام والبلديات المحيطة بها."),
+    },
+}
 
 
 def llms_txt():
