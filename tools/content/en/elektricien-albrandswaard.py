@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-albrandswaard",
     "slug": "electrician-albrandswaard",
     "short": "Electrician in Albrandswaard",
-    "title": "Electrician Rhoon, Poortugaal, Portland | AlleKlussers",
+    "title": "Electrician Albrandswaard, Rhoon and Poortugaal | AlleKlussers",
     "desc": "Electrician in Albrandswaard: Rhoon, Poortugaal and Portland. Fuse box, faults, induction, EV charger and lighting. Reply within 24 hours, price up front.",
     "service": "Electrician in Albrandswaard",
     "say": "“Rhoon, Poortugaal or Portland? We'll come.”",

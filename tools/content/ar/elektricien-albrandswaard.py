@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-albrandswaard",
     "slug": "electrician-albrandswaard",
     "short": "كهربائي في ألبراندسفارد",
-    "title": "كهربائي في Rhoon وPoortugaal وPortland | AlleKlussers",
+    "title": "كهربائي في ألبراندسفارد (Albrandswaard) وRhoon | AlleKlussers",
     "desc": "كهربائي في ألبراندسفارد: Rhoon وPoortugaal وPortland. لوحة توزيع، أعطال، موقد حث، شاحن سيارة وإضاءة. رد خلال 24 ساعة، والسعر مسبقاً.",
     "service": "كهربائي في ألبراندسفارد",
     "say": "«Rhoon أو Poortugaal أو Portland؟ سنأتي.»",

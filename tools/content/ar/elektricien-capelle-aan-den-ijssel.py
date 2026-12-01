@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-capelle-aan-den-ijssel",
     "slug": "electrician-capelle-aan-den-ijssel",
     "short": "كهربائي في كابيله آن دن آيسل",
-    "title": "كهربائي في كابيله آن دن آيسل | AlleKlussers روتردام",
+    "title": "كهربائي في كابيله (Capelle aan den IJssel) | AlleKlussers",
     "desc": "كهربائي في كابيله آن دن آيسل: Oostgaarde وSchollevaar وMiddelwatering وFascinatio وغيرها. لوحة توزيع، أعطال، شاحن سيارة. رد خلال 24 ساعة.",
     "service": "كهربائي في كابيله آن دن آيسل",
     "say": "«كابيله؟ خلف الجسر مباشرة.»",

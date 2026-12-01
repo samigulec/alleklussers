@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-krimpen-aan-den-ijssel",
     "slug": "electrician-krimpen-aan-den-ijssel",
     "short": "كهربائي في كريمبن آن دن آيسل",
-    "title": "كهربائي في كريمبن آن دن آيسل | AlleKlussers روتردام",
+    "title": "كهربائي في كريمبن (Krimpen aan den IJssel) | AlleKlussers",
     "desc": "كهربائي في كريمبن آن دن آيسل: لوحة توزيع، أعطال، موقد حث، والشحن عبر بلاطات مجرى الكابلات من البلدية. رد خلال 24 ساعة.",
     "service": "كهربائي في كريمبن آن دن آيسل",
     "say": "«كريمبن؟ خلف جسر Algerabrug مباشرة.»",
