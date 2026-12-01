@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-rotterdam-zuid",
     "slug": "electrician-rotterdam-zuid",
     "short": "كهربائي في روتردام الجنوبية",
-    "title": "كهربائي في روتردام الجنوبية | AlleKlussers، قريب وسريع",
+    "title": "كهربائي في روتردام الجنوبية (Rotterdam-Zuid) | AlleKlussers",
     "desc": "كهربائي في روتردام الجنوبية: Feijenoord وCharlois وIJsselmonde، من Tarwewijk إلى Kop van Zuid. أعطال، لوحة توزيع، موقد حث. رد خلال 24 ساعة.",
     "service": "كهربائي في روتردام الجنوبية",
     "say": "«الجنوب؟ هناك مقرّنا.»",

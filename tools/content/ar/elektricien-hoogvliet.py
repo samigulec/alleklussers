@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-hoogvliet",
     "slug": "electrician-hoogvliet",
     "short": "كهربائي في هوخفليت",
-    "title": "كهربائي في هوخفليت | AlleKlussers، قريب وسريع",
+    "title": "كهربائي في هوخفليت (Hoogvliet) | AlleKlussers، قريب وسريع",
     "desc": "كهربائي في هوخفليت: Oudeland وZalmplaat وMeeuwenplaat وBoomgaardshoek وTussenwater. لوحة توزيع، أعطال، موقد حث، شاحن سيارة. رد خلال 24 ساعة.",
     "service": "كهربائي في هوخفليت",
     "say": "«هوخفليت؟ عبر A15 نصل في لحظات.»",

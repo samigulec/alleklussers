@@ -2412,7 +2412,7 @@ _alb = _city("elektricien-albrandswaard", "Albrandswaard", "lampje", "“Rhoon, 
 <h2>Huur <em>of VvE?</em></h2>
 <p>Huurt u, dan kunt u werk binnen uw eigen woning, zoals een extra stopcontact of lamp, meestal zelf laten doen. Voor de groepenkast, de bedrading of een nieuwe groep overlegt u eerst met uw verhuurder. In een appartementengebouw beslist de VvE over gemeenschappelijke delen. Voor verhuurders en VvE's hebben we een <a href="/elektricien-verhuurders-vve-rotterdam/">aparte pagina</a>.</p>
 """)
-_alb["title"] = "Elektricien Rhoon, Poortugaal, Portland | AlleKlussers"
+_alb["title"] = "Elektricien Albrandswaard, Rhoon en Poortugaal | AlleKlussers"
 _alb["lede"] = "Vanuit Rotterdam-Zuid zijn we snel in Rhoon, Poortugaal en Portland. Voor storingen, groepenkasten, verlichting, laadpalen en alles wat met elektra te maken heeft."
 _alb["faq"] = [q for q in _alb["faq"] if q[0] != "Komen jullie ook in Albrandswaard?"]
 CITY_PAGES.append(_alb)

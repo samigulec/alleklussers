@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-ridderkerk",
     "slug": "electrician-ridderkerk",
     "short": "كهربائي في ريدركيرك",
-    "title": "كهربائي في ريدركيرك | AlleKlussers، قريب وسريع",
+    "title": "كهربائي في ريدركيرك (Ridderkerk) | AlleKlussers، قريب وسريع",
     "desc": "كهربائي في ريدركيرك: Bolnes وSlikkerveer وRijsoord والمركز وDrievliet/Het Zand. لوحة توزيع، أعطال، شاحن سيارة. رد خلال 24 ساعة.",
     "service": "كهربائي في ريدركيرك",
     "say": "«ريدركيرك؟ سأجلب الضوء.»",

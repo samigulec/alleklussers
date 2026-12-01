@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-albrandswaard",
     "slug": "elektrikci-albrandswaard",
     "short": "Albrandswaard'da elektrikçi",
-    "title": "Rhoon, Poortugaal, Portland'da elektrikçi | AlleKlussers",
+    "title": "Albrandswaard, Rhoon ve Poortugaal'da elektrikçi | AlleKlussers",
     "desc": "Albrandswaard'da elektrikçi: Rhoon, Poortugaal ve Portland. Sigorta panosu, arıza, indüksiyon, şarj istasyonu, aydınlatma. 24 saatte yanıt, önceden fiyat.",
     "service": "Albrandswaard'da elektrikçi",
     "say": "“Rhoon, Poortugaal ya da Portland mı? Geliyoruz.”",

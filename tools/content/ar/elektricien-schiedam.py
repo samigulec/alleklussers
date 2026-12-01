@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-schiedam",
     "slug": "electrician-schiedam",
     "short": "كهربائي في سخيدام",
-    "title": "كهربائي في سخيدام | AlleKlussers، قريب وسريع",
+    "title": "كهربائي في سخيدام (Schiedam) | AlleKlussers، قريب وسريع",
     "desc": "كهربائي في سخيدام: وسط المدينة وNieuwland وGroenoord وKethel وWoudhoek وغيرها. لوحة توزيع، أعطال، موقد حث، شاحن سيارة. رد خلال 24 ساعة.",
     "service": "كهربائي في سخيدام",
     "say": "«سخيدام؟ نصل في لحظات.»",

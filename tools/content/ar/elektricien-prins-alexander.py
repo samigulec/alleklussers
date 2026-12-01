@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-prins-alexander",
     "slug": "electrician-prins-alexander",
     "short": "كهربائي في برينس ألكسندر",
-    "title": "كهربائي في برينس ألكسندر، Ommoord وZevenkamp | AlleKlussers",
+    "title": "كهربائي في برينس ألكسندر (Prins Alexander) | AlleKlussers",
     "desc": "كهربائي في برينس ألكسندر: Ommoord وZevenkamp وNesselande وHet Lage Land وPrinsenland. لوحة توزيع، أعطال، موقد حث. رد خلال 24 ساعة.",
     "service": "كهربائي في برينس ألكسندر",
     "say": "«Ommoord أو Zevenkamp أو Nesselande؟ سنأتي.»",

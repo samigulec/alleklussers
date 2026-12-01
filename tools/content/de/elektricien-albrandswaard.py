@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-albrandswaard",
     "slug": "elektriker-albrandswaard",
     "short": "Elektriker in Albrandswaard",
-    "title": "Elektriker Rhoon, Poortugaal, Portland | AlleKlussers",
+    "title": "Elektriker Albrandswaard, Rhoon und Poortugaal | AlleKlussers",
     "desc": "Elektriker in Albrandswaard: Rhoon, Poortugaal und Portland. Sicherungskasten, Störung, Induktion, Wallbox und Beleuchtung. Antwort in 24 Stunden, Preis vorab.",
     "service": "Elektriker in Albrandswaard",
     "say": "„Rhoon, Poortugaal oder Portland? Wir kommen.“",

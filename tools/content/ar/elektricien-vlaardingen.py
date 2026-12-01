@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-vlaardingen",
     "slug": "electrician-vlaardingen",
     "short": "كهربائي في فلاردينغن",
-    "title": "كهربائي في فلاردينغن | AlleKlussers، قريب وسريع",
+    "title": "كهربائي في فلاردينغن (Vlaardingen) | AlleKlussers، قريب وسريع",
     "desc": "كهربائي في فلاردينغن: Westwijk وHoly وAmbacht وBabberspolder وOostwijk والمركز. استبدال لوحة التوزيع، أعطال، موقد حث. رد خلال 24 ساعة.",
     "service": "كهربائي في فلاردينغن",
     "say": "«فلاردينغن؟ أنا في الطريق.»",

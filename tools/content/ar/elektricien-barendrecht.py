@@ -8,7 +8,7 @@ PAGE = {
     "nl_slug": "elektricien-barendrecht",
     "slug": "electrician-barendrecht",
     "short": "كهربائي في بارندريخت",
-    "title": "كهربائي في بارندريخت | AlleKlussers، قريب وسريع",
+    "title": "كهربائي في بارندريخت (Barendrecht) | AlleKlussers، قريب وسريع",
     "desc": "كهربائي في بارندريخت: Carnisselande وSmitshoek والقرية القديمة والمركز. شاحن سيارة، لوحة توزيع، دائرة إضافية، أعطال. رد خلال 24 ساعة.",
     "service": "كهربائي في بارندريخت",
     "say": "«بارندريخت؟ هيا نشحن.»",
