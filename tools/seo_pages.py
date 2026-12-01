@@ -406,6 +406,8 @@ def page(p, sprite_svg, site=None):
     alt_links = ""
     if notfound:
         head_meta = '<meta name="robots" content="noindex" />'
+        if lang == "nl":
+            head_meta += NOT_FOUND_SWAP.replace("LANGS", "|".join(LANGS[1:]))
         ld = ""
     else:
         head_meta = f'<link rel="canonical" href="{url}" />'
@@ -639,12 +641,18 @@ def main():
                     f.write(new)
                 print("wrote", rel)
 
-    # Custom 404 (Vercel serves /404.html for unknown URLs). Not in the sitemap.
-    nf = page(NOT_FOUND, svg)
-    nf_path = os.path.join(ROOT, "404.html")
-    if not os.path.exists(nf_path) or open(nf_path, encoding="utf-8").read() != nf:
-        open(nf_path, "w", encoding="utf-8").write(nf)
-        print("wrote /404.html")
+    # Custom 404 (Vercel serves /404.html for every unknown URL). Not in the sitemap.
+    # One file per language: /404.html (Dutch) and /<lang>/404.html. The Dutch file
+    # carries a small script that swaps in the right language for /<lang>/... URLs.
+    for lang in LANGS:
+        nf_page = NOT_FOUND if lang == "nl" else dict(NOT_FOUND, **NOT_FOUND_TR[lang])
+        nf = page(nf_page, svg, SITES[lang])
+        rel = "404.html" if lang == "nl" else f"{lang}/404.html"
+        nf_path = os.path.join(ROOT, rel)
+        os.makedirs(os.path.dirname(nf_path), exist_ok=True)
+        if not os.path.exists(nf_path) or open(nf_path, encoding="utf-8").read() != nf:
+            open(nf_path, "w", encoding="utf-8").write(nf)
+            print("wrote /" + rel)
 
     # Homepage, /projecten/, /over-ons/, /contact/ in every language (tools/build_site.py)
     import build_site
@@ -684,6 +692,84 @@ NOT_FOUND = {
 {areas}
 """,
     "faq": [],
+}
+
+
+# Runs only on the Dutch /404.html: for /en/..., /de/... etc. it loads /<lang>/404.html
+# and writes it into the page, so the visitor keeps the URL (and the 404 status).
+NOT_FOUND_SWAP = """
+  <script>(function(){var m=location.pathname.match(/^\\/(LANGS)\\//);if(!m)return;var d=document.documentElement,u=function(){d.style.visibility=""};d.style.visibility="hidden";setTimeout(u,3000);fetch("/"+m[1]+"/404.html").then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){document.open();document.write(h);document.close()}).catch(u)})();</script>"""
+
+_NF_BODY = """
+<h2>{q}</h2>
+<p>{choose}</p>
+{{tiles}}
+<h2>{area}</h2>
+<p>{area_text}</p>
+{{areas}}
+"""
+
+NOT_FOUND_TR = {
+    "en": {
+        "short": "Page not found",
+        "title": "Page not found | AlleKlussers",
+        "desc": "This page does not exist (any more). See our services or send us a message directly.",
+        "eyebrow": "Error 404",
+        "h1": "This page <em>does not exist.</em>",
+        "lede": "Maybe the link is out of date or has a typo in it. No problem: below you will find all our services. Or send us a WhatsApp and we will help you further.",
+        "body": _NF_BODY.format(
+            q="What are you <em>looking for?</em>",
+            choose='Choose the type of work below, or go to the <a href="/">homepage</a> or the <a href="/elektricien-rotterdam/">overview of all services</a>.',
+            area="Service area", area_text="We work throughout Rotterdam and the surrounding municipalities."),
+    },
+    "tr": {
+        "short": "Sayfa bulunamadı",
+        "title": "Sayfa bulunamadı | AlleKlussers",
+        "desc": "Bu sayfa yok ya da artık yayında değil. Hizmetlerimize göz atın veya bize doğrudan mesaj gönderin.",
+        "eyebrow": "Hata 404",
+        "h1": "Bu sayfa <em>bulunamadı.</em>",
+        "lede": "Bağlantı eskimiş ya da adreste bir yazım hatası olabilir. Sorun değil: aşağıda tüm hizmetlerimizi bulabilirsiniz. Ya da bize WhatsApp'tan yazın, size yardımcı olalım.",
+        "body": _NF_BODY.format(
+            q="Ne <em>arıyorsunuz?</em>",
+            choose='Aşağıdan iş türünü seçin ya da <a href="/">ana sayfaya</a> veya <a href="/elektricien-rotterdam/">tüm hizmetlerin listesine</a> gidin.',
+            area="Hizmet bölgesi", area_text="Rotterdam'ın tamamında ve çevre belediyelerde çalışıyoruz."),
+    },
+    "de": {
+        "short": "Seite nicht gefunden",
+        "title": "Seite nicht gefunden | AlleKlussers",
+        "desc": "Diese Seite gibt es nicht (mehr). Sehen Sie sich unsere Leistungen an oder schreiben Sie uns direkt.",
+        "eyebrow": "Fehler 404",
+        "h1": "Diese Seite <em>gibt es nicht.</em>",
+        "lede": "Vielleicht ist der Link veraltet oder enthält einen Tippfehler. Kein Problem: Unten finden Sie alle unsere Leistungen. Oder schreiben Sie uns per WhatsApp, dann helfen wir Ihnen weiter.",
+        "body": _NF_BODY.format(
+            q="Was <em>suchen Sie?</em>",
+            choose='Wählen Sie unten die Art der Arbeit oder gehen Sie zur <a href="/">Startseite</a> oder zur <a href="/elektricien-rotterdam/">Übersicht aller Leistungen</a>.',
+            area="Einsatzgebiet", area_text="Wir arbeiten in ganz Rotterdam und den umliegenden Gemeinden."),
+    },
+    "pl": {
+        "short": "Nie znaleziono strony",
+        "title": "Nie znaleziono strony | AlleKlussers",
+        "desc": "Ta strona nie istnieje (już). Zobacz nasze usługi albo napisz do nas bezpośrednio.",
+        "eyebrow": "Błąd 404",
+        "h1": "Ta strona <em>nie istnieje.</em>",
+        "lede": "Może link jest nieaktualny albo ma literówkę. Nic nie szkodzi: poniżej znajdziesz wszystkie nasze usługi. Możesz też napisać do nas na WhatsAppie, a pomożemy.",
+        "body": _NF_BODY.format(
+            q="Czego <em>szukasz?</em>",
+            choose='Wybierz poniżej rodzaj pracy albo przejdź na <a href="/">stronę główną</a> lub do <a href="/elektricien-rotterdam/">przeglądu wszystkich usług</a>.',
+            area="Obszar działania", area_text="Pracujemy w całym Rotterdamie i w okolicznych gminach."),
+    },
+    "ar": {
+        "short": "الصفحة غير موجودة",
+        "title": "الصفحة غير موجودة | AlleKlussers",
+        "desc": "هذه الصفحة غير موجودة (أو لم تعد موجودة). اطّلعوا على خدماتنا أو راسلونا مباشرة.",
+        "eyebrow": "خطأ 404",
+        "h1": "هذه الصفحة <em>غير موجودة.</em>",
+        "lede": "ربما الرابط قديم أو فيه خطأ في الكتابة. لا مشكلة: تجدون أدناه جميع خدماتنا. أو راسلونا عبر واتساب وسنساعدكم.",
+        "body": _NF_BODY.format(
+            q="عمّ <em>تبحثون؟</em>",
+            choose='اختاروا نوع العمل أدناه، أو انتقلوا إلى <a href="/">الصفحة الرئيسية</a> أو إلى <a href="/elektricien-rotterdam/">قائمة جميع الخدمات</a>.',
+            area="منطقة الخدمة", area_text="نعمل في كل أنحاء روتردام والبلديات المحيطة بها."),
+    },
 }
 
 
