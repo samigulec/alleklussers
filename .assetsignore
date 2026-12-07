@@ -2,6 +2,7 @@
 .gitignore
 .assetsignore
 wrangler.jsonc
+worker.js
 vercel.json
 README.md
 docs
