@@ -243,9 +243,10 @@
     a.addEventListener('click', function () { preselect(a.getAttribute('data-service')); });
   });
 
-  // Direct send: the request goes by FormSubmit to our mailbox, so the visitor
-  // does not have to press send again in WhatsApp or a mail app.
-  var FORM_ENDPOINT = 'https://formsubmit.co/ajax/' + EMAIL;
+  // Direct send: the request goes to our Cloudflare Worker (/api/contact),
+  // which mails our inbox so the visitor does not have to press send again in
+  // WhatsApp or a mail app.
+  var FORM_ENDPOINT = '/api/contact';
 
   forms.forEach(function (form) {
     var via = 'form';

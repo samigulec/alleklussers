@@ -1,12 +1,12 @@
 // AlleKlussers: quote form on the landing pages.
 // Same flow as the homepage form (assets/site.js): "Verstuur aanvraag" posts
-// to FormSubmit, which mails us; "Verstuur via WhatsApp" opens WhatsApp with
-// the message ready. The service is preselected per page by tools/seo_pages.py.
+// to our Cloudflare Worker (/api/contact), which mails us; "Verstuur via
+// WhatsApp" opens WhatsApp with the message ready. The service is preselected
+// per page by tools/seo_pages.py.
 (function () {
   'use strict';
-  var EMAIL = 'alleklussers@gmail.com';
   var WHATSAPP = '31685484000';
-  var ENDPOINT = 'https://formsubmit.co/ajax/' + EMAIL;
+  var ENDPOINT = '/api/contact';
   // Translated pages inline window.AKF with their strings; Dutch is the default.
   var S = window.AKF || {};
   function s(key, nl) { return S[key] || nl; }
