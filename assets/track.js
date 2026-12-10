@@ -8,6 +8,7 @@
 // - Clicks on WhatsApp, phone and e-mail links send a GA4 "contact_click"
 //   event with method (whatsapp/phone/email), cta (where on the page) and page.
 // - Any element with [data-consent-open] reopens the banner.
+// - ?internal=1 marks the browser as internal traffic (see below).
 (function () {
   'use strict';
   var GOOGLE_TAG_ID = 'G-BS4BHXX0XL';
@@ -15,6 +16,22 @@
   var ADS_ID = 'AW-18606555166'; // Google Ads (remarketing, enhanced conversions)
   var KEY = 'ak_consent';
   var loaded = false;
+
+  // Internal traffic (owner and team): open any page once with ?internal=1 to
+  // mark this browser, ?internal=0 to undo. Marked browsers send GA4 events
+  // with traffic_type=internal (dropped by GA4's "Internal Traffic" data
+  // filter) and do not load the Google Ads tag, so our own visits stay out
+  // of remarketing lists and conversions.
+  var INTERNAL_KEY = 'ak_internal';
+  var internal = false;
+  try {
+    var m = /[?&]internal=([01])\b/.exec(location.search);
+    if (m) {
+      if (m[1] === '1') localStorage.setItem(INTERNAL_KEY, '1');
+      else localStorage.removeItem(INTERNAL_KEY);
+    }
+    internal = localStorage.getItem(INTERNAL_KEY) === '1';
+  } catch (e) {}
 
   window.dataLayer = window.dataLayer || [];
   if (!window.gtag) window.gtag = function () { window.dataLayer.push(arguments); };
@@ -44,8 +61,15 @@
     loaded = true;
     window.gtag('consent', 'update', consentState('granted'));
     window.gtag('js', new Date());
-    window.gtag('config', GOOGLE_TAG_ID);
-    window.gtag('config', ADS_ID);
+    if (internal) {
+      window.gtag('set', { traffic_type: 'internal' });
+      window.gtag('config', GOOGLE_TAG_ID, { traffic_type: 'internal' });
+    } else {
+      window.gtag('config', GOOGLE_TAG_ID);
+      window.gtag('config', ADS_ID);
+    }
+    // Lets GTM triggers skip internal visits (Data Layer Variable "internal").
+    window.dataLayer.push({ internal: internal });
     loadScript('https://www.googletagmanager.com/gtag/js?id=' + GOOGLE_TAG_ID);
     // Google Tag Manager, also only after consent. Standard GTM start event so
     // the container's "All Pages" / Initialization triggers fire.
