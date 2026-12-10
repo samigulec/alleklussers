@@ -12,6 +12,7 @@
   'use strict';
   var GOOGLE_TAG_ID = 'G-BS4BHXX0XL';
   var GTM_ID = 'GTM-PJVJTBFN';
+  var ADS_ID = 'AW-18606555166'; // Google Ads (remarketing, enhanced conversions)
   var KEY = 'ak_consent';
   var loaded = false;
 
@@ -44,6 +45,7 @@
     window.gtag('consent', 'update', consentState('granted'));
     window.gtag('js', new Date());
     window.gtag('config', GOOGLE_TAG_ID);
+    window.gtag('config', ADS_ID);
     loadScript('https://www.googletagmanager.com/gtag/js?id=' + GOOGLE_TAG_ID);
     // Google Tag Manager, also only after consent. Standard GTM start event so
     // the container's "All Pages" / Initialization triggers fire.
