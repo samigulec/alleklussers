@@ -1,6 +1,6 @@
 // AlleKlussers: cookie consent, Google Analytics, Google Tag Manager and
 // contact-click tracking.
-// - Google Analytics (gtag.js) and the GTM container are only loaded after the visitor accepts in the
+// - Google Analytics (gtag.js) and the GTM container (Google Ads) are only loaded after the visitor accepts in the
 //   cookie banner (AVG / Telecommunicatiewet). The choice is kept in
 //   localStorage under "ak_consent" ("granted" or "denied").
 // - Until then window.gtag is a stub that only queues events locally, so the
@@ -17,6 +17,16 @@
 
   window.dataLayer = window.dataLayer || [];
   if (!window.gtag) window.gtag = function () { window.dataLayer.push(arguments); };
+  // Google Consent Mode v2: everything denied until the visitor accepts.
+  // Nothing Google is loaded before that anyway; this gives Google Ads and
+  // GA4 the consent signals they need in the EU.
+  var CONSENT_TYPES = ['ad_storage', 'ad_user_data', 'ad_personalization', 'analytics_storage'];
+  function consentState(v) {
+    var o = {};
+    for (var i = 0; i < CONSENT_TYPES.length; i++) o[CONSENT_TYPES[i]] = v;
+    return o;
+  }
+  window.gtag('consent', 'default', consentState('denied'));
 
   function getChoice() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function setChoice(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
@@ -31,6 +41,7 @@
   function loadAnalytics() {
     if (loaded) return;
     loaded = true;
+    window.gtag('consent', 'update', consentState('granted'));
     window.gtag('js', new Date());
     window.gtag('config', GOOGLE_TAG_ID);
     loadScript('https://www.googletagmanager.com/gtag/js?id=' + GOOGLE_TAG_ID);
@@ -44,12 +55,12 @@
   // Text per language of the page (<html lang>); the homepage switches language
   // with JS, so the banner follows changes of the lang attribute.
   var TEXT = {
-    nl: ['Wij gebruiken analytische cookies (Google Analytics) om de website te verbeteren, alleen met uw toestemming.', 'Privacyverklaring', 'Weigeren', 'Accepteren'],
-    en: ['We use analytics cookies (Google Analytics) to improve the website, only with your consent.', 'Privacy statement', 'Decline', 'Accept'],
-    tr: ['Web sitesini geliştirmek için analiz çerezleri (Google Analytics) kullanıyoruz, yalnızca izninizle.', 'Gizlilik bildirimi', 'Reddet', 'Kabul et'],
-    ar: ['نستخدم ملفات تعريف الارتباط التحليلية (Google Analytics) لتحسين الموقع، وذلك بموافقتكم فقط.', 'بيان الخصوصية', 'رفض', 'قبول'],
-    pl: ['Używamy analitycznych plików cookie (Google Analytics), aby ulepszać stronę, wyłącznie za Twoją zgodą.', 'Polityka prywatności', 'Odrzuć', 'Akceptuję'],
-    de: ['Wir verwenden Analyse-Cookies (Google Analytics), um die Website zu verbessern, nur mit Ihrer Zustimmung.', 'Datenschutzerklärung', 'Ablehnen', 'Akzeptieren']
+    nl: ['Wij gebruiken cookies van Google Analytics en Google Ads om de website te verbeteren en te meten welke advertenties werken, alleen met uw toestemming.', 'Privacyverklaring', 'Weigeren', 'Accepteren'],
+    en: ['We use cookies from Google Analytics and Google Ads to improve the website and to measure which ads work, only with your consent.', 'Privacy statement', 'Decline', 'Accept'],
+    tr: ['Web sitesini geliştirmek ve hangi reklamların işe yaradığını ölçmek için Google Analytics ve Google Ads çerezlerini kullanıyoruz, yalnızca izninizle.', 'Gizlilik bildirimi', 'Reddet', 'Kabul et'],
+    ar: ['نستخدم ملفات تعريف الارتباط من Google Analytics وGoogle Ads لتحسين الموقع وقياس الإعلانات التي تحقق نتيجة، وذلك بموافقتكم فقط.', 'بيان الخصوصية', 'رفض', 'قبول'],
+    pl: ['Używamy plików cookie Google Analytics i Google Ads, aby ulepszać stronę i mierzyć, które reklamy działają, wyłącznie za Twoją zgodą.', 'Polityka prywatności', 'Odrzuć', 'Akceptuję'],
+    de: ['Wir verwenden Cookies von Google Analytics und Google Ads, um die Website zu verbessern und zu messen, welche Anzeigen wirken, nur mit Ihrer Zustimmung.', 'Datenschutzerklärung', 'Ablehnen', 'Akzeptieren']
   };
   function render() {
     if (!banner) return;
