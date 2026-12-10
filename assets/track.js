@@ -1,5 +1,6 @@
-// AlleKlussers: cookie consent, Google Analytics and contact-click tracking.
-// - Google Analytics (gtag.js) is only loaded after the visitor accepts in the
+// AlleKlussers: cookie consent, Google Analytics, Google Tag Manager and
+// contact-click tracking.
+// - Google Analytics (gtag.js) and the GTM container are only loaded after the visitor accepts in the
 //   cookie banner (AVG / Telecommunicatiewet). The choice is kept in
 //   localStorage under "ak_consent" ("granted" or "denied").
 // - Until then window.gtag is a stub that only queues events locally, so the
@@ -10,6 +11,7 @@
 (function () {
   'use strict';
   var GOOGLE_TAG_ID = 'G-BS4BHXX0XL';
+  var GTM_ID = 'GTM-PJVJTBFN';
   var KEY = 'ak_consent';
   var loaded = false;
 
@@ -19,15 +21,23 @@
   function getChoice() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function setChoice(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
 
+  function loadScript(src) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = src;
+    document.head.appendChild(s);
+  }
+
   function loadAnalytics() {
     if (loaded) return;
     loaded = true;
     window.gtag('js', new Date());
     window.gtag('config', GOOGLE_TAG_ID);
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GOOGLE_TAG_ID;
-    document.head.appendChild(s);
+    loadScript('https://www.googletagmanager.com/gtag/js?id=' + GOOGLE_TAG_ID);
+    // Google Tag Manager, also only after consent. Standard GTM start event so
+    // the container's "All Pages" / Initialization triggers fire.
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    loadScript('https://www.googletagmanager.com/gtm.js?id=' + GTM_ID);
   }
 
   /* ---------- Banner ---------- */
@@ -109,6 +119,9 @@
         page_path: location.pathname + location.hash,
         transport_type: 'beacon'
       });
+      // Same click as a dataLayer event, so GTM triggers (e.g. an Ads
+      // conversion on WhatsApp clicks) can use it.
+      window.dataLayer.push({ event: 'contact_click', contact_method: method, contact_cta: cta });
     } catch (err) { /* never block the click */ }
   }, true);
 })();
