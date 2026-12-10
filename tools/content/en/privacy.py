@@ -9,7 +9,7 @@ PAGE = {
     "lede": "What data we receive from you, what we use it for and what your rights are. Short and in plain language.",
     "wa": "Hello AlleKlussers, I have a question about privacy: ",
     "body": """
-<p><em>Last updated: 30 November 2026. This is a translation of the Dutch privacy statement; if there is any difference, the Dutch text applies.</em></p>
+<p><em>Last updated: 10 December 2026. This is a translation of the Dutch privacy statement; if there is any difference, the Dutch text applies.</em></p>
 
 <h2>Who <em>we are.</em></h2>
 <p>AlleKlussers is a trade name of Boss Tech VOF, Walravenstraat 17, 3074 NL Rotterdam (Chamber of Commerce/KvK 99149680). We are responsible for the data you give us. You can send questions about privacy to <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a>.</p>
@@ -24,8 +24,8 @@ PAGE = {
 </ul>
 
 <h2>The form <em>on the website.</em></h2>
-<p>If you press 'Send request' in the quote form, your request (name, phone or email, postcode, town, type of work and description) goes to our email address. For this we use the FormSubmit service (formsubmit.co), which forwards the message to our Gmail account. The website itself stores nothing.</p>
-<p>If you choose WhatsApp in the form, the form prepares your message in WhatsApp and you send it there yourself. WhatsApp messages go via WhatsApp (Meta); emails arrive in our Gmail account (Google). FormSubmit, WhatsApp and Google also have their own privacy rules.</p>
+<p>If you press 'Send request' in the quote form, your request (name, phone or email, postcode, town, type of work and description) goes to our email address. The website sends the message to our Gmail account through Cloudflare's email service. The website itself stores nothing.</p>
+<p>If you choose WhatsApp in the form, the form prepares your message in WhatsApp and you send it there yourself. WhatsApp messages go via WhatsApp (Meta); emails arrive in our Gmail account (Google). Cloudflare, WhatsApp and Google also have their own privacy rules.</p>
 
 <h2>What <em>we use it for.</em></h2>
 <ul class="checks">
@@ -38,10 +38,11 @@ PAGE = {
 <h2>How long <em>we keep it.</em></h2>
 <p>We do not keep your data longer than necessary. If your request does not turn into a job, we delete the data once it is no longer needed for your question. We keep invoices and accounts for 7 years, because the Dutch Tax Administration (Belastingdienst) requires it.</p>
 
-<h2>Google Analytics <em>and cookies.</em></h2>
-<p>We use Google Analytics to see how visitors use our website, for example which pages are viewed and how often the WhatsApp button is pressed. Google Analytics places cookies for this. We only use those figures to improve the website.</p>
-<p>Google Analytics is only loaded after you give permission for it in the cookie notice. If you refuse, no analytics cookies are placed. You can always change your choice via <a href="#cookies" data-consent-open>Cookie settings</a> at the bottom of every page. You can also refuse or delete cookies in your browser settings. Google also offers a <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">browser add-on</a> to turn off Google Analytics.</p>
-<p>All the website's fonts, including the Arabic one, are on our own server; no connection to Google is made for them. The website itself is hosted by Vercel; like every web server, their servers record technical data, such as your IP address and the time of a visit.</p>
+<h2>Cookies, Google Analytics <em>and Google Ads.</em></h2>
+<p>We use Google Analytics to see how visitors use our website, for example which pages are viewed and how often the WhatsApp button is pressed. We only use those figures to improve the website.</p>
+<p>We also advertise through Google Ads. With Google Ads cookies we measure whether someone contacts us after clicking our ad, for example via WhatsApp. Google may also use these cookies to show our ads to people who visited our website before. We load these services through Google Tag Manager. Google may also process data outside the European Union; for this Google takes part in the EU-US Data Privacy Framework. You can choose which ads Google shows you in <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">My Ad Center</a>.</p>
+<p>Google Analytics, Google Ads and Google Tag Manager are only loaded after you give permission in the cookie notice. If you refuse, no analytics or advertising cookies are placed. You can always change your choice via <a href="#cookies" data-consent-open>Cookie settings</a> at the bottom of every page. You can also refuse or delete cookies in your browser settings. Google also offers a <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">browser add-on</a> to turn off Google Analytics.</p>
+<p>All the website's fonts, including the Arabic one, are on our own server; no connection to Google is made for them. The website itself is hosted by Cloudflare; like every web server, their servers record technical data, such as your IP address and the time of a visit.</p>
 
 <h2>Your <em>rights.</em></h2>
 <p>You may ask us what data we hold about you, and have it corrected or deleted. You can also object to its use, have its use restricted or request your data to give it to someone else. To do so, send an email to <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a>. We reply within a month.</p>
