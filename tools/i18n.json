@@ -408,12 +408,12 @@
   "de": "Projekte"
  },
  "stat.projectsSub": {
-  "nl": "Succesvol opgeleverd",
-  "en": "Successfully completed",
-  "tr": "Başarıyla tamamlandı",
-  "ar": "أُنجزت بنجاح",
-  "pl": "Pomyślnie zrealizowane",
-  "de": "Erfolgreich abgeschlossen"
+  "nl": "Ervaring van onze elektricien",
+  "en": "Experience of our electrician",
+  "tr": "Elektrikçimizin tecrübesi",
+  "ar": "خبرة كهربائينا",
+  "pl": "Doświadczenie naszego elektryka",
+  "de": "Erfahrung unseres Elektrikers"
  },
  "stat.rating": {
   "nl": "Beoordeling",
@@ -880,12 +880,12 @@
   "de": "Ein Ansprechpartner für Ihre Elektrik."
  },
  "about.projectsSub": {
-  "nl": "Afgeronde elektra-opdrachten.",
-  "en": "Completed electrical projects.",
-  "tr": "Tamamlanan elektrik işleri.",
-  "ar": "أعمال كهربائية مكتملة.",
-  "pl": "Ukończone zlecenia elektryczne.",
-  "de": "Abgeschlossene Elektroaufträge."
+  "nl": "Uitgevoerd door onze vaste elektricien.",
+  "en": "Carried out by our regular electrician.",
+  "tr": "Birlikte çalıştığımız elektrikçinin yaptığı işler.",
+  "ar": "نفّذها الكهربائي الذي نعمل معه.",
+  "pl": "Wykonane przez naszego stałego elektryka.",
+  "de": "Ausgeführt von unserem festen Elektriker."
  },
  "about.langs": {
   "nl": "Talen",
