@@ -328,6 +328,31 @@ def quote_section(p, site):
   </section>"""
 
 
+REVIEW_PAGES = {"elektra-keuring-rotterdam", "groepenkast-vervangen-rotterdam", "groep-bijplaatsen-rotterdam"}
+REVIEW_NAMES = ("Ruben", "Christian H.", "Brutus")
+
+
+def reviews_section(p, site):
+    """The three real Google reviews (same texts as the homepage, from i18n.json)."""
+    if p["nl_slug"] not in REVIEW_PAGES:
+        return ""
+    t = site.t
+    figs = "".join(
+        f'<figure class="review{" review--dark" if n == 2 else ""}"><span class="review__tag">{t(f"rev.{n}.tag")}</span>'
+        f'<blockquote>{t(f"rev.{n}")}</blockquote><figcaption>— {name} · {t("rev.src")}</figcaption></figure>'
+        for n, name in enumerate(REVIEW_NAMES, 1))
+    return f"""
+  <section class="section" aria-labelledby="rev-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h-section" id="rev-title">{t("rev.title")}</h2>
+        <div class="rating"><strong>{t("rev.num")} / 5</strong> <a class="rating__link" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer">{t("rev.google")}</a></div>
+      </div>
+      <div class="reviews">{figs}</div>
+    </div>
+  </section>"""
+
+
 def lang_menu(p, site):
     """No-JS language menu: the page in each language, else that language's homepage."""
     alts = site.alternates(p)
@@ -542,7 +567,7 @@ def page(p, sprite_svg, site=None):
       </aside>
     </div>
   </section>
-{form_section}
+{reviews_section(p, site)}{form_section}
 {faq_section}
 {extra}
   <section class="section section--dark on-dark">

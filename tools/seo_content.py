@@ -326,7 +326,7 @@ PAGES = [
         "slug": "groepenkast-vervangen-rotterdam",
         "short": "Groepenkast vervangen",
         "sub": "Nieuwe kast met hoofdschakelaar, aardlek en ruimte voor later.",
-        "title": "Groepenkast vervangen of plaatsen Rotterdam | AlleKlussers",
+        "title": "Groepenkast vervangen Rotterdam | Nieuwe meterkast",
         "desc": "Oude groepenkast met draaistoppen of zonder aardlek? Wij plaatsen een nieuwe groepenkast in Rotterdam en omgeving, met hoofdschakelaar en ruimte voor later.",
         "service": "Groepenkast vervangen en nieuwe groepenkast plaatsen",
         "char": "kastje",
@@ -335,6 +335,9 @@ PAGES = [
         "h1": "Groepenkast vervangen in <em>Rotterdam.</em>",
         "lede": "Een nieuwe, veilige groepenkast met genoeg groepen voor inductie, een laadpaal, een warmtepomp of een verbouwing. Is uw kast nog goed maar alleen te vol, dan is uitbreiden vaak genoeg. Wij zeggen u eerlijk welke van de twee.",
         "body": """
+<div class="note-box"><p><strong>In het kort.</strong> Vervangen is verstandig bij draaistoppen, zonder aardlekschakelaar of als de kast vol is. Is uw kast nog goed, dan is uitbreiden vaak genoeg. Meestal is een nieuwe groepenkast in één dag klaar, met een duidelijke prijs vooraf.</p>
+<p style="margin-top: 10px">Direct naar: <a href="#oud">hoe oud is mijn kast?</a> · <a href="#nieuwe-kast">wat komt erin?</a> · <a href="#kosten">waar hangen de kosten van af?</a></p></div>
+
 <h2>Uitbreiden of vervangen: <em>wat past bij uw kast?</em></h2>
 <p>Een groepenkast gaat gerust 30 tot 40 jaar mee. Er hoeft dus niet bij elke nieuwe wens een nieuwe kast te komen. Of uitbreiden genoeg is, hangt vooral af van wat er nu in zit.</p>
 <ul class="checks">
@@ -344,7 +347,10 @@ PAGES = [
   <li>{check}<span><strong>Niet wachten bij deze tekens:</strong> een kast of automaat die warm aanvoelt, bruine verkleuring, brandlucht of een zoemend geluid. Zet dan de groep uit als dat veilig kan en <a href="/storing-elektra-rotterdam/">meld het als storing</a>.</span></li>
 </ul>
 
-<h2>Hoe oud is <em>uw groepenkast?</em></h2>
+<h2>Meterkast of groepenkast <em>plaatsen of vervangen?</em></h2>
+<p>De meterkast is de ruimte of de kast in de gang waar alles samenkomt: de aansluiting, de meter en de groepenkast. De groepenkast is het deel met de schakelaars en de groepen. Wie een nieuwe meterkast wil laten plaatsen of de meterkast wil vervangen, bedoelt dus meestal de groepenkast, en die plaatsen wij. De aansluiting en de meter blijven van de netbeheerder. Heeft u juist meer vermogen nodig, bijvoorbeeld 3-fase, dan leest u verder bij <a href="/meterkast-verzwaren-rotterdam/">meterkast verzwaren</a>.</p>
+
+<h2 id="oud">Hoe oud is <em>uw groepenkast?</em></h2>
 <p>Groepenkasten van voor ongeveer 1975 hebben vrijwel nooit een aardlekschakelaar, en de 1-fase kasten uit die tijd hebben meestal ook geen hoofdschakelaar. Zo herkent u een oude kast:</p>
 <ul class="checks">
   <li>{check}<span><strong>Draaistoppen:</strong> porseleinen zekeringen met een kijkglaasje die u eruit kunt draaien, in plaats van automaten met een hendeltje.</span></li>
@@ -354,7 +360,7 @@ PAGES = [
 </ul>
 <p>Op of in veel kasten zit een sticker of groepenverklaring met een datum. Stuur ons een foto van de open meterkast, dan zien we meestal meteen wat er in zit.</p>
 
-<h2>Wat er in een <em>nieuwe kast</em> komt.</h2>
+<h2 id="nieuwe-kast">Wat er in een <em>nieuwe kast</em> komt.</h2>
 <ul class="checks">
   <li>{check}<span><strong>Een hoofdschakelaar.</strong> Volgens de huidige NEN 1010 hoort die erin. Zo maakt u in een noodgeval de hele installatie in één keer stroomloos.</span></li>
   <li>{check}<span><strong>Aardlekschakelaars met maximaal vier groepen per stuk,</strong> zo verdeeld dat niet het hele huis donker is als er één uitschakelt.</span></li>
@@ -1558,7 +1564,7 @@ PAGES = [
     # -------------------------------------------------------------- KEURING
     {
         "slug": "elektra-keuring-rotterdam",
-        "short": "Elektra keuring",
+        "short": "Keuring elektrische installatie",
         "sub": "Controle bij aankoop, verhuur of na een verbouwing.",
         "title": "Keuring elektrische installatie Rotterdam | AlleKlussers",
         "desc": "Keuring van de elektrische installatie in Rotterdam: bij aankoop, verkoop, verhuur, na een verbouwing of met zonnepanelen. Wij meten na en geven helder advies.",
@@ -1569,6 +1575,9 @@ PAGES = [
         "h1": "Keuring elektrische installatie in <em>Rotterdam.</em>",
         "lede": "Een elektra keuring: een controle van de elektrische installatie in uw woning of huurwoning, met metingen waar nodig en een helder overzicht van wat in orde is, wat aandacht nodig heeft en wat meteen moet.",
         "body": """
+<div class="note-box"><p><strong>In het kort.</strong> Wij controleren en meten de elektra in uw woning: groepenkast, aardlekbeveiliging, aarding, bedrading en stopcontacten. Een gewone woning is meestal binnen een paar uur klaar. U krijgt per punt een overzicht en vooraf een duidelijke prijs.</p>
+<p style="margin-top: 10px">Direct naar: <a href="#controle">wat wij controleren</a> · <a href="#verplicht">is het verplicht?</a> · <a href="#zonnepanelen-controleren">zonnepanelen</a> · <a href="#overzicht">wat u krijgt</a></p></div>
+
 <h2>Wanneer is een keuring <em>verstandig?</em></h2>
 <ul class="checks">
   <li>{check}<span><strong>Bij aankoop van een woning,</strong> zodat u voor de koop weet of er kosten aankomen aan de elektra.</span></li>
@@ -1580,7 +1589,10 @@ PAGES = [
   <li>{check}<span><strong>Als u zonnepanelen heeft,</strong> zeker als ze een paar jaar oud zijn of als u na het einde van het salderen meer zonnestroom zelf wilt gaan gebruiken. Lees hieronder <a href="#zonnepanelen-controleren">wat we bij zonnepanelen bekijken</a>.</span></li>
 </ul>
 
-<h2>Is een keuring <em>verplicht?</em></h2>
+<h2>Elektrotechnische keuring, <em>inspectie of controle?</em></h2>
+<p>Zoekt u een elektrotechnische inspectie, wilt u uw elektrotechnische installatie laten keuren of alleen de meterkast laten nakijken? Voor een woning bedoelt u daarmee meestal hetzelfde: iemand controleert of de elektra veilig is en vertelt u wat er moet gebeuren. Dat is wat wij doen, in Rotterdam en omgeving. Voor een bedrijfspand met inspectieplicht heeft u een ander soort keuring nodig; dat leggen we hieronder uit.</p>
+
+<h2 id="verplicht">Is een keuring <em>verplicht?</em></h2>
 <p>Voor woningen is er in Nederland geen wettelijke keuringsplicht voor de elektra, ook niet bij verkoop of verhuur. Wel is de eigenaar verantwoordelijk voor een veilige installatie. Voor een vrijwillige veiligheidscontrole van bestaande woningen bestaat sinds 2005 de NTA 8025, ook bekend als de 'Woning-APK' (<a href="https://www.brandveilig.com/nieuws/nieuwe-woning-apk-nen-8025-op-komst-54008" target="_blank" rel="noopener noreferrer">brandveilig.com</a>).</p>
 <p>Voor bedrijfspanden ligt dat anders. Daar vraagt de verzekeraar of de Arbowet soms een SCIOS-inspectie, zoals Scope 8 of Scope 10, door een bedrijf dat volgens de SCIOS-regels keurt (<a href="https://www.unive.nl/zakelijk/blog/hoe-zit-het-ook-alweer-met-de-verplichte-elektrakeuringen" target="_blank" rel="noopener noreferrer">Univé</a>). De controle op deze pagina is bedoeld voor woningen en is geen SCIOS-inspectie. Punten die uit zo'n inspectie komen, kunnen we wel voor u herstellen.</p>
 <div class="note-box"><p><strong>In België wel verplicht.</strong> Ziet u bij het zoeken naar een 'elektrische keuring' vooral Belgische sites? In België moet een woning met een oude installatie bij verkoop worden gekeurd door een erkend keuringsorganisme, volgens het AREI (<a href="https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/keuring-van-uw-elektrische-installatie-arei" target="_blank" rel="noopener noreferrer">vlaanderen.be</a>). In Nederland bestaat zo'n verplichting niet. Een keuring is hier een eigen keuze van de koper, verkoper of verhuurder.</p></div>
@@ -1612,7 +1624,7 @@ PAGES = [
 <p>Gevaarlijke elektra in een huurwoning is een gebrek. In het Gebrekenboek van de Huurcommissie staat bijvoorbeeld 'een gevaarlijke situatie door losliggende leidingen en/of onvoldoende afscherming van bedrading' (<a href="https://www.huurcommissie.nl/site/binaries/site-content/collections/documents/2025/07/01/beleidsboek-gebreken/Gebrekenboek.pdf" target="_blank" rel="noopener noreferrer">Huurcommissie</a>). Volgens hetzelfde boek moet een huurder zelf het deel van de installatie onderhouden dat hij op eigen kosten heeft aangelegd.</p>
 <p>Daarom is een controle bij de wisseling van huurder slim. U ziet wat de vertrekkende huurder heeft aangelegd of veranderd, zoals extra stopcontacten, een andere lamp of een losse groep, en of dat veilig is. Wat niet goed is, kunnen we in dezelfde periode herstellen, zodat de nieuwe huurder er meteen in kan.</p>
 
-<h2>Wat wij <em>controleren.</em></h2>
+<h2 id="controle">Wat wij <em>controleren.</em></h2>
 <ul class="checks">
   <li>{check}<span><strong>De groepenkast:</strong> staat en leeftijd, verkleuring of warmteplekken, losse draden en of elke groep goed is aangegeven.</span></li>
   <li>{check}<span><strong>De aardlekbeveiliging:</strong> is er een aardlekschakelaar, hoeveel groepen hangen eraan en schakelt hij op tijd af bij een test. Meer daarover leest u bij <a href="/aardlekschakelaar-rotterdam/">aardlekschakelaar</a>.</span></li>
@@ -1640,7 +1652,7 @@ PAGES = [
 <h2>Oudere woningen <em>in Rotterdam.</em></h2>
 <p>In Rotterdam staan veel vooroorlogse woningen, zoals in Noord, Kralingen, Delfshaven en delen van Zuid, en veel portiekflats uit de jaren vijftig en zestig. Daar komen we vaak dezelfde dingen tegen: een groepenkast met maar één aardlekschakelaar of zelfs geen, stopcontacten zonder randaarde in slaapkamers en gangen, en een installatie die in delen is uitgebreid. Dat hoeft niet meteen gevaarlijk te zijn, maar het is wel goed om te weten voordat u gaat verbouwen of verhuren.</p>
 
-<h2>Wat u <em>krijgt.</em></h2>
+<h2 id="overzicht">Wat u <em>krijgt.</em></h2>
 <p>Na afloop krijgt u een overzicht in gewone taal. Per punt staat erbij of het in orde is, aandacht nodig heeft, of beter direct opgelost kan worden. Moet er iets verbeterd worden, dan krijgt u daar een duidelijke prijs vooraf voor. U beslist zelf of en wanneer u dat laat doen. Vindt de monteur iets dat echt gevaarlijk is, dan zegt hij dat meteen ter plekke.</p>
 
 <h2>Zo <em>pakken we het aan.</em></h2>
@@ -1881,7 +1893,7 @@ def _city(slug, name, char, say, wijken_oud, wijken_nieuw, local, faq_extra,
   <li>{{check}}<span><a href="/lampen-ophangen-rotterdam/">Lampen ophangen</a>, spots en dimmers, en de <a href="/elektra-badkamer-rotterdam/">elektra voor een nieuwe badkamer</a>.</span></li>
   <li>{{check}}<span><a href="/stopcontact-plaatsen-rotterdam/">Stopcontacten plaatsen</a> of verplaatsen, binnen en <a href="/buitenverlichting-tuinstopcontact-rotterdam/">buiten in de tuin</a>.</span></li>
   <li>{{check}}<span><a href="/laadpaal-installeren-rotterdam/">Laadpaal installeren</a> bij uw woning of bedrijf.</span></li>
-  <li>{{check}}<span><a href="/elektra-keuring-rotterdam/">Elektra keuring</a> bij aankoop of verhuur van een woning in {name}.</span></li>
+  <li>{{check}}<span><a href="/elektra-keuring-rotterdam/">Keuring van de elektrische installatie</a> bij aankoop of verhuur van een woning in {name}.</span></li>
 </ul>
 
 <h2>Zo <em>werkt het.</em></h2>
