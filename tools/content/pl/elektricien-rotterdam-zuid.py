@@ -14,11 +14,11 @@ PAGE = {
     "say": "„Zuid? Tu mamy siedzibę.”",
     "eyebrow": "Elektryk w Rotterdam-Zuid",
     "h1": "Twój elektryk w <em>Rotterdam-Zuid.</em>",
-    "lede": "Sami mamy siedzibę w Zuid, przy Walravenstraat. Awarie, rozdzielnice, indukcja, oświetlenie i wszystko, co dotyczy elektryki, w Feijenoord, Charlois i IJsselmonde.",
+    "lede": "Sami mamy siedzibę w Zuid, przy 2e Pioenstraat. Awarie, rozdzielnice, indukcja, oświetlenie i wszystko, co dotyczy elektryki, w Feijenoord, Charlois i IJsselmonde.",
     "wa": "Cześć AlleKlussers, szukam elektryka w Rotterdam-Zuid. Chodzi o: ",
     "body": """
 <h2>Elektryka w Rotterdam-Zuid, <em>szybko załatwiona.</em></h2>
-<p>AlleKlussers to firma elektryczna z Rotterdam-Zuid; nasz adres to Walravenstraat 17. W Zuid jesteśmy więc u ciebie szybko. Odpowiedź dostajesz w ciągu 24 godzin, zawsze z jasną ceną z góry, a przy awarii jesteśmy dostępni 24/7.</p>
+<p>AlleKlussers to firma elektryczna z Rotterdam-Zuid; nasz adres to 2e Pioenstraat 5. W Zuid jesteśmy więc u ciebie szybko. Odpowiedź dostajesz w ciągu 24 godzin, zawsze z jasną ceną z góry, a przy awarii jesteśmy dostępni 24/7.</p>
 <p>Pracujemy we wszystkich dzielnicach Zuid: w Feijenoord (Afrikaanderwijk, Bloemhof, Hillesluis, Feijenoord, Katendrecht, Noordereiland, Kop van Zuid i Vreewijk), w Charlois (Tarwewijk, Carnisse, Oud-Charlois, Zuidwijk, Pendrecht, Wielewaal i Heijplaat) i w IJsselmonde (Oud-IJsselmonde, Lombardijen, Groot-IJsselmonde, Beverwaard i De Veranda).</p>
 <p>W Zuid stoją mieszkania z prawie każdego okresu ubiegłego wieku. W przedwojennych dzielnicach nad Mozą, jak Tarwewijk i Bloemhof, często są jeszcze stare rozdzielnice i okablowanie. W powojennych dzielnicach, jak Zuidwijk, Pendrecht i Lombardijen, skrzynka jest często mała i nigdy nie dostosowana do indukcji, suszarki ani pompy ciepła. Na Kop van Zuid i w De Veranda instalacja jest nowa, a pytania dotyczą raczej oświetlenia, dodatkowych gniazdek albo ładowania w garażu.</p>
 
@@ -48,7 +48,7 @@ PAGE = {
         FAQ_SPEED("Rotterdam-Zuid"),
         FAQ_PRICE,
         ("Czy przyjeżdżacie do całego Rotterdam-Zuid?",
-         "Tak. Sami mamy siedzibę przy Walravenstraat i pracujemy we wszystkich dzielnicach Feijenoord, Charlois i IJsselmonde, a także tuż za granicą w Barendrecht, Ridderkerk i Albrandswaard."),
+         "Tak. Sami mamy siedzibę przy 2e Pioenstraat i pracujemy we wszystkich dzielnicach Feijenoord, Charlois i IJsselmonde, a także tuż za granicą w Barendrecht, Ridderkerk i Albrandswaard."),
         ("Moje mieszkanie w Tarwewijk ma jeszcze bezpieczniki wkręcane. Czy to niebezpieczne?",
          "Same bezpieczniki wkręcane nie są od razu niebezpieczne, ale taka skrzynka zwykle nie ma różnicówek albo ma ich za mało. One wyłączają prąd, gdy gdzieś ucieka, na przykład przez zepsute urządzenie. Wyślij zdjęcie skrzynki na WhatsAppie, a powiemy, czy wystarczy rozbudowa, czy rozsądniejsza jest nowa rozdzielnica."),
         ("Czy pracujecie też w Vreewijk, z tymi wszystkimi zabytkami?",

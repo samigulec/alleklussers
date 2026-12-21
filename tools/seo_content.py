@@ -2231,7 +2231,7 @@ INFO_PAGES = [
 <p><em>Laatst bijgewerkt: 10 december 2026.</em></p>
 
 <h2>Wie <em>wij zijn.</em></h2>
-<p>AlleKlussers is een handelsnaam van Boss Tech VOF, Walravenstraat 17, 3074 NL Rotterdam (KvK 99149680). Wij zijn verantwoordelijk voor de gegevens die u ons geeft. Vragen over privacy kunt u sturen naar <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a>.</p>
+<p>AlleKlussers is een handelsnaam van Boss Tech VOF, 2e Pioenstraat 5, 3073 EM Rotterdam (KvK 99149680). Wij zijn verantwoordelijk voor de gegevens die u ons geeft. Vragen over privacy kunt u sturen naar <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a>.</p>
 
 <h2>Welke gegevens <em>we krijgen.</em></h2>
 <p>We krijgen alleen gegevens die u zelf aan ons stuurt, bijvoorbeeld als u een offerte aanvraagt of een storing meldt:</p>
@@ -2282,7 +2282,7 @@ _zuid = _city("elektricien-rotterdam-zuid", "Rotterdam-Zuid", "schildje", "“Zu
           "", "",
           "We werken in alle wijken op Zuid: in Feijenoord (Afrikaanderwijk, Bloemhof, Hillesluis, Feijenoord, Katendrecht, Noordereiland, Kop van Zuid en Vreewijk), in Charlois (Tarwewijk, Carnisse, Oud-Charlois, Zuidwijk, Pendrecht, Wielewaal en Heijplaat) en in IJsselmonde (Oud-IJsselmonde, Lombardijen, Groot-IJsselmonde, Beverwaard en De Veranda).",
           [("Komen jullie in heel Rotterdam-Zuid?",
-            "Ja. We zitten zelf aan de Walravenstraat en werken in alle wijken van Feijenoord, Charlois en IJsselmonde, en ook net over de grens in Barendrecht, Ridderkerk en Albrandswaard."),
+            "Ja. We zitten zelf aan de 2e Pioenstraat en werken in alle wijken van Feijenoord, Charlois en IJsselmonde, en ook net over de grens in Barendrecht, Ridderkerk en Albrandswaard."),
            ("Mijn portiekwoning in de Tarwewijk heeft nog draaizekeringen. Is dat gevaarlijk?",
             "Draaizekeringen zelf zijn niet meteen gevaarlijk, maar zo'n kast heeft meestal geen of te weinig aardlekschakelaars. Die schakelen de stroom uit als er stroom weglekt, bijvoorbeeld via een kapot apparaat. Stuur een foto van uw meterkast via WhatsApp, dan zeggen we of uitbreiden genoeg is of dat een nieuwe groepenkast verstandiger is."),
            ("Werken jullie ook in Vreewijk, met al die monumenten?",
@@ -2318,10 +2318,10 @@ _zuid = _city("elektricien-rotterdam-zuid", "Rotterdam-Zuid", "schildje", "“Zu
 <h2>Laden <em>in Rotterdam.</em></h2>
 <p>In Rotterdam mag een laadkabel niet over of boven de stoep, ook niet afgedekt. Heeft u een eigen oprit of garage, dan plaatsen we daar een <a href="/laadpaal-installeren-rotterdam/">laadpaal</a> op een eigen groep. Zonder eigen terrein laadt u bij een openbare laadpaal; op onze laadpaalpagina leest u hoe de gemeente die plaatst.</p>
 """)
-_zuid["lede"] = "Wij zitten zelf op Zuid, aan de Walravenstraat. Voor storingen, groepenkasten, inductie, verlichting en alles wat met elektra te maken heeft, in Feijenoord, Charlois en IJsselmonde."
+_zuid["lede"] = "Wij zitten zelf op Zuid, aan de 2e Pioenstraat. Voor storingen, groepenkasten, inductie, verlichting en alles wat met elektra te maken heeft, in Feijenoord, Charlois en IJsselmonde."
 _zuid["body"] = _zuid["body"].replace(
     "AlleKlussers is een elektrotechnisch bedrijf uit Rotterdam-Zuid. Rotterdam-Zuid ligt vlakbij, dus we zijn er snel.",
-    "AlleKlussers is een elektrotechnisch bedrijf uit Rotterdam-Zuid; ons adres is Walravenstraat 17. Op Zuid zijn we dus snel bij u.")
+    "AlleKlussers is een elektrotechnisch bedrijf uit Rotterdam-Zuid; ons adres is 2e Pioenstraat 5. Op Zuid zijn we dus snel bij u.")
 _zuid["faq"] = [q for q in _zuid["faq"] if q[0] != "Komen jullie ook in Rotterdam-Zuid?"]
 CITY_PAGES.insert(0, _zuid)
 

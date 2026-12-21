@@ -12,7 +12,7 @@ PAGE = {
 <p><em>Son güncelleme: 10 Aralık 2026. Bu, Felemenkçe gizlilik bildiriminin çevirisidir; bir fark olursa Felemenkçe metin geçerlidir.</em></p>
 
 <h2>Biz <em>kimiz?</em></h2>
-<p>AlleKlussers, Boss Tech VOF'un ticari adıdır: Walravenstraat 17, 3074 NL Rotterdam (Ticaret Odası/KvK 99149680). Bize verdiğiniz verilerden biz sorumluyuz. Gizlilikle ilgili sorularınızı <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a> adresine gönderebilirsiniz.</p>
+<p>AlleKlussers, Boss Tech VOF'un ticari adıdır: 2e Pioenstraat 5, 3073 EM Rotterdam (Ticaret Odası/KvK 99149680). Bize verdiğiniz verilerden biz sorumluyuz. Gizlilikle ilgili sorularınızı <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a> adresine gönderebilirsiniz.</p>
 
 <h2>Hangi verileri <em>alıyoruz?</em></h2>
 <p>Yalnızca bize kendiniz gönderdiğiniz verileri alırız; örneğin bir teklif istediğinizde ya da bir arıza bildirdiğinizde:</p>

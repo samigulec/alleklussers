@@ -12,7 +12,7 @@ PAGE = {
 <p><em>Zuletzt aktualisiert: 10. Dezember 2026. Dies ist eine Übersetzung der niederländischen Datenschutzerklärung; bei Abweichungen gilt der niederländische Text.</em></p>
 
 <h2>Wer <em>wir sind.</em></h2>
-<p>AlleKlussers ist ein Handelsname der Boss Tech VOF, Walravenstraat 17, 3074 NL Rotterdam (Handelskammer/KvK 99149680). Wir sind für die Daten verantwortlich, die Sie uns geben. Fragen zum Datenschutz können Sie an <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a> schicken.</p>
+<p>AlleKlussers ist ein Handelsname der Boss Tech VOF, 2e Pioenstraat 5, 3073 EM Rotterdam (Handelskammer/KvK 99149680). Wir sind für die Daten verantwortlich, die Sie uns geben. Fragen zum Datenschutz können Sie an <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a> schicken.</p>
 
 <h2>Welche Daten <em>wir bekommen.</em></h2>
 <p>Wir bekommen nur Daten, die Sie uns selbst schicken, zum Beispiel wenn Sie ein Angebot anfragen oder eine Störung melden:</p>

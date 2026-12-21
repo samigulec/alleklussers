@@ -14,11 +14,11 @@ PAGE = {
     "say": "„Zuid? Da sitzen wir selbst.“",
     "eyebrow": "Elektriker in Rotterdam-Zuid",
     "h1": "Ihr Elektriker in <em>Rotterdam-Zuid.</em>",
-    "lede": "Wir sitzen selbst in Zuid, an der Walravenstraat. Für Störungen, Sicherungskästen, Induktion, Beleuchtung und alles rund um die Elektrik, in Feijenoord, Charlois und IJsselmonde.",
+    "lede": "Wir sitzen selbst in Zuid, an der 2e Pioenstraat. Für Störungen, Sicherungskästen, Induktion, Beleuchtung und alles rund um die Elektrik, in Feijenoord, Charlois und IJsselmonde.",
     "wa": "Hallo AlleKlussers, ich suche einen Elektriker in Rotterdam-Zuid. Es geht um: ",
     "body": """
 <h2>Elektrik in Rotterdam-Zuid, <em>schnell geregelt.</em></h2>
-<p>AlleKlussers ist ein Elektrobetrieb aus Rotterdam-Zuid; unsere Adresse ist Walravenstraat 17. In Zuid sind wir also schnell bei Ihnen. Sie bekommen innerhalb von 24 Stunden eine Antwort und immer vorab einen klaren Preis, und bei Störungen sind wir rund um die Uhr erreichbar.</p>
+<p>AlleKlussers ist ein Elektrobetrieb aus Rotterdam-Zuid; unsere Adresse ist 2e Pioenstraat 5. In Zuid sind wir also schnell bei Ihnen. Sie bekommen innerhalb von 24 Stunden eine Antwort und immer vorab einen klaren Preis, und bei Störungen sind wir rund um die Uhr erreichbar.</p>
 <p>Wir arbeiten in allen Vierteln in Zuid: in Feijenoord (Afrikaanderwijk, Bloemhof, Hillesluis, Feijenoord, Katendrecht, Noordereiland, Kop van Zuid und Vreewijk), in Charlois (Tarwewijk, Carnisse, Oud-Charlois, Zuidwijk, Pendrecht, Wielewaal und Heijplaat) und in IJsselmonde (Oud-IJsselmonde, Lombardijen, Groot-IJsselmonde, Beverwaard und De Veranda).</p>
 <p>In Zuid stehen Wohnungen aus fast jeder Zeit des letzten Jahrhunderts. In den Vorkriegsvierteln an der Maas, etwa der Tarwewijk und Bloemhof, gibt es oft noch alte Sicherungskästen und Leitungen. In den Nachkriegsvierteln wie Zuidwijk, Pendrecht und Lombardijen ist der Zählerschrank oft klein und nie an Induktion, Trockner oder Wärmepumpe angepasst worden. In der Kop van Zuid und in De Veranda ist die Installation neu, und Fragen gehen eher um Beleuchtung, zusätzliche Steckdosen oder Laden in der Tiefgarage.</p>
 
@@ -48,7 +48,7 @@ PAGE = {
         FAQ_SPEED("Rotterdam-Zuid"),
         FAQ_PRICE,
         ("Kommen Sie in ganz Rotterdam-Zuid?",
-         "Ja. Wir sitzen selbst an der Walravenstraat und arbeiten in allen Vierteln von Feijenoord, Charlois und IJsselmonde, und auch gleich hinter der Grenze in Barendrecht, Ridderkerk und Albrandswaard."),
+         "Ja. Wir sitzen selbst an der 2e Pioenstraat und arbeiten in allen Vierteln von Feijenoord, Charlois und IJsselmonde, und auch gleich hinter der Grenze in Barendrecht, Ridderkerk und Albrandswaard."),
         ("Meine Treppenhauswohnung in der Tarwewijk hat noch Schraubsicherungen. Ist das gefährlich?",
          "Schraubsicherungen selbst sind nicht gleich gefährlich, aber so ein Kasten hat meist keine oder zu wenige FI-Schalter. Die schalten den Strom ab, wenn Strom abfließt, zum Beispiel über ein kaputtes Gerät. Schicken Sie ein Foto Ihres Zählerschranks per WhatsApp, dann sagen wir, ob Erweitern reicht oder ein neuer Sicherungskasten vernünftiger ist."),
         ("Arbeiten Sie auch in Vreewijk, mit all den Denkmälern?",

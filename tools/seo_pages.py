@@ -27,7 +27,7 @@ PHONE_HTML = '<bdi dir="ltr">' + PHONE_DISPLAY + "</bdi>"  # keeps digit order i
 PHONE_TEL = "+31685484000"
 WA = "https://wa.me/31685484000"
 EMAIL = "alleklussers@gmail.com"
-ADDRESS_HTML = "Walravenstraat 17<br />3074 NL Rotterdam"
+ADDRESS_HTML = "2e Pioenstraat 5<br />3073 EM Rotterdam"
 
 
 def av(name):
@@ -213,7 +213,7 @@ def jsonld(p, site):
         "image": f"{BASE}/img/hero.jpg",
         "telephone": PHONE_DISPLAY,
         "email": EMAIL,
-        "address": {"@type": "PostalAddress", "streetAddress": "Walravenstraat 17", "postalCode": "3074 NL",
+        "address": {"@type": "PostalAddress", "streetAddress": "2e Pioenstraat 5", "postalCode": "3073 EM",
                     "addressLocality": "Rotterdam", "addressRegion": "Zuid-Holland", "addressCountry": "NL"},
         "areaServed": [{"@type": "City", "name": n} for n in ["Rotterdam"] + AREAS_REGION],
         # Same profiles as the homepage JSON-LD; hours match the Google Business Profile (open 24 hours, 7 days).
@@ -778,7 +778,7 @@ def llms_txt():
     lines = [
         "# AlleKlussers",
         "",
-        "> Elektricien in Rotterdam en omgeving (Boss Tech VOF, Walravenstraat 17, 3074 NL Rotterdam). "
+        "> Elektricien in Rotterdam en omgeving (Boss Tech VOF, 2e Pioenstraat 5, 3073 EM Rotterdam). "
         "Alleen elektra: storingen, groepenkasten, verlichting, stopcontacten, bedrading, keuringen en laadpalen. "
         "Werken volgens NEN 1010, verzekerde vakmensen, spoed 24/7 bereikbaar (bellen of WhatsApp), offerte binnen 24 uur en een duidelijke prijs vooraf.",
         "",

@@ -12,7 +12,7 @@ PAGE = {
 <p><em>Last updated: 10 December 2026. This is a translation of the Dutch privacy statement; if there is any difference, the Dutch text applies.</em></p>
 
 <h2>Who <em>we are.</em></h2>
-<p>AlleKlussers is a trade name of Boss Tech VOF, Walravenstraat 17, 3074 NL Rotterdam (Chamber of Commerce/KvK 99149680). We are responsible for the data you give us. You can send questions about privacy to <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a>.</p>
+<p>AlleKlussers is a trade name of Boss Tech VOF, 2e Pioenstraat 5, 3073 EM Rotterdam (Chamber of Commerce/KvK 99149680). We are responsible for the data you give us. You can send questions about privacy to <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a>.</p>
 
 <h2>What data <em>we receive.</em></h2>
 <p>We only receive data that you send us yourself, for example when you ask for a quote or report a fault:</p>

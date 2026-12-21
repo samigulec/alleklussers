@@ -8,11 +8,11 @@ PAGE = {
     "say": "“Zuid mi? Biz zaten oradayız.”",
     "eyebrow": "Rotterdam-Zuid'de elektrikçi",
     "h1": "Rotterdam-Zuid'deki <em>elektrikçiniz.</em>",
-    "lede": "Biz de Zuid'deyiz, Walravenstraat'ta. Feijenoord, Charlois ve IJsselmonde'de arızalar, sigorta panoları, indüksiyon, aydınlatma ve elektrikle ilgili her şey için.",
+    "lede": "Biz de Zuid'deyiz, 2e Pioenstraat'ta. Feijenoord, Charlois ve IJsselmonde'de arızalar, sigorta panoları, indüksiyon, aydınlatma ve elektrikle ilgili her şey için.",
     "wa": "Merhaba AlleKlussers, Rotterdam-Zuid'de bir elektrikçi arıyorum. Konu şu: ",
     "body": """
 <h2>Rotterdam-Zuid'de elektrik, <em>hızla halledilir.</em></h2>
-<p>AlleKlussers, Rotterdam-Zuid merkezli bir elektrik firmasıdır; adresimiz Walravenstraat 17. Yani Zuid'de kısa sürede yanınızdayız. 24 saat içinde yanıt ve her zaman önceden net bir fiyat alırsınız; arızalarda 7/24 ulaşılabiliriz.</p>
+<p>AlleKlussers, Rotterdam-Zuid merkezli bir elektrik firmasıdır; adresimiz 2e Pioenstraat 5. Yani Zuid'de kısa sürede yanınızdayız. 24 saat içinde yanıt ve her zaman önceden net bir fiyat alırsınız; arızalarda 7/24 ulaşılabiliriz.</p>
 <p>Zuid'in bütün mahallelerinde çalışıyoruz: Feijenoord'da (Afrikaanderwijk, Bloemhof, Hillesluis, Feijenoord, Katendrecht, Noordereiland, Kop van Zuid ve Vreewijk), Charlois'da (Tarwewijk, Carnisse, Oud-Charlois, Zuidwijk, Pendrecht, Wielewaal ve Heijplaat) ve IJsselmonde'de (Oud-IJsselmonde, Lombardijen, Groot-IJsselmonde, Beverwaard ve De Veranda).</p>
 <p>Zuid'de geçen yüzyılın neredeyse her döneminden evler var. Tarwewijk ve Bloemhof gibi Maas nehri yakınındaki savaş öncesi mahallelerde çoğu zaman hâlâ eski sigorta panoları ve tesisat bulunur. Zuidwijk, Pendrecht ve Lombardijen gibi savaş sonrası mahallelerde sayaç dolabı çoğu zaman küçüktür ve indüksiyona, kurutma makinesine ya da ısı pompasına hiç uyarlanmamıştır. Kop van Zuid'de ve De Veranda'da tesisat yenidir; sorular daha çok aydınlatma, ek prizler ya da otoparkta şarj hakkındadır.</p>
 
@@ -58,7 +58,7 @@ PAGE = {
         ("Ne kadar tutar?",
          "İşe bağlıdır. Her zaman önce bir fiyat alırsınız; böylece neyle karşılaşacağınızı önceden bilirsiniz."),
         ("Rotterdam-Zuid'in her yerine geliyor musunuz?",
-         "Evet. Biz de Walravenstraat'tayız; Feijenoord, Charlois ve IJsselmonde'nin bütün mahallelerinde ve hemen sınırın ötesinde Barendrecht, Ridderkerk ve Albrandswaard'da da çalışıyoruz."),
+         "Evet. Biz de 2e Pioenstraat'tayız; Feijenoord, Charlois ve IJsselmonde'nin bütün mahallelerinde ve hemen sınırın ötesinde Barendrecht, Ridderkerk ve Albrandswaard'da da çalışıyoruz."),
         ("Tarwewijk'teki merdiven boşluklu evimde hâlâ vidalı sigortalar var. Bu tehlikeli mi?",
          "Vidalı sigortalar kendi başına hemen tehlikeli değildir, ama böyle bir panoda genellikle hiç ya da yeterince kaçak akım rölesi yoktur. Bu röleler, örneğin bozuk bir cihaz yüzünden akım kaçtığında elektriği keser. Sayaç dolabınızın fotoğrafını WhatsApp'tan gönderin; genişletmenin yeterli olup olmadığını ya da yeni bir sigorta panosunun daha akıllıca olup olmadığını söyleriz."),
         ("Bunca tescilli yapıyla Vreewijk'te de çalışıyor musunuz?",

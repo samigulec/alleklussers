@@ -14,11 +14,11 @@ PAGE = {
     "say": "“Zuid? That's where we're based.”",
     "eyebrow": "Electrician in Rotterdam-Zuid",
     "h1": "Your electrician in <em>Rotterdam-Zuid.</em>",
-    "lede": "We are based in Zuid ourselves, on the Walravenstraat. For faults, fuse boxes, induction, lighting and everything to do with electrics, in Feijenoord, Charlois and IJsselmonde.",
+    "lede": "We are based in Zuid ourselves, on the 2e Pioenstraat. For faults, fuse boxes, induction, lighting and everything to do with electrics, in Feijenoord, Charlois and IJsselmonde.",
     "wa": "Hello AlleKlussers, I'm looking for an electrician in Rotterdam-Zuid. It's about: ",
     "body": """
 <h2>Electrics in Rotterdam-Zuid, <em>sorted quickly.</em></h2>
-<p>AlleKlussers is an electrical company from Rotterdam-Zuid; our address is Walravenstraat 17. So in Zuid we are with you quickly. You get a reply within 24 hours and always a clear price up front, and for faults we are available 24/7.</p>
+<p>AlleKlussers is an electrical company from Rotterdam-Zuid; our address is 2e Pioenstraat 5. So in Zuid we are with you quickly. You get a reply within 24 hours and always a clear price up front, and for faults we are available 24/7.</p>
 <p>We work in all neighbourhoods in Zuid: in Feijenoord (Afrikaanderwijk, Bloemhof, Hillesluis, Feijenoord, Katendrecht, Noordereiland, Kop van Zuid and Vreewijk), in Charlois (Tarwewijk, Carnisse, Oud-Charlois, Zuidwijk, Pendrecht, Wielewaal and Heijplaat) and in IJsselmonde (Oud-IJsselmonde, Lombardijen, Groot-IJsselmonde, Beverwaard and De Veranda).</p>
 <p>Zuid has homes from almost every period of the last century. In the pre-war neighbourhoods by the Maas, such as the Tarwewijk and Bloemhof, there are often still old fuse boxes and wiring. In the post-war neighbourhoods, such as Zuidwijk, Pendrecht and Lombardijen, the meter cupboard is often small and was never adapted for induction, a dryer or a heat pump. On the Kop van Zuid and in De Veranda the installation is new, and questions are more often about lighting, extra sockets or charging in the car park.</p>
 
@@ -48,7 +48,7 @@ PAGE = {
         FAQ_SPEED("Rotterdam-Zuid"),
         FAQ_PRICE,
         ("Do you cover the whole of Rotterdam-Zuid?",
-         "Yes. We are based on the Walravenstraat ourselves and work in all neighbourhoods of Feijenoord, Charlois and IJsselmonde, and also just across the border in Barendrecht, Ridderkerk and Albrandswaard."),
+         "Yes. We are based on the 2e Pioenstraat ourselves and work in all neighbourhoods of Feijenoord, Charlois and IJsselmonde, and also just across the border in Barendrecht, Ridderkerk and Albrandswaard."),
         ("My walk-up apartment in the Tarwewijk still has screw-in fuses. Is that dangerous?",
          "Screw-in fuses themselves are not immediately dangerous, but a box like that usually has no or too few RCDs. They cut the power when current leaks away, for example through a broken appliance. Send a photo of your meter cupboard on WhatsApp and we will tell you whether extending is enough or a new fuse box is wiser."),
         ("Do you also work in Vreewijk, with all those listed buildings?",

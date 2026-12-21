@@ -169,7 +169,7 @@ def json_ld(pid, lang, T):
                                        "opens": "00:00", "closes": "23:59"}],
         "areaServed": ["Rotterdam", "Schiedam", "Vlaardingen", "Capelle aan den IJssel", "Barendrecht", "Ridderkerk",
                        "Krimpen aan den IJssel", "Albrandswaard"],
-        "address": {"@type": "PostalAddress", "streetAddress": "Walravenstraat 17", "postalCode": "3074 NL",
+        "address": {"@type": "PostalAddress", "streetAddress": "2e Pioenstraat 5", "postalCode": "3073 EM",
                     "addressLocality": "Rotterdam", "addressRegion": "Zuid-Holland", "addressCountry": "NL"},
         "parentOrganization": {"@type": "Organization", "name": "Boss Tech VOF", "identifier": "KvK 99149680",
                                "vatID": "NL868827885B01"},

@@ -12,7 +12,7 @@ PAGE = {
 <p><em>Ostatnia aktualizacja: 10 grudnia 2026. To tłumaczenie niderlandzkiej polityki prywatności; w razie różnic obowiązuje tekst niderlandzki.</em></p>
 
 <h2>Kim <em>jesteśmy.</em></h2>
-<p>AlleKlussers to nazwa handlowa Boss Tech VOF, Walravenstraat 17, 3074 NL Rotterdam (Izba Handlowa/KvK 99149680). Odpowiadamy za dane, które nam przekazujesz. Pytania o prywatność możesz wysyłać na <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a>.</p>
+<p>AlleKlussers to nazwa handlowa Boss Tech VOF, 2e Pioenstraat 5, 3073 EM Rotterdam (Izba Handlowa/KvK 99149680). Odpowiadamy za dane, które nam przekazujesz. Pytania o prywatność możesz wysyłać na <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a>.</p>
 
 <h2>Jakie dane <em>dostajemy.</em></h2>
 <p>Dostajemy tylko dane, które sam nam wysyłasz, na przykład gdy prosisz o wycenę albo zgłaszasz awarię:</p>
