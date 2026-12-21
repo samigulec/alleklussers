@@ -149,6 +149,20 @@ def build_head(pid, lang, T, av):
   <link rel="preload" as="style" href="/assets/fonts-ar.css?v={av('fonts-ar.css')}" onload="this.onload=null;this.rel='stylesheet'" />""" if lang in RTL else "")
 
 
+def home_faq(lang):
+    """FAQ section of the homepage; Dutch only for now."""
+    if lang != "nl":
+        return ""
+    return open(os.path.join(ROOT, "tools", "templates", "home-faq-nl.html"), encoding="utf-8").read()
+
+
+def home_faq_schema(lang):
+    qa = re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", home_faq(lang), re.S)
+    return [{"@type": "FAQPage", "@id": f"{BASE}/#faq", "mainEntity": [
+        {"@type": "Question", "name": html.unescape(q),
+         "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub(r"<[^>]+>", "", a))}} for q, a in qa]}] if qa else []
+
+
 def json_ld(pid, lang, T):
     business = {
         "@type": "Electrician",
@@ -177,7 +191,7 @@ def json_ld(pid, lang, T):
     url = BASE + page_url(pid, lang)
     if pid == "home":
         graph = [business, {"@type": "WebSite", "url": url, "name": "AlleKlussers", "inLanguage": lang,
-                            "publisher": {"@id": f"{BASE}/#business"}}]
+                            "publisher": {"@id": f"{BASE}/#business"}}] + home_faq_schema(lang)
     else:
         graph = [business,
                  {"@type": SCHEMA_TYPE[pid], "url": url, "name": T[META[pid] + ".title"][lang],
@@ -234,6 +248,7 @@ def render(pid, lang, T, landing, av):
     shell = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
     body = open(os.path.join(ROOT, "tools", "templates", f"{pid}.html"), encoding="utf-8").read()
     s = shell.replace("{{BODY}}", body.rstrip("\n"))
+    s = s.replace("{{HOMEFAQ}}", home_faq(lang))
     s = apply_i18n(s, T, lang)
     s = s.replace("{{HEAD}}", build_head(pid, lang, T, av))
     s = s.replace("{{LANG}}", lang).replace("{{DIR}}", "rtl" if lang in RTL else "ltr")

@@ -928,52 +928,52 @@
   "de": "Was sie <em>sagen.</em>"
  },
  "rev.1": {
-  "nl": "“Snel geholpen bij een storing. Rustige communicatie, nette afwerking en geen verrassingen achteraf.”",
-  "en": "“Quick help with an electrical fault. Calm communication, tidy work and no surprises afterwards.”",
-  "tr": "“Elektrik arızasında hızlı yardımcı oldular. Sakin iletişim, temiz işçilik ve sonradan sürpriz yok.”",
-  "ar": "”ساعدونا بسرعة عند حدوث عطل كهربائي. تواصل واضح، عمل مرتب ولا مفاجآت لاحقاً.“",
-  "pl": "„Szybka pomoc przy awarii elektrycznej. Spokojna komunikacja, staranne wykonanie i bez niespodzianek.”",
-  "de": "„Schnelle Hilfe bei einer Störung. Ruhige Kommunikation, saubere Arbeit und keine Überraschungen im Nachhinein.“"
+  "nl": "“Erg prettige en vriendelijke electricien, goede service en niet duur.”",
+  "en": "“Very pleasant and friendly electrician, good service and not expensive.”",
+  "tr": "“Çok hoş ve güler yüzlü bir elektrikçi, iyi hizmet ve pahalı değil.”",
+  "ar": "”كهربائي لطيف وودود جداً، خدمة جيدة وغير مكلفة.“",
+  "pl": "„Bardzo miły i życzliwy elektryk, dobra obsługa i niedrogo.”",
+  "de": "„Sehr angenehmer und freundlicher Elektriker, guter Service und nicht teuer.“"
  },
  "rev.1.tag": {
-  "nl": "Storingen",
-  "en": "Electrical fault",
-  "tr": "Arıza",
-  "ar": "أعطال كهربائية",
-  "pl": "Awarie",
-  "de": "Störung"
+  "nl": "Service",
+  "en": "Service",
+  "tr": "Hizmet",
+  "ar": "الخدمة",
+  "pl": "Obsługa",
+  "de": "Service"
  },
  "rev.2": {
-  "nl": "“Groepenkast netjes vervangen en alles duidelijk uitgelegd. Binnen één dag geregeld.”",
-  "en": "“The fuse box was replaced neatly and everything was explained clearly. All sorted within one day.”",
-  "tr": "“Sigorta panosu temiz şekilde değiştirildi ve her şey net anlatıldı. Bir gün içinde tamamlandı.”",
-  "ar": "”تم استبدال لوحة التوزيع بشكل مرتب وشرحوا كل شيء بوضوح. أُنجز العمل خلال يوم واحد.“",
-  "pl": "„Rozdzielnica została starannie wymieniona, a wszystko jasno wyjaśniono. Załatwione w jeden dzień.”",
-  "de": "„Der Sicherungskasten wurde sauber ersetzt und alles klar erklärt. Innerhalb eines Tages erledigt.“"
+  "nl": "“Zojuist kwamen 2 mannen een ventilator in mijn badkamer plaatsen. Ze hebben goede werk geleverd en de badkamer heel netjes achter gelaten. Zeker aan te raden.”",
+  "en": "“Two men just came to install a fan in my bathroom. They did good work and left the bathroom very tidy. Definitely recommended.”",
+  "tr": "“Az önce 2 kişi gelip banyoma bir fan taktı. İyi iş çıkardılar ve banyoyu çok temiz bıraktılar. Kesinlikle tavsiye ederim.”",
+  "ar": "”جاء رجلان للتو لتركيب مروحة في حمامي. قاما بعمل جيد وتركا الحمام مرتباً جداً. أنصح بهم بالتأكيد.“",
+  "pl": "„Właśnie przyszło 2 mężczyzn zamontować wentylator w mojej łazience. Wykonali dobrą pracę i zostawili łazienkę w dużym porządku. Zdecydowanie polecam.”",
+  "de": "„Gerade kamen 2 Männer, um einen Lüfter in meinem Bad einzubauen. Sie haben gute Arbeit geleistet und das Bad sehr ordentlich hinterlassen. Sehr zu empfehlen.“"
  },
  "rev.2.tag": {
-  "nl": "Groepenkast",
-  "en": "Fuse box",
-  "tr": "Sigorta panosu",
-  "ar": "لوحة التوزيع",
-  "pl": "Rozdzielnica",
-  "de": "Sicherungskasten"
+  "nl": "Badkamerventilator",
+  "en": "Bathroom fan",
+  "tr": "Banyo fanı",
+  "ar": "مروحة الحمام",
+  "pl": "Wentylator łazienkowy",
+  "de": "Badlüfter"
  },
  "rev.3": {
-  "nl": "“Nieuwe stopcontacten en verlichting laten plaatsen. Alles strak afgewerkt en schoon achtergelaten.”",
-  "en": "“We had new sockets and lighting installed. Everything was neatly finished and left spotless.”",
-  "tr": "“Yeni prizler ve aydınlatma yaptırdık. Her şey özenli tamamlandı ve temiz bırakıldı.”",
-  "ar": "”ركّبوا مقابس جديدة وإضاءة. كان التشطيب أنيقاً وتركوا المكان نظيفاً.“",
-  "pl": "„Zamontowano nowe gniazdka i oświetlenie. Wszystko starannie wykończone i zostawione w czystości.”",
-  "de": "„Neue Steckdosen und Beleuchtung montieren lassen. Alles sauber ausgeführt und ordentlich hinterlassen.“"
+  "nl": "“Alles is top opgelost.”",
+  "en": "“Everything was solved perfectly.”",
+  "tr": "“Her şey harika çözüldü.”",
+  "ar": "”تم حل كل شيء بشكل ممتاز.“",
+  "pl": "„Wszystko zostało świetnie rozwiązane.”",
+  "de": "„Alles wurde top gelöst.“"
  },
  "rev.3.tag": {
-  "nl": "Verlichting",
-  "en": "Lighting",
-  "tr": "Aydınlatma",
-  "ar": "إضاءة",
-  "pl": "Oświetlenie",
-  "de": "Beleuchtung"
+  "nl": "Reparatie",
+  "en": "Repair",
+  "tr": "Onarım",
+  "ar": "إصلاح",
+  "pl": "Naprawa",
+  "de": "Reparatur"
  },
  "partners": {
   "nl": "Onze partners",
@@ -1808,12 +1808,12 @@
   "de": "Auf Deutsch wechseln"
  },
  "rev.num": {
-  "nl": "4,9",
-  "en": "4.9",
-  "tr": "4,9",
-  "ar": "4.9",
-  "pl": "4,9",
-  "de": "4,9"
+  "nl": "4,8",
+  "en": "4.8",
+  "tr": "4,8",
+  "ar": "4.8",
+  "pl": "4,8",
+  "de": "4,8"
  },
  "contact.email": {
   "nl": "E-mail",
@@ -2046,5 +2046,13 @@
   "ar": "اللغة",
   "pl": "Język",
   "de": "Sprache"
+ },
+ "rev.src": {
+  "nl": "Google-review",
+  "en": "Google review, translated",
+  "tr": "Google yorumu, çeviri",
+  "ar": "تقييم على Google، مترجم",
+  "pl": "Opinia w Google, tłumaczenie",
+  "de": "Google-Bewertung, übersetzt"
  }
 }
