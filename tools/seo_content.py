@@ -326,8 +326,8 @@ PAGES = [
         "slug": "groepenkast-vervangen-rotterdam",
         "short": "Groepenkast vervangen",
         "sub": "Nieuwe kast met hoofdschakelaar, aardlek en ruimte voor later.",
-        "title": "Groepenkast vervangen Rotterdam | Nieuwe meterkast",
-        "desc": "Oude groepenkast met draaistoppen of zonder aardlek? Wij plaatsen een nieuwe groepenkast in Rotterdam en omgeving, met hoofdschakelaar en ruimte voor later.",
+        "title": "Groepenkast vervangen of plaatsen Rotterdam | AlleKlussers",
+        "desc": "Nieuwe groepenkast of meterkast laten plaatsen in Rotterdam? Wij vervangen oude kasten met draaistoppen of zonder aardlekschakelaar. Duidelijke prijs vooraf.",
         "service": "Groepenkast vervangen en nieuwe groepenkast plaatsen",
         "char": "kastje",
         "say": "“Meer groepen nodig? Ik regel het.”",
@@ -348,7 +348,7 @@ PAGES = [
 </ul>
 
 <h2>Meterkast of groepenkast <em>plaatsen of vervangen?</em></h2>
-<p>De meterkast is de ruimte of de kast in de gang waar alles samenkomt: de aansluiting, de meter en de groepenkast. De groepenkast is het deel met de schakelaars en de groepen. Wie een nieuwe meterkast wil laten plaatsen of de meterkast wil vervangen, bedoelt dus meestal de groepenkast, en die plaatsen wij. De aansluiting en de meter blijven van de netbeheerder. Heeft u juist meer vermogen nodig, bijvoorbeeld 3-fase, dan leest u verder bij <a href="/meterkast-verzwaren-rotterdam/">meterkast verzwaren</a>.</p>
+<p>De meterkast is de ruimte of de kast in de gang waar alles samenkomt: de aansluiting, de meter en de groepenkast. De groepenkast is het deel met de schakelaars en de groepen. Wie een nieuwe meterkast wil laten plaatsen of de meterkast wil vervangen, bedoelt dus meestal de groepenkast. Een nieuwe groepenkast plaatsen of een oude vervangen, dat doen wij. De aansluiting en de meter blijven van de netbeheerder. Heeft u juist meer vermogen nodig, bijvoorbeeld 3-fase, dan leest u verder bij <a href="/meterkast-verzwaren-rotterdam/">meterkast verzwaren</a>.</p>
 
 <h2 id="oud">Hoe oud is <em>uw groepenkast?</em></h2>
 <p>Groepenkasten van voor ongeveer 1975 hebben vrijwel nooit een aardlekschakelaar, en de 1-fase kasten uit die tijd hebben meestal ook geen hoofdschakelaar. Zo herkent u een oude kast:</p>
@@ -434,14 +434,14 @@ PAGES = [
         "slug": "groep-bijplaatsen-rotterdam",
         "short": "Groepenkast uitbreiden",
         "sub": "Extra groep of aardlekschakelaar, voor droger, inductie of laadpaal.",
-        "title": "Groepenkast uitbreiden Rotterdam | Extra groep | AlleKlussers",
-        "desc": "Groepenkast uitbreiden in Rotterdam: een extra groep, aardlekautomaat of extra rij in uw meterkast. Eerst kijken of het past, volgens NEN 1010. Prijs vooraf.",
+        "title": "Groepenkast of meterkast uitbreiden Rotterdam | Extra groep",
+        "desc": "Groepenkast of meterkast uitbreiden in Rotterdam: een extra groep, aardlekautomaat of extra rij. Eerst kijken of het past, volgens NEN 1010. Prijs vooraf.",
         "service": "Groepenkast uitbreiden en extra groep bijplaatsen",
         "char": "stekkie",
         "say": "“Eén groep te weinig? Ik zet er een bij.”",
         "eyebrow": "Groep bijplaatsen",
         "h1": "Groepenkast uitbreiden in <em>Rotterdam.</em>",
-        "lede": "Meer groepen nodig voor een droger, inductie, een laadpaal of een zolderkamer? Vaak kan uw bestaande groepenkast worden uitgebreid met een extra groep, een aardlekautomaat of een extra rij.",
+        "lede": "Meterkast uitbreiden voor een droger, inductie, een laadpaal of een zolderkamer? Vaak kan uw bestaande groepenkast worden uitgebreid met een extra groep, een aardlekautomaat of een extra rij.",
         "body": """
 <h2>Waarom een groep <em>doorslaat.</em></h2>
 <p>Een gewone groep in de meterkast is beveiligd met 16 ampère. Op 230 volt is dat samen ongeveer 3.680 watt. Een wasmachine die het water opwarmt, een droger, een vaatwasser of een oven vraagt elk al snel 2.000 watt of meer. Staan er twee van deze apparaten op dezelfde groep en draaien ze tegelijk, dan schakelt de installatieautomaat uit. Dat is geen defect, maar bescherming: zo wordt de bedrading niet te warm.</p>
@@ -551,7 +551,7 @@ PAGES = [
 <ul class="checks">
   <li>{check}<span><strong>Een dubbele schakelaar met één hendel</strong> en een rond stopcontact met vijf gaatjes in de keuken: u heeft al een kookgroep. Dan is aansluiten vaak alleen de kookplaat monteren, een perilex-stekker aan het snoer zetten en testen.</span></li>
   <li>{check}<span><strong>Geen kookgroep,</strong> wat vaak voorkomt in woningen waar altijd op gas is gekookt: dan plaatsen we een kookgroep in de groepenkast en trekken we een nieuwe kabel naar de keuken.</span></li>
-  <li>{check}<span><strong>Een volle of oude groepenkast,</strong> met draaistoppen of zonder plek voor een extra groep: dan moet de kast eerst worden <a href="/groepenkast-vervangen-rotterdam/">uitgebreid of vervangen</a>.</span></li>
+  <li>{check}<span><strong>Een volle of oude groepenkast,</strong> met draaistoppen of zonder plek voor een extra groep: dan moet de kast eerst worden <a href="/groep-bijplaatsen-rotterdam/">uitgebreid</a> of <a href="/groepenkast-vervangen-rotterdam/">vervangen</a>.</span></li>
 </ul>
 <p>Stuur ons een foto van uw meterkast en het typeplaatje of de productpagina van uw kookplaat. Dan zien we meestal al wat er nodig is.</p>
 
@@ -720,7 +720,7 @@ PAGES = [
         "h1": "Meterkast verzwaren in <em>Rotterdam.</em>",
         "lede": "Warmtepomp, inductie of een laadpaal op komst? Dan vraagt u zich af of uw aansluiting zwaarder moet. Wij rekenen eerst uit wat u nodig heeft, en maken uw meterkast klaar als verzwaren echt nodig is.",
         "body": """
-<div class="note-box"><p><strong>Bedoelt u meer groepen?</strong> Met ‘meterkast uitbreiden’ bedoelen de meeste mensen extra groepen in de groepenkast. Dat is geen verzwaring: het gebeurt in uw eigen installatie, achter de meter, en de netbeheerder is er niet voor nodig. Zie <a href="/groep-bijplaatsen-rotterdam/">groepenkast uitbreiden</a>. Op deze pagina gaat het over een zwaardere aansluiting.</p></div>
+<div class="note-box"><p><strong>Heeft u alleen meer groepen nodig?</strong> Dan hoeft uw aansluiting niet zwaarder. Kijk bij <a href="/groep-bijplaatsen-rotterdam/">meterkast of groepenkast uitbreiden</a>. Op deze pagina gaat het over een zwaardere aansluiting van de netbeheerder.</p></div>
 
 <h2>Welke aansluiting <em>heeft u nu?</em></h2>
 <p>In uw meterkast zitten vóór de meter de verzegelde hoofdzekeringen van de netbeheerder. Ziet u er één, dan heeft u een 1-fase aansluiting; zijn het er drie, dan heeft u 3-fase. Het getal erop is het aantal ampère. Staat het er niet duidelijk op, kijk dan op de jaarafrekening van uw energieleverancier, of stuur ons een foto.</p>
@@ -1091,7 +1091,7 @@ PAGES = [
 
 <div class="note-box"><p><strong>Druk richting 2027.</strong> Veel mensen willen hun batterij vóór 1 januari 2027 regelen. Plan daarom op tijd, dan voorkomt u wachttijden.</p></div>
 
-<p>Moet uw groepenkast eerst worden vervangen of uitgebreid? Lees meer over <a href="/groepenkast-vervangen-rotterdam/">groepenkast vervangen in Rotterdam</a>. Twijfelt u nog of een batterij loont? Lees eerst <a href="/salderen-stopt-2027/">wat het einde van salderen betekent</a>.</p>
+<p>Moet uw groepenkast eerst worden vervangen of uitgebreid? Lees meer over <a href="/groepenkast-vervangen-rotterdam/">groepenkast vervangen in Rotterdam</a> of <a href="/groep-bijplaatsen-rotterdam/">groepenkast uitbreiden</a>. Twijfelt u nog of een batterij loont? Lees eerst <a href="/salderen-stopt-2027/">wat het einde van salderen betekent</a>.</p>
 """,
         "faq": [
             ("Heb ik na 2027 een thuisbatterij nodig?",
@@ -1133,7 +1133,7 @@ PAGES = [
   <li>{check}<span><strong>Testen en uitleg,</strong> zodat u weet welke groep bij de batterij hoort.</span></li>
 </ul>
 
-<div class="note-box"><p><strong>Groepenkast vol?</strong> Dan breiden we hem uit of adviseren we een nieuwe. Lees meer over <a href="/groepenkast-vervangen-rotterdam/">groepenkast vervangen</a>. Overweegt u een grotere, vaste batterij? Kijk dan bij <a href="/thuisbatterij-aansluiten-rotterdam/">meterkast klaar voor een thuisbatterij</a>.</p></div>
+<div class="note-box"><p><strong>Groepenkast vol?</strong> Dan kunnen we de <a href="/groep-bijplaatsen-rotterdam/">groepenkast uitbreiden</a> of adviseren we een nieuwe. Lees meer over <a href="/groepenkast-vervangen-rotterdam/">groepenkast vervangen</a>. Overweegt u een grotere, vaste batterij? Kijk dan bij <a href="/thuisbatterij-aansluiten-rotterdam/">meterkast klaar voor een thuisbatterij</a>.</p></div>
 
 <h2>Zo <em>werkt het.</em></h2>
 <p>Stuur ons via WhatsApp een foto van uw meterkast en vertel waar de batterij komt te staan. U krijgt binnen 24 uur reactie en een duidelijke prijs vooraf. Meestal is het werk binnen een dagdeel klaar.</p>
@@ -1811,7 +1811,7 @@ PAGES = [
 <ul class="checks">
   <li>{check}<span><strong>Storingen bij huurders.</strong> Valt de stroom uit of slaat de <a href="/aardlekschakelaar-rotterdam/">aardlekschakelaar</a> steeds door? We zijn 24/7 bereikbaar, plannen direct met de huurder en zoeken de oorzaak.</span></li>
   <li>{check}<span><strong>Controle bij mutatie.</strong> Tussen twee huurders in de installatie laten nakijken, zodat de nieuwe huurder in een veilige woning start. Lees meer over <a href="/elektra-keuring-rotterdam/">keuring van de installatie</a>.</span></li>
-  <li>{check}<span><strong>Groepenkasten en bedrading.</strong> Een verouderde kast of oude bedrading vervangen, of <a href="/groepenkast-vervangen-rotterdam/">extra groepen</a> voor inductie of een warmtepomp bij een renovatie.</span></li>
+  <li>{check}<span><strong>Groepenkasten en bedrading.</strong> Een <a href="/groepenkast-vervangen-rotterdam/">verouderde kast</a> of oude bedrading vervangen, of <a href="/groep-bijplaatsen-rotterdam/">extra groepen</a> voor inductie of een warmtepomp bij een renovatie.</span></li>
   <li>{check}<span><strong>Algemene ruimten.</strong> Verlichting en stopcontacten in het trappenhuis, de galerij, de bergingen of de fietsenstalling.</span></li>
   <li>{check}<span><strong>Laadpalen voor VvE's.</strong> We kijken vooraf wat de installatie aankan en maken een offerte die u in de vergadering kunt bespreken. Zie <a href="/laadpaal-installeren-rotterdam/">laadpaal installeren</a>.</span></li>
 </ul>
