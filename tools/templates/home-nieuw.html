@@ -43,14 +43,16 @@
 
   <!-- Eerste scherm -->
   <section class="held donker" id="top" aria-labelledby="home-title">
-    <div class="held__foto"><picture><source media="(max-width: 640px)" srcset="/img/hero-m.webp" width="1000" height="750"><img src="/img/hero.webp" width="1400" height="1050" alt="Elektricien van AlleKlussers aan het werk" data-i18n-attr="alt:hero.photoAlt" fetchpriority="high"></picture></div>
-    <div class="w held__vak"><div class="held__in">
-      <p class="held__oog" data-i18n="hero.eyebrow">Elektricien in Rotterdam</p>
-      <h1 id="home-title" data-i18n="hero.title">Uw elektra, <em>zonder gedoe.</em></h1>
-      <p class="held__intro" data-i18n="hero.lede">Storingen, groepenkasten, verlichting, bedrading en veilige installaties — snel, veilig en netjes afgewerkt.</p>
-      <div class="held__knoppen"><a class="knop knop--amber" href="tel:+31685484000" data-cta="hero"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Bel direct</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a><a class="knop knop--donker" href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20" data-i18n-attr="href:wa.href" data-cta="hero" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--donker" href="#offerte" data-i18n="cta.quote">Offerte aanvragen</a></div>
-      <ul class="held__feiten"><li class="breed"><a href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer"><svg class="sterren" width="130" height="26" viewBox="0 0 130 26" aria-hidden="true"><use href="#sterren"/></svg><span><b><span data-i18n="rev.num">4,8</span> / 5</b> <span data-i18n="h.google">op Google</span></span></a></li><li><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="lp.b1">Duidelijke prijs vooraf</span></li><li class="smal"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="top.insured">Verzekerde vakmensen</span></li></ul>
-    </div></div>
+    <div class="w held__grid">
+      <div class="held__in">
+        <p class="held__oog" data-i18n="hero.eyebrow">Elektricien in Rotterdam</p>
+        <h1 id="home-title" data-i18n="hero.title">Uw elektra, <em>zonder gedoe.</em></h1>
+        <p class="held__intro" data-i18n="hero.lede">Storingen, groepenkasten, verlichting, bedrading en veilige installaties — snel, veilig en netjes afgewerkt.</p>
+        <div class="held__knoppen"><a class="knop knop--amber" href="tel:+31685484000" data-cta="hero"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Bel direct</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a><a class="knop knop--donker" href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20" data-i18n-attr="href:wa.href" data-cta="hero" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--donker" href="#offerte" data-i18n="cta.quote">Offerte aanvragen</a></div>
+        <ul class="held__feiten"><li class="breed"><a href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer"><svg class="sterren" width="130" height="26" viewBox="0 0 130 26" aria-hidden="true"><use href="#sterren"/></svg><span><b><span data-i18n="rev.num">4,8</span> / 5</b> <span data-i18n="h.google">op Google</span></span></a></li><li><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="lp.b1">Duidelijke prijs vooraf</span></li><li class="smal"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="top.insured">Verzekerde vakmensen</span></li></ul>
+      </div>
+      <div class="held__kader"><picture><source media="(max-width: 640px)" srcset="/img/hero-m.webp" width="1000" height="750"><img src="/img/hero.webp" width="1400" height="1050" alt="Elektricien van AlleKlussers aan het werk" data-i18n-attr="alt:hero.photoAlt" fetchpriority="high"></picture><p class="held__stempel"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="h.heroBadge">Verzekerde vakmensen · Werken volgens NEN 1010</span></p></div>
+    </div>
   </section>
 
   <!-- Snel kiezen: zet ook het soort werk in het formulier (data-service, assets/site.js) -->
@@ -219,9 +221,9 @@
 </div></footer>
 
 <!-- Vaste balk op de telefoon, zodra de knoppen bovenaan uit beeld zijn -->
-<div class="balk donker"><a class="knop knop--donker" href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20" data-i18n-attr="href:wa.href" data-cta="mbar" target="_blank" rel="noopener noreferrer"><svg class="ic" width="25" height="25" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--amber" href="tel:+31685484000" data-cta="mbar"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span data-i18n="lp.call">Bel direct</span></a></div>
+<div class="balk donker"><button type="button" class="knop knop--wa" data-open-hulp aria-expanded="false" aria-controls="hulp-kaart"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</button><a class="knop knop--amber" href="tel:+31685484000" data-cta="mbar"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span data-i18n="lp.call">Bel direct</span></a></div>
 
-<!-- Zwevend contact (computer): bellen en WhatsApp zonder opdringerige bot -->
+<!-- Zwevend contact (computer en telefoon): WhatsApp-berichtsjabloon en direct bellen zonder opdringerige bot -->
 <div class="hulp" id="hulp">
   <div class="hulp__kaart" id="hulp-kaart" hidden>
     <div class="hulp__kop">
@@ -229,13 +231,21 @@
       <button type="button" class="hulp__dicht" aria-label="Contactvenster sluiten" data-i18n-attr="aria-label:h.chatClose">×</button>
     </div>
     <div class="hulp__in">
-      <p class="hulp__bericht" data-i18n="h.chatMsg">Goedendag! Waarmee kunnen we u helpen? Bel ons direct of stuur een WhatsApp — graag met een foto van uw meterkast of klus.</p>
+      <p class="hulp__bericht" data-i18n="h.chatMsg">Goedendag! Kies een onderwerp of typ kort uw vraag — dan opent uw bericht direct in WhatsApp. Tip: stuur gerust een foto van uw meterkast mee.</p>
+      <div class="hulp__chips">
+        <button type="button" class="hulp__chip" aria-pressed="false" data-msg="Hallo AlleKlussers, ik heb een storing in mijn elektra. Mijn postcode is: " data-i18n="h.chatT1" data-i18n-attr="data-msg:h.chatM1">Storing / spoed</button>
+        <button type="button" class="hulp__chip" aria-pressed="false" data-msg="Hallo AlleKlussers, ik wil graag een offerte voor mijn groepenkast. Mijn postcode is: " data-i18n="h.chatT2" data-i18n-attr="data-msg:h.chatM2">Groepenkast</button>
+        <button type="button" class="hulp__chip" aria-pressed="false" data-msg="Hallo AlleKlussers, ik wil graag verlichting of een stopcontact laten plaatsen. Mijn postcode is: " data-i18n="h.chatT3" data-i18n-attr="data-msg:h.chatM3">Lamp / stopcontact</button>
+        <button type="button" class="hulp__chip" aria-pressed="false" data-msg="Hallo AlleKlussers, ik heb een vraag over elektra: " data-i18n="h.chatT4" data-i18n-attr="data-msg:h.chatM4">Andere vraag</button>
+      </div>
+      <label class="sr-only" for="hulp-veld" data-i18n="h.chatLabel">Uw bericht voor WhatsApp</label>
+      <textarea class="hulp__veld" id="hulp-veld" rows="3" placeholder="Typ hier kort uw vraag en postcode…" data-i18n-attr="placeholder:h.chatPh"></textarea>
+      <a class="knop knop--wa hulp__stuur" href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20" data-default="Hallo AlleKlussers, ik heb een vraag over elektra: " data-i18n-attr="href:wa.href,data-default:h.chatM4" data-cta="float" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.chatSend">Open in WhatsApp</span></a>
       <a class="knop knop--amber" href="tel:+31685484000" data-cta="float"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Bel direct</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a>
-      <a class="knop knop--wa" href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20" data-i18n-attr="href:wa.href" data-cta="float" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.wa">Stuur een WhatsApp</span></a>
       <a class="hulp__offerte" href="#offerte"><span data-i18n="h.chatQuote">Of vraag vrijblijvend een offerte aan</span><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#u-pijl"/></svg></a>
     </div>
   </div>
-  <button type="button" class="hulp__knop" aria-expanded="false" aria-controls="hulp-kaart"><span class="hulp__stip" aria-hidden="true"></span><svg class="ic ic--bel" width="20" height="20" aria-hidden="true"><use href="#u-bel"/></svg><svg class="ic ic--wa" width="22" height="22" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.chatBtn">Bel of WhatsApp</span></button>
+  <button type="button" class="hulp__knop" aria-expanded="false" aria-controls="hulp-kaart" aria-label="Bel of WhatsApp" data-i18n-attr="aria-label:h.chatBtn"><span class="hulp__stip" aria-hidden="true"></span><svg class="ic ic--bel" width="20" height="20" aria-hidden="true"><use href="#u-bel"/></svg><svg class="ic ic--wa" width="22" height="22" aria-hidden="true"><use href="#u-wa"/></svg><span class="hulp__tekst" data-i18n="h.chatBtn">Bel of WhatsApp</span></button>
 </div>
 
 {{I18N}}

@@ -113,6 +113,60 @@
       "publisher": {
         "@id": "https://www.alleklussers.nl/#business"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.alleklussers.nl/ar/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ما الأعمال التي تقدمها AlleKlussers؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AlleKlussers شركة كهرباء متخصصة في روتردام وما حولها. ننفذ أعمال الكهرباء فقط: إصلاح الأعطال، استبدال أو توسيع لوحات التوزيع، توصيل مواقد الحث وPerilex، شواحن السيارات الكهربائية، الإضاءة، المقابس وفحوصات السلامة الكهربائية للمنازل والمؤجرين والشركات."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "في أي مناطق تعملون؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "في جميع أنحاء روتردام، بما في ذلك Rotterdam-Zuid وPrins Alexander وHoogvliet، وكذلك Schiedam وVlaardingen وCapelle aan den IJssel وBarendrecht وRidderkerk وKrimpen aan den IJssel وAlbrandswaard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل أنتم متاحون على مدار الساعة عند حدوث عطل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. اتصلوا على 06 8548 4000 أو أرسلوا رسالة واتساب، ويفضّل مع صورة للوحة الكهرباء، وسنخبركم فوراً بمدى سرعة وصولنا."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "متى أحصل على السعر؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "اتصلوا بنا أو أرسلوا بضع صور ووصفاً قصيراً عبر واتساب أو نموذج عرض السعر. ستحصلون على رد خلال 24 ساعة مع سعر واضح مسبقاً حتى تعرفوا التكلفة قبل البدء."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تعملون وفق معايير السلامة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. نعمل وفق معيار NEN 1010 الهولندي لسلامة التمديدات الكهربائية في المنازل والمنشآت."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "انقطعت الكهرباء. ماذا أفعل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تحققوا أولاً مما إذا كانت الكهرباء مقطوعة لدى الجيران أيضاً؛ حينها يكون العطل في الشبكة العامة وتُتصلون بالرقم الوطني 0800-9009. أما إذا كان الانقطاع لديكم فقط فافحصوا لوحة الكهرباء لمعرفة القاطع الذي نزل. عرض خطوات التعامل مع انقطاع الكهرباء."
+          }
+        }
+      ]
     }
   ]
 }
@@ -124,7 +178,7 @@
   <link rel="preload" as="image" href="/img/hero-m.webp" type="image/webp" media="(max-width: 640px)" fetchpriority="high" />
   <link rel="preload" as="image" href="/img/hero.webp" type="image/webp" media="(min-width: 641px)" fetchpriority="high" />
 
-  <link rel="stylesheet" href="/assets/home.css?v=d34553f3fb" />
+  <link rel="stylesheet" href="/assets/home.css?v=cd67e164e2" />
   <script>
     // Same test as offerLanguage() in assets/site.js: keep room for its bar, so the page does not jump.
     (function(d){var w=null;try{w=localStorage.getItem('ak_lang');if(sessionStorage.getItem('ak_offer')==='1')return}catch(e){}
@@ -162,14 +216,16 @@
 
   <!-- Eerste scherm -->
   <section class="held donker" id="top" aria-labelledby="home-title">
-    <div class="held__foto"><picture><source media="(max-width: 640px)" srcset="/img/hero-m.webp" width="1000" height="750"><img src="/img/hero.webp" width="1400" height="1050" alt="كهربائي AlleKlussers أثناء العمل" data-i18n-attr="alt:hero.photoAlt" fetchpriority="high"></picture></div>
-    <div class="w held__vak"><div class="held__in">
-      <p class="held__oog" data-i18n="hero.eyebrow">كهربائي في روتردام</p>
-      <h1 id="home-title" data-i18n="hero.title">أعمال الكهرباء لديكم، <em>دون عناء.</em></h1>
-      <p class="held__intro" data-i18n="hero.lede">أعطال، لوحات توزيع، إضاءة، تمديدات وتركيبات آمنة — بسرعة وأمان وإتقان.</p>
-      <div class="held__knoppen"><a class="knop knop--amber" href="tel:+31685484000" data-cta="hero"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">اتصلوا الآن</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a><a class="knop knop--donker" href="https://wa.me/31685484000?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20AlleKlussers%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1.%20%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9%3A%20" data-i18n-attr="href:wa.href" data-cta="hero" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--donker" href="#offerte" data-i18n="cta.quote">اطلب عرض سعر</a></div>
-      <ul class="held__feiten"><li class="breed"><a href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer"><svg class="sterren" width="130" height="26" viewBox="0 0 130 26" aria-hidden="true"><use href="#sterren"/></svg><span><b><span data-i18n="rev.num">4.8</span> / 5</b> <span data-i18n="h.google">على Google</span></span></a></li><li><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="lp.b1">سعر واضح مسبقاً</span></li><li class="smal"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="top.insured">فنيون مؤمَّنون</span></li></ul>
-    </div></div>
+    <div class="w held__grid">
+      <div class="held__in">
+        <p class="held__oog" data-i18n="hero.eyebrow">كهربائي في روتردام</p>
+        <h1 id="home-title" data-i18n="hero.title">أعمال الكهرباء لديكم، <em>دون عناء.</em></h1>
+        <p class="held__intro" data-i18n="hero.lede">أعطال، لوحات توزيع، إضاءة، تمديدات وتركيبات آمنة — بسرعة وأمان وإتقان.</p>
+        <div class="held__knoppen"><a class="knop knop--amber" href="tel:+31685484000" data-cta="hero"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">اتصلوا الآن</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a><a class="knop knop--donker" href="https://wa.me/31685484000?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20AlleKlussers%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1.%20%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9%3A%20" data-i18n-attr="href:wa.href" data-cta="hero" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--donker" href="#offerte" data-i18n="cta.quote">اطلب عرض سعر</a></div>
+        <ul class="held__feiten"><li class="breed"><a href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer"><svg class="sterren" width="130" height="26" viewBox="0 0 130 26" aria-hidden="true"><use href="#sterren"/></svg><span><b><span data-i18n="rev.num">4.8</span> / 5</b> <span data-i18n="h.google">على Google</span></span></a></li><li><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="lp.b1">سعر واضح مسبقاً</span></li><li class="smal"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="top.insured">فنيون مؤمَّنون</span></li></ul>
+      </div>
+      <div class="held__kader"><picture><source media="(max-width: 640px)" srcset="/img/hero-m.webp" width="1000" height="750"><img src="/img/hero.webp" width="1400" height="1050" alt="كهربائي AlleKlussers أثناء العمل" data-i18n-attr="alt:hero.photoAlt" fetchpriority="high"></picture><p class="held__stempel"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="h.heroBadge">فنيون مؤمَّنون · عمل وفق معيار NEN 1010</span></p></div>
+    </div>
   </section>
 
   <!-- Snel kiezen: zet ook het soort werk in het formulier (data-service, assets/site.js) -->
@@ -294,6 +350,19 @@
     <div class="reviews"><figure class="review review--groot"><blockquote data-i18n="rev.2">”جاء رجلان للتو لتركيب مروحة في حمامي. قاما بعمل جيد وتركا الحمام مرتباً جداً. أنصح بهم بالتأكيد.“</blockquote><figcaption><b>Christian H.</b><span data-i18n="rev.2.tag">مروحة الحمام</span>, <span data-i18n="rev.src">تقييم على Google، مترجم</span></figcaption></figure><figure class="review"><blockquote data-i18n="rev.1">”كهربائي لطيف وودود جداً، خدمة جيدة وغير مكلفة.“</blockquote><figcaption><b>Ruben</b><span data-i18n="rev.1.tag">الخدمة</span>, <span data-i18n="rev.src">تقييم على Google، مترجم</span></figcaption></figure><figure class="review"><blockquote data-i18n="rev.3">”تم حل كل شيء بشكل ممتاز.“</blockquote><figcaption><b>Brutus</b><span data-i18n="rev.3.tag">إصلاح</span>, <span data-i18n="rev.src">تقييم على Google، مترجم</span></figcaption></figure></div>
   </div></section>
 
+  <!-- Vragen (NL: tools/templates/home-faq-nl.html, overige talen: tools/i18n.json h.faq.*) -->
+  <section class="w deel deel--vragen" id="faq" aria-labelledby="home-faq">
+    <div class="vragen__kop"><h2 class="kop2" id="home-faq" data-i18n="h.faq.title">الأسئلة <em>الشائعة.</em></h2><p class="niet-tel" data-i18n="h.faq.sub">لم تجدوا سؤالكم هنا؟ اتصلوا بنا بكل سرور.</p><a class="knop knop--zwart breed" href="tel:+31685484000" data-cta="faq"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></div>
+    <div class="vragen">
+      <details><summary>ما الأعمال التي تقدمها AlleKlussers؟<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>AlleKlussers شركة كهرباء متخصصة في روتردام وما حولها. ننفذ أعمال الكهرباء فقط: إصلاح الأعطال، استبدال أو توسيع لوحات التوزيع، توصيل مواقد الحث وPerilex، شواحن السيارات الكهربائية، الإضاءة، المقابس وفحوصات السلامة الكهربائية للمنازل والمؤجرين والشركات.</p></details>
+      <details><summary>في أي مناطق تعملون؟<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>في جميع أنحاء روتردام، بما في ذلك Rotterdam-Zuid وPrins Alexander وHoogvliet، وكذلك Schiedam وVlaardingen وCapelle aan den IJssel وBarendrecht وRidderkerk وKrimpen aan den IJssel وAlbrandswaard.</p></details>
+      <details><summary>هل أنتم متاحون على مدار الساعة عند حدوث عطل؟<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>نعم. اتصلوا على 06 8548 4000 أو أرسلوا رسالة واتساب، ويفضّل مع صورة للوحة الكهرباء، وسنخبركم فوراً بمدى سرعة وصولنا.</p></details>
+      <details><summary>متى أحصل على السعر؟<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>اتصلوا بنا أو أرسلوا بضع صور ووصفاً قصيراً عبر واتساب أو نموذج عرض السعر. ستحصلون على رد خلال 24 ساعة مع سعر واضح مسبقاً حتى تعرفوا التكلفة قبل البدء.</p></details>
+      <details><summary>هل تعملون وفق معايير السلامة؟<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>نعم. نعمل وفق معيار NEN 1010 الهولندي لسلامة التمديدات الكهربائية في المنازل والمنشآت.</p></details>
+      <details><summary>انقطعت الكهرباء. ماذا أفعل؟<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>تحققوا أولاً مما إذا كانت الكهرباء مقطوعة لدى الجيران أيضاً؛ حينها يكون العطل في الشبكة العامة وتُتصلون بالرقم الوطني 0800-9009. أما إذا كان الانقطاع لديكم فقط فافحصوا لوحة الكهرباء لمعرفة القاطع الذي نزل. <a href="/ar/electrical-fault-rotterdam/">عرض خطوات التعامل مع انقطاع الكهرباء</a>.</p></details>
+    </div>
+  </section>
+
   <!-- Regio -->
   <section class="w deel deel--twee deel--regio" id="regio" aria-labelledby="home-area">
     <div><h2 class="kop2 kop2--regio" id="home-area" data-i18n="h.area">وفي المنطقة المحيطة أيضاً.</h2><p class="niet-tel" data-i18n="h.area.d">نعمل في جميع أنحاء روتردام والبلدات المحيطة بها.</p><ul class="plaatsen"><li><a href="/ar/electrician-rotterdam/">Rotterdam</a></li><li><a href="/ar/electrician-rotterdam-zuid/">Rotterdam-Zuid</a></li><li><a href="/ar/electrician-prins-alexander/">Prins Alexander</a></li><li><a href="/ar/electrician-hoogvliet/">Hoogvliet</a></li><li><a href="/ar/electrician-schiedam/">Schiedam</a></li><li><a href="/ar/electrician-vlaardingen/">Vlaardingen</a></li><li><a href="/ar/electrician-capelle-aan-den-ijssel/">Capelle aan den IJssel</a></li><li><a href="/ar/electrician-barendrecht/">Barendrecht</a></li><li><a href="/ar/electrician-ridderkerk/">Ridderkerk</a></li><li><a href="/ar/electrician-krimpen-aan-den-ijssel/">Krimpen aan den IJssel</a></li><li><a href="/ar/electrician-albrandswaard/">Albrandswaard</a></li></ul></div>
@@ -338,9 +407,9 @@
 </div></footer>
 
 <!-- Vaste balk op de telefoon, zodra de knoppen bovenaan uit beeld zijn -->
-<div class="balk donker"><a class="knop knop--donker" href="https://wa.me/31685484000?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20AlleKlussers%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1.%20%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9%3A%20" data-i18n-attr="href:wa.href" data-cta="mbar" target="_blank" rel="noopener noreferrer"><svg class="ic" width="25" height="25" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--amber" href="tel:+31685484000" data-cta="mbar"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span data-i18n="lp.call">اتصلوا الآن</span></a></div>
+<div class="balk donker"><button type="button" class="knop knop--wa" data-open-hulp aria-expanded="false" aria-controls="hulp-kaart"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</button><a class="knop knop--amber" href="tel:+31685484000" data-cta="mbar"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span data-i18n="lp.call">اتصلوا الآن</span></a></div>
 
-<!-- Zwevend contact (computer): bellen en WhatsApp zonder opdringerige bot -->
+<!-- Zwevend contact (computer en telefoon): WhatsApp-berichtsjabloon en direct bellen zonder opdringerige bot -->
 <div class="hulp" id="hulp">
   <div class="hulp__kaart" id="hulp-kaart" hidden>
     <div class="hulp__kop">
@@ -348,17 +417,25 @@
       <button type="button" class="hulp__dicht" aria-label="إغلاق نافذة التواصل" data-i18n-attr="aria-label:h.chatClose">×</button>
     </div>
     <div class="hulp__in">
-      <p class="hulp__bericht" data-i18n="h.chatMsg">مرحباً! كيف يمكننا مساعدتكم؟ اتصلوا بنا مباشرة أو أرسلوا رسالة واتساب — ويفضّل إرفاق صورة للوحة الكهرباء أو العمل المطلوب.</p>
+      <p class="hulp__bericht" data-i18n="h.chatMsg">مرحباً! اختاروا موضوعاً أو اكتبوا سؤالكم باختصار — سيفتح مباشرة في واتساب. نصيحة: يمكنكم إرفاق صورة للوحة الكهرباء.</p>
+      <div class="hulp__chips">
+        <button type="button" class="hulp__chip" aria-pressed="false" data-msg="مرحباً AlleKlussers، لدي عطل كهربائي. الرمز البريدي الخاص بي: " data-i18n="h.chatT1" data-i18n-attr="data-msg:h.chatM1">عطل / طوارئ</button>
+        <button type="button" class="hulp__chip" aria-pressed="false" data-msg="مرحباً AlleKlussers، أرغب في عرض سعر للوحة الكهرباء. الرمز البريدي: " data-i18n="h.chatT2" data-i18n-attr="data-msg:h.chatM2">لوحة الكهرباء</button>
+        <button type="button" class="hulp__chip" aria-pressed="false" data-msg="مرحباً AlleKlussers، أرغب في تركيب إضاءة أو مقبس كهرباء. الرمز البريدي: " data-i18n="h.chatT3" data-i18n-attr="data-msg:h.chatM3">إضاءة / مقبس</button>
+        <button type="button" class="hulp__chip" aria-pressed="false" data-msg="مرحباً AlleKlussers، لدي سؤال بخصوص أعمال الكهرباء: " data-i18n="h.chatT4" data-i18n-attr="data-msg:h.chatM4">سؤال آخر</button>
+      </div>
+      <label class="sr-only" for="hulp-veld" data-i18n="h.chatLabel">رسالتكم عبر واتساب</label>
+      <textarea class="hulp__veld" id="hulp-veld" rows="3" placeholder="اكتبوا سؤالكم والرمز البريدي هنا…" data-i18n-attr="placeholder:h.chatPh"></textarea>
+      <a class="knop knop--wa hulp__stuur" href="https://wa.me/31685484000?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20AlleKlussers%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1.%20%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9%3A%20" data-default="مرحباً AlleKlussers، لدي سؤال بخصوص أعمال الكهرباء: " data-i18n-attr="href:wa.href,data-default:h.chatM4" data-cta="float" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.chatSend">فتح في واتساب</span></a>
       <a class="knop knop--amber" href="tel:+31685484000" data-cta="float"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">اتصلوا الآن</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a>
-      <a class="knop knop--wa" href="https://wa.me/31685484000?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20AlleKlussers%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1.%20%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9%3A%20" data-i18n-attr="href:wa.href" data-cta="float" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.wa">أرسلوا رسالة واتساب</span></a>
       <a class="hulp__offerte" href="#offerte"><span data-i18n="h.chatQuote">أو اطلبوا عرض سعر دون التزام</span><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#u-pijl"/></svg></a>
     </div>
   </div>
-  <button type="button" class="hulp__knop" aria-expanded="false" aria-controls="hulp-kaart"><span class="hulp__stip" aria-hidden="true"></span><svg class="ic ic--bel" width="20" height="20" aria-hidden="true"><use href="#u-bel"/></svg><svg class="ic ic--wa" width="22" height="22" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.chatBtn">اتصل أو واتساب</span></button>
+  <button type="button" class="hulp__knop" aria-expanded="false" aria-controls="hulp-kaart" aria-label="اتصل أو واتساب" data-i18n-attr="aria-label:h.chatBtn"><span class="hulp__stip" aria-hidden="true"></span><svg class="ic ic--bel" width="20" height="20" aria-hidden="true"><use href="#u-bel"/></svg><svg class="ic ic--wa" width="22" height="22" aria-hidden="true"><use href="#u-wa"/></svg><span class="hulp__tekst" data-i18n="h.chatBtn">اتصل أو واتساب</span></button>
 </div>
 
 <script>window.AK={"lang": "ar", "t": {"svc.1": "الأعطال والطوارئ", "svc.2": "لوحات التوزيع", "svc.3": "الإضاءة", "svc.4": "المقابس والمفاتيح", "svc.5": "التمديدات والتوصيلات", "svc.6": "الفحص والسلامة", "svc.7": "شواحن السيارات والكهرباء الذكية", "form.other": "أخرى", "form.name": "الاسم", "form.contact": "الهاتف أو البريد الإلكتروني", "form.postcode": "الرمز البريدي", "form.city": "المدينة", "form.type": "نوع العمل", "form.sending": "جارٍ الإرسال…", "form.send": "إرسال الطلب", "msg.intro": "مرحباً AlleKlussers، أود طلب عرض سعر."}, "alt": {"nl": {"url": "/", "text": "Deze website is ook in het Nederlands beschikbaar.", "btn": "Naar Nederlands"}, "en": {"url": "/en/", "text": "This website is also available in English.", "btn": "Switch to English"}, "tr": {"url": "/tr/", "text": "Bu web sitesi Türkçe olarak da mevcut.", "btn": "Türkçe'ye geç"}, "ar": {"url": "/ar/", "text": "هذا الموقع متاح أيضاً باللغة العربية.", "btn": "الانتقال إلى العربية"}, "pl": {"url": "/pl/", "text": "Ta strona jest dostępna również po polsku.", "btn": "Przejdź na polski"}, "de": {"url": "/de/", "text": "Diese Website gibt es auch auf Deutsch.", "btn": "Auf Deutsch wechseln"}}, "hash": {"services": "/ar/electrician-rotterdam/", "references": "/ar/projects/", "about": "/ar/about/", "contact": "/ar/contact/"}};</script>
-<script src="/assets/home.js?v=a685938ac1"></script>
+<script src="/assets/home.js?v=da3962166a"></script>
 <script src="/assets/site.js?v=6febd39cc2"></script>
 <script src="/assets/track.js?v=0fe9bc08cc"></script>
 </body>

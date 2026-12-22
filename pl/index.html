@@ -113,6 +113,60 @@
       "publisher": {
         "@id": "https://www.alleklussers.nl/#business"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.alleklussers.nl/pl/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Czym zajmuje się AlleKlussers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AlleKlussers to elektryk w Rotterdamie i okolicach. Wykonujemy wyłącznie prace elektryczne: usuwanie awarii, wymianę i rozbudowę rozdzielnic, podłączanie indukcji i Perilex, ładowarki EV, oświetlenie, gniazdka oraz przeglądy instalacji — dla domów, wynajmujących, wspólnot VvE i firm."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "W jakich miejscowościach działacie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "W całym Rotterdamie, w tym Rotterdam-Zuid, Prins Alexander i Hoogvliet, a także w Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel i Albrandswaard."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy jesteście dostępni 24/7 w razie awarii?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tak. Zadzwoń pod 06 8548 4000 lub wyślij wiadomość na WhatsApp, najlepiej ze zdjęciem rozdzielnicy. Od razu sprawdzimy, jak szybko możemy przyjechać."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Jak szybko otrzymam wycenę?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zadzwoń do nas albo wyślij kilka zdjęć i krótki opis przez WhatsApp lub formularz. W ciągu 24 godzin otrzymasz odpowiedź z jasną ceną z góry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Czy pracujecie zgodnie z normą?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tak. Pracujemy zgodnie z normą NEN 1010 — holenderskim standardem bezpiecznych instalacji elektrycznych w domach i lokalach użytkowych."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zniknął prąd. Co powinienem zrobić?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Najpierw sprawdź, czy sąsiedzi też nie mają prądu. Jeśli tak, to awaria sieci — zadzwoń na krajowy numer alarmowy 0800-9009. Jeśli brak prądu jest tylko u Ciebie, sprawdź w rozdzielnicy, który bezpiecznik wybił. Zobacz instrukcję przy braku prądu."
+          }
+        }
+      ]
     }
   ]
 }
@@ -125,7 +179,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-rustig-latin.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-rustig-italic-latin.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/fonts/manrope-normal-latin.woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/home.css?v=d34553f3fb" />
+  <link rel="stylesheet" href="/assets/home.css?v=cd67e164e2" />
   <script>
     // Same test as offerLanguage() in assets/site.js: keep room for its bar, so the page does not jump.
     (function(d){var w=null;try{w=localStorage.getItem('ak_lang');if(sessionStorage.getItem('ak_offer')==='1')return}catch(e){}
@@ -163,14 +217,16 @@
 
   <!-- Eerste scherm -->
   <section class="held donker" id="top" aria-labelledby="home-title">
-    <div class="held__foto"><picture><source media="(max-width: 640px)" srcset="/img/hero-m.webp" width="1000" height="750"><img src="/img/hero.webp" width="1400" height="1050" alt="Elektryk AlleKlussers przy pracy" data-i18n-attr="alt:hero.photoAlt" fetchpriority="high"></picture></div>
-    <div class="w held__vak"><div class="held__in">
-      <p class="held__oog" data-i18n="hero.eyebrow">Elektryk w Rotterdamie</p>
-      <h1 id="home-title" data-i18n="hero.title">Twoja elektryka <em>bez kłopotów.</em></h1>
-      <p class="held__intro" data-i18n="hero.lede">Awarie, rozdzielnice, oświetlenie, okablowanie i bezpieczne instalacje — szybko, bezpiecznie i starannie wykonane.</p>
-      <div class="held__knoppen"><a class="knop knop--amber" href="tel:+31685484000" data-cta="hero"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Zadzwoń teraz</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a><a class="knop knop--donker" href="https://wa.me/31685484000?text=Dzie%C5%84%20dobry%20AlleKlussers%2C%20mam%20pytanie%20dotycz%C4%85ce%20elektryki.%20Chodzi%20o%3A%20" data-i18n-attr="href:wa.href" data-cta="hero" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--donker" href="#offerte" data-i18n="cta.quote">Poproś o wycenę</a></div>
-      <ul class="held__feiten"><li class="breed"><a href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer"><svg class="sterren" width="130" height="26" viewBox="0 0 130 26" aria-hidden="true"><use href="#sterren"/></svg><span><b><span data-i18n="rev.num">4,8</span> / 5</b> <span data-i18n="h.google">w Google</span></span></a></li><li><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="lp.b1">Jasna cena z góry</span></li><li class="smal"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="top.insured">Ubezpieczeni fachowcy</span></li></ul>
-    </div></div>
+    <div class="w held__grid">
+      <div class="held__in">
+        <p class="held__oog" data-i18n="hero.eyebrow">Elektryk w Rotterdamie</p>
+        <h1 id="home-title" data-i18n="hero.title">Twoja elektryka <em>bez kłopotów.</em></h1>
+        <p class="held__intro" data-i18n="hero.lede">Awarie, rozdzielnice, oświetlenie, okablowanie i bezpieczne instalacje — szybko, bezpiecznie i starannie wykonane.</p>
+        <div class="held__knoppen"><a class="knop knop--amber" href="tel:+31685484000" data-cta="hero"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Zadzwoń teraz</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a><a class="knop knop--donker" href="https://wa.me/31685484000?text=Dzie%C5%84%20dobry%20AlleKlussers%2C%20mam%20pytanie%20dotycz%C4%85ce%20elektryki.%20Chodzi%20o%3A%20" data-i18n-attr="href:wa.href" data-cta="hero" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--donker" href="#offerte" data-i18n="cta.quote">Poproś o wycenę</a></div>
+        <ul class="held__feiten"><li class="breed"><a href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer"><svg class="sterren" width="130" height="26" viewBox="0 0 130 26" aria-hidden="true"><use href="#sterren"/></svg><span><b><span data-i18n="rev.num">4,8</span> / 5</b> <span data-i18n="h.google">w Google</span></span></a></li><li><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="lp.b1">Jasna cena z góry</span></li><li class="smal"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="top.insured">Ubezpieczeni fachowcy</span></li></ul>
+      </div>
+      <div class="held__kader"><picture><source media="(max-width: 640px)" srcset="/img/hero-m.webp" width="1000" height="750"><img src="/img/hero.webp" width="1400" height="1050" alt="Elektryk AlleKlussers przy pracy" data-i18n-attr="alt:hero.photoAlt" fetchpriority="high"></picture><p class="held__stempel"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="h.heroBadge">Ubezpieczeni fachowcy · Praca zgodnie z NEN 1010</span></p></div>
+    </div>
   </section>
 
   <!-- Snel kiezen: zet ook het soort werk in het formulier (data-service, assets/site.js) -->
@@ -295,6 +351,19 @@
     <div class="reviews"><figure class="review review--groot"><blockquote data-i18n="rev.2">„Właśnie przyszło 2 mężczyzn zamontować wentylator w mojej łazience. Wykonali dobrą pracę i zostawili łazienkę w dużym porządku. Zdecydowanie polecam.”</blockquote><figcaption><b>Christian H.</b><span data-i18n="rev.2.tag">Wentylator łazienkowy</span>, <span data-i18n="rev.src">Opinia w Google, tłumaczenie</span></figcaption></figure><figure class="review"><blockquote data-i18n="rev.1">„Bardzo miły i życzliwy elektryk, dobra obsługa i niedrogo.”</blockquote><figcaption><b>Ruben</b><span data-i18n="rev.1.tag">Obsługa</span>, <span data-i18n="rev.src">Opinia w Google, tłumaczenie</span></figcaption></figure><figure class="review"><blockquote data-i18n="rev.3">„Wszystko zostało świetnie rozwiązane.”</blockquote><figcaption><b>Brutus</b><span data-i18n="rev.3.tag">Naprawa</span>, <span data-i18n="rev.src">Opinia w Google, tłumaczenie</span></figcaption></figure></div>
   </div></section>
 
+  <!-- Vragen (NL: tools/templates/home-faq-nl.html, overige talen: tools/i18n.json h.faq.*) -->
+  <section class="w deel deel--vragen" id="faq" aria-labelledby="home-faq">
+    <div class="vragen__kop"><h2 class="kop2" id="home-faq" data-i18n="h.faq.title">Najczęstsze <em>pytania.</em></h2><p class="niet-tel" data-i18n="h.faq.sub">Nie ma tu Twojego pytania? Zadzwoń śmiało.</p><a class="knop knop--zwart breed" href="tel:+31685484000" data-cta="faq"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></div>
+    <div class="vragen">
+      <details><summary>Czym zajmuje się AlleKlussers?<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>AlleKlussers to elektryk w Rotterdamie i okolicach. Wykonujemy wyłącznie prace elektryczne: usuwanie awarii, wymianę i rozbudowę rozdzielnic, podłączanie indukcji i Perilex, ładowarki EV, oświetlenie, gniazdka oraz przeglądy instalacji — dla domów, wynajmujących, wspólnot VvE i firm.</p></details>
+      <details><summary>W jakich miejscowościach działacie?<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>W całym Rotterdamie, w tym Rotterdam-Zuid, Prins Alexander i Hoogvliet, a także w Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel i Albrandswaard.</p></details>
+      <details><summary>Czy jesteście dostępni 24/7 w razie awarii?<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>Tak. Zadzwoń pod 06 8548 4000 lub wyślij wiadomość na WhatsApp, najlepiej ze zdjęciem rozdzielnicy. Od razu sprawdzimy, jak szybko możemy przyjechać.</p></details>
+      <details><summary>Jak szybko otrzymam wycenę?<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>Zadzwoń do nas albo wyślij kilka zdjęć i krótki opis przez WhatsApp lub formularz. W ciągu 24 godzin otrzymasz odpowiedź z jasną ceną z góry.</p></details>
+      <details><summary>Czy pracujecie zgodnie z normą?<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>Tak. Pracujemy zgodnie z normą NEN 1010 — holenderskim standardem bezpiecznych instalacji elektrycznych w domach i lokalach użytkowych.</p></details>
+      <details><summary>Zniknął prąd. Co powinienem zrobić?<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>Najpierw sprawdź, czy sąsiedzi też nie mają prądu. Jeśli tak, to awaria sieci — zadzwoń na krajowy numer alarmowy 0800-9009. Jeśli brak prądu jest tylko u Ciebie, sprawdź w rozdzielnicy, który bezpiecznik wybił. <a href="/pl/awaria-pradu-rotterdam/">Zobacz instrukcję przy braku prądu</a>.</p></details>
+    </div>
+  </section>
+
   <!-- Regio -->
   <section class="w deel deel--twee deel--regio" id="regio" aria-labelledby="home-area">
     <div><h2 class="kop2 kop2--regio" id="home-area" data-i18n="h.area">Również w okolicy.</h2><p class="niet-tel" data-i18n="h.area.d">Działamy w całym Rotterdamie i okolicznych miejscowościach.</p><ul class="plaatsen"><li><a href="/pl/elektryk-rotterdam/">Rotterdam</a></li><li><a href="/pl/elektryk-rotterdam-zuid/">Rotterdam-Zuid</a></li><li><a href="/pl/elektryk-prins-alexander/">Prins Alexander</a></li><li><a href="/pl/elektryk-hoogvliet/">Hoogvliet</a></li><li><a href="/pl/elektryk-schiedam/">Schiedam</a></li><li><a href="/pl/elektryk-vlaardingen/">Vlaardingen</a></li><li><a href="/pl/elektryk-capelle-aan-den-ijssel/">Capelle aan den IJssel</a></li><li><a href="/pl/elektryk-barendrecht/">Barendrecht</a></li><li><a href="/pl/elektryk-ridderkerk/">Ridderkerk</a></li><li><a href="/pl/elektryk-krimpen-aan-den-ijssel/">Krimpen aan den IJssel</a></li><li><a href="/pl/elektryk-albrandswaard/">Albrandswaard</a></li></ul></div>
@@ -339,9 +408,9 @@
 </div></footer>
 
 <!-- Vaste balk op de telefoon, zodra de knoppen bovenaan uit beeld zijn -->
-<div class="balk donker"><a class="knop knop--donker" href="https://wa.me/31685484000?text=Dzie%C5%84%20dobry%20AlleKlussers%2C%20mam%20pytanie%20dotycz%C4%85ce%20elektryki.%20Chodzi%20o%3A%20" data-i18n-attr="href:wa.href" data-cta="mbar" target="_blank" rel="noopener noreferrer"><svg class="ic" width="25" height="25" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--amber" href="tel:+31685484000" data-cta="mbar"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span data-i18n="lp.call">Zadzwoń teraz</span></a></div>
+<div class="balk donker"><button type="button" class="knop knop--wa" data-open-hulp aria-expanded="false" aria-controls="hulp-kaart"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</button><a class="knop knop--amber" href="tel:+31685484000" data-cta="mbar"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span data-i18n="lp.call">Zadzwoń teraz</span></a></div>
 
-<!-- Zwevend contact (computer): bellen en WhatsApp zonder opdringerige bot -->
+<!-- Zwevend contact (computer en telefoon): WhatsApp-berichtsjabloon en direct bellen zonder opdringerige bot -->
 <div class="hulp" id="hulp">
   <div class="hulp__kaart" id="hulp-kaart" hidden>
     <div class="hulp__kop">
@@ -349,17 +418,25 @@
       <button type="button" class="hulp__dicht" aria-label="Zamknij okno kontaktu" data-i18n-attr="aria-label:h.chatClose">×</button>
     </div>
     <div class="hulp__in">
-      <p class="hulp__bericht" data-i18n="h.chatMsg">Dzień dobry! W czym możemy pomóc? Zadzwoń bezpośrednio lub napisz na WhatsApp — chętnie ze zdjęciem rozdzielnicy lub zlecenia.</p>
+      <p class="hulp__bericht" data-i18n="h.chatMsg">Dzień dobry! Wybierz temat lub wpisz krótkie pytanie — wiadomość otworzy się od razu w WhatsApp. Wskazówka: możesz dodać zdjęcie rozdzielnicy.</p>
+      <div class="hulp__chips">
+        <button type="button" class="hulp__chip" aria-pressed="false" data-msg="Dzień dobry AlleKlussers, mam awarię elektryczną. Mój kod pocztowy: " data-i18n="h.chatT1" data-i18n-attr="data-msg:h.chatM1">Awaria / pilne</button>
+        <button type="button" class="hulp__chip" aria-pressed="false" data-msg="Dzień dobry AlleKlussers, proszę o wycenę rozdzielnicy. Mój kod pocztowy: " data-i18n="h.chatT2" data-i18n-attr="data-msg:h.chatM2">Rozdzielnica</button>
+        <button type="button" class="hulp__chip" aria-pressed="false" data-msg="Dzień dobry AlleKlussers, chcę zamontować oświetlenie lub gniazdko. Mój kod pocztowy: " data-i18n="h.chatT3" data-i18n-attr="data-msg:h.chatM3">Lampa / gniazdko</button>
+        <button type="button" class="hulp__chip" aria-pressed="false" data-msg="Dzień dobry AlleKlussers, mam pytanie dotyczące elektryki: " data-i18n="h.chatT4" data-i18n-attr="data-msg:h.chatM4">Inne pytanie</button>
+      </div>
+      <label class="sr-only" for="hulp-veld" data-i18n="h.chatLabel">Twoja wiadomość na WhatsApp</label>
+      <textarea class="hulp__veld" id="hulp-veld" rows="3" placeholder="Wpisz tutaj krótkie pytanie i kod pocztowy…" data-i18n-attr="placeholder:h.chatPh"></textarea>
+      <a class="knop knop--wa hulp__stuur" href="https://wa.me/31685484000?text=Dzie%C5%84%20dobry%20AlleKlussers%2C%20mam%20pytanie%20dotycz%C4%85ce%20elektryki.%20Chodzi%20o%3A%20" data-default="Dzień dobry AlleKlussers, mam pytanie dotyczące elektryki: " data-i18n-attr="href:wa.href,data-default:h.chatM4" data-cta="float" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.chatSend">Otwórz w WhatsApp</span></a>
       <a class="knop knop--amber" href="tel:+31685484000" data-cta="float"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Zadzwoń teraz</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a>
-      <a class="knop knop--wa" href="https://wa.me/31685484000?text=Dzie%C5%84%20dobry%20AlleKlussers%2C%20mam%20pytanie%20dotycz%C4%85ce%20elektryki.%20Chodzi%20o%3A%20" data-i18n-attr="href:wa.href" data-cta="float" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.wa">Wyślij wiadomość WhatsApp</span></a>
       <a class="hulp__offerte" href="#offerte"><span data-i18n="h.chatQuote">Lub poproś o niezobowiązującą wycenę</span><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#u-pijl"/></svg></a>
     </div>
   </div>
-  <button type="button" class="hulp__knop" aria-expanded="false" aria-controls="hulp-kaart"><span class="hulp__stip" aria-hidden="true"></span><svg class="ic ic--bel" width="20" height="20" aria-hidden="true"><use href="#u-bel"/></svg><svg class="ic ic--wa" width="22" height="22" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.chatBtn">Zadzwoń lub WhatsApp</span></button>
+  <button type="button" class="hulp__knop" aria-expanded="false" aria-controls="hulp-kaart" aria-label="Zadzwoń lub WhatsApp" data-i18n-attr="aria-label:h.chatBtn"><span class="hulp__stip" aria-hidden="true"></span><svg class="ic ic--bel" width="20" height="20" aria-hidden="true"><use href="#u-bel"/></svg><svg class="ic ic--wa" width="22" height="22" aria-hidden="true"><use href="#u-wa"/></svg><span class="hulp__tekst" data-i18n="h.chatBtn">Zadzwoń lub WhatsApp</span></button>
 </div>
 
 <script>window.AK={"lang": "pl", "t": {"svc.1": "Awarie i pilna pomoc", "svc.2": "Rozdzielnice", "svc.3": "Oświetlenie", "svc.4": "Gniazdka i przełączniki", "svc.5": "Okablowanie i podłączenia", "svc.6": "Kontrola i bezpieczeństwo", "svc.7": "Ładowarki i smart elektryka", "form.other": "Inne", "form.name": "Imię i nazwisko", "form.contact": "Telefon lub e-mail", "form.postcode": "Kod pocztowy", "form.city": "Miejscowość", "form.type": "Rodzaj pracy", "form.sending": "Wysyłanie…", "form.send": "Wyślij zapytanie", "msg.intro": "Dzień dobry AlleKlussers, proszę o wycenę."}, "alt": {"nl": {"url": "/", "text": "Deze website is ook in het Nederlands beschikbaar.", "btn": "Naar Nederlands"}, "en": {"url": "/en/", "text": "This website is also available in English.", "btn": "Switch to English"}, "tr": {"url": "/tr/", "text": "Bu web sitesi Türkçe olarak da mevcut.", "btn": "Türkçe'ye geç"}, "ar": {"url": "/ar/", "text": "هذا الموقع متاح أيضاً باللغة العربية.", "btn": "الانتقال إلى العربية"}, "pl": {"url": "/pl/", "text": "Ta strona jest dostępna również po polsku.", "btn": "Przejdź na polski"}, "de": {"url": "/de/", "text": "Diese Website gibt es auch auf Deutsch.", "btn": "Auf Deutsch wechseln"}}, "hash": {"services": "/pl/elektryk-rotterdam/", "references": "/pl/projekty/", "about": "/pl/o-nas/", "contact": "/pl/kontakt/"}};</script>
-<script src="/assets/home.js?v=a685938ac1"></script>
+<script src="/assets/home.js?v=da3962166a"></script>
 <script src="/assets/site.js?v=6febd39cc2"></script>
 <script src="/assets/track.js?v=0fe9bc08cc"></script>
 </body>

@@ -2728,12 +2728,12 @@
     "de": "24/7 erreichbar bei Notfällen"
   },
   "h.chatMsg": {
-    "nl": "Goedendag! Waarmee kunnen we u helpen? Bel ons direct of stuur een WhatsApp — graag met een foto van uw meterkast of klus.",
-    "en": "Hello! How can we help? Call us directly or send a WhatsApp — feel free to include a photo of your fuse box or job.",
-    "tr": "Merhaba! Nasıl yardımcı olabiliriz? Bizi hemen arayın veya WhatsApp’tan yazın — sigorta panonuzun ya da işin fotoğrafını ekleyebilirsiniz.",
-    "ar": "مرحباً! كيف يمكننا مساعدتكم؟ اتصلوا بنا مباشرة أو أرسلوا رسالة واتساب — ويفضّل إرفاق صورة للوحة الكهرباء أو العمل المطلوب.",
-    "pl": "Dzień dobry! W czym możemy pomóc? Zadzwoń bezpośrednio lub napisz na WhatsApp — chętnie ze zdjęciem rozdzielnicy lub zlecenia.",
-    "de": "Guten Tag! Wobei können wir Ihnen helfen? Rufen Sie uns direkt an oder schreiben Sie per WhatsApp — gern mit einem Foto."
+    "nl": "Goedendag! Kies een onderwerp of typ kort uw vraag — dan opent uw bericht direct in WhatsApp. Tip: stuur gerust een foto van uw meterkast mee.",
+    "en": "Hello! Pick a topic or type a short message — it opens directly in WhatsApp. Tip: feel free to add a photo of your fuse box.",
+    "tr": "Merhaba! Bir konu seçin veya sorunuzu kısaca yazın — mesajınız doğrudan WhatsApp’ta hazır açılır. İpucu: sigorta panonuzun fotoğrafını da ekleyebilirsiniz.",
+    "ar": "مرحباً! اختاروا موضوعاً أو اكتبوا سؤالكم باختصار — سيفتح مباشرة في واتساب. نصيحة: يمكنكم إرفاق صورة للوحة الكهرباء.",
+    "pl": "Dzień dobry! Wybierz temat lub wpisz krótkie pytanie — wiadomość otworzy się od razu w WhatsApp. Wskazówka: możesz dodać zdjęcie rozdzielnicy.",
+    "de": "Guten Tag! Wählen Sie ein Thema oder schreiben Sie kurz Ihr Anliegen — Ihre Nachricht öffnet sich direkt in WhatsApp. Tipp: Gern mit Foto vom Sicherungskasten."
   },
   "h.chatQuote": {
     "nl": "Of vraag vrijblijvend een offerte aan",
@@ -2750,5 +2750,213 @@
     "ar": "إغلاق نافذة التواصل",
     "pl": "Zamknij okno kontaktu",
     "de": "Kontaktfenster schließen"
+  },
+  "h.heroBadge": {
+    "nl": "Verzekerde vakmensen · Werken volgens NEN 1010",
+    "en": "Insured professionals · Working to NEN 1010",
+    "tr": "Sigortalı ustalar · NEN 1010 standardına uygun",
+    "ar": "فنيون مؤمَّنون · عمل وفق معيار NEN 1010",
+    "pl": "Ubezpieczeni fachowcy · Praca zgodnie z NEN 1010",
+    "de": "Versicherte Fachkräfte · Arbeit nach NEN 1010"
+  },
+  "h.chatPh": {
+    "nl": "Typ hier kort uw vraag en postcode…",
+    "en": "Type your question and postcode here…",
+    "tr": "Sorunuzu ve posta kodunuzu kısaca yazın…",
+    "ar": "اكتبوا سؤالكم والرمز البريدي هنا…",
+    "pl": "Wpisz tutaj krótkie pytanie i kod pocztowy…",
+    "de": "Schreiben Sie hier kurz Ihr Anliegen und Ihre PLZ…"
+  },
+  "h.chatSend": {
+    "nl": "Open in WhatsApp",
+    "en": "Open in WhatsApp",
+    "tr": "WhatsApp’ta aç",
+    "ar": "فتح في واتساب",
+    "pl": "Otwórz w WhatsApp",
+    "de": "In WhatsApp öffnen"
+  },
+  "h.chatT1": {
+    "nl": "Storing / spoed",
+    "en": "Fault / urgent",
+    "tr": "Arıza / acil",
+    "ar": "عطل / طوارئ",
+    "pl": "Awaria / pilne",
+    "de": "Störung / Notfall"
+  },
+  "h.chatT2": {
+    "nl": "Groepenkast",
+    "en": "Fuse box",
+    "tr": "Sigorta panosu",
+    "ar": "لوحة الكهرباء",
+    "pl": "Rozdzielnica",
+    "de": "Sicherungskasten"
+  },
+  "h.chatT3": {
+    "nl": "Lamp / stopcontact",
+    "en": "Lights / socket",
+    "tr": "Lamba / priz",
+    "ar": "إضاءة / مقبس",
+    "pl": "Lampa / gniazdko",
+    "de": "Lampe / Steckdose"
+  },
+  "h.chatT4": {
+    "nl": "Andere vraag",
+    "en": "Other question",
+    "tr": "Diğer soru",
+    "ar": "سؤال آخر",
+    "pl": "Inne pytanie",
+    "de": "Andere Frage"
+  },
+  "h.chatM1": {
+    "nl": "Hallo AlleKlussers, ik heb een storing in mijn elektra. Mijn postcode is: ",
+    "en": "Hello AlleKlussers, I have an electrical fault. My postcode is: ",
+    "tr": "Merhaba AlleKlussers, elektrik arızam var. Posta kodum: ",
+    "ar": "مرحباً AlleKlussers، لدي عطل كهربائي. الرمز البريدي الخاص بي: ",
+    "pl": "Dzień dobry AlleKlussers, mam awarię elektryczną. Mój kod pocztowy: ",
+    "de": "Hallo AlleKlussers, ich habe eine elektrische Störung. Meine PLZ ist: "
+  },
+  "h.chatM2": {
+    "nl": "Hallo AlleKlussers, ik wil graag een offerte voor mijn groepenkast. Mijn postcode is: ",
+    "en": "Hello AlleKlussers, I would like a quote for my fuse box. My postcode is: ",
+    "tr": "Merhaba AlleKlussers, sigorta panom için fiyat teklifi almak istiyorum. Posta kodum: ",
+    "ar": "مرحباً AlleKlussers، أرغب في عرض سعر للوحة الكهرباء. الرمز البريدي: ",
+    "pl": "Dzień dobry AlleKlussers, proszę o wycenę rozdzielnicy. Mój kod pocztowy: ",
+    "de": "Hallo AlleKlussers, ich hätte gern ein Angebot für meinen Sicherungskasten. Meine PLZ ist: "
+  },
+  "h.chatM3": {
+    "nl": "Hallo AlleKlussers, ik wil graag verlichting of een stopcontact laten plaatsen. Mijn postcode is: ",
+    "en": "Hello AlleKlussers, I would like lighting or a socket installed. My postcode is: ",
+    "tr": "Merhaba AlleKlussers, aydınlatma veya priz montajı yaptırmak istiyorum. Posta kodum: ",
+    "ar": "مرحباً AlleKlussers، أرغب في تركيب إضاءة أو مقبس كهرباء. الرمز البريدي: ",
+    "pl": "Dzień dobry AlleKlussers, chcę zamontować oświetlenie lub gniazdko. Mój kod pocztowy: ",
+    "de": "Hallo AlleKlussers, ich möchte Beleuchtung oder eine Steckdose installieren lassen. Meine PLZ ist: "
+  },
+  "h.chatM4": {
+    "nl": "Hallo AlleKlussers, ik heb een vraag over elektra: ",
+    "en": "Hello AlleKlussers, I have a question about electrical work: ",
+    "tr": "Merhaba AlleKlussers, elektrik işiyle ilgili bir sorum var: ",
+    "ar": "مرحباً AlleKlussers، لدي سؤال بخصوص أعمال الكهرباء: ",
+    "pl": "Dzień dobry AlleKlussers, mam pytanie dotyczące elektryki: ",
+    "de": "Hallo AlleKlussers, ich habe eine Frage zur Elektrik: "
+  },
+  "h.chatLabel": {
+    "nl": "Uw bericht voor WhatsApp",
+    "en": "Your message for WhatsApp",
+    "tr": "WhatsApp mesajınız",
+    "ar": "رسالتكم عبر واتساب",
+    "pl": "Twoja wiadomość na WhatsApp",
+    "de": "Ihre Nachricht für WhatsApp"
+  },
+  "h.faq.title": {
+    "nl": "Veelgestelde <em>vragen.</em>",
+    "en": "Frequently asked <em>questions.</em>",
+    "tr": "Sıkça sorulan <em>sorular.</em>",
+    "ar": "الأسئلة <em>الشائعة.</em>",
+    "pl": "Najczęstsze <em>pytania.</em>",
+    "de": "Häufige <em>Fragen.</em>"
+  },
+  "h.faq.sub": {
+    "nl": "Staat uw vraag er niet bij? Bel gerust.",
+    "en": "Question not listed? Feel free to call us.",
+    "tr": "Sorunuz burada yok mu? Çekinmeden arayın.",
+    "ar": "لم تجدوا سؤالكم هنا؟ اتصلوا بنا بكل سرور.",
+    "pl": "Nie ma tu Twojego pytania? Zadzwoń śmiało.",
+    "de": "Ihre Frage ist nicht dabei? Rufen Sie gern an."
+  },
+  "h.faq.q1": {
+    "nl": "Wat doet AlleKlussers?",
+    "en": "What work does AlleKlussers do?",
+    "tr": "AlleKlussers hangi işleri yapıyor?",
+    "ar": "ما الأعمال التي تقدمها AlleKlussers؟",
+    "pl": "Czym zajmuje się AlleKlussers?",
+    "de": "Welche Arbeiten führt AlleKlussers aus?"
+  },
+  "h.faq.a1": {
+    "nl": "AlleKlussers is een elektricien in Rotterdam en omgeving. Wij doen alleen elektrawerk: storingen verhelpen, groepenkasten vervangen of uitbreiden, inductie en perilex aansluiten, laadpalen installeren, verlichting, stopcontacten en elektrakeuringen. Voor particulieren, verhuurders, VvE's en bedrijven.",
+    "en": "AlleKlussers is an electrician in Rotterdam and the surrounding area. We do electrical work only: fault finding, replacing or expanding fuse boxes, induction and Perilex connections, EV chargers, lighting, sockets and electrical inspections for homes, landlords, VvEs and businesses.",
+    "tr": "AlleKlussers, Rotterdam ve çevresinde yalnızca elektrik işleri yapan uzman bir ekiptir: arıza giderme, sigorta panosu yenileme veya genişletme, indüksiyon ocak ve Perilex bağlantısı, araç şarj istasyonu, aydınlatma, priz ve tesisat kontrolleri. Evler, ev sahipleri, VvE’ler ve iş yerleri için.",
+    "ar": "AlleKlussers شركة كهرباء متخصصة في روتردام وما حولها. ننفذ أعمال الكهرباء فقط: إصلاح الأعطال، استبدال أو توسيع لوحات التوزيع، توصيل مواقد الحث وPerilex، شواحن السيارات الكهربائية، الإضاءة، المقابس وفحوصات السلامة الكهربائية للمنازل والمؤجرين والشركات.",
+    "pl": "AlleKlussers to elektryk w Rotterdamie i okolicach. Wykonujemy wyłącznie prace elektryczne: usuwanie awarii, wymianę i rozbudowę rozdzielnic, podłączanie indukcji i Perilex, ładowarki EV, oświetlenie, gniazdka oraz przeglądy instalacji — dla domów, wynajmujących, wspólnot VvE i firm.",
+    "de": "AlleKlussers ist Ihr Elektriker in Rotterdam und Umgebung. Wir machen ausschließlich Elektroarbeiten: Störungsdienst, Sicherungskasten erneuern oder erweitern, Induktionsherd und Perilex anschließen, Wallboxen, Beleuchtung, Steckdosen und Elektroprüfungen für Privatkunden, Vermieter, VvEs und Betriebe."
+  },
+  "h.faq.q2": {
+    "nl": "In welke plaatsen werken jullie?",
+    "en": "Which areas do you cover?",
+    "tr": "Hangi bölgelerde hizmet veriyorsunuz?",
+    "ar": "في أي مناطق تعملون؟",
+    "pl": "W jakich miejscowościach działacie?",
+    "de": "In welchen Orten arbeiten Sie?"
+  },
+  "h.faq.a2": {
+    "nl": "In heel Rotterdam, ook Rotterdam-Zuid, Prins Alexander en Hoogvliet, en in Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel en Albrandswaard.",
+    "en": "Across all of Rotterdam, including Rotterdam-Zuid, Prins Alexander and Hoogvliet, as well as Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel and Albrandswaard.",
+    "tr": "Rotterdam-Zuid, Prins Alexander ve Hoogvliet dahil tüm Rotterdam genelinde; ayrıca Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel ve Albrandswaard’da hizmet veriyoruz.",
+    "ar": "في جميع أنحاء روتردام، بما في ذلك Rotterdam-Zuid وPrins Alexander وHoogvliet، وكذلك Schiedam وVlaardingen وCapelle aan den IJssel وBarendrecht وRidderkerk وKrimpen aan den IJssel وAlbrandswaard.",
+    "pl": "W całym Rotterdamie, w tym Rotterdam-Zuid, Prins Alexander i Hoogvliet, a także w Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel i Albrandswaard.",
+    "de": "In ganz Rotterdam, einschließlich Rotterdam-Zuid, Prins Alexander und Hoogvliet, sowie in Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel und Albrandswaard."
+  },
+  "h.faq.q3": {
+    "nl": "Zijn jullie 24/7 bereikbaar bij een storing?",
+    "en": "Are you available 24/7 for an electrical fault?",
+    "tr": "Arıza durumunda 7/24 ulaşılabilir misiniz?",
+    "ar": "هل أنتم متاحون على مدار الساعة عند حدوث عطل؟",
+    "pl": "Czy jesteście dostępni 24/7 w razie awarii?",
+    "de": "Sind Sie bei einer Störung rund um die Uhr erreichbar?"
+  },
+  "h.faq.a3": {
+    "nl": "Ja. Bel 06 8548 4000 of stuur een WhatsApp, het liefst met een foto van uw meterkast. Dan kijken we direct hoe snel we bij u kunnen zijn.",
+    "en": "Yes. Call 06 8548 4000 or send a WhatsApp, ideally with a photo of your fuse box. We will immediately check how quickly we can be with you.",
+    "tr": "Evet. 06 8548 4000 numarasını arayın veya mümkünse sigorta panonuzun fotoğrafıyla WhatsApp’tan yazın. Ne kadar hızlı gelebileceğimizi hemen bildiririz.",
+    "ar": "نعم. اتصلوا على 06 8548 4000 أو أرسلوا رسالة واتساب، ويفضّل مع صورة للوحة الكهرباء، وسنخبركم فوراً بمدى سرعة وصولنا.",
+    "pl": "Tak. Zadzwoń pod 06 8548 4000 lub wyślij wiadomość na WhatsApp, najlepiej ze zdjęciem rozdzielnicy. Od razu sprawdzimy, jak szybko możemy przyjechać.",
+    "de": "Ja. Rufen Sie 06 8548 4000 an oder schreiben Sie per WhatsApp — am besten mit einem Foto Ihres Sicherungskastens. Wir sagen Ihnen sofort, wie schnell wir da sein können."
+  },
+  "h.faq.q4": {
+    "nl": "Hoe snel krijg ik een prijs?",
+    "en": "How quickly will I get a price?",
+    "tr": "Fiyat teklifini ne kadar sürede alırım?",
+    "ar": "متى أحصل على السعر؟",
+    "pl": "Jak szybko otrzymam wycenę?",
+    "de": "Wie schnell erhalte ich einen Preis?"
+  },
+  "h.faq.a4": {
+    "nl": "Bel ons, of stuur een paar foto's en een korte omschrijving via WhatsApp of het offerteformulier. U krijgt binnen 24 uur een reactie met een duidelijke prijs vooraf, zodat u weet waar u aan toe bent.",
+    "en": "Call us, or send a few photos and a short description via WhatsApp or the quote form. You will receive a reply within 24 hours with a clear price up front, so you know where you stand.",
+    "tr": "Bizi arayın ya da WhatsApp veya teklif formu üzerinden birkaç fotoğraf ve kısa açıklama gönderin. 24 saat içinde önceden net bir fiyatla dönüş yaparız, böylece ne ödeyeceğinizi baştan bilirsiniz.",
+    "ar": "اتصلوا بنا أو أرسلوا بضع صور ووصفاً قصيراً عبر واتساب أو نموذج عرض السعر. ستحصلون على رد خلال 24 ساعة مع سعر واضح مسبقاً حتى تعرفوا التكلفة قبل البدء.",
+    "pl": "Zadzwoń do nas albo wyślij kilka zdjęć i krótki opis przez WhatsApp lub formularz. W ciągu 24 godzin otrzymasz odpowiedź z jasną ceną z góry.",
+    "de": "Rufen Sie uns an oder senden Sie ein paar Fotos und eine kurze Beschreibung per WhatsApp oder Formular. Innerhalb von 24 Stunden erhalten Sie eine Antwort mit klarem Preis vorab."
+  },
+  "h.faq.q5": {
+    "nl": "Werken jullie volgens de norm?",
+    "en": "Do you work according to the safety standard?",
+    "tr": "Standartlara uygun mu çalışıyorsunuz?",
+    "ar": "هل تعملون وفق معايير السلامة؟",
+    "pl": "Czy pracujecie zgodnie z normą?",
+    "de": "Arbeiten Sie nach der geltenden Norm?"
+  },
+  "h.faq.a5": {
+    "nl": "Ja. Wij werken volgens NEN 1010, de Nederlandse norm voor veilige elektrische installaties in woningen en bedrijfspanden.",
+    "en": "Yes. We work according to NEN 1010, the Dutch standard for safe electrical installations in homes and business premises.",
+    "tr": "Evet. Konutlar ve iş yerlerindeki güvenli elektrik tesisatları için Hollanda standardı olan NEN 1010’a uygun çalışıyoruz.",
+    "ar": "نعم. نعمل وفق معيار NEN 1010 الهولندي لسلامة التمديدات الكهربائية في المنازل والمنشآت.",
+    "pl": "Tak. Pracujemy zgodnie z normą NEN 1010 — holenderskim standardem bezpiecznych instalacji elektrycznych w domach i lokalach użytkowych.",
+    "de": "Ja. Wir arbeiten nach NEN 1010, der niederländischen Norm für sichere elektrische Anlagen in Wohnungen und Gewerbebetrieben."
+  },
+  "h.faq.q6": {
+    "nl": "De stroom is uitgevallen. Wat moet ik doen?",
+    "en": "My power went out. What should I do?",
+    "tr": "Elektrik kesildi. Ne yapmalıyım?",
+    "ar": "انقطعت الكهرباء. ماذا أفعل؟",
+    "pl": "Zniknął prąd. Co powinienem zrobić?",
+    "de": "Der Strom ist ausgefallen. Was soll ich tun?"
+  },
+  "h.faq.a6": {
+    "nl": "Kijk eerst of de buren ook geen stroom hebben. Dan is het een storing in het net en belt u het landelijke storingsnummer 0800-9009. Is het alleen bij u, kijk dan in de meterkast welke schakelaar omlaag staat. <a href=\"/storing-elektra-rotterdam/\">Bekijk de stappen bij stroomuitval</a>.",
+    "en": "First check if your neighbours are also without power. If so, it is a grid outage and you should call the national fault number 0800-9009. If it is only your home, check your fuse box to see which breaker tripped. <a href=\"/storing-elektra-rotterdam/\">View the steps for a power cut</a>.",
+    "tr": "Önce komşularınızda da elektrik kesik mi kontrol edin. Öyleyse şebeke arızasıdır ve ulusal arıza hattı 0800-9009’u aramalısınız. Sadece sizin evinizdeyse sigorta panosunda hangi şalterin attığına bakın. <a href=\"/storing-elektra-rotterdam/\">Elektrik kesintisi adımlarını görün</a>.",
+    "ar": "تحققوا أولاً مما إذا كانت الكهرباء مقطوعة لدى الجيران أيضاً؛ حينها يكون العطل في الشبكة العامة وتُتصلون بالرقم الوطني 0800-9009. أما إذا كان الانقطاع لديكم فقط فافحصوا لوحة الكهرباء لمعرفة القاطع الذي نزل. <a href=\"/storing-elektra-rotterdam/\">عرض خطوات التعامل مع انقطاع الكهرباء</a>.",
+    "pl": "Najpierw sprawdź, czy sąsiedzi też nie mają prądu. Jeśli tak, to awaria sieci — zadzwoń na krajowy numer alarmowy 0800-9009. Jeśli brak prądu jest tylko u Ciebie, sprawdź w rozdzielnicy, który bezpiecznik wybił. <a href=\"/storing-elektra-rotterdam/\">Zobacz instrukcję przy braku prądu</a>.",
+    "de": "Prüfen Sie zuerst, ob bei den Nachbarn ebenfalls der Strom weg ist. Dann liegt eine Netzstörung vor und Sie rufen die landesweite Störungsnummer 0800-9009 an. Betrifft es nur Sie, schauen Sie im Sicherungskasten nach dem ausgelösten Schalter. <a href=\"/storing-elektra-rotterdam/\">Schritte bei Stromausfall ansehen</a>."
   }
 }

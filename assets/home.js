@@ -1,7 +1,6 @@
 // AlleKlussers — homepage: quick picker, services list, project photos, form in
-// two steps, call bar and calm desktop quick-contact widget. Loaded before
-// assets/site.js, which does the menus, the language offer and sending the form.
-// Everything on the page also works, less neatly, without this file.
+// two steps, call bar and interactive WhatsApp/Call conversation widget. Loaded
+// before assets/site.js, which does the menus, language offer and sending the form.
 (function () {
   'use strict';
 
@@ -36,7 +35,6 @@
       whatsapp(k);
     });
   });
-  // WhatsApp text with the chosen kind of work behind "Het gaat om: "
   function whatsapp(k) {
     if (!kiesWa) return;
     if (!kiesWa._basis) kiesWa._basis = kiesWa.href;
@@ -55,9 +53,7 @@
     });
   });
 
-  /* ---------- Projects ----------
-     Tabs, arrows and captions are made from the <article class="project"> blocks,
-     so a new project only needs a new block in the template. */
+  /* ---------- Projects ---------- */
   (function () {
     var vak = $('.projecten');
     var tabs = $('.tabs');
@@ -110,7 +106,6 @@
         });
         groot.parentNode.appendChild(pijlen);
 
-        // swipe on the phone
         var x0 = null, y0 = 0;
         groot.parentNode.addEventListener('touchstart', function (e) {
           x0 = e.touches.length === 1 ? e.touches[0].clientX : null;
@@ -160,33 +155,78 @@
         if (y < 0 || y > window.innerHeight * 0.5) window.scrollBy({ top: y, behavior: rustig ? 'auto' : 'smooth' });
       });
     });
-    // no call bar over the keyboard while typing
     form.addEventListener('focusin', function (e) { root.classList.toggle('typt', /^(INPUT|TEXTAREA)$/.test(e.target.tagName)); });
     form.addEventListener('focusout', function () { root.classList.remove('typt'); });
   }
 
-  /* ---------- Calm desktop quick-contact widget (Call + WhatsApp) ---------- */
+  /* ---------- Interactive WhatsApp + Call conversation widget (#hulp) ---------- */
   (function () {
     var hulp = $('#hulp');
     if (!hulp) return;
     var knop = $('.hulp__knop', hulp);
     var kaart = $('.hulp__kaart', hulp);
     var dicht = $('.hulp__dicht', hulp);
+    var chips = $$('.hulp__chip', hulp);
+    var veld = $('.hulp__veld', hulp);
+    var stuur = $('.hulp__stuur', hulp);
+    var triggers = $$('[data-open-hulp]');
+    var laatste = knop;
+
     function zet(open) {
       kaart.hidden = !open;
       hulp.classList.toggle('is-open', open);
       knop.setAttribute('aria-expanded', open ? 'true' : 'false');
+      triggers.forEach(function (t) { t.setAttribute('aria-expanded', open ? 'true' : 'false'); });
     }
+    function syncWa() {
+      if (!stuur || !veld) return;
+      var tekst = veld.value.trim() || stuur.getAttribute('data-default') || '';
+      stuur.href = 'https://wa.me/31685484000?text=' + encodeURIComponent(tekst);
+    }
+
     knop.addEventListener('click', function (e) {
       e.stopPropagation();
+      laatste = knop;
       var open = kaart.hidden;
       zet(open);
       if (open && dicht) dicht.focus();
     });
-    if (dicht) dicht.addEventListener('click', function () { zet(false); knop.focus(); });
+    triggers.forEach(function (t) {
+      t.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        laatste = t;
+        var open = kaart.hidden;
+        zet(open);
+        if (open && dicht) dicht.focus();
+      });
+    });
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+        if (veld) {
+          veld.value = c.getAttribute('data-msg') || '';
+          syncWa();
+          veld.focus();
+          try { veld.setSelectionRange(veld.value.length, veld.value.length); } catch (e) {}
+        }
+      });
+    });
+    if (veld) {
+      veld.addEventListener('input', syncWa);
+      syncWa();
+    }
+    if (dicht) dicht.addEventListener('click', function () { zet(false); if (laatste) laatste.focus(); });
     $$('a[href^="#"]', kaart).forEach(function (a) { a.addEventListener('click', function () { zet(false); }); });
-    document.addEventListener('click', function (e) { if (!kaart.hidden && !hulp.contains(e.target)) zet(false); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !kaart.hidden) { zet(false); knop.focus(); } });
+    document.addEventListener('click', function (e) {
+      if (kaart.hidden) return;
+      if (hulp.contains(e.target)) return;
+      if (e.target.closest && e.target.closest('[data-open-hulp]')) return;
+      zet(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !kaart.hidden) { zet(false); if (laatste) laatste.focus(); }
+    });
   })();
 
   /* ---------- Language bar of site.js closed: give its room back ---------- */
@@ -194,9 +234,7 @@
     if (e.target.closest && e.target.closest('.lang-offer__x')) root.classList.remove('heeft-taalbalk');
   });
 
-  /* ---------- Call bar (phone), phone number in header & consent spacing ----------
-     Shown whenever the call button at the top is not in view: scrolled past it, a very
-     low screen, or the cookie message lies over it. */
+  /* ---------- Call bar (phone), phone number in header & consent spacing ---------- */
   (function () {
     var bel = $('.held__knoppen a');
     var kop = $('#header');
@@ -207,6 +245,7 @@
       var r = bel.getBoundingClientRect();
       var melding = $('.consent');
       root.classList.toggle('heeft-consent', !!melding);
+      root.style.setProperty('--consent-h', melding ? Math.ceil(melding.getBoundingClientRect().height) + 'px' : '0px');
       var onder = melding ? melding.getBoundingClientRect().top : window.innerHeight;
       root.classList.toggle('balk-aan', r.top < kop.getBoundingClientRect().bottom || r.bottom > onder);
     }
