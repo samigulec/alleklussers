@@ -2054,5 +2054,254 @@
   "ar": "تقييم على Google، مترجم",
   "pl": "Opinia w Google, tłumaczenie",
   "de": "Google-Bewertung, übersetzt"
+ },
+ "h.247": {
+  "nl": "24/7&nbsp;bereikbaar"
+ },
+ "h.faq": {
+  "nl": "Staat uw vraag er niet bij? Bel gerust."
+ },
+ "h.s2": {
+  "nl": "Binnen 24 uur een reactie, met een duidelijke prijs vooraf."
+ },
+ "h.s4": {
+  "nl": "We lopen alles samen na en laten de ruimte netjes achter."
+ },
+ "h.s4b": {
+  "nl": "Zoals afgesproken."
+ },
+ "h.spoed": {
+  "nl": "Spoed"
+ },
+ "h.bel": {
+  "nl": "Bel:"
+ },
+ "h.google": {
+  "nl": "op Google"
+ },
+ "h.pick": {
+  "nl": "Waar kunnen we mee helpen?"
+ },
+ "h.p1.t": {
+  "nl": "Geen stroom of kortsluiting?"
+ },
+ "h.p1.d": {
+  "nl": "Bel ons direct, wij zijn 24/7 bereikbaar. Of stuur een foto van uw meterkast."
+ },
+ "h.p1.b": {
+  "nl": "App over uw storing"
+ },
+ "h.p1": {
+  "nl": "Storing"
+ },
+ "h.p2.t": {
+  "nl": "Groepenkast vervangen of uitbreiden?"
+ },
+ "h.p2.d": {
+  "nl": "U krijgt binnen 24 uur een reactie met een duidelijke prijs vooraf."
+ },
+ "h.p2.b": {
+  "nl": "App over uw groepenkast"
+ },
+ "h.p2": {
+  "nl": "Groepenkast"
+ },
+ "h.p3.t": {
+  "nl": "Lampen, spots of dimmers?"
+ },
+ "h.p3.d": {
+  "nl": "Binnen- en buitenverlichting, netjes gemonteerd."
+ },
+ "h.p3.b": {
+  "nl": "App over uw verlichting"
+ },
+ "h.p4.t": {
+  "nl": "Extra stopcontact of schakelaar?"
+ },
+ "h.p4.d": {
+  "nl": "Stopcontacten, schakelaars en aansluitpunten, veilig geplaatst."
+ },
+ "h.p4.b": {
+  "nl": "App over uw stopcontact"
+ },
+ "h.p4": {
+  "nl": "Stopcontact"
+ },
+ "h.p5.t": {
+  "nl": "Laden bij uw woning?"
+ },
+ "h.p5.d": {
+  "nl": "Een laadpaal bij uw woning, veilig aangesloten."
+ },
+ "h.p5.b": {
+  "nl": "App over uw laadpaal"
+ },
+ "h.p5": {
+  "nl": "Laadpaal"
+ },
+ "h.other": {
+  "nl": "Vertel ons wat er moet gebeuren en wij denken mee."
+ },
+ "h.p6.b": {
+  "nl": "App over uw klus"
+ },
+ "h.k1": {
+  "nl": "Bereikbaar bij spoed"
+ },
+ "h.k2": {
+  "nl": "Projecten door onze vakmensen"
+ },
+ "h.k3": {
+  "nl": "Beoordeling op Google"
+ },
+ "h.k4": {
+  "nl": "Vooraf"
+ },
+ "h.k4.d": {
+  "nl": "Duidelijke prijs, geen verrassingen"
+ },
+ "h.svc": {
+  "nl": "Voor particulieren en bedrijven."
+ },
+ "h.call": {
+  "nl": "Bel"
+ },
+ "h.wa": {
+  "nl": "Stuur een WhatsApp"
+ },
+ "h.tabs": {
+  "nl": "Kies een project"
+ },
+ "h.count": {
+  "nl": "Foto {n} van {m}."
+ },
+ "h.prev": {
+  "nl": "Vorige foto"
+ },
+ "h.next": {
+  "nl": "Volgende foto"
+ },
+ "h.f.badkamer1": {
+  "nl": "Badkamer met LED-spiegels"
+ },
+ "h.f.badkamer2": {
+  "nl": "Spots, spiegels en licht onder het bad"
+ },
+ "h.f.badkamer3": {
+  "nl": "Gezien vanuit de deuropening"
+ },
+ "h.f.badkamer4": {
+  "nl": "De verlichte spiegels van dichtbij"
+ },
+ "h.f.badkamer5": {
+  "nl": "LED-verlichting onder het bad"
+ },
+ "h.photos": {
+  "nl": "Foto's van dit project"
+ },
+ "h.f.eettafel1": {
+  "nl": "Hanglampen boven de eettafel"
+ },
+ "h.f.eettafel2": {
+  "nl": "De glazen lampen van dichtbij"
+ },
+ "h.f.eettafel3": {
+  "nl": "De eettafel met alle lampen aan"
+ },
+ "h.f.eettafel4": {
+  "nl": "De hele eetkamer"
+ },
+ "h.f.eettafel5": {
+  "nl": "De lampen van opzij"
+ },
+ "h.t2": {
+  "nl": "Eettafel"
+ },
+ "h.f.fitness1": {
+  "nl": "Verlichte wand in de fitnessruimte"
+ },
+ "h.f.fitness2": {
+  "nl": "Spiegel met LED-verlichting"
+ },
+ "h.t3": {
+  "nl": "Fitnessruimte"
+ },
+ "h.a1": {
+  "nl": "Eén aanspreekpunt voor uw elektra"
+ },
+ "h.a2": {
+  "nl": "120+ projecten, uitgevoerd door onze vaste vakmensen"
+ },
+ "h.a3": {
+  "nl": "Verzekerde vakmensen, werken volgens NEN 1010"
+ },
+ "h.a4": {
+  "nl": "Wij spreken Nederlands, Engels, Turks, Arabisch, Pools en Duits"
+ },
+ "h.rev": {
+  "nl": "Gebaseerd op Google-reviews"
+ },
+ "h.revLink": {
+  "nl": "Bekijk ze op Google"
+ },
+ "h.area": {
+  "nl": "Ook in de regio."
+ },
+ "h.area.d": {
+  "nl": "Wij werken in heel Rotterdam en in de plaatsen eromheen."
+ },
+ "h.map": {
+  "nl": "Kaart van het werkgebied rond Rotterdam, schematisch"
+ },
+ "h.offer": {
+  "nl": "Vertel kort wat er moet gebeuren. U krijgt binnen 24 uur een reactie met een duidelijke prijs vooraf."
+ },
+ "h.c1": {
+  "nl": "Bel direct, bij spoed 24/7"
+ },
+ "h.c2": {
+  "nl": "Stuur gerust een foto mee"
+ },
+ "h.n1": {
+  "nl": "Stap 1 van 2"
+ },
+ "h.n2": {
+  "nl": "Stap 2 van 2"
+ },
+ "h.q1": {
+  "nl": "Waar gaat het om?"
+ },
+ "h.q2": {
+  "nl": "Hoe bereiken wij u?"
+ },
+ "h.desc": {
+  "nl": "Korte omschrijving"
+ },
+ "h.descPh": {
+  "nl": "Wat moet er gebeuren?"
+ },
+ "h.fail": {
+  "nl": "Versturen is niet gelukt. Bel <a href=\"tel:+31685484000\" data-cta=\"contact\"><bdi dir=\"ltr\">06&nbsp;8548&nbsp;4000</bdi></a> of stuur uw bericht via WhatsApp."
+ },
+ "h.sure1": {
+  "nl": "Vrijblijvend — u zit nergens aan vast."
+ },
+ "h.sure2": {
+  "nl": "Wij nemen binnen 24 uur contact op."
+ },
+ "h.back": {
+  "nl": "Terug naar stap 1"
+ },
+ "h.done": {
+  "nl": "Wij nemen binnen 24 uur contact met u op. Heeft u haast? Bel <a href=\"tel:+31685484000\" data-cta=\"contact\"><bdi dir=\"ltr\">06&nbsp;8548&nbsp;4000</bdi></a>."
+ },
+ "h.addr": {
+  "nl": "Adres"
+ },
+ "h.tel": {
+  "nl": "Telefoon"
+ },
+ "h.allSvc": {
+  "nl": "Alle diensten"
  }
 }

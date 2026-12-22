@@ -223,6 +223,8 @@ def runtime(pid, lang, T, landing):
         # other language versions of this page, offered to visitors whose browser uses that language
         "alt": {l: {"url": page_url(pid, l), "text": T["lang.offer"][l], "btn": T["lang.offerBtn"][l]} for l in LANGS},
     }
+    if pid == "home" and lang in NEW_HOME:
+        data["t"]["form.other"] = T["lp.formOther"][lang]
     if pid == "home":
         # old one-page links (/#about etc.) -> the new pages
         data["hash"] = {"services": resolve_svc("elektricien-rotterdam", lang, landing),
@@ -247,11 +249,39 @@ def resolve_links(s, lang, landing):
     return s
 
 
+# Languages whose homepage uses the new design: tools/templates/home-nieuw.html, a complete
+# page of its own with assets/home.css and assets/home.js. Its own texts are the h.* keys in
+# i18n.json; they exist in Dutch only, so translate them before adding a language here.
+NEW_HOME = ["nl"]
+
+
+def home_faq_new(lang, T):
+    """The same questions as home_faq(), in the markup of the new homepage."""
+    qa = re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", home_faq(lang), re.S)
+    if not qa:
+        return ""
+    title = re.search(r"<h2>(.*?)</h2>", home_faq(lang), re.S).group(1)
+    ic = lambda n, z: f'<svg class="ic" width="{z}" height="{z}" aria-hidden="true"><use href="#u-{n}"/></svg>'
+    items = "\n".join(f"      <details><summary>{q}{ic('plus', 26)}</summary><p>{a}</p></details>" for q, a in qa)
+    return f"""  <!-- Vragen (tekst: tools/templates/home-faq-nl.html, ook voor de FAQ-gegevens van Google) -->
+  <section class="w deel deel--vragen" id="faq" aria-labelledby="home-faq">
+    <div class="vragen__kop"><h2 class="kop2" id="home-faq">{title}</h2><p class="niet-tel">{T["h.faq"][lang]}</p><a class="knop knop--zwart breed" href="tel:+31685484000" data-cta="faq">{ic('bel', 22)}<bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></div>
+    <div class="vragen">
+{items}
+    </div>
+  </section>
+"""
+
+
 def render(pid, lang, T, landing, av):
-    shell = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
-    body = open(os.path.join(ROOT, "tools", "templates", f"{pid}.html"), encoding="utf-8").read()
-    s = shell.replace("{{BODY}}", body.rstrip("\n"))
-    s = s.replace("{{HOMEFAQ}}", home_faq(lang))
+    if pid == "home" and lang in NEW_HOME:
+        s = open(os.path.join(ROOT, "tools", "templates", "home-nieuw.html"), encoding="utf-8").read()
+        s = s.replace("{{HOMEFAQ}}", home_faq_new(lang, T))
+    else:
+        shell = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
+        body = open(os.path.join(ROOT, "tools", "templates", f"{pid}.html"), encoding="utf-8").read()
+        s = shell.replace("{{BODY}}", body.rstrip("\n"))
+        s = s.replace("{{HOMEFAQ}}", home_faq(lang))
     s = apply_i18n(s, T, lang)
     s = s.replace("{{HEAD}}", build_head(pid, lang, T, av))
     s = s.replace("{{LANG}}", lang).replace("{{DIR}}", "rtl" if lang in RTL else "ltr")
