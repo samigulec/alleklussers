@@ -634,6 +634,15 @@ def page(p, sprite_svg, site=None):
     return out
 
 
+def differs_from_commit(url):
+    """True if this page's HTML differs from the last commit. Needed when
+    build_site.py already wrote the page before this script ran."""
+    import subprocess
+    rel = os.path.join(url[len(BASE):].strip("/"), "index.html")
+    r = subprocess.run(["git", "diff", "--quiet", "HEAD", "--", rel], cwd=ROOT, capture_output=True)
+    return r.returncode == 1
+
+
 def main():
     svg = sprite()
     today = datetime.date.today().isoformat()
@@ -686,7 +695,7 @@ def main():
     import build_site
     core = build_site.build(av)
     for u, changed in core.items():
-        lastmod[u] = today if changed else old_lastmod.get(u, today)
+        lastmod[u] = today if changed or differs_from_commit(u) else old_lastmod.get(u, today)
 
     urls = list(core) + landing_urls
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
