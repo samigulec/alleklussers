@@ -30,6 +30,7 @@
   <meta property="og:title" content="AlleKlussers | Electrician in Rotterdam and surroundings" />
   <meta property="og:description" content="Electrician in Rotterdam for faults, fuse boxes, lighting, sockets and EV chargers. Emergencies 24/7, a quote within 24 hours and a clear price up front." />
   <meta property="og:image" content="https://www.alleklussers.nl/img/hero.jpg" />
+  <meta property="og:image:alt" content="AlleKlussers electrician at work" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <script type="application/ld+json">
@@ -118,514 +119,247 @@
   </script>
 
   <meta name="theme-color" content="#0c0c0d" />
-  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/"}},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
-  <link rel="preload" as="image" href="/img/hero-800.webp" type="image/webp" media="(max-width: 800px)" fetchpriority="high" />
-  <link rel="preload" as="image" href="/img/hero.webp" type="image/webp" media="(min-width: 801px)" fetchpriority="high" />
-  <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
-  <link rel="stylesheet" href="/assets/site.css?v=a05722bdb8" />
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/en/"}},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
+  <link rel="preload" as="image" href="/img/hero-m.webp" type="image/webp" media="(max-width: 640px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="/img/hero.webp" type="image/webp" media="(min-width: 641px)" fetchpriority="high" />
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-rustig-latin.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-rustig-italic-latin.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/manrope-normal-latin.woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/home.css?v=e36e57783d" />
+  <script>
+    // Same test as offerLanguage() in assets/site.js: keep room for its bar, so the page does not jump.
+    (function(d){var w=null;try{w=localStorage.getItem('ak_lang');if(sessionStorage.getItem('ak_offer')==='1')return}catch(e){}
+    w=w||(navigator.language||'').slice(0,2).toLowerCase();if(w!==d.lang&&/^(nl|en|tr|ar|pl|de)$/.test(w))d.classList.add('heeft-taalbalk')})(document.documentElement);
+  </script>
 </head>
 <body>
-
-<!-- Icon sprite -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <defs>
-    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
-    <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12v2M11 12v2M14 12v2M17 12v2M8 17h3"/></g></symbol>
-    <symbol id="i-bulb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.6 1 2.5h6c0-.9.2-1.7 1-2.5A6 6 0 0 0 12 3z"/></symbol>
-    <symbol id="i-socket" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="12" cy="12" r="4.5"/><path d="M10.3 11.2v1.6M13.7 11.2v1.6"/></g></symbol>
-    <symbol id="i-wire" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 7h5a4 4 0 0 1 4 4v2a4 4 0 0 0 4 4h5"/><circle cx="3" cy="7" r="1"/><circle cx="21" cy="17" r="1"/></g></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.4-3 8.3-7 9.6C8 19.3 5 15.4 5 11V6z"/><path d="M9 12l2 2 4-4"/></g></symbol>
-    <symbol id="i-charger" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="10" height="18" rx="2"/><path d="M14 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-2-2M9.5 7.5l-2 4h3l-2 4"/></g></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.2 4L19 7"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path fill="currentColor" d="M9.2 8.4c.2-.4.4-.4.6-.4h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.5l-.5.6c-.1.1-.1.3 0 .4.6 1 1.4 1.8 2.4 2.3.2.1.3.1.4 0l.6-.7c.1-.2.3-.2.5-.1l1.5.7c.2.1.3.2.3.4 0 .5-.2 1.2-.7 1.5-.5.3-1.2.5-2.2.1-1.6-.6-3-1.8-3.9-3.2-.6-.9-.8-1.7-.8-2.3 0-.8.4-1.4.6-1.8z"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></g></symbol>
-<symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></symbol>
-    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.3 6.4 20.2l1.1-6.3L2.9 9.5l6.3-.9z"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s7-6.5 7-13a7 7 0 0 0-14 0c0 6.5 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/></g></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
-    <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15.5a2.5 2.5 0 0 1-2.5 2.5h-9L5 22V6.5A2.5 2.5 0 0 1 7.5 4h11A2.5 2.5 0 0 1 21 6.5z"/><path d="M9 10h8M9 13h5"/></g></symbol>
-    <symbol id="i-tag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20.5 13.5L13 21 3 11V3h8z"/><circle cx="7.5" cy="7.5" r="1.2"/></g></symbol>
-    <symbol id="i-house" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H10v7H4a1 1 0 0 1-1-1z"/></symbol>
-    <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16"/></g></symbol>
-    <symbol id="i-pencil" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M17 3l4 4-11 11-4 1 1-4z"/><path d="M14 6l4 4"/></g></symbol>
-    <symbol id="i-dimmer" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 12l4-2"/></g></symbol>
-    <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
-    <symbol id="i-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 6l-6 6 6 6"/></symbol>
-    <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 6l6 6-6 6"/></symbol>
-    <symbol id="i-caret" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></symbol>
-  </defs>
-</svg>
-
-<!-- De Stroomploeg: character sprite, generated by tools/characters.py -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
-<symbol id="ch-stekkie" viewBox="0 0 120 120"><path d="M60 98 C 60 114 86 104 98 116" fill="none" stroke="#16161a" stroke-width="6" stroke-linecap="round"/><rect x="40" y="10" width="11" height="30" rx="4" fill="#D5D9E0" stroke="#16161a" stroke-width="4"/><rect x="69" y="10" width="11" height="30" rx="4" fill="#D5D9E0" stroke="#16161a" stroke-width="4"/><rect x="20" y="36" width="80" height="64" rx="24" fill="#FFFFFF" stroke="#16161a" stroke-width="4.5"/><path d="M56 86 h8" stroke="#16161a" stroke-width="3" opacity=".18" stroke-linecap="round"/><g class="ch-eyes" style="animation-delay:0s"><circle cx="47" cy="62" r="5.5" fill="#16161a"/><circle cx="73" cy="62" r="5.5" fill="#16161a"/><circle cx="49" cy="60" r="1.8" fill="#fff"/><circle cx="75" cy="60" r="1.8" fill="#fff"/></g><ellipse cx="37" cy="76" rx="6.5" ry="4.2" fill="#FFB4A2"/><ellipse cx="83" cy="76" rx="6.5" ry="4.2" fill="#FFB4A2"/><path d="M53 74 Q 60 82 67 74" fill="none" stroke="#16161a" stroke-width="4" stroke-linecap="round"/></symbol>
-<symbol id="ch-vonk" viewBox="0 0 120 120"><path d="M66 4 L18 70 H52 L40 116 L102 44 H68 L84 4 Z" fill="#F5A524" stroke="#16161a" stroke-width="4.5" stroke-linejoin="round"/><path d="M8 34 l8 5 M108 70 l6 6 M104 18 l-6 7" stroke="#F5A524" stroke-width="4" stroke-linecap="round"/><g class="ch-eyes" style="animation-delay:1.3s"><circle cx="50" cy="52" r="5" fill="#16161a"/><circle cx="70" cy="52" r="5" fill="#16161a"/><circle cx="52" cy="50" r="1.8" fill="#fff"/><circle cx="72" cy="50" r="1.8" fill="#fff"/></g><ellipse cx="41" cy="62" rx="6.5" ry="4.2" fill="#FFB4A2"/><ellipse cx="79" cy="62" rx="6.5" ry="4.2" fill="#FFB4A2"/><path d="M54 60 Q 60 67 66 60" fill="none" stroke="#16161a" stroke-width="4" stroke-linecap="round"/></symbol>
-<symbol id="ch-kastje" viewBox="0 0 120 120"><rect x="20" y="12" width="80" height="98" rx="16" fill="#E9EDF4" stroke="#16161a" stroke-width="4.5"/><rect x="30" y="24" width="60" height="26" rx="6" fill="#FFFFFF" stroke="#16161a" stroke-width="3"/><g fill="#F5A524" stroke="#16161a" stroke-width="2.4"><rect x="35" y="29" width="8" height="16" rx="2"/><rect x="48" y="29" width="8" height="16" rx="2"/><rect x="61" y="29" width="8" height="16" rx="2"/><rect x="74" y="29" width="8" height="16" rx="2" fill="#4CAF7A"/></g><rect x="34" y="112" width="12" height="6" rx="3" fill="#16161a"/><rect x="74" y="112" width="12" height="6" rx="3" fill="#16161a"/><g class="ch-eyes" style="animation-delay:2.1s"><circle cx="47" cy="72" r="5.5" fill="#16161a"/><circle cx="73" cy="72" r="5.5" fill="#16161a"/><circle cx="49" cy="70" r="1.8" fill="#fff"/><circle cx="75" cy="70" r="1.8" fill="#fff"/></g><ellipse cx="37" cy="85" rx="6.5" ry="4.2" fill="#FFB4A2"/><ellipse cx="83" cy="85" rx="6.5" ry="4.2" fill="#FFB4A2"/><path d="M53 84 Q 60 92 67 84" fill="none" stroke="#16161a" stroke-width="4" stroke-linecap="round"/></symbol>
-<symbol id="ch-lampje" viewBox="0 0 120 120"><path d="M60 4 v6 M22 22 l5 5 M98 22 l-5 5 M10 52 h7 M110 52 h-7" stroke="#F5A524" stroke-width="4" stroke-linecap="round"/><circle cx="60" cy="52" r="36" fill="#FFD166" stroke="#16161a" stroke-width="4.5"/><path d="M36 40 a26 26 0 0 1 14 -14" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".7"/><rect x="43" y="84" width="34" height="24" rx="6" fill="#D5D9E0" stroke="#16161a" stroke-width="4"/><path d="M45 92 h30 M45 100 h30" stroke="#16161a" stroke-width="2.5" opacity=".45"/><path d="M52 108 h16 l-3 7 h-10 z" fill="#16161a"/><g class="ch-eyes" style="animation-delay:.6s"><circle cx="48" cy="50" r="5.5" fill="#16161a"/><circle cx="72" cy="50" r="5.5" fill="#16161a"/><circle cx="50" cy="48" r="1.8" fill="#fff"/><circle cx="74" cy="48" r="1.8" fill="#fff"/></g><ellipse cx="38" cy="63" rx="6.5" ry="4.2" fill="#FFB4A2"/><ellipse cx="82" cy="63" rx="6.5" ry="4.2" fill="#FFB4A2"/><path d="M53 61 Q 60 69 67 61" fill="none" stroke="#16161a" stroke-width="4" stroke-linecap="round"/></symbol>
-<symbol id="ch-dosie" viewBox="0 0 120 120"><rect x="14" y="14" width="92" height="92" rx="28" fill="#FFFFFF" stroke="#16161a" stroke-width="4.5"/><circle cx="60" cy="60" r="31" fill="#F1EFE9" stroke="#16161a" stroke-width="3.5"/><rect x="53" y="27" width="14" height="6" rx="3" fill="#D5D9E0" stroke="#16161a" stroke-width="2"/><rect x="53" y="87" width="14" height="6" rx="3" fill="#D5D9E0" stroke="#16161a" stroke-width="2"/><g class="ch-eyes" style="animation-delay:1.8s"><circle cx="48" cy="56" r="6.5" fill="#16161a"/><circle cx="72" cy="56" r="6.5" fill="#16161a"/><circle cx="50" cy="54" r="1.8" fill="#fff"/><circle cx="74" cy="54" r="1.8" fill="#fff"/></g><ellipse cx="42" cy="70" rx="6.5" ry="4.2" fill="#FFB4A2"/><ellipse cx="78" cy="70" rx="6.5" ry="4.2" fill="#FFB4A2"/><path d="M54 69 Q 60 76 66 69" fill="none" stroke="#16161a" stroke-width="4" stroke-linecap="round"/></symbol>
-<symbol id="ch-schildje" viewBox="0 0 120 120"><path d="M60 8 L100 22 V56 C100 84 83 102 60 112 C37 102 20 84 20 56 V22 Z" fill="#A9DDBF" stroke="#16161a" stroke-width="4.5" stroke-linejoin="round"/><path d="M60 18 L90 28 V56 C90 77 78 91 60 100" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".55"/><circle cx="86" cy="94" r="14" fill="#4CAF7A" stroke="#16161a" stroke-width="4"/><path d="M79 94 l5 5 l9 -10" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g class="ch-eyes" style="animation-delay:2.6s"><circle cx="48" cy="52" r="5.5" fill="#16161a"/><circle cx="72" cy="52" r="5.5" fill="#16161a"/><circle cx="50" cy="50" r="1.8" fill="#fff"/><circle cx="74" cy="50" r="1.8" fill="#fff"/></g><ellipse cx="38" cy="65" rx="6.5" ry="4.2" fill="#FFB4A2"/><ellipse cx="82" cy="65" rx="6.5" ry="4.2" fill="#FFB4A2"/><path d="M53 63 Q 60 71 67 63" fill="none" stroke="#16161a" stroke-width="4" stroke-linecap="round"/></symbol>
-<symbol id="ch-laadie" viewBox="0 0 120 120"><path d="M82 70 C 108 70 108 98 96 104" fill="none" stroke="#16161a" stroke-width="5" stroke-linecap="round"/><rect x="88" y="100" width="16" height="12" rx="4" fill="#D5D9E0" stroke="#16161a" stroke-width="3.5"/><rect x="30" y="8" width="54" height="102" rx="16" fill="#FF8A65" stroke="#16161a" stroke-width="4.5"/><rect x="38" y="18" width="38" height="36" rx="9" fill="#FFFFFF" stroke="#16161a" stroke-width="3.5"/><path d="M60 64 l-7 12 h9 l-5 12" fill="none" stroke="#FFD166" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="22" y="108" width="70" height="8" rx="4" fill="#16161a"/><g class="ch-eyes" style="animation-delay:.9s"><circle cx="50" cy="34" r="4" fill="#16161a"/><circle cx="64" cy="34" r="4" fill="#16161a"/><circle cx="52" cy="32" r="1.8" fill="#fff"/><circle cx="66" cy="32" r="1.8" fill="#fff"/></g><ellipse cx="44" cy="44" rx="6.5" ry="4.2" fill="#FFB4A2"/><ellipse cx="70" cy="44" rx="6.5" ry="4.2" fill="#FFB4A2"/><path d="M52 43 Q 57 48 62 43" fill="none" stroke="#16161a" stroke-width="4" stroke-linecap="round"/></symbol>
-</defs></svg>
-<!-- /De Stroomploeg -->
-
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="g80"><stop offset=".78" stop-color="#F5A524"/><stop offset=".78" stop-color="#fff"/></linearGradient><symbol id="k-storing" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#F5A524" d="M27.5 4 10 27h11.5L18 44l20-25H26z"/></g></symbol><symbol id="k-kast" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="4" width="34" height="40" rx="4" fill="#FFFFFF"/><path fill="#F5A524" stroke="none" d="M13 11h7.3v11H13z"/><rect x="13" y="11" width="22" height="11" rx="1.5"/><path d="M20.3 11v11M27.7 11v11"/><rect x="13" y="27" width="22" height="11" rx="1.5"/><path d="M20.3 27v11M27.7 27v11"/></g></symbol><symbol id="k-licht" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#F5A524" d="M24 4.5a13.5 13.5 0 0 0-8.3 24.1c1.7 1.4 2.8 3.3 2.8 5.4v1.5h11V34c0-2.1 1.1-4 2.8-5.4A13.5 13.5 0 0 0 24 4.5z"/><path d="M19.5 40h9M21.5 44h5"/></g></symbol><symbol id="k-stopcontact" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="38" height="38" rx="8" fill="#FFFFFF"/><circle cx="24" cy="24" r="12.5" fill="#F5A524"/><path d="M24 11.5v4M24 32.5v4"/><circle cx="19" cy="24" r="1.3" fill="currentColor"/><circle cx="29" cy="24" r="1.3" fill="currentColor"/></g></symbol><symbol id="k-bedrading" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 4v10M31 4v10"/><path fill="#F5A524" d="M10.5 14h27v6.5a13.5 13.5 0 0 1-27 0z"/><path d="M24 34v3.5c0 4 2.5 6.5 6.5 6.5H40"/></g></symbol><symbol id="k-keuring" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="32" height="36" rx="4" fill="#FFFFFF"/><rect x="17" y="4" width="14" height="8" rx="2" fill="#F5A524"/><path d="m16 27.5 6 6 11-12"/></g></symbol><symbol id="k-laadpaal" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="4.5" width="21" height="39" rx="4" fill="#FFFFFF"/><path fill="#F5A524" stroke-width="2" d="M19.5 12 12.5 23h4.6l-1.6 9L23 21h-4.7z"/><path d="M28 24h3a3 3 0 0 1 3 3v8.5a3.75 3.75 0 0 0 7.5 0V18.5L35.5 12.5M4 43.5h27"/></g></symbol><symbol id="k-anders" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#FFFFFF" d="M8 7h32a3 3 0 0 1 3 3v21a3 3 0 0 1-3 3H24l-10 9v-9H8a3 3 0 0 1-3-3V10a3 3 0 0 1 3-3z"/><circle cx="15" cy="20.5" r="1.7" fill="#F5A524"/><circle cx="24" cy="20.5" r="1.7" fill="#F5A524"/><circle cx="33" cy="20.5" r="1.7" fill="#F5A524"/></g></symbol><symbol id="u-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path fill="currentColor" d="M9.2 8.4c.2-.4.4-.4.6-.4h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.5l-.5.6c-.1.1-.1.3 0 .4.6 1 1.4 1.8 2.4 2.3.2.1.3.1.4 0l.6-.7c.1-.2.3-.2.5-.1l1.5.7c.2.1.3.2.3.4 0 .5-.2 1.2-.7 1.5-.5.3-1.2.5-2.2.1-1.6-.6-3-1.8-3.9-3.2-.6-.9-.8-1.7-.8-2.3 0-.8.4-1.4.6-1.8z"/></symbol><symbol id="u-bel" viewBox="0 0 24 24"><path fill="currentColor" d="M20.9 15.7v2.9a2 2 0 0 1-2.2 2A19.5 19.5 0 0 1 10.2 17.6a19 19 0 0 1-5.9-5.9A19.5 19.5 0 0 1 1.3 3.2 2 2 0 0 1 3.3 1h2.9a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L7.2 8.7a15.5 15.5 0 0 0 5.9 5.9l1.2-1.2a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.8 2.1z" transform="translate(.9 1.1)"/></symbol><symbol id="u-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 5.5h18v13H3zM3.5 6l8.5 7 8.5-7"/></symbol><symbol id="u-pijl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="u-terug" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 6l-6 6 6 6"/></symbol><symbol id="u-ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5L19.5 7"/></symbol><symbol id="u-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol><symbol id="u-uit" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5h6v6M19 5l-8.5 8.5M17 14v4.5a1 1 0 0 1-1 1H5.5a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1H10"/></symbol><symbol id="u-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 21.5s7.5-6.3 7.5-12a7.5 7.5 0 0 0-15 0c0 5.7 7.5 12 7.5 12z"/><circle cx="12" cy="9.5" r="2.6" fill="currentColor"/></symbol><symbol id="u-ster" viewBox="0 0 24 24"><path fill="currentColor" d="M12.00 2.30L14.79 9.06L22.08 9.62L16.52 14.37L18.23 21.48L12.00 17.65L5.77 21.48L7.48 14.37L1.92 9.62L9.21 9.06z"/></symbol><symbol id="sterren" viewBox="0 0 130 26"><path transform="translate(0 0)" d="M12.00 2.30L14.79 9.06L22.08 9.62L16.52 14.37L18.23 21.48L12.00 17.65L5.77 21.48L7.48 14.37L1.92 9.62L9.21 9.06z" fill="#F5A524" stroke="#B87400" stroke-width="1.1" stroke-linejoin="round"/><path transform="translate(26 0)" d="M12.00 2.30L14.79 9.06L22.08 9.62L16.52 14.37L18.23 21.48L12.00 17.65L5.77 21.48L7.48 14.37L1.92 9.62L9.21 9.06z" fill="#F5A524" stroke="#B87400" stroke-width="1.1" stroke-linejoin="round"/><path transform="translate(52 0)" d="M12.00 2.30L14.79 9.06L22.08 9.62L16.52 14.37L18.23 21.48L12.00 17.65L5.77 21.48L7.48 14.37L1.92 9.62L9.21 9.06z" fill="#F5A524" stroke="#B87400" stroke-width="1.1" stroke-linejoin="round"/><path transform="translate(78 0)" d="M12.00 2.30L14.79 9.06L22.08 9.62L16.52 14.37L18.23 21.48L12.00 17.65L5.77 21.48L7.48 14.37L1.92 9.62L9.21 9.06z" fill="#F5A524" stroke="#B87400" stroke-width="1.1" stroke-linejoin="round"/><path transform="translate(104 0)" d="M12.00 2.30L14.79 9.06L22.08 9.62L16.52 14.37L18.23 21.48L12.00 17.65L5.77 21.48L7.48 14.37L1.92 9.62L9.21 9.06z" fill="url(#g80)" stroke="#B87400" stroke-width="1.1" stroke-linejoin="round"/></symbol></defs></svg>
 <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
 
-<!-- ===================== TOP BAR ===================== -->
-<div class="topbar">
-  <div class="wrap">
-    <div class="topbar__group">
-      <span class="topbar__item"><span class="dot dot--pulse" aria-hidden="true"></span><span data-i18n="top.247">Emergencies 24/7</span></span>
-      <span class="topbar__item topbar__hide-sm" data-i18n="top.insured">Insured professionals</span>
-      <span class="topbar__item topbar__hide-sm" data-i18n="top.nen">Work according to NEN 1010</span>
-    </div>
-    <div class="topbar__group">
-      <a href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="topbar" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">WhatsApp +31 6 8548 4000</bdi></a>
-      <a class="topbar__hide-sm" href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a>
-    </div>
-  </div>
-</div>
+<div class="boven donker"><div class="w boven__in">
+  <ul class="boven__feiten"><li class="boven__spoed"><span><span class="breed" data-i18n="h.spoed">Emergency</span> <span data-i18n="h.247">Available&nbsp;24/7</span></span></li><li class="alleen-ruim" data-i18n="top.insured">Insured professionals</li><li class="alleen-ruim" data-i18n="top.nen">Work according to NEN 1010</li></ul>
+  <div class="boven__contact breed"><a href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="topbar" target="_blank" rel="noopener noreferrer"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="boven__bel" href="tel:+31685484000" data-cta="topbar"><svg class="ic" width="20" height="20" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="h.bel">Call:</span> <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a></div>
+  <a class="boven__google smal" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#u-ster"/></svg><span><span data-i18n="rev.num">4.8</span> <span data-i18n="h.google">on Google</span></span></a>
+</div></div>
 
-<!-- ===================== HEADER ===================== -->
-<header class="header" id="header">
-  <div class="wrap">
-    <a class="brand" href="/en/" aria-label="AlleKlussers — Home">
-      <img src="/img/logo-dark.png" alt="AlleKlussers" width="360" height="90" />
-    </a>
-
-    <nav class="nav" aria-label="Main menu" data-i18n-attr="aria-label:nav.main">
-      <a class="nav__link is-active" aria-current="page" href="/en/" data-i18n="nav.home">Home</a>
-      <a class="nav__link" href="/en/electrician-rotterdam/" data-i18n="nav.services">Services</a>
-      <a class="nav__link" href="/en/projects/" data-i18n="nav.projects">Projects</a>
-      <a class="nav__link" href="/en/about/" data-i18n="nav.about">About us</a>
-      <a class="nav__link" href="/en/contact/" data-i18n="nav.contact">Contact</a>
-    </nav>
-
-    <div class="header__actions">
-      <div class="lang" data-lang>
-        <button type="button" class="lang__btn" aria-haspopup="true" aria-expanded="false">
-          <svg width="16" height="16" aria-hidden="true"><use href="#i-globe"/></svg>
-          <span class="sr-only" data-i18n="nav.lang">Choose language</span>
-          <span data-lang-code>EN</span>
-          <svg width="12" height="12" aria-hidden="true"><use href="#i-caret"/></svg>
-        </button>
-        <div class="lang__menu" role="menu">
+<header class="kop" id="header"><div class="w kop__in">
+  <a class="kop__merk" href="/en/" aria-label="AlleKlussers — Home"><img src="/img/logo-zwart.webp" alt="AlleKlussers" width="168" height="42"></a>
+  <nav class="kop__nav" aria-label="Main menu" data-i18n-attr="aria-label:nav.main"><a class="nav__link" href="/en/electrician-rotterdam/" data-i18n="nav.services">Services</a><a class="nav__link" href="#werkwijze" data-i18n="step.eyebrow">Process</a><a class="nav__link" href="/en/projects/" data-i18n="nav.projects">Projects</a><a class="nav__link" href="/en/about/" data-i18n="nav.about">About us</a><a class="nav__link" href="/en/contact/" data-i18n="nav.contact">Contact</a></nav>
+  <a class="kop__tel" href="tel:+31685484000" data-cta="header"><svg class="ic" width="20" height="20" aria-hidden="true"><use href="#u-bel"/></svg><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a>
+  <div class="lang" data-lang><button type="button" class="lang__btn" aria-haspopup="true" aria-expanded="false"><span class="sr-only" data-i18n="nav.lang">Choose language</span><span data-lang-code>EN</span></button><div class="lang__menu" role="menu">
           <a role="menuitem" href="/" hreflang="nl" lang="nl"><span>NL</span>Nederlands</a>
           <a role="menuitem" href="/en/" hreflang="en" lang="en" aria-current="true"><span>EN</span>English</a>
           <a role="menuitem" href="/tr/" hreflang="tr" lang="tr"><span>TR</span>Türkçe</a>
           <a role="menuitem" href="/ar/" hreflang="ar" lang="ar"><span>AR</span>العربية</a>
           <a role="menuitem" href="/pl/" hreflang="pl" lang="pl"><span>PL</span>Polski</a>
           <a role="menuitem" href="/de/" hreflang="de" lang="de"><span>DE</span>Deutsch</a>
-        </div>
-      </div>
-      <a class="btn btn--ink btn--sm header__cta" href="/en/contact/" data-i18n="cta.quote">Request a quote</a>
-      <button type="button" class="burger" id="burger" aria-controls="mobile-menu" aria-expanded="false" data-i18n-attr="aria-label:nav.menu" aria-label="Menu"><span></span></button>
-    </div>
-  </div>
-
-</header>
-
-<div class="mobile-menu" id="mobile-menu">
-  <nav aria-label="Mobile menu" data-i18n-attr="aria-label:nav.mobile">
-    <a class="is-active" aria-current="page" href="/en/"><span data-i18n="nav.home">Home</span><svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    <a href="/en/electrician-rotterdam/"><span data-i18n="nav.services">Services</span><svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    <a href="/en/projects/"><span data-i18n="nav.projects">Projects</span><svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    <a href="/en/about/"><span data-i18n="nav.about">About us</span><svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    <a href="/en/contact/"><span data-i18n="nav.contact">Contact</span><svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-  </nav>
-  <div class="mobile-menu__foot">
-    <a class="btn btn--ink btn--block" href="/en/contact/" data-i18n="cta.quote">Request a quote</a>
-    <a class="btn btn--line btn--block" href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="mobile-menu" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><bdi dir="ltr">WhatsApp +31 6 8548 4000</bdi></a>
-    <a class="btn btn--line btn--block" href="mailto:alleklussers@gmail.com"><svg width="18" height="18" aria-hidden="true"><use href="#i-mail"/></svg>alleklussers@gmail.com</a>
-  </div>
-</div>
+  </div></div>
+  <a class="knop knop--zwart kop__offerte breed" href="#offerte" data-i18n="cta.quote">Request a quote</a>
+  <button type="button" class="knop knop--zwart kop__menu" id="burger" aria-controls="mobile-menu" aria-expanded="false"><span class="menu-open" data-i18n="nav.menu">Menu</span><span class="menu-dicht" data-i18n="nav.close">Close</span></button>
+</div></header>
+<div class="mobile-menu" id="mobile-menu"><nav aria-label="Mobile menu" data-i18n-attr="aria-label:nav.mobile"><a href="/en/electrician-rotterdam/"><span data-i18n="nav.services">Services</span></a><a href="#werkwijze"><span data-i18n="step.eyebrow">Process</span></a><a href="/en/projects/"><span data-i18n="nav.projects">Projects</span></a><a href="/en/about/"><span data-i18n="nav.about">About us</span></a><a href="/en/contact/"><span data-i18n="nav.contact">Contact</span></a></nav><div class="mobile-menu__contact"><a class="knop knop--amber" href="tel:+31685484000" data-cta="mobile-menu"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Call now</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a><a class="knop knop--rand" href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="mobile-menu" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a></div></div>
 
 <main id="main" tabindex="-1">
 
-  <!-- Hero -->
-  <div class="hero on-dark">
-    <div class="wrap hero__grid">
-      <div>
-        <p class="eyebrow eyebrow--dash" data-i18n="hero.eyebrow">Electrician in Rotterdam</p>
-        <h1 class="h-display" id="home-title" data-i18n="hero.title">Your electrics, <em>hassle-free.</em></h1>
-        <p class="lede" data-i18n="hero.lede">Faults, fuse boxes, lighting, wiring and safe installations — fast, safe and neatly finished.</p>
-        <div class="hero__ctas">
-          <a class="btn btn--amber" href="/en/contact/"><span data-i18n="cta.quote">Request a quote</span><svg class="arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn--ghost" href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="hero" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta.whatsapp">WhatsApp us</span></a>
-        </div>
-        <ul class="hero__checks">
-          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span><span data-i18n="trust.talk">No-obligation consultation</span> · <span data-i18n="trust.talkSub">At your home</span></span></li>
-          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="trust.onTime">Completed on time</span></li>
-          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="trust.reply24">Quote within 24 hours</span></li>
-        </ul>
-      </div>
+  <!-- Eerste scherm -->
+  <section class="held donker" id="top" aria-labelledby="home-title">
+    <div class="held__foto"><picture><source media="(max-width: 640px)" srcset="/img/hero-m.webp" width="1000" height="750"><img src="/img/hero.webp" width="1400" height="1050" alt="AlleKlussers electrician at work" data-i18n-attr="alt:hero.photoAlt" fetchpriority="high"></picture></div>
+    <div class="w held__vak"><div class="held__in">
+      <p class="held__oog" data-i18n="hero.eyebrow">Electrician in Rotterdam</p>
+      <h1 id="home-title" data-i18n="hero.title">Your electrics, <em>hassle-free.</em></h1>
+      <p class="held__intro" data-i18n="hero.lede">Faults, fuse boxes, lighting, wiring and safe installations — fast, safe and neatly finished.</p>
+      <div class="held__knoppen"><a class="knop knop--amber" href="tel:+31685484000" data-cta="hero"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Call now</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a><a class="knop knop--donker" href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="hero" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--donker" href="#offerte" data-i18n="cta.quote">Request a quote</a></div>
+      <ul class="held__feiten"><li class="breed"><a href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer"><svg class="sterren" width="130" height="26" viewBox="0 0 130 26" aria-hidden="true"><use href="#sterren"/></svg><span><b><span data-i18n="rev.num">4.8</span> / 5</b> <span data-i18n="h.google">on Google</span></span></a></li><li><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="lp.b1">Clear price up front</span></li><li class="smal"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="top.insured">Insured professionals</span></li></ul>
+    </div></div>
+  </section>
 
-      <div class="hero__media">
-        <div class="hero__photo">
-          <img src="/img/hero.webp" srcset="/img/hero-800.webp 800w, /img/hero.webp 1400w" sizes="(max-width: 960px) 100vw, 46vw" width="1400" height="1050" alt="AlleKlussers electrician at work" data-i18n-attr="alt:hero.photoAlt" fetchpriority="high" />
-        </div>
-        <div class="float-card float-card--light">
-          <div class="float-card__icon"><svg width="24" height="24" aria-hidden="true"><use href="#i-shield"/></svg></div>
-          <div>
-            <div class="float-card__title" data-i18n="top.nen">Work according to NEN 1010</div> <div class="float-card__sub" data-i18n="trust.certified">Insured professionals</div>
-          </div>
-        </div>
-        <div class="speaker hero__buddy"><p class="say" data-i18n="say.hero">“Just send a WhatsApp. We’ll handle it.”</p><svg class="ch ch-float speaker__ch ch-badge ch-badge--stekkie" aria-hidden="true"><use href="#ch-stekkie"/></svg></div>
+  <!-- Snel kiezen: zet ook het soort werk in het formulier (data-service, assets/site.js) -->
+  <section class="w kiezer" aria-labelledby="home-pick"><div class="kiezer__kaart">
+      <h2 id="home-pick" data-i18n="h.pick">How can we help?</h2>
+      <div class="kiezer__rij">
+        <button type="button" class="keus" data-service="svc.1" aria-pressed="true" data-kop="Power cut or short circuit?" data-tekst="Call us directly, we are available 24/7. Or send a photo of your fuse box." data-knop="WhatsApp about your fault" data-i18n-attr="data-kop:h.p1.t,data-tekst:h.p1.d,data-knop:h.p1.b"><svg class="ic" width="30" height="30" aria-hidden="true"><use href="#k-storing"/></svg><span data-i18n="h.p1">Power fault</span></button>
+        <button type="button" class="keus" data-service="svc.2" aria-pressed="false" data-kop="Replacing or expanding your fuse box?" data-tekst="You will receive a reply within 24 hours with a clear price up front." data-knop="WhatsApp about your fuse box" data-i18n-attr="data-kop:h.p2.t,data-tekst:h.p2.d,data-knop:h.p2.b"><svg class="ic" width="30" height="30" aria-hidden="true"><use href="#k-kast"/></svg><span data-i18n="h.p2">Fuse box</span></button>
+        <button type="button" class="keus" data-service="svc.3" aria-pressed="false" data-kop="Lamps, spotlights or dimmers?" data-tekst="Indoor and outdoor lighting, neatly installed." data-knop="WhatsApp about lighting" data-i18n-attr="data-kop:h.p3.t,data-tekst:h.p3.d,data-knop:h.p3.b"><svg class="ic" width="30" height="30" aria-hidden="true"><use href="#k-licht"/></svg><span data-i18n="svc.3">Lighting</span></button>
+        <button type="button" class="keus" data-service="svc.4" aria-pressed="false" data-kop="Extra socket or switch?" data-tekst="Sockets, switches and connection points, safely installed." data-knop="WhatsApp about sockets" data-i18n-attr="data-kop:h.p4.t,data-tekst:h.p4.d,data-knop:h.p4.b"><svg class="ic" width="30" height="30" aria-hidden="true"><use href="#k-stopcontact"/></svg><span data-i18n="h.p4">Socket</span></button>
+        <button type="button" class="keus" data-service="svc.7" aria-pressed="false" data-kop="EV charging at home?" data-tekst="A home EV charger, safely installed." data-knop="WhatsApp about an EV charger" data-i18n-attr="data-kop:h.p5.t,data-tekst:h.p5.d,data-knop:h.p5.b"><svg class="ic" width="30" height="30" aria-hidden="true"><use href="#k-laadpaal"/></svg><span data-i18n="h.p5">EV charger</span></button>
+        <button type="button" class="keus" data-service="other" aria-pressed="false" data-kop="Not seeing your job?" data-tekst="Tell us what needs to be done and we will help you find the right solution." data-knop="WhatsApp about your job" data-i18n-attr="data-kop:svc.other.title,data-tekst:h.other,data-knop:h.p6.b"><svg class="ic" width="30" height="30" aria-hidden="true"><use href="#k-anders"/></svg><span data-i18n="lp.formOther">Something else</span></button>
       </div>
-    </div>
+      <div class="kiezer__uitleg"><div class="kiezer__tekst" aria-live="polite"><p class="js-kop" data-i18n="h.p1.t">Power cut or short circuit?</p><p class="js-tekst" data-i18n="h.p1.d">Call us directly, we are available 24/7. Or send a photo of your fuse box.</p></div>
+        <div class="kiezer__knoppen"><a class="knop knop--amber" href="tel:+31685484000" data-cta="picker"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Call now</span> (<bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi>)</span></a><a class="knop knop--zwart js-wa" href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="picker" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg><span class="js-knop" data-i18n="h.p1.b">WhatsApp about your fault</span></a></div></div>
+  </div></section>
 
-    <div class="proof">
-      <ul class="wrap">
-        <li><div class="proof__num">24/7</div> <span class="proof__label" data-i18n="stat.reach">Available</span> <span class="proof__sub" data-i18n="stat.reachSub">Urgent: call or WhatsApp</span></li>
-        <li><div class="proof__num">120+</div> <span class="proof__label" data-i18n="stat.projects">Projects</span> <span class="proof__sub" data-i18n="stat.projectsSub">Experience of our electrician</span></li>
-        <li><div class="proof__num"><span data-i18n="rev.num">4.8</span><small> / 5</small></div> <span class="proof__label" data-i18n="stat.rating">Rating</span> <a class="proof__sub" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer" data-i18n="rev.google">See our reviews on Google</a></li>
-        <li><div class="proof__num">100<small>%</small></div> <span class="proof__label" data-i18n="stat.insured">Insured</span> <span class="proof__sub" data-i18n="stat.insuredSub">Work according to NEN 1010</span></li>
-      </ul>
-    </div>
-  </div>
+  <section class="w cijfers" aria-label="AlleKlussers"><ul>
+    <li><b>24/7</b><span data-i18n="h.k1">Available for emergencies</span></li>
+    <li><b>120+</b><span data-i18n="h.k2">Projects of experience with our electricians</span></li>
+    <li><b><span data-i18n="rev.num">4.8</span><small> / 5</small></b><span data-i18n="h.k3">Rating on Google</span></li>
+    <li><b data-i18n="h.k4">Up front</b><span data-i18n="h.k4.d">Clear price, no surprises</span></li>
+  </ul></section>
 
-  <!-- Services -->
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <div>
-          <p class="eyebrow" data-i18n="svc.eyebrow">Our services</p>
-          <h2 class="h-section" id="home-svc" data-i18n="svc.title">Our electrical <em>services.</em></h2>
-        </div>
-        <p class="lede" data-i18n="svc.lede">For homes and businesses. From a fault to a complete installation.</p>
-      </div>
-
-      <div class="svc-grid">
-        <a class="svc-card svc-card--dark reveal" href="/en/electrical-fault-rotterdam/">
-          <div class="svc-card__top"><span class="ch-tile ch-tile--vonk ch-tile--md"><svg class="ch" aria-hidden="true"><use href="#ch-vonk"/></svg></span><span class="svc-card__badge">24/7</span></div>
-          <h3 data-i18n="svc.1">Faults and urgent help</h3>
-          <p data-i18n="svc.1.desc">Fast help with power outages, short circuits and urgent electrical issues.</p>
-        </a>
-        <a class="svc-card reveal" href="/en/fuse-box-replacement-rotterdam/">
-          <div class="svc-card__top"><span class="ch-tile ch-tile--kastje ch-tile--md"><svg class="ch" aria-hidden="true"><use href="#ch-kastje"/></svg></span></div>
-          <svg class="svc-card__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg>
-          <h3 data-i18n="svc.2">Fuse boxes</h3>
-          <p data-i18n="svc.2.desc">Replacement, expansion and safe adjustment of fuse boxes and circuits.</p>
-        </a>
-        <a class="svc-card reveal" href="/en/light-fitting-installation-rotterdam/">
-          <div class="svc-card__top"><span class="ch-tile ch-tile--lampje ch-tile--md"><svg class="ch" aria-hidden="true"><use href="#ch-lampje"/></svg></span></div>
-          <svg class="svc-card__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg>
-          <h3 data-i18n="svc.3">Lighting</h3>
-          <p data-i18n="svc.3.desc">Indoor and outdoor lighting, spots, dimmers and neat installation.</p>
-        </a>
-        <a class="svc-card reveal" href="/en/socket-installation-rotterdam/">
-          <div class="svc-card__top"><span class="ch-tile ch-tile--dosie ch-tile--md"><svg class="ch" aria-hidden="true"><use href="#ch-dosie"/></svg></span></div>
-          <svg class="svc-card__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg>
-          <h3 data-i18n="svc.4">Sockets and switches</h3>
-          <p data-i18n="svc.4.desc">Extra sockets, switches and connection points safely installed.</p>
-        </a>
-        <a class="svc-card reveal" href="/en/rewiring-rotterdam/">
-          <div class="svc-card__top"><span class="ch-tile ch-tile--stekkie ch-tile--md"><svg class="ch" aria-hidden="true"><use href="#ch-stekkie"/></svg></span></div>
-          <svg class="svc-card__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg>
-          <h3 data-i18n="svc.5">Wiring and connections</h3>
-          <p data-i18n="svc.5.desc">New wiring and connections for kitchen, washing machine and appliances.</p>
-        </a>
-        <a class="svc-card reveal" href="/en/electrical-inspection-rotterdam/">
-          <div class="svc-card__top"><span class="ch-tile ch-tile--schildje ch-tile--md"><svg class="ch" aria-hidden="true"><use href="#ch-schildje"/></svg></span></div>
-          <svg class="svc-card__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg>
-          <h3 data-i18n="svc.6">Inspection and safety</h3>
-          <p data-i18n="svc.6.desc">Inspection of your electrical installation, safe and up to standard.</p>
-        </a>
-        <a class="svc-card reveal" href="/en/ev-charger-installation-rotterdam/">
-          <div class="svc-card__top"><span class="ch-tile ch-tile--laadie ch-tile--md"><svg class="ch" aria-hidden="true"><use href="#ch-laadie"/></svg></span></div>
-          <svg class="svc-card__go" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg>
-          <h3 data-i18n="svc.7">EV chargers and smart electrics</h3>
-          <p data-i18n="svc.7.desc">An EV charger at your home and smart switching for lights and appliances.</p>
-        </a>
-        <a class="svc-card svc-card--plain reveal" href="/en/contact/?dienst=other">
-          <div class="svc-card__top"><svg class="svc-card__icon" width="34" height="34" aria-hidden="true"><use href="#i-chat"/></svg></div>
-          <h3 data-i18n="svc.other.title">Not seeing your job?</h3>
-          <p data-i18n="svc.other.desc">Anything electrical: tell us what needs doing and we’ll think along with you.</p>
-          <span class="link-arrow" style="min-height: 0"><span data-i18n="cta.quote">Request a quote</span><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-        </a>
-      </div>
-      <div class="more-row">
-        <a class="link-arrow" href="/en/electrician-rotterdam/"><span data-i18n="cta.allServices">View all services</span><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </div>
+  <!-- Diensten: kaarten op de computer, uitklaplijst op de telefoon -->
+  <section class="w deel deel--diensten" id="diensten" aria-labelledby="home-svc">
+    <div class="deel__kop"><h2 class="kop2" id="home-svc" data-i18n="svc.title">Our electrical <em>services.</em></h2><p><span data-i18n="h.svc">For homes and businesses.</span> <a href="/en/electrician-rotterdam/" data-i18n="cta.allServices">View all services</a></p></div>
+    <div class="diensten">
+        <article class="dienst dienst--spoed">
+          <div class="dienst__kop"><span class="dienst__icoon"><svg class="ic" width="36" height="36" aria-hidden="true"><use href="#k-storing"/></svg></span><h3 id="d1"><a href="/en/electrical-fault-rotterdam/" data-i18n="svc.1">Faults and urgent help</a></h3></div>
+          <button type="button" class="dienst__knop" aria-expanded="false" aria-controls="d1-tekst" aria-labelledby="d1"><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></button>
+          <div class="dienst__tekst" id="d1-tekst"><p><span data-i18n="svc.1.desc">Fast help with power outages, short circuits and urgent electrical issues.</span> <span><span data-i18n="h.247">Available&nbsp;24/7</span>.</span></p><ul><li><a href="/en/electrical-fault-rotterdam/" data-i18n="pg.storing-elektra-rotterdam">Fixing faults</a></li></ul>
+          <a class="knop knop--amber dienst__bel" href="tel:+31685484000" data-cta="card"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></div>
+        </article>
+        <article class="dienst">
+          <div class="dienst__kop"><span class="dienst__icoon"><svg class="ic" width="36" height="36" aria-hidden="true"><use href="#k-kast"/></svg></span><h3 id="d2"><a href="/en/fuse-box-replacement-rotterdam/" data-i18n="svc.2">Fuse boxes</a></h3></div>
+          <button type="button" class="dienst__knop" aria-expanded="false" aria-controls="d2-tekst" aria-labelledby="d2"><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></button>
+          <div class="dienst__tekst" id="d2-tekst"><p><span data-i18n="svc.2.desc">Replacement, expansion and safe adjustment of fuse boxes and circuits.</span></p><ul><li><a href="/en/fuse-box-replacement-rotterdam/" data-i18n="pg.groepenkast-vervangen-rotterdam">Replacing the fuse box</a></li><li><a href="/en/extra-circuit-fuse-box-rotterdam/" data-i18n="pg.groep-bijplaatsen-rotterdam">Extending the fuse box</a></li><li><a href="/en/upgrade-to-three-phase-rotterdam/" data-i18n="pg.meterkast-verzwaren-rotterdam">Upgrading your connection</a></li><li><a href="/en/rcd-tripping-rotterdam/" data-i18n="pg.aardlekschakelaar-rotterdam">RCD (earth leakage switch)</a></li><li><a href="/en/home-battery-meter-cupboard-rotterdam/" data-i18n="pg.thuisbatterij-aansluiten-rotterdam">Meter cupboard for a home battery</a></li><li><a href="/en/plug-in-battery-circuit-rotterdam/" data-i18n="pg.vrije-groep-stekkerbatterij-rotterdam">Circuit for a plug-in battery</a></li></ul></div>
+        </article>
+        <article class="dienst">
+          <div class="dienst__kop"><span class="dienst__icoon"><svg class="ic" width="36" height="36" aria-hidden="true"><use href="#k-bedrading"/></svg></span><h3 id="d3"><a href="/en/rewiring-rotterdam/" data-i18n="svc.5">Wiring and connections</a></h3></div>
+          <button type="button" class="dienst__knop" aria-expanded="false" aria-controls="d3-tekst" aria-labelledby="d3"><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></button>
+          <div class="dienst__tekst" id="d3-tekst"><p><span data-i18n="svc.5.desc">New wiring and connections for kitchen, washing machine and appliances.</span></p><ul><li><a href="/en/rewiring-rotterdam/" data-i18n="pg.bedrading-vervangen-rotterdam">Wiring and connections</a></li><li><a href="/en/bathroom-electrics-rotterdam/" data-i18n="pg.elektra-badkamer-rotterdam">Bathroom electrics</a></li><li><a href="/en/induction-hob-connection-rotterdam/" data-i18n="pg.inductiekookplaat-aansluiten-rotterdam">Connecting an induction hob</a></li><li><a href="/en/heat-pump-electrical-connection-rotterdam/" data-i18n="pg.warmtepomp-aansluiten-rotterdam">Connecting a heat pump</a></li><li><a href="/en/infrared-panel-installation-rotterdam/" data-i18n="pg.infraroodpanelen-aansluiten-rotterdam">Connecting infrared panels</a></li></ul></div>
+        </article>
+        <article class="dienst">
+          <div class="dienst__kop"><span class="dienst__icoon"><svg class="ic" width="36" height="36" aria-hidden="true"><use href="#k-stopcontact"/></svg></span><h3 id="d4"><a href="/en/socket-installation-rotterdam/" data-i18n="svc.4">Sockets and switches</a></h3></div>
+          <button type="button" class="dienst__knop" aria-expanded="false" aria-controls="d4-tekst" aria-labelledby="d4"><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></button>
+          <div class="dienst__tekst" id="d4-tekst"><p><span data-i18n="svc.4.desc">Extra sockets, switches and connection points safely installed.</span></p><ul><li><a href="/en/socket-installation-rotterdam/" data-i18n="pg.stopcontact-plaatsen-rotterdam">Fitting sockets</a></li><li><a href="/en/perilex-connection-rotterdam/" data-i18n="pg.perilex-aansluiten-rotterdam">Connecting a perilex socket</a></li><li><a href="/en/three-phase-power-rotterdam/" data-i18n="pg.krachtstroom-aansluiten-rotterdam">Connecting three-phase power</a></li></ul></div>
+        </article>
+        <article class="dienst">
+          <div class="dienst__kop"><span class="dienst__icoon"><svg class="ic" width="36" height="36" aria-hidden="true"><use href="#k-licht"/></svg></span><h3 id="d5"><a href="/en/light-fitting-installation-rotterdam/" data-i18n="svc.3">Lighting</a></h3></div>
+          <button type="button" class="dienst__knop" aria-expanded="false" aria-controls="d5-tekst" aria-labelledby="d5"><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></button>
+          <div class="dienst__tekst" id="d5-tekst"><p><span data-i18n="svc.3.desc">Indoor and outdoor lighting, spots, dimmers and neat installation.</span></p><ul><li><a href="/en/light-fitting-installation-rotterdam/" data-i18n="pg.lampen-ophangen-rotterdam">Hanging lights</a></li><li><a href="/en/outdoor-lighting-garden-socket-rotterdam/" data-i18n="pg.buitenverlichting-tuinstopcontact-rotterdam">Outdoor lighting and garden socket</a></li></ul></div>
+        </article>
+        <article class="dienst">
+          <div class="dienst__kop"><span class="dienst__icoon"><svg class="ic" width="36" height="36" aria-hidden="true"><use href="#k-keuring"/></svg></span><h3 id="d6"><a href="/en/electrical-inspection-rotterdam/" data-i18n="svc.6">Inspection and safety</a></h3></div>
+          <button type="button" class="dienst__knop" aria-expanded="false" aria-controls="d6-tekst" aria-labelledby="d6"><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></button>
+          <div class="dienst__tekst" id="d6-tekst"><p><span data-i18n="svc.6.desc">Inspection of your electrical installation, safe and up to standard.</span></p><ul><li><a href="/en/electrical-inspection-rotterdam/" data-i18n="pg.elektra-keuring-rotterdam">Electrical inspection</a></li><li><a href="/en/electrician-for-landlords-vve-rotterdam/" data-i18n="pg.elektricien-verhuurders-vve-rotterdam">For landlords and VvEs</a></li></ul></div>
+        </article>
+        <article class="dienst">
+          <div class="dienst__kop"><span class="dienst__icoon"><svg class="ic" width="36" height="36" aria-hidden="true"><use href="#k-laadpaal"/></svg></span><h3 id="d7"><a href="/en/ev-charger-installation-rotterdam/" data-i18n="svc.7">EV chargers and smart electrics</a></h3></div>
+          <button type="button" class="dienst__knop" aria-expanded="false" aria-controls="d7-tekst" aria-labelledby="d7"><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></button>
+          <div class="dienst__tekst" id="d7-tekst"><p><span data-i18n="svc.7.desc">An EV charger at your home and smart switching for lights and appliances.</span></p><ul><li><a href="/en/ev-charger-installation-rotterdam/" data-i18n="pg.laadpaal-installeren-rotterdam">Installing an EV charger</a></li><li><a href="/en/net-metering-ends-2027/" data-i18n="pg.salderen-stopt-2027">Net metering ends in 2027</a></li></ul></div>
+        </article>
+        <article class="dienst dienst--anders">
+          <span class="dienst__icoon breed"><svg class="ic" width="36" height="36" aria-hidden="true"><use href="#k-anders"/></svg></span><h3 data-i18n="svc.other.title">Not seeing your job?</h3><p data-i18n="h.other">Tell us what needs to be done and we will help you find the right solution.</p>
+          <a class="breed" href="tel:+31685484000" data-cta="card"><svg class="ic" width="21" height="21" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="h.call">Call</span> <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a><a class="breed" href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="card" target="_blank" rel="noopener noreferrer"><svg class="ic" width="23" height="23" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.wa">Send a WhatsApp</span></a>
+        </article>
     </div>
   </section>
 
-  <!-- Projects -->
-  <section class="section" style="padding-top: 0">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <div>
-          <p class="eyebrow" data-i18n="proj.eyebrow">Projects</p>
-          <h2 class="h-section" id="home-proj" data-i18n="proj.title">Projects, <em>neatly finished.</em></h2>
-        </div>
-        <a class="link-arrow" href="/en/projects/"><span data-i18n="cta.allProjects">View all projects</span><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </div>
-      <div class="proj-grid">
-        <a class="proj-card reveal" href="/en/projects/#case-badkamer">
-          <div class="proj-card__img">
-            <img src="/img/projects/badkamer-1-800.webp" width="800" height="600" loading="lazy" alt="Bathroom with LED mirror lighting" data-i18n-attr="alt:alt.bath" />
-            <span class="proj-card__count">5 <span data-i18n="proj.photos">photos</span></span>
-          </div>
-          <div>
-            <div class="meta"><span>Rotterdam</span><span aria-hidden="true">·</span><span data-i18n="proj.bath.tag">Bathroom</span></div>
-            <h3 data-i18n="proj.bath.title">Electrics and LED lighting in a bathroom</h3>
-            <p data-i18n="proj.bath.desc">New electrics, LED mirror lighting and a lighting plan for the whole bathroom, neatly finished.</p>
-          </div>
-        </a>
-        <a class="proj-card reveal" href="/en/projects/#case-eettafel">
-          <div class="proj-card__img">
-            <img src="/img/projects/eettafel-1-800.webp" width="800" height="600" loading="lazy" alt="Pendant lights above a dining table" data-i18n-attr="alt:alt.dine" />
-            <span class="proj-card__count">5 <span data-i18n="proj.photos">photos</span></span>
-          </div>
-          <div>
-            <div class="meta"><span>Rotterdam</span><span aria-hidden="true">·</span><span data-i18n="svc.3">Lighting</span></div>
-            <h3 data-i18n="proj.dine.title">Dining-table lighting and connections</h3>
-            <p data-i18n="proj.dine.desc">Custom pendant lights installed with new wiring and dimmable switching.</p>
-          </div>
-        </a>
-        <a class="proj-card reveal" href="/en/projects/#case-fitness">
-          <div class="proj-card__img">
-            <img src="/img/projects/fitness-1-800.webp" width="800" height="600" loading="lazy" alt="Gym with atmospheric LED lighting" data-i18n-attr="alt:alt.gym" />
-            <span class="proj-card__count">2 <span data-i18n="proj.photos">photos</span></span>
-          </div>
-          <div>
-            <div class="meta"><span>Rotterdam</span><span aria-hidden="true">·</span><span data-i18n="svc.3">Lighting</span></div>
-            <h3 data-i18n="proj.gym.title">Lighting for a home gym</h3>
-            <p data-i18n="proj.gym.desc">Ambient LED lighting and extra circuits for equipment.</p>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
+  <!-- Werkwijze -->
+  <section class="zand" id="werkwijze" aria-labelledby="home-steps"><div class="w deel deel--twee deel--stappen">
+    <img class="deel__foto breed" src="/img/werk-800.webp" srcset="/img/werk-800.webp 800w, /img/werk.webp 1400w" sizes="(max-width: 900px) 1px, 1000px" width="1400" height="788" alt="AlleKlussers electrician installing a socket" data-i18n-attr="alt:alt.werk" loading="lazy" decoding="async">
+    <div><h2 class="kop2 kop2--klein" id="home-steps" data-i18n="step.title">Four steps <em>from question to handover.</em></h2><p class="spreuk niet-tel" data-i18n="say.steps">“First we look, then we work.”</p>
+      <ol class="stappen">
+          <li class="stap"><span class="stap__nr" aria-hidden="true">1</span><div><h3 data-i18n="step.1">First contact</h3><p><span data-i18n="step.1.desc">You tell us what needs doing, by phone or in a no-obligation visit at your home.</span></p></div></li>
+          <li class="stap"><span class="stap__nr" aria-hidden="true">2</span><div><h3 data-i18n="step.2">Proposal</h3><p><span data-i18n="h.s2">A reply within 24 hours, with a clear price up front.</span> <span class="niet-tel" data-i18n="trust.pricesSub">No surprises afterwards.</span></p></div></li>
+          <li class="stap"><span class="stap__nr" aria-hidden="true">3</span><div><h3 data-i18n="step.3">Execution</h3><p><span data-i18n="step.3.desc">Insured professionals work safely, neatly and according to NEN 1010.</span></p></div></li>
+          <li class="stap"><span class="stap__nr" aria-hidden="true">4</span><div><h3 data-i18n="step.4">Handover</h3><p><span data-i18n="h.s4">We check everything together and leave the space tidy.</span> <span class="niet-tel" data-i18n="h.s4b">Just as agreed.</span></p></div></li>
+      </ol></div>
+  </div></section>
 
-  <!-- Process -->
-  <section class="section section--sand">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <div>
-          <p class="eyebrow" data-i18n="step.eyebrow">Process</p>
-          <h2 class="h-section" id="home-steps" data-i18n="step.title">Four steps <em>from question to handover.</em></h2>
-        </div>
-        <div class="speaker speaker--left"><p class="say" data-i18n="say.steps">“First we look, then we work.”</p><svg class="ch ch-float speaker__ch" aria-hidden="true"><use href="#ch-kastje"/></svg></div>
-      </div>
-      <ol class="steps">
-        <li class="reveal"><div class="step__num">1</div><h3 data-i18n="step.1">First contact</h3> <p data-i18n="step.1.desc">You tell us what needs doing, by phone or in a no-obligation visit at your home.</p></li>
-        <li class="reveal"><div class="step__num">2</div><h3 data-i18n="step.2">Proposal</h3> <p data-i18n="step.2.desc">A clear, tailored quote within 24 hours. No surprises afterwards.</p></li>
-        <li class="reveal"><div class="step__num">3</div><h3 data-i18n="step.3">Execution</h3> <p data-i18n="step.3.desc">Insured professionals work safely, neatly and according to NEN 1010.</p></li>
-        <li class="reveal"><div class="step__num"><svg width="26" height="26" aria-hidden="true"><use href="#i-check"/></svg></div><h3 data-i18n="step.4">Handover</h3> <p data-i18n="step.4.desc">We go through everything together and leave the space tidy. As agreed.</p></li>
-      </ol>
-      <p class="svc-more"><span data-i18n="more.svc">More per service:</span> <a data-i18n="pg.storing-elektra-rotterdam" href="/en/electrical-fault-rotterdam/">Fixing faults</a> · <a data-i18n="pg.groepenkast-vervangen-rotterdam" href="/en/fuse-box-replacement-rotterdam/">Replacing the fuse box</a> · <a data-i18n="pg.groep-bijplaatsen-rotterdam" href="/en/extra-circuit-fuse-box-rotterdam/">Extending the fuse box</a> · <a data-i18n="pg.inductiekookplaat-aansluiten-rotterdam" href="/en/induction-hob-connection-rotterdam/">Connecting an induction hob</a> · <a data-i18n="pg.perilex-aansluiten-rotterdam" href="/en/perilex-connection-rotterdam/">Connecting a perilex socket</a> · <a data-i18n="pg.meterkast-verzwaren-rotterdam" href="/en/upgrade-to-three-phase-rotterdam/">Upgrading your connection</a> · <a data-i18n="pg.warmtepomp-aansluiten-rotterdam" href="/en/heat-pump-electrical-connection-rotterdam/">Connecting a heat pump</a> · <a data-i18n="pg.krachtstroom-aansluiten-rotterdam" href="/en/three-phase-power-rotterdam/">Connecting three-phase power</a> · <a data-i18n="pg.infraroodpanelen-aansluiten-rotterdam" href="/en/infrared-panel-installation-rotterdam/">Connecting infrared panels</a> · <a data-i18n="pg.aardlekschakelaar-rotterdam" href="/en/rcd-tripping-rotterdam/">RCD (earth leakage switch)</a> · <a data-i18n="pg.thuisbatterij-aansluiten-rotterdam" href="/en/home-battery-meter-cupboard-rotterdam/">Meter cupboard for a home battery</a> · <a data-i18n="pg.vrije-groep-stekkerbatterij-rotterdam" href="/en/plug-in-battery-circuit-rotterdam/">Circuit for a plug-in battery</a> · <a data-i18n="pg.salderen-stopt-2027" href="/en/net-metering-ends-2027/">Net metering ends in 2027</a> · <a data-i18n="pg.lampen-ophangen-rotterdam" href="/en/light-fitting-installation-rotterdam/">Hanging lights</a> · <a data-i18n="pg.elektra-badkamer-rotterdam" href="/en/bathroom-electrics-rotterdam/">Bathroom electrics</a> · <a data-i18n="pg.stopcontact-plaatsen-rotterdam" href="/en/socket-installation-rotterdam/">Fitting sockets</a> · <a data-i18n="pg.bedrading-vervangen-rotterdam" href="/en/rewiring-rotterdam/">Wiring and connections</a> · <a data-i18n="pg.elektra-keuring-rotterdam" href="/en/electrical-inspection-rotterdam/">Electrical inspection</a> · <a data-i18n="pg.laadpaal-installeren-rotterdam" href="/en/ev-charger-installation-rotterdam/">Installing an EV charger</a> · <a data-i18n="pg.buitenverlichting-tuinstopcontact-rotterdam" href="/en/outdoor-lighting-garden-socket-rotterdam/">Outdoor lighting and garden socket</a> · <a data-i18n="pg.elektricien-verhuurders-vve-rotterdam" href="/en/electrician-for-landlords-vve-rotterdam/">For landlords and VvEs</a></p>
-      <p class="svc-more" style="margin-top: 8px"><span data-i18n="more.area">Also in the region:</span> <a href="/en/electrician-rotterdam/">Rotterdam</a> · <a href="/en/electrician-rotterdam-zuid/">Rotterdam-Zuid</a> · <a href="/en/electrician-prins-alexander/">Prins Alexander</a> · <a href="/en/electrician-hoogvliet/">Hoogvliet</a> · <a href="/en/electrician-schiedam/">Schiedam</a> · <a href="/en/electrician-vlaardingen/">Vlaardingen</a> · <a href="/en/electrician-capelle-aan-den-ijssel/">Capelle aan den IJssel</a> · <a href="/en/electrician-barendrecht/">Barendrecht</a> · <a href="/en/electrician-ridderkerk/">Ridderkerk</a> · <a href="/en/electrician-krimpen-aan-den-ijssel/">Krimpen aan den IJssel</a> · <a href="/en/electrician-albrandswaard/">Albrandswaard</a></p>
+  <!-- Projecten. Een project erbij (bijvoorbeeld Groepenkast): kopieer een <article class="project">,
+       zet de naam van de knop in data-tab en de foto's in de lijst project__minis. Elke foto staat als
+       naam.webp (1400 breed) en naam-800.webp in /img/projects/. De knop bovenaan komt er vanzelf bij. -->
+  <section class="donker" id="projecten" aria-labelledby="home-proj"><div class="w deel deel--projecten">
+    <div class="deel__kop"><h2 class="kop2" id="home-proj" data-i18n="proj.title">Projects, <em>neatly finished.</em></h2><div class="tabs" role="group" aria-label="Choose a project" data-i18n-attr="aria-label:h.tabs"></div></div>
+    <div class="projecten" data-teller="Photo {n} of {m}." data-vorige="Previous photo" data-volgende="Next photo" data-i18n-attr="data-teller:h.count,data-vorige:h.prev,data-volgende:h.next">
+      <article class="project" data-tab="Bathroom" data-i18n-attr="data-tab:proj.bath.tag">
+        <figure class="project__beeld"><div class="project__foto"><img src="/img/projects/badkamer-5-800.webp" srcset="/img/projects/badkamer-5-800.webp 800w, /img/projects/badkamer-5.webp 1400w" sizes="(max-width: 900px) 100vw, 860px" width="1400" height="1050" alt="Bathroom with LED mirrors" data-i18n-attr="alt:h.f.badkamer1" loading="lazy" decoding="async"></div><figcaption data-i18n="h.f.badkamer1">Bathroom with LED mirrors</figcaption></figure>
+        <div class="project__tekst"><h3><a href="/en/projects/#case-badkamer" data-i18n="proj.bath.title">Electrics and LED lighting in a bathroom</a></h3><p data-i18n="proj.bath.desc">New electrics, LED mirror lighting and a lighting plan for the whole bathroom, neatly finished.</p><p class="project__plaats"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-pin"/></svg>Rotterdam</p>
+          <ul class="project__minis" aria-label="Photos of this project" data-i18n-attr="aria-label:h.photos"><li><button type="button" data-foto="/img/projects/badkamer-5" aria-current="true"><img src="/img/projects/badkamer-5-800.webp" width="800" height="600" alt="Bathroom with LED mirrors" data-i18n-attr="alt:h.f.badkamer1" loading="lazy" decoding="async"></button></li><li><button type="button" data-foto="/img/projects/badkamer-1"><img src="/img/projects/badkamer-1-800.webp" width="800" height="600" alt="Spotlights, mirrors and under-bath lighting" data-i18n-attr="alt:h.f.badkamer2" loading="lazy" decoding="async"></button></li><li><button type="button" data-foto="/img/projects/badkamer-2"><img src="/img/projects/badkamer-2-800.webp" width="800" height="600" alt="View from the doorway" data-i18n-attr="alt:h.f.badkamer3" loading="lazy" decoding="async"></button></li><li><button type="button" data-foto="/img/projects/badkamer-3"><img src="/img/projects/badkamer-3-800.webp" width="800" height="600" alt="Close-up of the illuminated mirrors" data-i18n-attr="alt:h.f.badkamer4" loading="lazy" decoding="async"></button></li><li><button type="button" data-foto="/img/projects/badkamer-4"><img src="/img/projects/badkamer-4-800.webp" width="800" height="600" alt="LED lighting under the bathtub" data-i18n-attr="alt:h.f.badkamer5" loading="lazy" decoding="async"></button></li></ul>
+          <a class="tekstlink" href="/en/projects/" data-i18n="cta.allProjects">View all projects</a></div>
+      </article>
+      <article class="project" data-tab="Dining table" data-i18n-attr="data-tab:h.t2">
+        <figure class="project__beeld"><div class="project__foto"><img src="/img/projects/eettafel-1-800.webp" srcset="/img/projects/eettafel-1-800.webp 800w, /img/projects/eettafel-1.webp 1400w" sizes="(max-width: 900px) 100vw, 860px" width="1400" height="1050" alt="Pendant lamps above the dining table" data-i18n-attr="alt:h.f.eettafel1" loading="lazy" decoding="async"></div><figcaption data-i18n="h.f.eettafel1">Pendant lamps above the dining table</figcaption></figure>
+        <div class="project__tekst"><h3><a href="/en/projects/#case-eettafel" data-i18n="proj.dine.title">Dining-table lighting and connections</a></h3><p data-i18n="proj.dine.desc">Custom pendant lights installed with new wiring and dimmable switching.</p><p class="project__plaats"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-pin"/></svg>Rotterdam</p>
+          <ul class="project__minis" aria-label="Photos of this project" data-i18n-attr="aria-label:h.photos"><li><button type="button" data-foto="/img/projects/eettafel-1" aria-current="true"><img src="/img/projects/eettafel-1-800.webp" width="800" height="600" alt="Pendant lamps above the dining table" data-i18n-attr="alt:h.f.eettafel1" loading="lazy" decoding="async"></button></li><li><button type="button" data-foto="/img/projects/eettafel-3"><img src="/img/projects/eettafel-3-800.webp" width="800" height="600" alt="Close-up of the glass lamps" data-i18n-attr="alt:h.f.eettafel2" loading="lazy" decoding="async"></button></li><li><button type="button" data-foto="/img/projects/eettafel-2"><img src="/img/projects/eettafel-2-800.webp" width="800" height="600" alt="The dining table with all lights on" data-i18n-attr="alt:h.f.eettafel3" loading="lazy" decoding="async"></button></li><li><button type="button" data-foto="/img/projects/eettafel-4"><img src="/img/projects/eettafel-4-800.webp" width="800" height="600" alt="The full dining room" data-i18n-attr="alt:h.f.eettafel4" loading="lazy" decoding="async"></button></li><li><button type="button" data-foto="/img/projects/eettafel-5"><img src="/img/projects/eettafel-5-800.webp" width="800" height="600" alt="Side view of the lamps" data-i18n-attr="alt:h.f.eettafel5" loading="lazy" decoding="async"></button></li></ul>
+          <a class="tekstlink" href="/en/projects/" data-i18n="cta.allProjects">View all projects</a></div>
+      </article>
+      <article class="project" data-tab="Fitness room" data-i18n-attr="data-tab:h.t3">
+        <figure class="project__beeld"><div class="project__foto"><img src="/img/projects/fitness-1-800.webp" srcset="/img/projects/fitness-1-800.webp 800w, /img/projects/fitness-1.webp 1400w" sizes="(max-width: 900px) 100vw, 860px" width="1400" height="1050" alt="Illuminated wall in the fitness room" data-i18n-attr="alt:h.f.fitness1" loading="lazy" decoding="async"></div><figcaption data-i18n="h.f.fitness1">Illuminated wall in the fitness room</figcaption></figure>
+        <div class="project__tekst"><h3><a href="/en/projects/#case-fitness" data-i18n="proj.gym.title">Lighting for a home gym</a></h3><p data-i18n="proj.gym.desc">Ambient LED lighting and extra circuits for equipment.</p><p class="project__plaats"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-pin"/></svg>Rotterdam</p>
+          <ul class="project__minis" aria-label="Photos of this project" data-i18n-attr="aria-label:h.photos"><li><button type="button" data-foto="/img/projects/fitness-1" aria-current="true"><img src="/img/projects/fitness-1-800.webp" width="800" height="600" alt="Illuminated wall in the fitness room" data-i18n-attr="alt:h.f.fitness1" loading="lazy" decoding="async"></button></li><li><button type="button" data-foto="/img/projects/fitness-2"><img src="/img/projects/fitness-2-800.webp" width="800" height="600" alt="Mirror with LED lighting" data-i18n-attr="alt:h.f.fitness2" loading="lazy" decoding="async"></button></li></ul>
+          <a class="tekstlink" href="/en/projects/" data-i18n="cta.allProjects">View all projects</a></div>
+      </article>
     </div>
-  </section>
+  </div></section>
 
-  <!-- About teaser -->
-  <section class="section">
-    <div class="wrap about">
-      <div class="about__photo reveal">
-        <img src="/img/overons-800.webp" srcset="/img/overons-800.webp 800w, /img/overons.webp 1400w" sizes="(max-width: 960px) 100vw, 50vw" width="800" height="600" loading="lazy" alt="AlleKlussers electrician at a fuse box" data-i18n-attr="alt:about.photoAlt" />
-      </div>
-      <div class="reveal">
-        <p class="eyebrow" data-i18n="about.eyebrow">About us</p>
-        <h2 class="h-section" id="home-about" data-i18n="about.title">We handle your electrics. <em>You stay worry-free.</em></h2>
-        <p class="lede" data-i18n="about.lede">We are your reliable electrical specialist for homes and businesses. With safe installations, fast communication and neat workmanship, we give you peace of mind in every situation.</p>
-        <dl class="facts">
-          <div class="fact"><dt data-i18n="about.approach">Approach</dt> <dd>1</dd> <dd class="fact__sub" data-i18n="about.approachSub">One point of contact for your electrics.</dd></div>
-          <div class="fact"><dt data-i18n="stat.projects">Projects</dt> <dd>120+</dd> <dd class="fact__sub" data-i18n="about.projectsSub">Carried out by our regular electrician.</dd></div>
-          <div class="fact"><dt data-i18n="about.langs">Languages</dt> <dd class="fact__small">NL · EN · TR · AR · PL · DE</dd> <dd class="fact__sub" data-i18n="about.langsSub">Clear communication for every client.</dd></div>
-        </dl>
-        <div style="margin-top: 28px">
-          <a class="link-arrow" href="/en/about/"><span data-i18n="cta.moreAbout">More about us</span><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
-      </div>
-    </div>
+  <!-- Over ons -->
+  <section class="w deel deel--twee deel--over" id="over-ons" aria-labelledby="home-about">
+    <img class="deel__foto" src="/img/overons-800.webp" srcset="/img/overons-800.webp 800w, /img/overons.webp 1400w" sizes="(max-width: 900px) 100vw, 680px" width="1400" height="1050" alt="AlleKlussers electrician at a fuse box" data-i18n-attr="alt:about.photoAlt" loading="lazy" decoding="async">
+    <div><h2 class="kop2 kop2--klein" id="home-about" data-i18n="about.title">We handle your electrics. <em>You stay worry-free.</em></h2><p class="niet-tel" data-i18n="about.lede">We are your reliable electrical specialist for homes and businesses. With safe installations, fast communication and neat workmanship, we give you peace of mind in every situation.</p>
+      <ul class="vinken"><li><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="h.a1">One point of contact for your electrics</span></li><li><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="h.a2">120+ projects of experience with our dedicated electricians</span></li><li><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="h.a3">Insured professionals, working to NEN 1010</span></li><li class="niet-tel"><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="h.a4">We speak Dutch, English, Turkish, Arabic, Polish and German</span></li></ul>
+      <a class="knop knop--rand" href="/en/about/" data-i18n="cta.moreAbout">More about us</a></div>
   </section>
 
   <!-- Reviews -->
-  <section class="section" style="padding-top: 0">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <div>
-          <p class="eyebrow" data-i18n="rev.eyebrow">Clients</p>
-          <h2 class="h-section" id="home-rev" data-i18n="rev.title">What they <em>say.</em></h2>
-        </div>
-        <div class="rating">
-          <div class="stars" aria-hidden="true"><svg width="20" height="20"><use href="#i-star"/></svg><svg width="20" height="20"><use href="#i-star"/></svg><svg width="20" height="20"><use href="#i-star"/></svg><svg width="20" height="20"><use href="#i-star"/></svg><svg width="20" height="20"><use href="#i-star"/></svg></div>
-          <strong><span data-i18n="rev.num">4.8</span> / 5</strong> <a class="rating__link" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer" data-i18n="rev.google">See our reviews on Google</a>
-        </div>
-      </div>
-      <div data-reviews></div>
-    </div>
+  <section class="zand" id="reviews" aria-labelledby="home-rev"><div class="w deel deel--reviews">
+    <div class="oordeel"><h2 class="kop2" id="home-rev" data-i18n="rev.title">What they <em>say.</em></h2><p class="oordeel__cijfer"><span data-i18n="rev.num">4.8</span><small> / 5</small></p><div class="oordeel__bron"><svg class="sterren" width="200" height="40" viewBox="0 0 130 26" aria-hidden="true"><use href="#sterren"/></svg><p data-i18n="h.rev">Based on Google reviews</p></div><a class="knop knop--rand" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer"><span data-i18n="h.revLink">View on Google</span><svg class="ic" width="21" height="21" aria-hidden="true"><use href="#u-uit"/></svg></a></div>
+    <div class="reviews"><figure class="review review--groot"><blockquote data-i18n="rev.2">“Two men just came to install a fan in my bathroom. They did good work and left the bathroom very tidy. Definitely recommended.”</blockquote><figcaption><b>Christian H.</b><span data-i18n="rev.2.tag">Bathroom fan</span>, <span data-i18n="rev.src">Google review, translated</span></figcaption></figure><figure class="review"><blockquote data-i18n="rev.1">“Very pleasant and friendly electrician, good service and not expensive.”</blockquote><figcaption><b>Ruben</b><span data-i18n="rev.1.tag">Service</span>, <span data-i18n="rev.src">Google review, translated</span></figcaption></figure><figure class="review"><blockquote data-i18n="rev.3">“Everything was solved perfectly.”</blockquote><figcaption><b>Brutus</b><span data-i18n="rev.3.tag">Repair</span>, <span data-i18n="rev.src">Google review, translated</span></figcaption></figure></div>
+  </div></section>
+
+  <!-- Regio -->
+  <section class="w deel deel--twee deel--regio" id="regio" aria-labelledby="home-area">
+    <div><h2 class="kop2 kop2--regio" id="home-area" data-i18n="h.area">Also in the region.</h2><p class="niet-tel" data-i18n="h.area.d">We work across Rotterdam and the surrounding towns.</p><ul class="plaatsen"><li><a href="/en/electrician-rotterdam/">Rotterdam</a></li><li><a href="/en/electrician-rotterdam-zuid/">Rotterdam-Zuid</a></li><li><a href="/en/electrician-prins-alexander/">Prins Alexander</a></li><li><a href="/en/electrician-hoogvliet/">Hoogvliet</a></li><li><a href="/en/electrician-schiedam/">Schiedam</a></li><li><a href="/en/electrician-vlaardingen/">Vlaardingen</a></li><li><a href="/en/electrician-capelle-aan-den-ijssel/">Capelle aan den IJssel</a></li><li><a href="/en/electrician-barendrecht/">Barendrecht</a></li><li><a href="/en/electrician-ridderkerk/">Ridderkerk</a></li><li><a href="/en/electrician-krimpen-aan-den-ijssel/">Krimpen aan den IJssel</a></li><li><a href="/en/electrician-albrandswaard/">Albrandswaard</a></li></ul></div>
+    <div class="kaart" role="img" aria-label="Schematic map of the service area around Rotterdam" data-i18n-attr="aria-label:h.map"><svg viewBox="0 0 600 361" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#BBD3E3" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="20" d="M620 236C590 218 560 198 531 186S490 160 471 161 440 172 417 168 385 148 360 144 330 146 319 156 305 172 291 175 262 166 240 169 210 184 189 183 150 176 120 178 80 190 51 192 20 206-20 222"/><path stroke-width="9" d="M471 161C486 148 488 138 492 126S496 108 502 94 518 64 530 48 552 28 562-10"/><path stroke-width="13" d="M8 222C22 238 36 256 51 269S92 304 120 314 176 332 206 333 300 346 343 372"/></g></svg><span class="plaats is-nu" style="left:51.2%;top:27%">Rotterdam</span><span class="plaats" style="left:55.7%;top:58%">Rotterdam-Zuid</span><span class="plaats" style="left:70.8%;top:9%">Prins Alexander</span><span class="plaats" style="left:15.5%;top:64%">Hoogvliet</span><span class="plaats plaats--boven" style="left:28%;top:34%">Schiedam</span><span class="plaats" style="left:14.5%;top:39%">Vlaardingen</span><span class="plaats" style="left:76%;top:26%">Capelle</span><span class="plaats" style="left:68.5%;top:82%">Barendrecht</span><span class="plaats" style="left:86%;top:69%">Ridderkerk</span><span class="plaats" style="left:88.5%;top:37%">Krimpen</span><span class="plaats" style="left:35%;top:75%">Albrandswaard</span></div>
   </section>
 
-  <!-- Contact band -->
-  <section class="section section--dark on-dark" id="offerte" aria-labelledby="home-contact">
-    <div class="wrap contact">
-      <div>
-        <p class="eyebrow" data-i18n="nav.contact">Contact</p>
-        <h2 class="h-section" id="home-contact" data-i18n="contact.title">Request a <em>quote.</em></h2>
-        <p class="lede" data-i18n="contact.lede">Tell us briefly what needs doing. You'll get a reply within 24 hours, including a tailored quote.</p>
-        <div data-contact-links></div>
-      </div>
-      <div data-qform="home"></div>
-    </div>
-  </section>
+  <!-- Offerte: twee stappen (assets/home.js); versturen doet assets/site.js -->
+  <section class="donker" id="offerte" aria-labelledby="home-contact"><div class="w deel deel--offerte">
+    <h2 class="kop2 kop2--groot" id="home-contact" data-i18n="contact.title">Request a <em>quote.</em></h2>
+    <p class="offerte__intro" data-i18n="h.offer">Tell us briefly what needs doing. You will receive a reply within 24 hours with a clear price up front.</p>
+    <ul class="offerte__contact"><li><a href="tel:+31685484000" data-cta="contact"><svg class="ic" width="30" height="30" aria-hidden="true"><use href="#u-bel"/></svg><span><b><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></b><span data-i18n="h.c1">Call directly, 24/7 for emergencies</span></span></a></li><li class="niet-tel"><a href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="contact" target="_blank" rel="noopener noreferrer"><svg class="ic" width="30" height="30" aria-hidden="true"><use href="#u-wa"/></svg><span><b>WhatsApp <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></b><span data-i18n="h.c2">Feel free to include a photo</span></span></a></li><li><a href="mailto:alleklussers@gmail.com" data-cta="contact"><svg class="ic" width="30" height="30" aria-hidden="true"><use href="#u-mail"/></svg><span><b>alleklussers@gmail.com</b><span data-i18n="contact.email">Email</span></span></a></li></ul>
+    <form class="qform" novalidate data-stap="1">
+      <div class="stand"><span class="stand__balk" aria-hidden="true"></span><span class="stand__tekst"><span class="bij-1" data-i18n="h.n1">Step 1 of 2</span><span class="bij-2" data-i18n="h.n2">Step 2 of 2</span></span></div>
+      <fieldset class="bij-1"><legend class="qform__kop" tabindex="-1" data-i18n="h.q1">What is it about?</legend><div class="chips" data-chips></div><button type="button" class="knop knop--amber" data-naar="2"><span data-i18n="nav.next">Next</span><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-pijl"/></svg></button></fieldset>
+      <div class="qform__velden bij-2"><p class="qform__kop" tabindex="-1" data-i18n="h.q2">How can we reach you?</p>
+        <p class="veld"><label for="q-home-name" data-i18n="form.name">Name</label><input type="text" class="field" id="q-home-name" name="name" autocomplete="name" required></p>
+        <p class="veld"><label for="q-home-contact" data-i18n="form.contact">Phone or e-mail</label><input type="text" class="field" id="q-home-contact" name="contact" autocomplete="tel" required></p>
+        <p class="veld"><label for="q-home-postcode" data-i18n="form.postcode">Postcode</label><input type="text" class="field" id="q-home-postcode" name="postcode" autocomplete="postal-code" placeholder="3011 AD"></p>
+        <input type="hidden" name="city" value="">
+        <p class="qform__hp" aria-hidden="true"><label for="q-home-hp">Laat dit veld leeg</label><input type="text" id="q-home-hp" name="_honey" tabindex="-1" autocomplete="off"></p>
+        <p class="veld"><label for="q-home-desc" data-i18n="h.desc">Short description</label><textarea class="field" id="q-home-desc" name="desc" rows="3" required placeholder="What needs to be done?" data-i18n-attr="placeholder:h.descPh"></textarea></p>
+        <p class="qform__error" role="alert" data-error data-i18n="form.error">Please fill in your name, phone or e-mail and a short description.</p>
+        <p class="qform__fail" role="alert" data-fail hidden data-i18n="h.fail">Sending failed. Call <a href="tel:+31685484000" data-cta="contact"><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a> or send your message via WhatsApp.</p>
+        <button type="submit" class="knop knop--amber" data-send="form"><span data-i18n="form.send" data-label>Send request</span></button></div>
+      <p class="qform__zeker"><span data-i18n="h.sure1">No obligation — you are not committed to anything.</span> <span data-i18n="h.sure2">We will get back to you within 24 hours.</span></p>
+      <button type="button" class="qform__terug bij-2" data-naar="1"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-terug"/></svg><span data-i18n="h.back">Back to step 1</span></button>
+      <div class="qform__done" role="status" data-done hidden><span class="qform__vink"><svg class="ic" width="42" height="42" aria-hidden="true"><use href="#u-ok"/></svg></span><p class="qform__kop" data-i18n="form.doneTitle">Thank you, your request has been sent.</p><p data-i18n="h.done">We will contact you within 24 hours. Urgent? Call <a href="tel:+31685484000" data-cta="contact"><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a>.</p></div>
+    </form>
+  </div></section>
 
 </main>
 
-<!-- ===================== FOOTER ===================== -->
-<footer class="footer">
-  <div class="wrap footer__grid">
-    <div class="footer__brand">
-      <img src="/img/logo-light.png" alt="AlleKlussers" width="360" height="90" loading="lazy" />
-      <p data-i18n="hero.lede">Faults, fuse boxes, lighting, wiring and safe installations — fast, safe and neatly finished.</p>
+<footer class="voet"><div class="w voet__in">
+  <div class="voet__kop"><img src="/img/logo-zwart.webp" alt="AlleKlussers" width="192" height="48" loading="lazy"><p data-i18n="foot.part">Part of Boss Tech VOF</p></div>
+  <dl class="gegevens"><div><dt data-i18n="h.addr">Address</dt><dd>2e Pioenstraat 5<br>3073 EM Rotterdam</dd></div><div><dt data-i18n="h.tel">Phone</dt><dd><a href="tel:+31685484000" data-cta="footer"><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></dd></div><div><dt>KvK</dt><dd>99149680</dd></div><div><dt>BTW</dt><dd>NL868827885B01</dd></div></dl>
+  <div class="voet__lijsten">
+    <nav class="voet__diensten" aria-labelledby="f-svc"><h2 id="f-svc" class="breed" data-i18n="h.allSvc">All services</h2><button type="button" class="voet__knop smal" aria-expanded="false" aria-controls="f-svc-lijst"><span data-i18n="h.allSvc">All services</span><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-plus"/></svg></button><ul id="f-svc-lijst"><li><a href="/en/electrician-rotterdam/" data-i18n="pg.elektricien-rotterdam">Electrician in Rotterdam</a></li><li><a href="/en/electrical-fault-rotterdam/" data-i18n="svc.1">Faults and urgent help</a></li><li><a href="/en/fuse-box-replacement-rotterdam/" data-i18n="svc.2">Fuse boxes</a></li><li><a href="/en/extra-circuit-fuse-box-rotterdam/" data-i18n="pg.groep-bijplaatsen-rotterdam">Extending the fuse box</a></li><li><a href="/en/induction-hob-connection-rotterdam/" data-i18n="pg.inductiekookplaat-aansluiten-rotterdam">Connecting an induction hob</a></li><li><a href="/en/perilex-connection-rotterdam/" data-i18n="pg.perilex-aansluiten-rotterdam">Connecting a perilex socket</a></li><li><a href="/en/upgrade-to-three-phase-rotterdam/" data-i18n="pg.meterkast-verzwaren-rotterdam">Upgrading your connection</a></li><li><a href="/en/heat-pump-electrical-connection-rotterdam/" data-i18n="pg.warmtepomp-aansluiten-rotterdam">Connecting a heat pump</a></li><li><a href="/en/three-phase-power-rotterdam/" data-i18n="pg.krachtstroom-aansluiten-rotterdam">Connecting three-phase power</a></li><li><a href="/en/infrared-panel-installation-rotterdam/" data-i18n="pg.infraroodpanelen-aansluiten-rotterdam">Connecting infrared panels</a></li><li><a href="/en/rcd-tripping-rotterdam/" data-i18n="pg.aardlekschakelaar-rotterdam">RCD (earth leakage switch)</a></li><li><a href="/en/home-battery-meter-cupboard-rotterdam/" data-i18n="pg.thuisbatterij-aansluiten-rotterdam">Meter cupboard for a home battery</a></li><li><a href="/en/plug-in-battery-circuit-rotterdam/" data-i18n="pg.vrije-groep-stekkerbatterij-rotterdam">Circuit for a plug-in battery</a></li><li><a href="/en/net-metering-ends-2027/" data-i18n="pg.salderen-stopt-2027">Net metering ends in 2027</a></li><li><a href="/en/light-fitting-installation-rotterdam/" data-i18n="svc.3">Lighting</a></li><li><a href="/en/bathroom-electrics-rotterdam/" data-i18n="pg.elektra-badkamer-rotterdam">Bathroom electrics</a></li><li><a href="/en/socket-installation-rotterdam/" data-i18n="svc.4">Sockets and switches</a></li><li><a href="/en/rewiring-rotterdam/" data-i18n="svc.5">Wiring and connections</a></li><li><a href="/en/electrical-inspection-rotterdam/" data-i18n="svc.6">Inspection and safety</a></li><li><a href="/en/ev-charger-installation-rotterdam/" data-i18n="svc.7">EV chargers and smart electrics</a></li><li><a href="/en/outdoor-lighting-garden-socket-rotterdam/" data-i18n="pg.buitenverlichting-tuinstopcontact-rotterdam">Outdoor lighting and garden socket</a></li><li><a href="/en/electrician-for-landlords-vve-rotterdam/" data-i18n="pg.elektricien-verhuurders-vve-rotterdam">For landlords and VvEs</a></li></ul></nav>
+    <nav class="voet__plaatsen" aria-labelledby="f-area"><h2 id="f-area" class="breed" data-i18n="lp.area">Service area</h2><button type="button" class="voet__knop smal" aria-expanded="false" aria-controls="f-area-lijst"><span data-i18n="lp.area">Service area</span><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-plus"/></svg></button><ul id="f-area-lijst"><li><a href="/en/electrician-rotterdam/">Rotterdam</a></li><li><a href="/en/electrician-rotterdam-zuid/">Rotterdam-Zuid</a></li><li><a href="/en/electrician-prins-alexander/">Prins Alexander</a></li><li><a href="/en/electrician-hoogvliet/">Hoogvliet</a></li><li><a href="/en/electrician-schiedam/">Schiedam</a></li><li><a href="/en/electrician-vlaardingen/">Vlaardingen</a></li><li><a href="/en/electrician-capelle-aan-den-ijssel/">Capelle aan den IJssel</a></li><li><a href="/en/electrician-barendrecht/">Barendrecht</a></li><li><a href="/en/electrician-ridderkerk/">Ridderkerk</a></li><li><a href="/en/electrician-krimpen-aan-den-ijssel/">Krimpen aan den IJssel</a></li><li><a href="/en/electrician-albrandswaard/">Albrandswaard</a></li></ul></nav>
+    <nav class="voet__bedrijf" aria-labelledby="f-co"><h2 id="f-co" class="breed" data-i18n="foot.company">Company</h2><ul><li><a href="/en/projects/" data-i18n="nav.projects">Projects</a></li><li><a href="/en/about/" data-i18n="nav.about">About us</a></li><li><a href="/en/contact/" data-i18n="nav.contact">Contact</a></li><li><a href="/en/privacy/" data-i18n="nav.privacy">Privacy policy</a></li><li><a href="#cookies" data-consent-open data-i18n="nav.cookies">Cookie settings</a></li></ul></nav>
+  </div>
+  <p class="voet__recht">© <span data-year>2026</span> AlleKlussers</p>
+</div></footer>
+
+<!-- Vaste balk op de telefoon, zodra de knoppen bovenaan uit beeld zijn -->
+<div class="balk donker"><a class="knop knop--donker" href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="mbar" target="_blank" rel="noopener noreferrer"><svg class="ic" width="25" height="25" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--amber" href="tel:+31685484000" data-cta="mbar"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span data-i18n="lp.call">Call now</span></a></div>
+
+<!-- Zwevend contact (computer): bellen en WhatsApp zonder opdringerige bot -->
+<div class="hulp" id="hulp">
+  <div class="hulp__kaart" id="hulp-kaart" hidden>
+    <div class="hulp__kop">
+      <div><strong>AlleKlussers</strong><small><span class="hulp__stip" aria-hidden="true"></span><span data-i18n="h.chatSub">Available 24/7 for emergencies</span></small></div>
+      <button type="button" class="hulp__dicht" aria-label="Close contact window" data-i18n-attr="aria-label:h.chatClose">×</button>
     </div>
-    <nav aria-labelledby="f-svc">
-      <h2 id="f-svc" data-i18n="nav.services">Services</h2>
-      <ul>
-        <li><a data-i18n="pg.elektricien-rotterdam" href="/en/electrician-rotterdam/">Electrician in Rotterdam</a></li>
-        <li><a href="/en/electrical-fault-rotterdam/" data-i18n="svc.1">Faults and urgent help</a></li>
-        <li><a href="/en/fuse-box-replacement-rotterdam/" data-i18n="svc.2">Fuse boxes</a></li>
-        <li><a data-i18n="pg.groep-bijplaatsen-rotterdam" href="/en/extra-circuit-fuse-box-rotterdam/">Extending the fuse box</a></li>
-        <li><a data-i18n="pg.inductiekookplaat-aansluiten-rotterdam" href="/en/induction-hob-connection-rotterdam/">Connecting an induction hob</a></li>
-        <li><a data-i18n="pg.perilex-aansluiten-rotterdam" href="/en/perilex-connection-rotterdam/">Connecting a perilex socket</a></li>
-        <li><a data-i18n="pg.meterkast-verzwaren-rotterdam" href="/en/upgrade-to-three-phase-rotterdam/">Upgrading your connection</a></li>
-        <li><a data-i18n="pg.warmtepomp-aansluiten-rotterdam" href="/en/heat-pump-electrical-connection-rotterdam/">Connecting a heat pump</a></li>
-        <li><a data-i18n="pg.krachtstroom-aansluiten-rotterdam" href="/en/three-phase-power-rotterdam/">Connecting three-phase power</a></li>
-        <li><a data-i18n="pg.infraroodpanelen-aansluiten-rotterdam" href="/en/infrared-panel-installation-rotterdam/">Connecting infrared panels</a></li>
-        <li><a data-i18n="pg.aardlekschakelaar-rotterdam" href="/en/rcd-tripping-rotterdam/">RCD (earth leakage switch)</a></li>
-        <li><a data-i18n="pg.thuisbatterij-aansluiten-rotterdam" href="/en/home-battery-meter-cupboard-rotterdam/">Meter cupboard for a home battery</a></li>
-        <li><a data-i18n="pg.vrije-groep-stekkerbatterij-rotterdam" href="/en/plug-in-battery-circuit-rotterdam/">Circuit for a plug-in battery</a></li>
-        <li><a data-i18n="pg.salderen-stopt-2027" href="/en/net-metering-ends-2027/">Net metering ends in 2027</a></li>
-        <li><a href="/en/light-fitting-installation-rotterdam/" data-i18n="svc.3">Lighting</a></li>
-        <li><a data-i18n="pg.elektra-badkamer-rotterdam" href="/en/bathroom-electrics-rotterdam/">Bathroom electrics</a></li>
-        <li><a href="/en/socket-installation-rotterdam/" data-i18n="svc.4">Sockets and switches</a></li>
-        <li><a href="/en/rewiring-rotterdam/" data-i18n="svc.5">Wiring and connections</a></li>
-        <li><a href="/en/electrical-inspection-rotterdam/" data-i18n="svc.6">Inspection and safety</a></li>
-        <li><a href="/en/ev-charger-installation-rotterdam/" data-i18n="svc.7">EV chargers and smart electrics</a></li>
-        <li><a data-i18n="pg.buitenverlichting-tuinstopcontact-rotterdam" href="/en/outdoor-lighting-garden-socket-rotterdam/">Outdoor lighting and garden socket</a></li>
-        <li><a data-i18n="pg.elektricien-verhuurders-vve-rotterdam" href="/en/electrician-for-landlords-vve-rotterdam/">For landlords and VvEs</a></li>
-      </ul>
-    </nav>
-    <nav aria-labelledby="f-co">
-      <h2 id="f-co" data-i18n="foot.company">Company</h2>
-      <ul>
-        <li><a href="/en/projects/" data-i18n="nav.projects">Projects</a></li>
-        <li><a href="/en/about/" data-i18n="nav.about">About us</a></li>
-        <li><a href="/en/contact/" data-i18n="nav.contact">Contact</a></li>
-        <li><a href="/en/privacy/" data-i18n="nav.privacy">Privacy policy</a></li>
-        <li><a href="#cookies" data-consent-open data-i18n="nav.cookies">Cookie settings</a></li>
-      </ul>
-    </nav>
-    <div>
-      <h2 data-i18n="nav.contact">Contact</h2>
-      <ul>
-        <li><a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a></li>
-        <li><a href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="footer" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">WhatsApp +31 6 8548 4000</bdi></a></li>
-        <li><a href="tel:+31685484000" data-cta="footer"><span data-i18n="foot.spoed">Urgent, call:</span> <bdi dir="ltr">+31 6 8548 4000</bdi></a></li>
-        <li>2e Pioenstraat 5<br />3073 EM Rotterdam</li>
-      </ul>
+    <div class="hulp__in">
+      <p class="hulp__bericht" data-i18n="h.chatMsg">Hello! How can we help? Call us directly or send a WhatsApp — feel free to include a photo of your fuse box or job.</p>
+      <a class="knop knop--amber" href="tel:+31685484000" data-cta="float"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Call now</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a>
+      <a class="knop knop--wa" href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="float" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.wa">Send a WhatsApp</span></a>
+      <a class="hulp__offerte" href="#offerte"><span data-i18n="h.chatQuote">Or request a no-obligation quote</span><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#u-pijl"/></svg></a>
     </div>
   </div>
-  <div class="wrap footer__bottom">
-    <span>© <span data-year>2026</span> AlleKlussers · <span data-i18n="foot.part">Part of Boss Tech VOF</span></span>
-    <span>KvK 99149680 · BTW NL868827885B01</span>
-  </div>
-</footer>
-
-<a class="fab" href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="fab" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-  <svg width="28" height="28" aria-hidden="true"><use href="#i-wa"/></svg>
-</a>
-
-<!-- Lightbox -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto's" hidden>
-  <button type="button" class="lightbox__btn lightbox__close" data-lb="close" data-i18n-attr="aria-label:nav.close" aria-label="Close"><svg width="22" height="22" aria-hidden="true"><use href="#i-x"/></svg></button>
-  <button type="button" class="lightbox__btn lightbox__prev" data-lb="prev" data-i18n-attr="aria-label:nav.prev" aria-label="Previous"><svg width="22" height="22" aria-hidden="true"><use href="#i-left"/></svg></button>
-  <figure>
-    <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
-    <figcaption id="lightbox-count"></figcaption>
-  </figure>
-  <button type="button" class="lightbox__btn lightbox__next" data-lb="next" data-i18n-attr="aria-label:nav.next" aria-label="Next"><svg width="22" height="22" aria-hidden="true"><use href="#i-right"/></svg></button>
+  <button type="button" class="hulp__knop" aria-expanded="false" aria-controls="hulp-kaart"><span class="hulp__stip" aria-hidden="true"></span><svg class="ic ic--bel" width="20" height="20" aria-hidden="true"><use href="#u-bel"/></svg><svg class="ic ic--wa" width="22" height="22" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.chatBtn">Call or WhatsApp</span></button>
 </div>
 
-<!-- Templates filled in by assets/site.js -->
-<template id="tpl-contact-links">
-  <div class="contact__links">
-    <a class="contact__link" href="mailto:alleklussers@gmail.com">
-      <svg width="22" height="22" aria-hidden="true" style="color: var(--amber)"><use href="#i-mail"/></svg>
-      <span><small data-i18n="contact.email">Email</small> <strong>alleklussers@gmail.com</strong></span>
-    </a>
-    <a class="contact__link" href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="contact" target="_blank" rel="noopener noreferrer">
-      <svg width="22" height="22" aria-hidden="true" style="color: var(--green)"><use href="#i-wa"/></svg>
-      <span><small>WhatsApp</small> <strong><bdi dir="ltr">+31 6 8548 4000</bdi></strong></span>
-    </a>
-    <a class="contact__link" href="tel:+31685484000" data-cta="contact">
-      <svg width="22" height="22" aria-hidden="true" style="color: var(--amber)"><use href="#i-phone"/></svg>
-      <span><small data-i18n="contact.spoed">Urgent? Call us, 24/7</small> <strong><bdi dir="ltr">+31 6 8548 4000</bdi></strong></span>
-    </a>
-  </div>
-  <ul class="contact__checks">
-    <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span><span data-i18n="trust.prices">Transparent pricing</span> — <span data-i18n="trust.pricesSub">No surprises afterwards.</span></span></li>
-    <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="trust.advice">Advice via WhatsApp</span></li>
-    <li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span><span data-i18n="trust.install">Expert installation</span> — <span data-i18n="trust.installSub">Safe, neat and up to standard.</span></span></li>
-  </ul>
-</template>
-
-<template id="tpl-qform">
-  <div class="speaker qform__buddy"><p class="say" data-i18n="say.contact">“Tell us all about it. You’ll hear from us within 24 hours.”</p><svg class="ch ch-float speaker__ch ch-badge ch-badge--stekkie" aria-hidden="true"><use href="#ch-stekkie"/></svg></div>
-  <form class="qform" novalidate>
-    <div class="qform__row">
-      <div><label for="{p}-name" data-i18n="form.name">Name</label><input type="text" class="field" id="{p}-name" name="name" autocomplete="name" required /></div>
-      <div><label for="{p}-contact" data-i18n="form.contact">Phone or e-mail</label><input type="text" class="field" id="{p}-contact" name="contact" autocomplete="tel" required /></div>
-    </div>
-    <div class="qform__row">
-      <div><label for="{p}-postcode" data-i18n="form.postcode">Postcode</label><input type="text" class="field" id="{p}-postcode" name="postcode" autocomplete="postal-code" placeholder="3011 AD" /></div>
-      <div><label for="{p}-city" data-i18n="form.city">City</label><input type="text" class="field" id="{p}-city" name="city" autocomplete="address-level2" /></div>
-    </div>
-    <div class="qform__hp" aria-hidden="true"><label for="{p}-hp">Laat dit veld leeg</label><input type="text" id="{p}-hp" name="_honey" tabindex="-1" autocomplete="off" /></div>
-    <fieldset>
-      <legend data-i18n="form.type">Type of work</legend>
-      <div class="chips" data-chips></div>
-    </fieldset>
-    <div><label for="{p}-desc" data-i18n="form.desc">Description</label><textarea class="field" id="{p}-desc" name="desc" required placeholder="Briefly describe what needs doing" data-i18n-attr="placeholder:form.descPh"></textarea></div>
-    <p class="qform__error" role="alert" data-error data-i18n="form.error">Please fill in your name, phone or e-mail and a short description.</p>
-    <div class="qform__send">
-      <button type="submit" class="btn btn--amber" data-send="form"><span data-i18n="form.send" data-label>Send request</span><svg class="arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-      <button type="submit" class="btn btn--ghost" data-send="wa"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="form.sendWa">Send via WhatsApp</span></button>
-    </div>
-    <p class="qform__fail" role="alert" data-fail hidden data-i18n="form.fail">Sending failed. Please send your message via WhatsApp or e-mail alleklussers@gmail.com.</p>
-    <p class="qform__note" data-i18n="form.note">Your request comes straight to us. We reply within 24 hours.</p>
-    <div class="qform__done" role="status" data-done hidden>
-      <p class="qform__done-title" data-i18n="form.doneTitle">Thank you, your request has been sent.</p>
-      <p data-i18n="form.doneText">We will contact you within 24 hours. In a hurry? Send us a WhatsApp message.</p>
-    </div>
-  </form>
-</template>
-
-<template id="tpl-strip">
-  <div class="strip">
-    <div>
-      <h2 data-i18n="contact.strip">Need help with your electrics?</h2>
-      <p><span data-i18n="trust.reply24">Quote within 24 hours</span> · <span data-i18n="trust.reply24Sub">Urgent? Call or message us right away</span></p>
-    </div>
-    <div class="strip__actions">
-      <a class="btn btn--ink" href="/en/contact/"><span data-i18n="cta.quote">Request a quote</span><svg class="arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      <a class="btn btn--line" href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%20have%20a%20question%20about%20electrical%20work.%20It%20is%20about%3A%20" data-i18n-attr="href:wa.href" data-cta="bottom" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
-    </div>
-  </div>
-</template>
-
-<template id="tpl-reviews">
-  <div class="reviews">
-    <figure class="review reveal"><span class="review__tag" data-i18n="rev.1.tag">Service</span><blockquote data-i18n="rev.1">“Very pleasant and friendly electrician, good service and not expensive.”</blockquote><figcaption>— Ruben · <span data-i18n="rev.src">Google review, translated</span></figcaption></figure>
-    <figure class="review review--dark reveal"><span class="review__tag" data-i18n="rev.2.tag">Bathroom fan</span><blockquote data-i18n="rev.2">“Two men just came to install a fan in my bathroom. They did good work and left the bathroom very tidy. Definitely recommended.”</blockquote><figcaption>— Christian H. · <span data-i18n="rev.src">Google review, translated</span></figcaption></figure>
-    <figure class="review reveal"><span class="review__tag" data-i18n="rev.3.tag">Repair</span><blockquote data-i18n="rev.3">“Everything was solved perfectly.”</blockquote><figcaption>— Brutus · <span data-i18n="rev.src">Google review, translated</span></figcaption></figure>
-  </div>
-</template>
-
 <script>window.AK={"lang": "en", "t": {"svc.1": "Faults and urgent help", "svc.2": "Fuse boxes", "svc.3": "Lighting", "svc.4": "Sockets and switches", "svc.5": "Wiring and connections", "svc.6": "Inspection and safety", "svc.7": "EV chargers and smart electrics", "form.other": "Other", "form.name": "Name", "form.contact": "Phone or e-mail", "form.postcode": "Postcode", "form.city": "City", "form.type": "Type of work", "form.sending": "Sending…", "form.send": "Send request", "msg.intro": "Hello AlleKlussers, I would like to request a quote."}, "alt": {"nl": {"url": "/", "text": "Deze website is ook in het Nederlands beschikbaar.", "btn": "Naar Nederlands"}, "en": {"url": "/en/", "text": "This website is also available in English.", "btn": "Switch to English"}, "tr": {"url": "/tr/", "text": "Bu web sitesi Türkçe olarak da mevcut.", "btn": "Türkçe'ye geç"}, "ar": {"url": "/ar/", "text": "هذا الموقع متاح أيضاً باللغة العربية.", "btn": "الانتقال إلى العربية"}, "pl": {"url": "/pl/", "text": "Ta strona jest dostępna również po polsku.", "btn": "Przejdź na polski"}, "de": {"url": "/de/", "text": "Diese Website gibt es auch auf Deutsch.", "btn": "Auf Deutsch wechseln"}}, "hash": {"services": "/en/electrician-rotterdam/", "references": "/en/projects/", "about": "/en/about/", "contact": "/en/contact/"}};</script>
+<script src="/assets/home.js?v=a685938ac1"></script>
 <script src="/assets/site.js?v=6febd39cc2"></script>
 <script src="/assets/track.js?v=0fe9bc08cc"></script>
 </body>

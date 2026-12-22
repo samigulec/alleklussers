@@ -1,7 +1,7 @@
 // AlleKlussers — homepage: quick picker, services list, project photos, form in
-// two steps, call bar. Loaded before assets/site.js, which does the menus, the
-// language offer and sending the form. Everything on the page also works, less
-// neatly, without this file.
+// two steps, call bar and calm desktop quick-contact widget. Loaded before
+// assets/site.js, which does the menus, the language offer and sending the form.
+// Everything on the page also works, less neatly, without this file.
 (function () {
   'use strict';
 
@@ -40,7 +40,9 @@
   function whatsapp(k) {
     if (!kiesWa) return;
     if (!kiesWa._basis) kiesWa._basis = kiesWa.href;
-    var werk = ((window.AK || {}).t || {})[k.getAttribute('data-service')];
+    var key = k.getAttribute('data-service');
+    var t = (window.AK || {}).t || {};
+    var werk = key === 'other' ? t['form.other'] : t[key];
     kiesWa.href = kiesWa._basis + (werk ? encodeURIComponent(werk + '. ') : '');
   }
   if (keuzes[0]) whatsapp(keuzes[0]);
@@ -163,7 +165,36 @@
     form.addEventListener('focusout', function () { root.classList.remove('typt'); });
   }
 
-  /* ---------- Call bar (phone) and phone number in the header (computer) ----------
+  /* ---------- Calm desktop quick-contact widget (Call + WhatsApp) ---------- */
+  (function () {
+    var hulp = $('#hulp');
+    if (!hulp) return;
+    var knop = $('.hulp__knop', hulp);
+    var kaart = $('.hulp__kaart', hulp);
+    var dicht = $('.hulp__dicht', hulp);
+    function zet(open) {
+      kaart.hidden = !open;
+      hulp.classList.toggle('is-open', open);
+      knop.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    knop.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = kaart.hidden;
+      zet(open);
+      if (open && dicht) dicht.focus();
+    });
+    if (dicht) dicht.addEventListener('click', function () { zet(false); knop.focus(); });
+    $$('a[href^="#"]', kaart).forEach(function (a) { a.addEventListener('click', function () { zet(false); }); });
+    document.addEventListener('click', function (e) { if (!kaart.hidden && !hulp.contains(e.target)) zet(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !kaart.hidden) { zet(false); knop.focus(); } });
+  })();
+
+  /* ---------- Language bar of site.js closed: give its room back ---------- */
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('.lang-offer__x')) root.classList.remove('heeft-taalbalk');
+  });
+
+  /* ---------- Call bar (phone), phone number in header & consent spacing ----------
      Shown whenever the call button at the top is not in view: scrolled past it, a very
      low screen, or the cookie message lies over it. */
   (function () {
@@ -175,6 +206,7 @@
       bezig = false;
       var r = bel.getBoundingClientRect();
       var melding = $('.consent');
+      root.classList.toggle('heeft-consent', !!melding);
       var onder = melding ? melding.getBoundingClientRect().top : window.innerHeight;
       root.classList.toggle('balk-aan', r.top < kop.getBoundingClientRect().bottom || r.bottom > onder);
     }
