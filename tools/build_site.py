@@ -124,6 +124,7 @@ def build_head(pid, lang, T, av):
     alts = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{BASE}{page_url(pid, l)}" />' for l in LANGS)
     alts += f'\n  <link rel="alternate" hreflang="x-default" href="{BASE}{page_url(pid, "nl")}" />'
     og_alt = "\n".join(f'  <meta property="og:locale:alternate" content="{OG_LOCALE[l]}" />' for l in LANGS if l != lang)
+    og_img_alt = html.escape(T["hero.photoAlt"][lang])
     return f"""  <title>{title}</title>
   <meta name="description" content="{desc}" />
   <link rel="canonical" href="{url}" />
@@ -141,6 +142,7 @@ def build_head(pid, lang, T, av):
   <meta property="og:title" content="{title}" />
   <meta property="og:description" content="{desc}" />
   <meta property="og:image" content="{BASE}/img/hero.jpg" />
+  <meta property="og:image:alt" content="{og_img_alt}" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <script type="application/ld+json">
@@ -154,6 +156,39 @@ def home_faq(lang):
     if lang != "nl":
         return ""
     return open(os.path.join(ROOT, "tools", "templates", "home-faq-nl.html"), encoding="utf-8").read()
+
+
+def home_faq_nieuw(lang):
+    """Styled FAQ section for home-nieuw.html, built from tools/templates/home-faq-nl.html."""
+    raw = home_faq(lang)
+    if not raw:
+        return ""
+    qa = re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", raw, re.S)
+    if not qa:
+        return ""
+    items = "\n".join(
+        f'      <details><summary>{q}<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-plus"/></svg></summary><p>{a}</p></details>'
+        for q, a in qa
+    )
+    return f"""
+  <!-- Vragen (tekst: tools/templates/home-faq-nl.html, ook voor de FAQ-gegevens van Google) -->
+  <section class="w deel deel--vragen" id="faq" aria-labelledby="home-faq">
+    <div class="vragen__kop"><h2 class="kop2" id="home-faq">Veelgestelde <em>vragen.</em></h2><p class="niet-tel">Staat uw vraag er niet bij? Bel gerust.</p><a class="knop knop--zwart breed" href="tel:+31685484000" data-cta="faq"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></div>
+    <div class="vragen">
+{items}
+    </div>
+  </section>
+"""
+
+
+def home_fonts(lang):
+    if lang in RTL:
+        return ""
+    return (
+        '  <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-rustig-latin.woff2" crossorigin />\n'
+        '  <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-rustig-italic-latin.woff2" crossorigin />\n'
+        '  <link rel="preload" as="font" type="font/woff2" href="/fonts/manrope-normal-latin.woff2" crossorigin />'
+    )
 
 
 def home_faq_schema(lang):
@@ -248,10 +283,15 @@ def resolve_links(s, lang, landing):
 
 
 def render(pid, lang, T, landing, av):
-    shell = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
-    body = open(os.path.join(ROOT, "tools", "templates", f"{pid}.html"), encoding="utf-8").read()
-    s = shell.replace("{{BODY}}", body.rstrip("\n"))
-    s = s.replace("{{HOMEFAQ}}", home_faq(lang))
+    if pid == "home":
+        s = open(os.path.join(ROOT, "tools", "templates", "home-nieuw.html"), encoding="utf-8").read()
+        s = s.replace("{{HOMEFAQ}}", home_faq_nieuw(lang))
+        s = s.replace("{{HOMEFONTS}}", home_fonts(lang))
+    else:
+        shell = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
+        body = open(os.path.join(ROOT, "tools", "templates", f"{pid}.html"), encoding="utf-8").read()
+        s = shell.replace("{{BODY}}", body.rstrip("\n"))
+        s = s.replace("{{HOMEFAQ}}", home_faq(lang))
     s = apply_i18n(s, T, lang)
     s = s.replace("{{HEAD}}", build_head(pid, lang, T, av))
     s = s.replace("{{LANG}}", lang).replace("{{DIR}}", "rtl" if lang in RTL else "ltr")
