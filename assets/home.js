@@ -13,6 +13,16 @@
     return '<svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-' + naam + '"/></svg>';
   }
 
+  /* ---------- Test site: small label, and our own visits stay out of the statistics ---------- */
+  if (!/(^|\.)alleklussers\.nl$/.test(location.hostname)) {
+    try { localStorage.setItem('ak_internal', '1'); } catch (e) {}
+    window['ga-disable-G-BS4BHXX0XL'] = true;
+    var label = document.createElement('div');
+    label.textContent = 'TESTVERSIE';
+    label.setAttribute('style', 'position:fixed;top:0;left:50%;z-index:60;transform:translateX(-50%);padding:0 7px;border-radius:0 0 6px 6px;background:#B3261E;color:#fff;font:800 10px/14px sans-serif;pointer-events:none');
+    document.body.appendChild(label);
+  }
+
   /* ---------- Quick picker ----------
      The buttons carry data-service, so site.js also picks that kind of work in the form. */
   var keuzes = $$('.keus');
