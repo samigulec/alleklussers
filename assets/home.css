@@ -111,7 +111,7 @@ html.heeft-taalbalk body{padding-top:64px}
 .zaklamp::before{content:'';position:absolute;inset:0;background:radial-gradient(circle var(--r) at var(--x) var(--y),rgba(255,222,160,.17) 0,rgba(255,222,160,.1) 60%,transparent 100%)}
 .zaklamp img{position:absolute;max-width:none;mix-blend-mode:plus-lighter}
 .is-donker .zaklamp.schijnt{opacity:1}
-.is-donker .huis,.is-donker .plek{touch-action:pan-y}
+.is-donker .huis,.is-donker .plek{touch-action:pan-y}.hero.is-donker .huis .plek.plek:hover{background:none}
 .sterrenlucht{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity 1.1s ease;overflow:hidden}.is-donker .sterrenlucht{opacity:1}
 .sterrenlucht i{position:absolute;inset:0;background-repeat:no-repeat;background-image:radial-gradient(circle,#FFF3D6 0,rgba(255,243,214,.55) 34%,transparent 70%),radial-gradient(circle,#FFF3D6 0,rgba(255,243,214,.5) 34%,transparent 70%),radial-gradient(circle,#fff 0,rgba(255,255,255,.5) 34%,transparent 70%),radial-gradient(circle,#FFF3D6 0,rgba(255,243,214,.5) 34%,transparent 70%),radial-gradient(circle,#fff 0,rgba(255,255,255,.5) 34%,transparent 70%),radial-gradient(circle,#FFE2A6 0,rgba(255,226,166,.5) 34%,transparent 70%),radial-gradient(circle,#fff 0,rgba(255,255,255,.5) 34%,transparent 70%);background-size:7px 7px,5px 5px,8px 8px,5px 5px,6px 6px,7px 7px,5px 5px;background-position:38% 9%,46% 4%,59% 12%,66% 5%,79% 17%,88% 8%,94% 26%}
 .sterrenlucht i+i{transform:scaleX(-1);background-position:7% 7%,15% 23%,24% 12%,33% 31%,41% 15%,55% 6%,64% 21%}

@@ -131,7 +131,7 @@
     // the rooms once by itself, after that it follows the mouse or a finger. The light in the
     // rooms is the same set of pictures as above, so nothing extra is downloaded.
     var nacht = (function () {
-      var lamp, raf, timer, x = 0, y = 0, dx = 0, dy = 0, t0 = 0, gezien = false;
+      var lamp, raf, timer, vorig = 0, x = 0, y = 0, dx = 0, dy = 0, t0 = 0, gezien = false;
       var ROUTE = ['keuken', 'bad', 'zolder', 'slaap', 'woon'], punten;
       function bouw() {
         lamp = document.createElement('div');
@@ -150,19 +150,21 @@
       }
       function zet() { lamp.style.setProperty('--x', x.toFixed(1) + 'px'); lamp.style.setProperty('--y', y.toFixed(1) + 'px'); }
       function toonLamp(v) { clearTimeout(timer); lamp.classList.toggle('schijnt', v); }
-      function rondje(t) { // eased from room to room, with a short stop in each
-        var d = (t - t0) / 720, i = Math.min(Math.floor(d), punten.length - 1), f = Math.min(Math.max((d - i - 0.3) / 0.7, 0), 1);
+      function rondje(t) { // eased from room to room, with a short stop in each (t can lie just before t0)
+        var d = Math.max((t - t0) / 720, 0), i = Math.min(Math.floor(d), punten.length - 1), f = Math.min(Math.max((d - i - 0.3) / 0.7, 0), 1);
         var a = punten[i], b = punten[Math.min(i + 1, punten.length - 1)];
         f = f * f * (3 - 2 * f); dx = a[0] + (b[0] - a[0]) * f; dy = a[1] + (b[1] - a[1]) * f;
         return d < punten.length;
       }
       function tik(t) {
+        var k = 1 - Math.exp(-Math.min(Math.max(t - vorig, 0), 200) / 65); // same speed at any frame rate
+        raf = 0; vorig = t;
         var bezig = t0 ? rondje(t) : false;
         if (t0 && !bezig) { t0 = 0; timer = setTimeout(function () { toonLamp(false); }, 500); }
-        x += (dx - x) * 0.22; y += (dy - y) * 0.22; zet();
-        raf = bezig || Math.abs(dx - x) + Math.abs(dy - y) > 0.4 ? requestAnimationFrame(tik) : 0;
+        x += (dx - x) * k; y += (dy - y) * k; zet();
+        if (bezig || Math.abs(dx - x) + Math.abs(dy - y) > 0.4) raf = requestAnimationFrame(tik);
       }
-      function loop() { if (!raf) raf = requestAnimationFrame(tik); }
+      function loop() { if (!raf) { vorig = performance.now(); raf = requestAnimationFrame(tik); } }
       function richt(e, meteen) {
         var r = huisEl.getBoundingClientRect();
         dx = e.clientX - r.left; dy = e.clientY - r.top;
