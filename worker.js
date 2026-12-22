@@ -183,6 +183,11 @@ async function handleContact(request, env, url) {
     return jsonResponse({ success: false, error: 'missing_fields' }, 400);
   }
 
+  // Test addresses (Cloudflare previews, local runs): check the form, send no mail.
+  if (/(^|\.)workers\.dev$|^localhost$|^127\.0\.0\.1$/.test(url.hostname)) {
+    return jsonResponse({ success: true, test: true }, 200);
+  }
+
   if (!env.EMAIL || typeof env.EMAIL.send !== 'function') {
     console.error('EMAIL send_email binding is missing');
     return jsonResponse({ success: false, error: 'email_binding_missing' }, 500);

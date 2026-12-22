@@ -16,5 +16,8 @@
       "name": "EMAIL",
       "destination_address": "alleklussers@gmail.com"
     }
-  ]
+  ],
+  // Test versions of other branches (`wrangler preview`). Empty on purpose:
+  // a test version gets no EMAIL binding, so it can never send a real request.
+  "previews": {}
 }

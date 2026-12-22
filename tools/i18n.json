@@ -2054,5 +2054,341 @@
   "ar": "تقييم على Google، مترجم",
   "pl": "Opinia w Google, tłumaczenie",
   "de": "Google-Bewertung, übersetzt"
+ },
+ "n.light.off": {
+  "nl": "Licht uit?",
+  "en": "Lights off?",
+  "tr": "Işıklar kapansın mı?",
+  "ar": "إطفاء الأنوار؟",
+  "pl": "Zgasić światło?",
+  "de": "Licht aus?"
+ },
+ "n.light.on": {
+  "nl": "Licht aan!",
+  "en": "Lights on!",
+  "tr": "Işıkları aç!",
+  "ar": "أشعل الأنوار!",
+  "pl": "Zapal światło!",
+  "de": "Licht an!"
+ },
+ "n.light.hint": {
+  "nl": "Of tik op een kamer.",
+  "en": "Or tap a room.",
+  "tr": "Ya da bir odaya dokunun.",
+  "ar": "أو اضغط على إحدى الغرف.",
+  "pl": "Albo dotknij pokoju.",
+  "de": "Oder tippen Sie auf ein Zimmer."
+ },
+ "n.light.label": {
+  "nl": "Licht",
+  "en": "Lights",
+  "tr": "Işık",
+  "ar": "الإضاءة",
+  "pl": "Światło",
+  "de": "Licht"
+ },
+ "n.room.keuken": {
+  "nl": "Keuken",
+  "en": "Kitchen",
+  "tr": "Mutfak",
+  "ar": "المطبخ",
+  "pl": "Kuchnia",
+  "de": "Küche"
+ },
+ "n.room.bad": {
+  "nl": "Badkamer",
+  "en": "Bathroom",
+  "tr": "Banyo",
+  "ar": "الحمّام",
+  "pl": "Łazienka",
+  "de": "Badezimmer"
+ },
+ "n.room.zolder": {
+  "nl": "Zolder",
+  "en": "Attic",
+  "tr": "Çatı katı",
+  "ar": "العلّية",
+  "pl": "Poddasze",
+  "de": "Dachboden"
+ },
+ "n.room.slaap": {
+  "nl": "Slaapkamer",
+  "en": "Bedroom",
+  "tr": "Yatak odası",
+  "ar": "غرفة النوم",
+  "pl": "Sypialnia",
+  "de": "Schlafzimmer"
+ },
+ "n.room.woon": {
+  "nl": "Woonkamer",
+  "en": "Living room",
+  "tr": "Oturma odası",
+  "ar": "غرفة المعيشة",
+  "pl": "Salon",
+  "de": "Wohnzimmer"
+ },
+ "n.room.laad": {
+  "nl": "Laadpaal",
+  "en": "EV charger",
+  "tr": "Şarj istasyonu",
+  "ar": "شاحن السيارة",
+  "pl": "Ładowarka",
+  "de": "Ladestation"
+ },
+ "n.house.alt": {
+  "nl": "Doorsnede van een huis bij avond, met in elke kamer een figuurtje van AlleKlussers en buiten de bestelbus aan de laadpaal",
+  "en": "Cutaway of a house at night with an AlleKlussers character in every room and the van at the charger outside",
+  "tr": "Gece vakti bir evin kesiti: her odada bir AlleKlussers karakteri, dışarıda şarj istasyonunda servis aracı",
+  "ar": "مقطع لمنزل ليلاً، في كل غرفة شخصية من AlleKlussers وفي الخارج سيارة العمل عند الشاحن",
+  "pl": "Przekrój domu nocą, w każdym pokoju postać AlleKlussers, a na zewnątrz bus przy ładowarce",
+  "de": "Querschnitt eines Hauses am Abend, in jedem Zimmer eine AlleKlussers-Figur und draußen der Transporter an der Ladestation"
+ },
+ "n.trust.exp": {
+  "nl": "120+ projecten ervaring",
+  "en": "120+ projects of experience",
+  "tr": "120+ projelik deneyim",
+  "ar": "خبرة أكثر من 120 مشروعًا",
+  "pl": "Doświadczenie z ponad 120 projektów",
+  "de": "Erfahrung aus über 120 Projekten"
+ },
+ "n.spoed.247": {
+  "nl": "24/7 bereikbaar.",
+  "en": "Available 24/7.",
+  "tr": "7/24 ulaşılabilir.",
+  "ar": "متاحون على مدار الساعة.",
+  "pl": "Dostępni 24/7.",
+  "de": "Rund um die Uhr erreichbar."
+ },
+ "n.spoed.kop": {
+  "nl": "Spoed 24/7:",
+  "en": "Urgent 24/7:",
+  "tr": "Acil 7/24:",
+  "ar": "طوارئ 24/7:",
+  "pl": "Pilne 24/7:",
+  "de": "Notfall 24/7:"
+ },
+ "n.call": {
+  "nl": "Bel bij spoed",
+  "en": "Call if urgent",
+  "tr": "Acilse arayın",
+  "ar": "اتصل عند الطوارئ",
+  "pl": "Zadzwoń, gdy pilne",
+  "de": "Im Notfall anrufen"
+ },
+ "n.kast.alt": {
+  "nl": "Groepenkast waarvan een groep weer wordt ingeschakeld",
+  "en": "Fuse box with a circuit being switched back on",
+  "tr": "Bir devresi yeniden açılan sigorta kutusu",
+  "ar": "لوحة كهرباء يُعاد تشغيل أحد قواطعها",
+  "pl": "Rozdzielnica, w której ponownie włączany jest obwód",
+  "de": "Sicherungskasten, in dem ein Stromkreis wieder eingeschaltet wird"
+ },
+ "n.step.alt": {
+  "nl": "Vonk loopt over de kabel van Stekkie langs vier stappen naar Lampje, die aangaat",
+  "en": "Vonk runs along the cable past four steps to Lampje, which lights up",
+  "tr": "Vonk kablo boyunca dört adımdan geçip yanan Lampje'ye koşuyor",
+  "ar": "تجري الشرارة على السلك عبر أربع خطوات حتى يضيء المصباح",
+  "pl": "Iskierka biegnie po kablu przez cztery kroki do żarówki, która się zapala",
+  "de": "Der Funke läuft über das Kabel an vier Schritten vorbei zur Lampe, die angeht"
+ },
+ "n.step.pick": {
+  "nl": "Kies een stap",
+  "en": "Choose a step",
+  "tr": "Bir adım seçin",
+  "ar": "اختر خطوة",
+  "pl": "Wybierz krok",
+  "de": "Schritt wählen"
+ },
+ "n.step.next": {
+  "nl": "Volgende stap",
+  "en": "Next step",
+  "tr": "Sonraki adım",
+  "ar": "الخطوة التالية",
+  "pl": "Następny krok",
+  "de": "Nächster Schritt"
+ },
+ "n.step.again": {
+  "nl": "Nog een keer",
+  "en": "Once more",
+  "tr": "Bir daha",
+  "ar": "مرة أخرى",
+  "pl": "Jeszcze raz",
+  "de": "Noch einmal"
+ },
+ "n.maq.pick": {
+  "nl": "Kies een project",
+  "en": "Choose a project",
+  "tr": "Bir proje seçin",
+  "ar": "اختر مشروعًا",
+  "pl": "Wybierz projekt",
+  "de": "Projekt wählen"
+ },
+ "n.maq.turn": {
+  "nl": "Draai de maquette",
+  "en": "Turn the model",
+  "tr": "Maketi döndürün",
+  "ar": "أدر المجسّم",
+  "pl": "Obróć makietę",
+  "de": "Modell drehen"
+ },
+ "n.maq.real": {
+  "nl": "Zo ziet het er in het echt uit",
+  "en": "This is what it looks like for real",
+  "tr": "Gerçekte böyle görünüyor",
+  "ar": "هكذا يبدو في الواقع",
+  "pl": "Tak to wygląda naprawdę",
+  "de": "So sieht es in echt aus"
+ },
+ "n.maq.back": {
+  "nl": "Terug naar de maquette",
+  "en": "Back to the model",
+  "tr": "Makete dön",
+  "ar": "العودة إلى المجسّم",
+  "pl": "Wróć do makiety",
+  "de": "Zurück zum Modell"
+ },
+ "n.maq.backs": {
+  "nl": "Terug",
+  "en": "Back",
+  "tr": "Geri",
+  "ar": "رجوع",
+  "pl": "Wróć",
+  "de": "Zurück"
+ },
+ "n.maq.bad": {
+  "nl": "Maquette van de badkamer, met LED-spiegels en verlichting onder het bad",
+  "en": "Model of the bathroom with LED mirrors and lighting under the bath",
+  "tr": "LED aynalı ve küvet altı aydınlatmalı banyo maketi",
+  "ar": "مجسّم للحمّام بمرايا LED وإضاءة أسفل الحوض",
+  "pl": "Makieta łazienki z lustrami LED i oświetleniem pod wanną",
+  "de": "Modell des Badezimmers mit LED-Spiegeln und Licht unter der Wanne"
+ },
+ "n.maq.tafel": {
+  "nl": "Maquette van de eetkamer, met glazen hanglampen boven de tafel",
+  "en": "Model of the dining room with glass pendant lamps above the table",
+  "tr": "Masanın üzerinde cam sarkıtlar olan yemek odası maketi",
+  "ar": "مجسّم لغرفة الطعام بمصابيح زجاجية معلّقة فوق الطاولة",
+  "pl": "Makieta jadalni ze szklanymi lampami nad stołem",
+  "de": "Modell des Esszimmers mit gläsernen Hängelampen über dem Tisch"
+ },
+ "n.maq.gym": {
+  "nl": "Maquette van de fitnessruimte, met wandlampen en een verlichte wand",
+  "en": "Model of the home gym with wall lamps and a lit wall",
+  "tr": "Duvar lambalı ve aydınlatmalı duvarlı spor odası maketi",
+  "ar": "مجسّم لغرفة الرياضة بمصابيح جدارية وجدار مضاء",
+  "pl": "Makieta siłowni z kinkietami i podświetloną ścianą",
+  "de": "Modell des Fitnessraums mit Wandlampen und beleuchteter Wand"
+ },
+ "n.tab.dine": {
+  "nl": "Eettafel",
+  "en": "Dining table",
+  "tr": "Yemek masası",
+  "ar": "طاولة الطعام",
+  "pl": "Stół",
+  "de": "Esstisch"
+ },
+ "n.tab.gym": {
+  "nl": "Fitnessruimte",
+  "en": "Home gym",
+  "tr": "Spor odası",
+  "ar": "غرفة الرياضة",
+  "pl": "Siłownia",
+  "de": "Fitnessraum"
+ },
+ "n.ph.bad1": {
+  "nl": "Badkamer met LED-spiegels",
+  "en": "Bathroom with LED mirrors",
+  "tr": "LED aynalı banyo",
+  "ar": "حمّام بمرايا LED",
+  "pl": "Łazienka z lustrami LED",
+  "de": "Badezimmer mit LED-Spiegeln"
+ },
+ "n.ph.bad2": {
+  "nl": "Vanuit de deuropening",
+  "en": "From the doorway",
+  "tr": "Kapıdan görünüm",
+  "ar": "من المدخل",
+  "pl": "Widok od drzwi",
+  "de": "Blick von der Tür"
+ },
+ "n.ph.bad3": {
+  "nl": "LED-verlichting onder het bad",
+  "en": "LED lighting under the bath",
+  "tr": "Küvet altında LED aydınlatma",
+  "ar": "إضاءة LED أسفل الحوض",
+  "pl": "Oświetlenie LED pod wanną",
+  "de": "LED-Licht unter der Wanne"
+ },
+ "n.ph.dine1": {
+  "nl": "Hanglampen boven de eettafel",
+  "en": "Pendant lamps above the dining table",
+  "tr": "Yemek masasının üzerinde sarkıtlar",
+  "ar": "مصابيح معلّقة فوق طاولة الطعام",
+  "pl": "Lampy nad stołem",
+  "de": "Hängelampen über dem Esstisch"
+ },
+ "n.ph.dine2": {
+  "nl": "De lampen van dichtbij",
+  "en": "The lamps up close",
+  "tr": "Lambalar yakından",
+  "ar": "المصابيح عن قرب",
+  "pl": "Lampy z bliska",
+  "de": "Die Lampen aus der Nähe"
+ },
+ "n.ph.gym1": {
+  "nl": "Verlichte wand in de fitnessruimte",
+  "en": "Lit wall in the home gym",
+  "tr": "Spor odasında aydınlatılmış duvar",
+  "ar": "جدار مضاء في غرفة الرياضة",
+  "pl": "Podświetlona ściana w siłowni",
+  "de": "Beleuchtete Wand im Fitnessraum"
+ },
+ "n.ph.gym2": {
+  "nl": "Spiegel met LED-verlichting",
+  "en": "Mirror with LED lighting",
+  "tr": "LED aydınlatmalı ayna",
+  "ar": "مرآة بإضاءة LED",
+  "pl": "Lustro z oświetleniem LED",
+  "de": "Spiegel mit LED-Licht"
+ },
+ "n.about.line": {
+  "nl": "Eén aanspreekpunt voor uw elektra. 120+ projecten, uitgevoerd door onze vaste elektricien. Wij spreken NL, EN, TR, AR, PL en DE.",
+  "en": "One point of contact for your electrics. 120+ projects, done by our regular electrician. We speak NL, EN, TR, AR, PL and DE.",
+  "tr": "Elektriğiniz için tek muhatap. Sürekli çalıştığımız elektrikçimizin tamamladığı 120+ proje. NL, EN, TR, AR, PL ve DE konuşuyoruz.",
+  "ar": "جهة اتصال واحدة لكل ما يخص الكهرباء. أكثر من 120 مشروعًا نفّذها كهربائينا الدائم. نتحدث NL وEN وTR وAR وPL وDE.",
+  "pl": "Jedna osoba kontaktowa do spraw elektryki. Ponad 120 projektów wykonanych przez naszego stałego elektryka. Mówimy po NL, EN, TR, AR, PL i DE.",
+  "de": "Ein Ansprechpartner für Ihre Elektrik. Über 120 Projekte, ausgeführt von unserem festen Elektriker. Wir sprechen NL, EN, TR, AR, PL und DE."
+ },
+ "n.star.alt": {
+  "nl": "Vijf sterlampen, de vijfde brandt voor een deel",
+  "en": "Five star lamps, the fifth partly lit",
+  "tr": "Beş yıldız lamba, beşincisi kısmen yanıyor",
+  "ar": "خمسة مصابيح على شكل نجوم، الخامس مضاء جزئيًا",
+  "pl": "Pięć lamp w kształcie gwiazd, piąta świeci częściowo",
+  "de": "Fünf Sternlampen, die fünfte leuchtet teilweise"
+ },
+ "n.team.alt": {
+  "nl": "Het team van AlleKlussers: Laadie, Dosie, Kastje, Lampje, Stekkie, Schildje en Vonk",
+  "en": "The AlleKlussers crew: Laadie, Dosie, Kastje, Lampje, Stekkie, Schildje and Vonk",
+  "tr": "AlleKlussers ekibi: Laadie, Dosie, Kastje, Lampje, Stekkie, Schildje ve Vonk",
+  "ar": "فريق AlleKlussers: ‏Laadie وDosie وKastje وLampje وStekkie وSchildje وVonk",
+  "pl": "Ekipa AlleKlussers: Laadie, Dosie, Kastje, Lampje, Stekkie, Schildje i Vonk",
+  "de": "Das Team von AlleKlussers: Laadie, Dosie, Kastje, Lampje, Stekkie, Schildje und Vonk"
+ },
+ "n.sheet.wa": {
+  "nl": "WhatsApp ons hierover",
+  "en": "WhatsApp us about this",
+  "tr": "Bunu WhatsApp'tan sorun",
+  "ar": "راسلنا على واتساب بشأن هذا",
+  "pl": "Napisz do nas na WhatsAppie",
+  "de": "Per WhatsApp fragen"
+ },
+ "n.foot.all": {
+  "nl": "Alle diensten",
+  "en": "All services",
+  "tr": "Tüm hizmetler",
+  "ar": "جميع الخدمات",
+  "pl": "Wszystkie usługi",
+  "de": "Alle Leistungen"
  }
 }

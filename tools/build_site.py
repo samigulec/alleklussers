@@ -247,11 +247,37 @@ def resolve_links(s, lang, landing):
     return s
 
 
+# Languages whose homepage uses the new design (tools/templates/home-nieuw.html, a
+# complete page of its own with assets/home.css and assets/home.js).
+NEW_HOME = ["nl"]
+
+
+def home_faq_new(lang, T):
+    """The same questions as home_faq(), in the markup of the new homepage."""
+    qa = re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", home_faq(lang), re.S)
+    if not qa:
+        return ""
+    title = re.search(r"<h2>(.*?)</h2>", home_faq(lang), re.S).group(1)
+    items = "\n".join(f"      <details><summary>{q}</summary><p>{a}</p></details>" for q, a in qa)
+    return f"""  <!-- Vragen -->
+  <section class="deel vragen" id="faq" aria-labelledby="home-faq">
+    <div class="vragen__kop"><h2 class="kop2" id="home-faq">{title}</h2><img class="vragen__fig" src="/img/home/figuur-dosie.webp" srcset="/img/home/figuur-dosie-380.webp 380w, /img/home/figuur-dosie.webp 760w" sizes="(max-width: 640px) 124px, 320px" width="320" height="320" alt="" loading="lazy" decoding="async"></div>
+    <div class="vragen__lijst">
+{items}
+    </div>
+  </section>
+"""
+
+
 def render(pid, lang, T, landing, av):
-    shell = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
-    body = open(os.path.join(ROOT, "tools", "templates", f"{pid}.html"), encoding="utf-8").read()
-    s = shell.replace("{{BODY}}", body.rstrip("\n"))
-    s = s.replace("{{HOMEFAQ}}", home_faq(lang))
+    if pid == "home" and lang in NEW_HOME:
+        s = open(os.path.join(ROOT, "tools", "templates", "home-nieuw.html"), encoding="utf-8").read()
+        s = s.replace("{{HOMEFAQ}}", home_faq_new(lang, T))
+    else:
+        shell = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
+        body = open(os.path.join(ROOT, "tools", "templates", f"{pid}.html"), encoding="utf-8").read()
+        s = shell.replace("{{BODY}}", body.rstrip("\n"))
+        s = s.replace("{{HOMEFAQ}}", home_faq(lang))
     s = apply_i18n(s, T, lang)
     s = s.replace("{{HEAD}}", build_head(pid, lang, T, av))
     s = s.replace("{{LANG}}", lang).replace("{{DIR}}", "rtl" if lang in RTL else "ltr")
