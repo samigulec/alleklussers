@@ -2390,5 +2390,21 @@
   "ar": "جميع الخدمات",
   "pl": "Wszystkie usługi",
   "de": "Alle Leistungen"
+ },
+ "n.light.dark": {
+  "nl": "Stroom weg? Wij zijn 24/7 bereikbaar.",
+  "en": "Power out? We are available 24/7.",
+  "tr": "Elektrik mi kesildi? 7/24 ulaşabilirsiniz.",
+  "ar": "انقطعت الكهرباء؟ نحن متاحون على مدار الساعة.",
+  "pl": "Nie ma prądu? Jesteśmy dostępni 24/7.",
+  "de": "Strom weg? Wir sind rund um die Uhr erreichbar."
+ },
+ "n.ph.page": {
+  "nl": "foto's op de projectpagina",
+  "en": "photos on the project page",
+  "tr": "fotoğraf proje sayfasında",
+  "ar": "صور في صفحة المشاريع",
+  "pl": "zdj. na stronie projektów",
+  "de": "Fotos auf der Projektseite"
  }
 }

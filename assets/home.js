@@ -71,17 +71,21 @@
   (function huis() {
     var hero = $('.hero'), huisEl = $('#huis');
     if (!huisEl) return;
-    var film = $('.film', huisEl), knop = $('.js-huis'), tekst = $('.js-lichttekst');
+    var film = $('.film', huisEl), knop = $('.js-huis'), tekst = $('.js-lichttekst'), hint = $('.js-lichthint');
     var KAMERS = ['keuken', 'bad', 'zolder', 'slaap', 'woon', 'laad'];
-    var aan = {}, draait = false, gestart = false, tk, tt;
+    var aan = {}, draait = false, gestart = false, zelfUit = false, tk, tt;
 
+    // A room counts while its button is there: on phones the charging point is outside the picture.
+    function brandt() { return KAMERS.some(function (k) { return aan[k] && $('.plek--' + k, huisEl).getClientRects().length; }); }
     function toon() {
-      var licht = draait || KAMERS.some(function (k) { return aan[k]; });
+      var licht = draait || brandt(), donker = zelfUit && !licht;
       $$('.laag', huisEl).forEach(function (l) { l.classList.toggle('is-aan', !!aan[l.getAttribute('data-k')]); });
       $$('.plek', huisEl).forEach(function (p) { p.setAttribute('aria-pressed', aan[p.getAttribute('data-k')] ? 'true' : 'false'); });
       hero.classList.toggle('is-licht', licht && !(draait && film.currentTime < 5));
       knop.setAttribute('aria-checked', licht ? 'true' : 'false');
       tekst.textContent = tekst.getAttribute(licht ? 'data-uit' : 'data-aan');
+      hint.textContent = hint.getAttribute(donker ? 'data-donker' : 'data-aan');
+      if (donker !== hero.classList.contains('is-donker')) { hero.classList.toggle('is-donker', donker); if (donker) nacht.begin(); else nacht.stop(); }
     }
     function alles(v) { KAMERS.concat('kabel').forEach(function (k) { aan[k] = v; }); }
     function stopFilm() { draait = false; film.pause(); film.classList.remove('speelt'); clearTimeout(tk); }
@@ -111,17 +115,86 @@
       p.addEventListener('click', function () {
         var k = p.getAttribute('data-k');
         clearTimeout(tt); huisEl.classList.remove('toon-namen');
-        if (draait) { stopFilm(); alles(true); aan[k] = false; }
-        else { aan[k] = !aan[k]; if (aan[k]) aan.kabel = true; }
-        gestart = true; toon();
+        if (draait) { stopFilm(); alles(true); }
+        aan[k] = !aan[k];
+        if (brandt()) aan.kabel = true; else alles(false); // last room out: the cable goes out too
+        gestart = zelfUit = true; toon();
       });
     });
     knop.addEventListener('click', function () {
       clearTimeout(tt); huisEl.classList.remove('toon-namen');
-      var was = draait || KAMERS.some(function (k) { return aan[k]; });
-      if (was) { stopFilm(); gestart = false; alles(false); toon(); }
+      if (draait || brandt()) { stopFilm(); gestart = false; zelfUit = true; alles(false); toon(); }
       else { gestart = true; eenVoorEen(); }
     });
+
+    // Everything off is a power cut: the stars come out and you get a torch. It looks round
+    // the rooms once by itself, after that it follows the mouse or a finger. The light in the
+    // rooms is the same set of pictures as above, so nothing extra is downloaded.
+    var nacht = (function () {
+      var lamp, raf, timer, x = 0, y = 0, dx = 0, dy = 0, t0 = 0, gezien = false;
+      var ROUTE = ['keuken', 'bad', 'zolder', 'slaap', 'woon'], punten;
+      function bouw() {
+        lamp = document.createElement('div');
+        lamp.className = 'zaklamp'; lamp.setAttribute('aria-hidden', 'true');
+        $$('.laag', huisEl).forEach(function (l) {
+          if (l.getAttribute('data-k') === 'kabel') return;
+          var c = document.createElement('img');
+          c.src = l.currentSrc || l.src; c.alt = ''; c.style.cssText = l.style.cssText;
+          lamp.appendChild(c);
+        });
+        huisEl.insertBefore(lamp, $('.plek', huisEl));
+        var lucht = document.createElement('div');
+        lucht.className = 'sterrenlucht'; lucht.setAttribute('aria-hidden', 'true');
+        lucht.innerHTML = '<i></i><i></i><b></b>';
+        huisEl.insertBefore(lucht, lamp);
+      }
+      function zet() { lamp.style.setProperty('--x', x.toFixed(1) + 'px'); lamp.style.setProperty('--y', y.toFixed(1) + 'px'); }
+      function toonLamp(v) { clearTimeout(timer); lamp.classList.toggle('schijnt', v); }
+      function rondje(t) { // eased from room to room, with a short stop in each
+        var d = (t - t0) / 720, i = Math.min(Math.floor(d), punten.length - 1), f = Math.min(Math.max((d - i - 0.3) / 0.7, 0), 1);
+        var a = punten[i], b = punten[Math.min(i + 1, punten.length - 1)];
+        f = f * f * (3 - 2 * f); dx = a[0] + (b[0] - a[0]) * f; dy = a[1] + (b[1] - a[1]) * f;
+        return d < punten.length;
+      }
+      function tik(t) {
+        var bezig = t0 ? rondje(t) : false;
+        if (t0 && !bezig) { t0 = 0; timer = setTimeout(function () { toonLamp(false); }, 500); }
+        x += (dx - x) * 0.22; y += (dy - y) * 0.22; zet();
+        raf = bezig || Math.abs(dx - x) + Math.abs(dy - y) > 0.4 ? requestAnimationFrame(tik) : 0;
+      }
+      function loop() { if (!raf) raf = requestAnimationFrame(tik); }
+      function richt(e, meteen) {
+        var r = huisEl.getBoundingClientRect();
+        dx = e.clientX - r.left; dy = e.clientY - r.top;
+        if (meteen || !lamp.classList.contains('schijnt')) { x = dx; y = dy; }
+        t0 = 0; toonLamp(true); loop();
+      }
+      function isDonker() { return hero.classList.contains('is-donker'); }
+      hero.addEventListener('pointermove', function (e) { if (isDonker()) richt(e); });
+      hero.addEventListener('pointerdown', function (e) { if (isDonker() && e.pointerType !== 'mouse' && huisEl.contains(e.target)) richt(e, true); });
+      ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (n) {
+        hero.addEventListener(n, function (e) {
+          if (!isDonker() || t0 || (n === 'pointerup' && e.pointerType === 'mouse')) return;
+          clearTimeout(timer); timer = setTimeout(function () { toonLamp(false); }, e.pointerType === 'mouse' ? 0 : 900);
+        });
+      });
+      return {
+        begin: function () {
+          if (!lamp) bouw();
+          clearTimeout(timer);
+          if (rust) return;
+          timer = setTimeout(function () {
+            if (!isDonker() || lamp.classList.contains('schijnt')) return;
+            punten = ROUTE.map(function (k) { var p = $('.plek--' + k, huisEl); return [p.offsetLeft + p.offsetWidth * 0.46, p.offsetTop + p.offsetHeight * 0.55]; });
+            if (gezien) punten = punten.slice(0, 2);
+            gezien = true; x = dx = punten[0][0]; y = dy = punten[0][1]; zet();
+            toonLamp(true); t0 = performance.now(); loop();
+          }, 700);
+        },
+        stop: function () { t0 = 0; if (lamp) toonLamp(false); }
+      };
+    })();
+
     toon();
     straks(begin);
   })();
@@ -218,7 +291,7 @@
     kies(0); vulLijst(0);
     if (telefoon()) schuif(0.1, true);
     li.forEach(function (l, i) {
-      $('.stap', l).addEventListener('click', function () { if (!telefoon()) speel(Math.max(T[i] - 0.55, 0), alles); });
+      $('.stap__knop', l).addEventListener('click', function () { if (telefoon()) naar(i, true); else speel(Math.max(T[i] - 0.55, 0), alles); });
     });
     balk.forEach(function (b, i) { b.addEventListener('click', function () { naar(i, true); }); });
     volgende.addEventListener('click', function () { naar(nu > 2 ? 0 : nu + 1, true); });
@@ -248,14 +321,17 @@
     if (!sectie) return;
     var draai = $('.draai', sectie), sch = $('.schuif', sectie), doek = $('.doek', sectie), groot = $('.groot', sectie);
     var tabs = $$('.keus', sectie), info = $$('.proj__een', sectie), maq = $$('.maquette', sectie);
-    var hoek = 36, p = 0, raf, zw, geenPak = false, pakken = {}, beelden = {}, volgorde = [], wil = null, tekent = false;
+    var hoek = 36, p = 0, raf, zw, geenPak = false, klein = telefoon(), pakken = {}, beelden = {}, volgorde = [], wil = null, tekent = false;
 
-    // Phones: seeking in a film stutters there, so they get all 73 pictures in
-    // one file (an animated webp) and draw the one that is needed.
-    function metPak() { return telefoon() && !geenPak && typeof window.createImageBitmap === 'function' && !!window.fetch; }
+    // Phones and tablets: seeking in a film stutters there, so they get all 73 pictures in
+    // one file (an animated webp) and draw the one that is needed. An iPad says it is a Mac,
+    // and with a keyboard case attached its main pointer is no longer "coarse".
+    var aanraken = media('(pointer:coarse)') || (/Mac/.test(navigator.platform || '') && navigator.maxTouchPoints > 1);
+    if (!klein) { doek.width = 900; doek.height = 760; }
+    function metPak() { return (telefoon() || aanraken) && !geenPak && typeof window.createImageBitmap === 'function' && !!window.fetch; }
     function pak(i) {
       if (pakken[i]) return pakken[i];
-      return (pakken[i] = fetch($('.film', maq[i]).getAttribute('data-beelden'), { priority: 'low' }).then(function (r) {
+      return (pakken[i] = fetch($('.film', maq[i]).getAttribute(klein ? 'data-beelden' : 'data-beelden-l'), { priority: 'low' }).then(function (r) {
         if (!r.ok) throw new Error('pak');
         return r.arrayBuffer();
       }).then(function (b) {
@@ -283,7 +359,7 @@
         var i = wil[0], k = wil[1], s = i + ':' + k;
         wil = null;
         function zet(b) {
-          if (i === p) { doek.getContext('2d').drawImage(b, 0, 0); doek.classList.add('is-klaar'); }
+          if (i === p) { doek.getContext('2d').drawImage(b, 0, 0, doek.width, doek.height); doek.classList.add('is-klaar'); }
           volgend();
         }
         if (beelden[s]) { zet(beelden[s]); return; }
@@ -351,7 +427,7 @@
     draai.addEventListener('pointermove', function (e) { if (vast) zet(h0 - (e.clientX - x0) / draai.offsetWidth * 92); });
     function los() { vast = false; draai.classList.remove('is-vast'); }
     draai.addEventListener('pointerup', los); draai.addEventListener('pointercancel', los);
-    sch.addEventListener('input', function () { cancelAnimationFrame(zw); klaarzetten(); zet(+sch.value); });
+    sch.addEventListener('input', function () { sluitGroot(); cancelAnimationFrame(zw); klaarzetten(); zet(+sch.value); });
 
     var terug = null;
     $$('.afdruk', sectie).forEach(function (a) {

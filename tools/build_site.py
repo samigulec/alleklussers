@@ -279,7 +279,12 @@ def render(pid, lang, T, landing, av):
         s = shell.replace("{{BODY}}", body.rstrip("\n"))
         s = s.replace("{{HOMEFAQ}}", home_faq(lang))
     s = apply_i18n(s, T, lang)
-    s = s.replace("{{HEAD}}", build_head(pid, lang, T, av))
+    head = build_head(pid, lang, T, av)
+    if pid == "home" and lang in NEW_HOME:
+        og = f'  <meta property="og:image" content="{BASE}/img/hero.jpg" />\n'
+        assert og in head
+        head = head.replace(og, og + f'  <meta property="og:image:alt" content="{html.escape(T["hero.photoAlt"][lang])}" />\n')
+    s = s.replace("{{HEAD}}", head)
     s = s.replace("{{LANG}}", lang).replace("{{DIR}}", "rtl" if lang in RTL else "ltr")
     s = s.replace("{{LANGCODE}}", lang.upper()).replace("{{LANGMENU}}", lang_menu(pid, lang))
     s = s.replace("{{I18N}}", runtime(pid, lang, T, landing))
