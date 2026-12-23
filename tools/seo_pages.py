@@ -40,7 +40,7 @@ def av(name):
     with open(os.path.join(ROOT, "assets", name), "rb") as f:
         return hashlib.sha1(f.read()).hexdigest()[:10]
 
-ICONS = ["i-wa", "i-arrow", "i-check", "i-tag", "i-chat", "i-shield", "i-clock", "i-pin", "i-mail", "i-phone", "i-globe", "i-caret", "i-star"]
+ICONS = ["i-wa", "i-arrow", "i-check", "i-tag", "i-chat", "i-shield", "i-clock", "i-pin", "i-mail", "i-phone", "i-bel", "i-globe", "i-caret", "i-star"]
 
 
 def sprite():
@@ -452,11 +452,11 @@ def page(p, sprite_svg, site=None):
     call = f'{t("lp.call")}'
     bel = f'<span>{call}: {PHONE_HTML}</span>'
     # Calling first, WhatsApp next to it, like the homepage (owner, 22 Dec 2026)
-    hero_actions = (f'<a class="btn btn--amber" href="tel:{PHONE_TEL}" data-cta="hero">{icon("i-phone")}{bel}</a>\n'
+    hero_actions = (f'<a class="btn btn--amber" href="tel:{PHONE_TEL}" data-cta="hero">{icon("i-bel")}{bel}</a>\n'
                     f'        <a class="btn btn--ghost" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="hero">{icon("i-wa")}WhatsApp</a>\n'
                     f'        <a class="btn btn--ghost" href="{quote}" data-cta="hero">{t("cta.quote")}</a>')
     dok = (f'<nav class="hulp" id="hulp" aria-label="{t("lp.quick")}">\n'
-           f'  <a class="hulp__knop hulp__bel" href="tel:{PHONE_TEL}" data-cta="float" aria-label="{call}"><span class="hulp__ic">{icon("i-phone", 22)}</span></a>\n'
+           f'  <a class="hulp__knop hulp__bel" href="tel:{PHONE_TEL}" data-cta="float" aria-label="{call}"><span class="hulp__ic">{icon("i-bel", 22)}</span></a>\n'
            f'  <a class="hulp__knop hulp__wa" href="{wa}" data-cta="fab" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><span class="hulp__ic">{icon("i-wa", 24)}</span></a>\n'
            f'</nav>')
     scripts = (f'<script src="/assets/track.js?v={av("track.js")}" defer></script>\n'
@@ -542,9 +542,9 @@ def page(p, sprite_svg, site=None):
             <a href="{site.core("contact")}"><span>{t("nav.contact")}</span>{icon("i-arrow", 22)}</a>
           </nav>
           <div class="mobile-menu__foot">
-            <a class="btn btn--amber btn--block" href="tel:{PHONE_TEL}" data-cta="mobile-menu">{icon("i-phone", 20)}{bel}</a>
-            <a class="btn btn--wa btn--block" href="{wa}" data-cta="mobile-menu" target="_blank" rel="noopener noreferrer">{icon("i-wa", 20)}WhatsApp</a>
-            <a class="btn btn--line btn--block" href="{quote}">{t("cta.quote")}</a>
+            <a class="btn btn--ink btn--block" href="{quote}">{t("cta.quote")}</a>
+            <a class="btn btn--line btn--block" href="{wa}" data-cta="mobile-menu" target="_blank" rel="noopener noreferrer">{icon("i-wa", 18)}<bdi dir="ltr">WhatsApp {PHONE_DISPLAY}</bdi></a>
+            <a class="btn btn--line btn--block" href="mailto:{EMAIL}">{icon("i-mail", 18)}{EMAIL}</a>
           </div>
         </div>
       </details>
@@ -574,7 +574,7 @@ def page(p, sprite_svg, site=None):
       <aside class="seo-card" aria-label="{t("nav.contact")}">
         <h2>{t("lp.cardTitle")}</h2>
         <p>{t("lp.cardText")}</p>
-        <a class="btn btn--amber btn--block" href="tel:{PHONE_TEL}" data-cta="card">{icon("i-phone")}{bel}</a>
+        <a class="btn btn--amber btn--block" href="tel:{PHONE_TEL}" data-cta="card">{icon("i-bel")}{bel}</a>
         <a class="btn btn--ghost btn--block" href="{wa}" data-cta="card" target="_blank" rel="noopener noreferrer">{icon("i-wa")}{t("lp.waUs")}</a>
         <a class="btn btn--ghost btn--block" href="mailto:{EMAIL}" data-cta="card">{icon("i-mail")}{EMAIL}</a>
         <ul>
@@ -592,7 +592,7 @@ def page(p, sprite_svg, site=None):
     <div class="wrap seo-cta">
       <h2 class="h-section">{t("lp.cta")}</h2>
       <div class="seo-actions" style="margin-top: 0">
-        <a class="btn btn--amber" href="tel:{PHONE_TEL}" data-cta="bottom">{icon("i-phone")}{bel}</a>
+        <a class="btn btn--amber" href="tel:{PHONE_TEL}" data-cta="bottom">{icon("i-bel")}{bel}</a>
         <a class="btn btn--ghost" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="bottom">{icon("i-wa")}{t("lp.waUs")}</a>
       </div>
     </div>
