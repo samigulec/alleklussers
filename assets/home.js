@@ -176,6 +176,7 @@
 
     function verbergTeaser(onthoud) {
       hulp.classList.add('heeft-gezien');
+      root.classList.add('heeft-gezien');
       if (teaser) teaser.classList.remove('is-show');
       if (onthoud) { try { sessionStorage.setItem('ak_teaser', '0'); } catch (e) {} }
     }
@@ -198,6 +199,7 @@
       try { gedempt = sessionStorage.getItem('ak_teaser') === '0'; } catch (e) {}
       if (gedempt) {
         hulp.classList.add('heeft-gezien');
+        root.classList.add('heeft-gezien');
       } else {
         setTimeout(function () {
           if (kaart.hidden && !hulp.classList.contains('heeft-gezien')) teaser.classList.add('is-show');
@@ -209,6 +211,13 @@
         e.stopPropagation();
         verbergTeaser(true);
       });
+    }
+    // Keep teaser out of the way when the visitor reaches the quote form
+    var offerte = $('#offerte');
+    if (offerte && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        root.classList.toggle('bij-offerte', !!entries[0].isIntersecting);
+      }, { threshold: 0.15 }).observe(offerte);
     }
 
     knop.addEventListener('click', function (e) {
