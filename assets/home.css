@@ -351,7 +351,7 @@ html[lang=ar] .held__oog{letter-spacing:0;text-transform:none;font-size:16px}
   .diensten{display:block;overflow:hidden;border:1px solid var(--lijn);border-radius:18px;background:#fff}
   .dienst{display:block;padding:0;border:0;border-bottom:1px solid var(--lijn);border-radius:0;box-shadow:none}.dienst:hover{transform:none;box-shadow:none}.dienst--spoed{background:var(--amber-licht);color:var(--zwart);box-shadow:none}.dienst--spoed a:hover{color:#8F3F04}
   .dienst__kop{flex-direction:row;align-items:center;gap:14px;min-height:66px;padding-inline:14px 56px}.dienst__icoon{flex:none;width:44px;height:44px;border-radius:11px}.dienst__icoon .ic{width:27px;height:27px}.dienst--spoed .dienst__icoon{background:#fff}
-  .dienst h3{font:800 17.5px/1.22 var(--tekst);letter-spacing:-.005em}.dienst h3 a{padding:12px 0;margin:-12px 0}
+  .dienst h3{font:800 17.5px/1.22 var(--tekst);letter-spacing:-.005em}.dienst h3 a{padding:11px 0;margin:-11px 0}
   .js .dienst__knop{position:absolute;inset:0 0 auto;display:flex;align-items:center;justify-content:flex-end;height:66px;padding:0;padding-inline-end:18px;border:0;background:transparent;cursor:pointer}
   .js .dienst:not(.is-open) .dienst__tekst{display:none}.dienst__tekst{padding-block:0 14px;padding-inline:72px 16px}.dienst .dienst__tekst p{margin:0 0 6px;color:var(--inkt2)}.dienst .dienst__bel{margin:8px 0 6px}
   .dienst--anders{padding:16px 16px 17px}.dienst--anders h3{line-height:1.25}.dienst--anders p{margin:3px 0 0}

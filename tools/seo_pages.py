@@ -369,7 +369,7 @@ def lang_menu(p, site):
         href = alts.get(l) or site.core("home", l)
         cur = ' aria-current="true"' if l == site.lang else ""
         rows.append(f'<a href="{href}" hreflang="{l}" lang="{l}"{cur}><span>{l.upper()}</span>{LANG_NAMES[l]}</a>')
-    return (f'<details class="lang lang--details"><summary class="lang__btn" aria-label="{site.t("lp.lang")}">'
+    return (f'<details class="lang lang--details"><summary class="lang__btn" aria-label="{site.lang.upper()}, {site.t("lp.lang")}">'
             f'{icon("i-globe", 16)}<span>{site.lang.upper()}</span>{icon("i-caret", 12)}</summary>'
             f'<div class="lang__menu">' + "".join(rows) + "</div></details>")
 
