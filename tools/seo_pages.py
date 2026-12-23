@@ -507,12 +507,13 @@ def page(p, sprite_svg, site=None):
   <div class="wrap">
     <div class="topbar__group">
       <span class="topbar__item"><span class="dot dot--pulse" aria-hidden="true"></span><span>{t("top.247")}</span></span>
-      <span class="topbar__item topbar__hide-sm">{t("top.insured")}</span>
-      <span class="topbar__item topbar__hide-sm">{t("top.nen")}</span>
+      <span class="topbar__item topbar__hide-md">{t("top.insured")}</span>
+      <span class="topbar__item topbar__hide-md">{t("top.nen")}</span>
     </div>
     <div class="topbar__group">
       <a class="topbar__google" href="{MAPS_URL}" target="_blank" rel="noopener noreferrer">{icon("i-star", 15)}<span><b>{t("rev.num")}</b> {t("h.google")}</span></a>
-      <a class="topbar__hide-sm" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="topbar"><bdi dir="ltr">WhatsApp {PHONE_DISPLAY}</bdi></a>
+      <a class="topbar__tel topbar__hide-sm" href="tel:{PHONE_TEL}" data-cta="topbar">{icon("i-phone", 14)}<span>{t("h.call")} <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a>
+      <a class="topbar__wa topbar__hide-sm" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="topbar">{icon("i-wa", 15)}<span>WhatsApp</span></a>
     </div>
   </div>
 </div>

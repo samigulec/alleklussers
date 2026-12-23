@@ -136,14 +136,16 @@ html[dir='rtl'] .link-arrow:hover svg { transform: scaleX(-1) translateX(3px); }
 
 /* ---------- Top bar ---------- */
 .topbar { background: var(--ink); color: var(--on-dark-2); font-size: 13px; font-weight: 600; }
-.topbar .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 24px; padding-block: 9px; }
-.topbar__group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; }
-.topbar__item { display: inline-flex; align-items: center; gap: 8px; }
+.topbar .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 20px; padding-block: 9px; }
+.topbar__group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
+.topbar__item { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
 .topbar a { color: var(--on-dark); text-decoration: none; }
 .topbar a:hover { color: var(--amber); }
-.topbar__google { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
-.topbar__google svg { color: var(--amber); flex: none; }
+.topbar__google, .topbar__tel, .topbar__wa { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.topbar__google svg, .topbar__tel svg { color: var(--amber); flex: none; }
+.topbar__wa svg { color: #34D399; flex: none; }
 .topbar__google b { font-weight: 800; color: #fff; }
+@media (max-width: 960px) { .topbar__hide-md { display: none; } }
 @media (max-width: 700px) {
   .topbar__hide-sm { display: none; }
   .topbar .wrap { flex-wrap: nowrap; padding-block: 0; }

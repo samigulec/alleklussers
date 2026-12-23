@@ -56,10 +56,13 @@ p,li,h3{text-wrap:pretty}
 /* ---------- bovenbalk en kop (100% gelijk aan alleklussers.nl / site.css) ---------- */
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.45)}70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
 .boven{background:#0c0c0d;font-size:13px;font-weight:600;color:#c9c6be}.boven a{color:#fafaf7;text-decoration:none}.boven a:hover{color:var(--amber)}
-.boven__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 24px;padding-block:9px}
-.boven__feiten,.boven__contact{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
+.boven__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 20px;padding-block:9px}
+.boven__feiten,.boven__contact{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px}
+.boven__feiten li{white-space:nowrap}
 .boven__spoed{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}.boven__spoed::before{content:"";width:8px;height:8px;border-radius:50%;background:#34D399;flex:none;box-shadow:0 0 0 0 rgba(52,211,153,.5);animation:pulse 2.4s infinite}
-.boven__google{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.boven__google .ic{color:var(--amber)}.boven__google b{font-weight:800;color:#fff}
+.boven__google,.boven__tel,.boven__wa{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.boven__google .ic,.boven__tel .ic{color:var(--amber)}.boven__wa .ic{color:#34D399}.boven__google b{font-weight:800;color:#fff}
+@media (max-width:960px){.boven__hide-md{display:none!important}}
 @media (max-width:700px){
   .boven__hide-sm{display:none!important}
   .boven__in{flex-wrap:nowrap;padding-block:0}
@@ -262,81 +265,33 @@ html[lang=ar] .voet h2{letter-spacing:0;text-transform:none;font-size:15px}
 .voet__diensten ul{columns:3 140px;column-gap:20px}.voet__plaatsen ul{columns:2 115px;column-gap:16px}
 .voet__onder{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin-top:32px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:13.5px;color:#9F9B92}
 
-/* ---------- vaste balk, losse Bel- & WhatsApp-knoppen met voorvertoning (#hulp) en cookiemelding ---------- */
-.balk{display:none}
-.hulp{position:fixed;inset-inline-end:18px;bottom:18px;z-index:42;display:flex;flex-direction:column;align-items:flex-end;gap:10px;pointer-events:none;transition:bottom .2s ease}
+/* ---------- zwevende Bel- & WhatsApp-knoppen (#hulp, directe links) en cookiemelding ---------- */
+.hulp{position:fixed;inset-inline-end:16px;bottom:18px;z-index:42;display:flex;flex-direction:column;align-items:flex-end;gap:10px;pointer-events:none;transition:bottom .2s ease}
 .heeft-consent .hulp{bottom:calc(var(--consent-h,76px) + 14px)}
-.hulp__bel,.hulp__knop,.hulp__kaart,.hulp__teaser.is-show{pointer-events:auto}
-
-/* Losse 1: compacte ronde Bel-knop in de vrije zijmarge (56px: nul overlap op 1280px en 1440px) */
-.hulp__bel{position:relative;display:grid;place-items:center;width:56px;height:56px;border:2px solid rgba(255,255,255,.24);border-radius:50%;background:var(--amber);color:var(--zwart);text-decoration:none;box-shadow:0 10px 28px rgba(12,12,13,.28);transition:transform .16s ease,background-color .16s ease,box-shadow .16s ease}
-.hulp__bel:hover{transform:translateY(-2px);background:#FFB83D;color:var(--zwart);box-shadow:0 14px 34px rgba(245,165,36,.38)}
-.hulp__bel-ic{display:grid;place-items:center;width:100%;height:100%}
-.hulp__bel-ic .ic{width:24px;height:24px}
-.hulp__bel-tekst{position:absolute;inset-inline-end:calc(100% + 10px);top:50%;display:flex;flex-direction:column;padding:7px 14px;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:#141417;color:#fff;white-space:nowrap;line-height:1.18;box-shadow:0 12px 30px rgba(12,12,13,.3);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-50%) translateX(6px);transition:opacity .16s ease,transform .16s ease,visibility 0s .16s}
-[dir=rtl] .hulp__bel-tekst{transform:translateY(-50%) translateX(-6px)}
-.hulp__bel-tekst small{font-size:11px;font-weight:700;color:#DCD8CE}
-.hulp__bel-tekst bdi{font-size:15px;font-weight:800;color:#fff}
-.hulp__bel:hover .hulp__bel-tekst,.hulp__bel:focus-visible .hulp__bel-tekst{opacity:1;visibility:visible;transform:translateY(-50%);transition:opacity .16s ease,transform .16s ease}
-.hulp.is-open .hulp__bel{display:none}
-
-/* Losse 2: compacte ronde WhatsApp-knop + inkomende WhatsApp-meldingskaart */
-.hulp__wa-rij{display:flex;align-items:center;justify-content:flex-end;gap:12px}
-.hulp__teaser{position:relative;display:flex;align-items:center;max-width:288px;border:1px solid #DFDAD0;border-radius:16px;background:#fff;color:var(--zwart);box-shadow:0 16px 40px rgba(12,12,13,.2);opacity:0;transform:translateY(8px) scale(.98);visibility:hidden;transition:opacity .26s ease,transform .26s ease,visibility 0s .26s}
-.hulp__teaser.is-show{opacity:1;transform:none;visibility:visible;transition:opacity .26s ease,transform .26s ease}
-.hulp__teaser::after{content:"";position:absolute;inset-inline-end:-6px;top:50%;width:11px;height:11px;margin-top:-5.5px;background:#fff;border-top:1px solid #DFDAD0;border-right:1px solid #DFDAD0;transform:rotate(45deg)}
-[dir=rtl] .hulp__teaser::after{border-top:0;border-right:0;border-bottom:1px solid #DFDAD0;border-left:1px solid #DFDAD0}
-.hulp__teaser-tekst{display:flex;align-items:center;gap:10px;min-height:52px;padding-block:8px;padding-inline:10px 4px;border:0;background:none;text-align:start;color:var(--zwart);cursor:pointer}
-.hulp__teaser-av{position:relative;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--groen);color:#fff;flex:none}
-.hulp__teaser-stip{position:absolute;top:-1px;inset-inline-end:-1px;width:10px;height:10px;border:2px solid #fff;border-radius:50%;background:#22C55E;animation:pulse 2.4s infinite}
-.hulp__teaser-body{display:flex;flex-direction:column;gap:1px;min-width:0}
-.hulp__teaser-body small{font-size:11.5px;font-weight:800;line-height:1.2;color:var(--groen)}
-.hulp__teaser-body span{font-size:13px;font-weight:600;line-height:1.34;color:var(--zwart)}
-.hulp__teaser-tekst:hover .hulp__teaser-body span{color:#0E502F}
-.hulp__teaser-x{display:grid;place-items:center;min-width:34px;min-height:48px;border:0;border-radius:0 16px 16px 0;background:none;color:var(--inkt3);font-size:18px;line-height:1;cursor:pointer;position:relative;z-index:1;align-self:stretch}
-[dir=rtl] .hulp__teaser-x{border-radius:16px 0 0 16px}
-.hulp__teaser-x:hover{color:var(--zwart);background:var(--zand)}
-.hulp.is-open .hulp__teaser,.hulp.heeft-gezien .hulp__teaser,.bij-offerte .hulp__teaser{display:none}
-
-.hulp__knop{position:relative;display:grid;place-items:center;width:56px;height:56px;min-height:56px;padding:0;border:2px solid rgba(255,255,255,.24);border-radius:50%;background:var(--groen);color:#fff;box-shadow:0 12px 32px rgba(18,99,59,.36);cursor:pointer;transition:background-color .16s ease,transform .16s ease,box-shadow .16s ease}
-.hulp__knop:hover{background:#0E502F;transform:translateY(-2px);box-shadow:0 16px 36px rgba(18,99,59,.44)}
-.hulp__stip{width:8px;height:8px;border-radius:50%;background:#6EE7B7;flex:none}
-.hulp__knop .hulp__stip{display:none}
-.hulp__knop .ic--wa{width:28px;height:28px;color:#fff}
-.hulp__knop .hulp__tekst{position:absolute;inset-inline-end:calc(100% + 10px);top:50%;padding:8px 14px;border-radius:12px;background:#0E502F;color:#fff;font:700 14px/1.2 var(--tekst);white-space:nowrap;box-shadow:0 10px 24px rgba(12,12,13,.24);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-50%) translateX(6px);transition:opacity .16s ease,transform .16s ease,visibility 0s .16s}
-[dir=rtl] .hulp__knop .hulp__tekst{transform:translateY(-50%) translateX(-6px)}
-.hulp.heeft-gezien .hulp__knop:hover .hulp__tekst,.hulp.heeft-gezien .hulp__knop:focus-visible .hulp__tekst,.bij-offerte .hulp__knop:hover .hulp__tekst{opacity:1;visibility:visible;transform:translateY(-50%);transition:opacity .16s ease,transform .16s ease}
-@media (min-width:821px) and (max-width:1360px){
-  html:not(.is-gescrold) .hulp__teaser{display:none}
-  html:not(.is-gescrold) .hulp__knop:hover .hulp__tekst,html:not(.is-gescrold) .hulp__knop:focus-visible .hulp__tekst{opacity:1;visibility:visible;transform:translateY(-50%);transition:opacity .16s ease,transform .16s ease}
+.hulp__knop{position:relative;display:grid;place-items:center;width:52px;height:52px;border:2px solid rgba(255,255,255,.24);border-radius:50%;text-decoration:none;pointer-events:auto;transition:transform .16s ease,background-color .16s ease,box-shadow .16s ease}
+.hulp__knop:hover{transform:translateY(-2px)}
+.hulp__ic{display:grid;place-items:center;flex:none}
+.hulp__bel{background:var(--amber);color:var(--zwart);box-shadow:0 10px 26px rgba(12,12,13,.26)}
+.hulp__bel:hover,a.hulp__bel:hover{background:#FFB83D;color:var(--zwart);box-shadow:0 14px 32px rgba(245,165,36,.36)}
+.hulp__bel .ic{width:22px;height:22px}
+.hulp__wa{background:var(--groen);color:#fff;box-shadow:0 10px 28px rgba(18,99,59,.34)}
+.hulp__wa:hover,a.hulp__wa:hover{background:#0E502F;color:#fff;box-shadow:0 14px 34px rgba(18,99,59,.42)}
+.hulp__wa .ic{width:25px;height:25px}
+.hulp__label{position:absolute;inset-inline-end:calc(100% + 10px);top:50%;display:flex;flex-direction:column;padding:7px 14px;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:#141417;color:#fff;white-space:nowrap;line-height:1.2;box-shadow:0 12px 30px rgba(12,12,13,.28);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-50%) translateX(6px);transition:opacity .16s ease,transform .16s ease,visibility 0s .16s}
+[dir=rtl] .hulp__label{transform:translateY(-50%) translateX(-6px)}
+.hulp__wa .hulp__label{border-color:rgba(255,255,255,.16);background:#0E502F}
+.hulp__bel .hulp__titel{font-size:11px;font-weight:700;color:#DCD8CE}
+.hulp__sub{font-size:15px;font-weight:800;color:#fff}
+.hulp__wa .hulp__titel{font-size:14px;font-weight:700;color:#fff}
+.hulp__knop:hover .hulp__label,.hulp__knop:focus-visible .hulp__label{opacity:1;visibility:visible;transform:translateY(-50%);transition:opacity .16s ease,transform .16s ease}
+@media (min-width:821px) and (max-width:1259px){
+  /* Gereserveerde zijmarge op smallere laptops (821-1259px): nul overlap op links of kaarten */
+  .w:not(.w--kop){padding-inline:76px}
+  .hulp{inset-inline-end:12px}
+  .hulp__knop{width:48px;height:48px}
+  .hulp__bel .ic{width:20px;height:20px}
+  .hulp__wa .ic{width:23px;height:23px}
 }
-.hulp__badge{position:absolute;top:-4px;inset-inline-end:-3px;min-width:21px;height:21px;padding:0 5px;border:2px solid #fff;border-radius:999px;background:#D93025;color:#fff;font:800 11px/17px var(--tekst);text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.25)}
-.hulp.is-open .hulp__badge,.hulp.heeft-gezien .hulp__badge{display:none}
-
-/* Uitklapbaar WhatsApp-berichtsjabloon */
-.hulp__kaart{width:min(380px,calc(100vw - 24px));max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow-y:auto;border:1px solid var(--lijn);border-radius:20px;background:#fff;color:var(--zwart);box-shadow:0 24px 64px rgba(12,12,13,.3)}
-.hulp__kop{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:13px;padding-inline:16px 10px;background:var(--zwart);color:var(--creme)}
-.hulp__wie{display:flex;align-items:center;gap:10px;min-width:0}
-.hulp__avatar{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--groen);color:#fff;flex:none}
-.hulp__kop strong{display:block;font-size:16px;font-weight:800;line-height:1.25}
-.hulp__kop small{display:inline-flex;align-items:center;gap:6px;margin-top:2px;font-size:13px;font-weight:600;color:var(--licht2)}
-.hulp__dicht{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:999px;background:transparent;color:var(--creme);font-size:26px;line-height:1;cursor:pointer}
-.hulp__dicht:hover{background:rgba(255,255,255,.14)}
-.hulp__in{padding:15px 16px 14px;background:#F6F3EB;display:flex;flex-direction:column;gap:9px}
-.hulp__bericht{padding:11px 13px;border:1px solid #E4DFD2;border-radius:14px 14px 14px 4px;background:#fff;font-size:14.5px;line-height:1.46;color:var(--zwart)}
-[dir=rtl] .hulp__bericht{border-radius:14px 14px 4px 14px}
-.hulp__chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-.hulp__chip{min-height:44px;padding:6px 10px;border:1.5px solid var(--rand);border-radius:10px;background:#fff;font:700 14px/1.2 var(--tekst);color:var(--zwart);text-align:start;cursor:pointer;transition:border-color .15s ease,background-color .15s ease}
-.hulp__chip:hover{border-color:#8D887B}.hulp__chip[aria-pressed=true]{border-color:var(--zwart);background:var(--amber-licht)}
-.hulp__veld{width:100%;min-height:84px;padding:10px 12px;border:1.5px solid #8A867C;border-radius:12px;background:#fff;font:500 15.5px/1.42 var(--tekst);color:var(--zwart);resize:none}
-.hulp__veld::placeholder{color:#6B675E}
-.hulp__in .knop{width:100%;min-height:50px;padding:0 16px;font-size:16px}
-.hulp__voet{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin-top:2px;padding-top:6px;border-top:1px solid #E4DFD2}
-.hulp__altbel{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:13.5px;font-weight:700;color:var(--zwart);text-decoration:none}
-.hulp__altbel .ic{color:var(--roest)}.hulp__altbel:hover{color:#8F3F04}
-.hulp__offerte{display:inline-flex;align-items:center;gap:5px;min-height:44px;font-size:13.5px;font-weight:700;color:var(--inkt2);text-underline-offset:4px}
-.hulp__offerte:hover{color:var(--zwart)}
-[dir=rtl] .hulp__offerte .ic{transform:scaleX(-1)}
 
 .consent{position:fixed;inset-inline:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:center;gap:12px 28px;padding:12px max(20px,2.8vw) calc(12px + env(safe-area-inset-bottom));border-top:1px solid #4A4950;background:var(--zwart);color:var(--creme);font-size:15px;line-height:1.45}
 .consent p{flex:0 1 780px}.consent a{color:var(--amber)}.consent__btns{display:flex;flex:none;gap:10px}.consent .btn{min-width:124px}
@@ -388,29 +343,22 @@ html[lang=ar] .voet h2{letter-spacing:0;text-transform:none;font-size:15px}
 @media (max-width:820px){
   /* Vaste kop zonder backdrop-filter op telefoons: nul trilling of verspringen tijdens scrollen */
   .kop{background:#fafaf7;-webkit-backdrop-filter:none;backdrop-filter:none}
-  /* Mobiel WhatsApp-meldingskaart: bovenaan direct zichtbaar (als cookies dicht zijn) zonder de hero-knoppen te bedekken; bij scrollen netjes boven de vaste balk */
-  .hulp{inset-inline:12px;bottom:calc(14px + env(safe-area-inset-bottom));align-items:flex-end;transition:none}
-  .heeft-consent:not(.balk-aan) .hulp{display:none}
-  .hulp__bel{display:none!important}
-  .hulp__wa-rij{width:100%;justify-content:flex-end;gap:10px}
-  .hulp__knop{width:54px;height:54px;min-height:54px;flex:none}
-  .hulp__teaser{max-width:min(286px,calc(100vw - 88px));border-radius:15px}
-  .balk-aan .hulp{bottom:calc(84px + env(safe-area-inset-bottom));align-items:flex-start}
-  .balk-aan.heeft-consent .hulp{bottom:calc(86px + var(--consent-h,0px) + env(safe-area-inset-bottom))}
-  .balk-aan .hulp__knop{display:none!important}
-  .balk-aan .hulp__wa-rij{justify-content:flex-start}
-  .balk-aan .hulp__teaser{max-width:min(324px,calc(100vw - 24px))}
-  .balk-aan .hulp__teaser::after{inset-inline-start:48px;inset-inline-end:auto;top:auto;bottom:-6px;margin-top:0;border-top:0;border-left:0;border-bottom:1px solid #DFDAD0;border-right:1px solid #DFDAD0}
-  .balk-aan.heeft-consent .hulp__teaser::after{display:none}
-  [dir=rtl] .balk-aan .hulp__teaser::after{border-top:0;border-left:0;border-bottom:1px solid #DFDAD0;border-right:1px solid #DFDAD0}
-  .hulp__kaart{margin-inline:auto}
-  .balk{position:fixed;inset:auto 0 0;z-index:30;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #4A4950;visibility:hidden;transform:translateY(100%);transition:transform .2s ease,visibility 0s .2s}.balk .knop{flex:1 1 0;min-height:56px;padding:0 8px}
-  .balk__wa{position:relative}
-  .balk__badge{position:absolute;top:-5px;inset-inline-end:10px;min-width:20px;height:20px;padding:0 5px;border:2px solid #0E0E10;border-radius:999px;background:#D93025;color:#fff;font:800 11px/16px var(--tekst);text-align:center}
-  .heeft-gezien .balk__badge{display:none}
-  .balk-aan .balk{visibility:visible;transform:none;transition:transform .2s ease}.typt .balk{visibility:hidden;transform:translateY(100%)}
-  .balk-aan .consent{bottom:calc(77px + env(safe-area-inset-bottom));padding-bottom:14px;border-bottom:1px solid #4A4950}
-  .voet__in{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  /* Mobiel: twee losse zwevende Bel- & WhatsApp-knoppen (pas na scrollen voorbij de held; bovenaan nul overlap) */
+  .hulp{inset-inline:12px;bottom:calc(14px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr;align-items:stretch;gap:10px;opacity:0;visibility:hidden;transform:translateY(18px);transition:opacity .22s ease,transform .22s ease,visibility 0s .22s,bottom .2s ease}
+  .balk-aan .hulp{opacity:1;visibility:visible;transform:none;transition:opacity .22s ease,transform .22s ease,bottom .2s ease}
+  .typt .hulp,.heeft-consent .hulp{opacity:0;visibility:hidden;transform:translateY(18px);pointer-events:none}
+  body.no-scroll .hulp{display:none}
+  .hulp__knop{display:inline-flex;align-items:center;justify-content:center;gap:9px;width:auto;height:auto;min-height:54px;padding:0 14px;border-radius:16px;pointer-events:none}
+  .balk-aan:not(.typt):not(.heeft-consent) .hulp__knop{pointer-events:auto}
+  .hulp__knop:hover{transform:none}
+  .hulp__bel{border:1.5px solid rgba(14,14,16,.14);box-shadow:0 10px 26px rgba(12,12,13,.24),0 2px 6px rgba(12,12,13,.12)}
+  .hulp__wa{border:1.5px solid rgba(255,255,255,.18);box-shadow:0 10px 26px rgba(18,99,59,.34),0 2px 6px rgba(12,12,13,.14)}
+  .hulp__bel .ic{width:20px;height:20px}
+  .hulp__wa .ic{width:22px;height:22px}
+  .hulp__label,.hulp__wa .hulp__label{position:static;flex-direction:row;align-items:center;padding:0;border:0;border-radius:0;background:none;color:inherit;box-shadow:none;opacity:1;visibility:visible;transform:none;transition:none}
+  .hulp__bel .hulp__titel,.hulp__wa .hulp__titel{font-size:16px;font-weight:800;line-height:1.2;color:inherit}
+  .hulp__sub{display:none}
+  .voet__in{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
   .diensten{display:block;overflow:hidden;border:1px solid var(--lijn);border-radius:18px;background:#fff}
   .dienst{display:block;padding:0;border:0;border-bottom:1px solid var(--lijn);border-radius:0;box-shadow:none}.dienst:hover{transform:none;box-shadow:none}.dienst--spoed{background:var(--amber-licht);color:var(--zwart);box-shadow:none}.dienst--spoed a:hover{color:#8F3F04}
   .dienst__kop{flex-direction:row;align-items:center;gap:14px;min-height:66px;padding-inline:14px 56px}.dienst__icoon{flex:none;width:44px;height:44px;border-radius:11px}.dienst__icoon .ic{width:27px;height:27px}.dienst--spoed .dienst__icoon{background:#fff}
