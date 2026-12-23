@@ -39,7 +39,7 @@ def av(name):
     with open(os.path.join(ROOT, "assets", name), "rb") as f:
         return hashlib.sha1(f.read()).hexdigest()[:10]
 
-ICONS = ["i-wa", "i-arrow", "i-check", "i-tag", "i-chat", "i-shield", "i-clock", "i-pin", "i-mail", "i-phone", "i-globe", "i-caret"]
+ICONS = ["i-wa", "i-arrow", "i-check", "i-tag", "i-chat", "i-shield", "i-clock", "i-pin", "i-mail", "i-phone", "i-globe", "i-caret", "i-star"]
 
 
 def sprite():
@@ -511,8 +511,8 @@ def page(p, sprite_svg, site=None):
       <span class="topbar__item topbar__hide-sm">{t("top.nen")}</span>
     </div>
     <div class="topbar__group">
-      <a href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="topbar"><bdi dir="ltr">WhatsApp {PHONE_DISPLAY}</bdi></a>
-      <a class="topbar__hide-sm" href="mailto:{EMAIL}">{EMAIL}</a>
+      <a class="topbar__google" href="{MAPS_URL}" target="_blank" rel="noopener noreferrer">{icon("i-star", 15)}<span><b>{t("rev.num")}</b> {t("h.google")}</span></a>
+      <a class="topbar__hide-sm" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="topbar"><bdi dir="ltr">WhatsApp {PHONE_DISPLAY}</bdi></a>
     </div>
   </div>
 </div>

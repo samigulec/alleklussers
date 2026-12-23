@@ -59,6 +59,7 @@ p,li,h3{text-wrap:pretty}
 .boven__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 24px;padding-block:9px}
 .boven__feiten,.boven__contact{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
 .boven__spoed{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}.boven__spoed::before{content:"";width:8px;height:8px;border-radius:50%;background:#34D399;flex:none;box-shadow:0 0 0 0 rgba(52,211,153,.5);animation:pulse 2.4s infinite}
+.boven__google{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.boven__google .ic{color:var(--amber)}.boven__google b{font-weight:800;color:#fff}
 @media (max-width:700px){
   .boven__hide-sm{display:none!important}
   .boven__in{flex-wrap:nowrap;padding-block:0}

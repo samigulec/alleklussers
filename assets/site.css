@@ -141,6 +141,9 @@ html[dir='rtl'] .link-arrow:hover svg { transform: scaleX(-1) translateX(3px); }
 .topbar__item { display: inline-flex; align-items: center; gap: 8px; }
 .topbar a { color: var(--on-dark); text-decoration: none; }
 .topbar a:hover { color: var(--amber); }
+.topbar__google { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.topbar__google svg { color: var(--amber); flex: none; }
+.topbar__google b { font-weight: 800; color: #fff; }
 @media (max-width: 700px) {
   .topbar__hide-sm { display: none; }
   .topbar .wrap { flex-wrap: nowrap; padding-block: 0; }
