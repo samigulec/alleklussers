@@ -212,12 +212,15 @@
         verbergTeaser(true);
       });
     }
-    // Keep teaser out of the way when the visitor reaches the quote form
-    var offerte = $('#offerte');
-    if (offerte && 'IntersectionObserver' in window) {
-      new IntersectionObserver(function (entries) {
-        root.classList.toggle('bij-offerte', !!entries[0].isIntersecting);
-      }, { threshold: 0.15 }).observe(offerte);
+    // Keep teaser out of the way when the visitor reaches the quote form or footer
+    var stil = [$('#offerte'), $('footer.voet')].filter(Boolean);
+    if (stil.length && 'IntersectionObserver' in window) {
+      var zicht = new WeakMap();
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { zicht.set(e.target, e.isIntersecting); });
+        root.classList.toggle('bij-offerte', stil.some(function (el) { return !!zicht.get(el); }));
+      }, { threshold: 0.12 });
+      stil.forEach(function (el) { io.observe(el); });
     }
 
     knop.addEventListener('click', function (e) {

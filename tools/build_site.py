@@ -190,8 +190,6 @@ def home_fonts(lang):
     if lang in RTL:
         return ""
     return (
-        '  <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-rustig-latin.woff2" crossorigin />\n'
-        '  <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-rustig-italic-latin.woff2" crossorigin />\n'
         '  <link rel="preload" as="font" type="font/woff2" href="/fonts/manrope-normal-latin.woff2" crossorigin />'
     )
 
