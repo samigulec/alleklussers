@@ -130,17 +130,18 @@
 
   /* ---------- Region: point at a town, see it on the map ---------- */
   (function () {
-    var links = $$('#regio .plaatsen a'), stippen = $$('.plaats');
-    if (links.length !== stippen.length) return;
-    function wijs(i) {
-      links.forEach(function (a, j) { a.classList.toggle('is-nu', j === i); });
-      stippen.forEach(function (s, j) { s.classList.toggle('is-nu', j === i); });
+    var links = $$('#regio .plaatsen a[data-pin]'), stippen = $$('#regio .plaats[data-pin]');
+    if (!links.length || !stippen.length) return;
+    function wijs(pin, bron) {
+      links.forEach(function (a) { a.classList.toggle('is-nu', bron ? a === bron : a.getAttribute('data-pin') === pin); });
+      stippen.forEach(function (s) { s.classList.toggle('is-nu', s.getAttribute('data-pin') === pin); });
     }
-    links.forEach(function (a, i) {
-      a.addEventListener('mouseenter', function () { wijs(i); });
-      a.addEventListener('focus', function () { wijs(i); });
+    links.forEach(function (a) {
+      var pin = a.getAttribute('data-pin');
+      a.addEventListener('mouseenter', function () { wijs(pin, a); });
+      a.addEventListener('focus', function () { wijs(pin, a); });
     });
-    wijs(0);
+    wijs('rotterdam', links[0]);
   })();
 
   /* ---------- Quote form in two steps ---------- */
@@ -284,6 +285,7 @@
       var r = bel.getBoundingClientRect();
       var melding = $('.consent');
       root.classList.toggle('heeft-consent', !!melding);
+      root.classList.toggle('is-gescrold', window.scrollY > 100);
       root.style.setProperty('--consent-h', melding ? Math.ceil(melding.getBoundingClientRect().height) + 'px' : '0px');
       var onder = melding ? melding.getBoundingClientRect().top : window.innerHeight;
       root.classList.toggle('balk-aan', r.top < kop.getBoundingClientRect().bottom || r.bottom > onder);

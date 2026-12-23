@@ -3,10 +3,20 @@
    Loaded after site.css; only adds what those pages need.
    ========================================================= */
 
-/* Header: no burger menu on these pages, keep one action visible on phones */
-.seo .header__wa { display: none; }
+/* Unified header on landing pages: same round burger & drawer as core pages */
+.seo-nav { display: none; }
+.seo-nav > summary { list-style: none; }
+.seo-nav > summary::-webkit-details-marker { display: none; }
 @media (max-width: 960px) {
-  .seo .header__wa { display: inline-flex; }
+  .seo .header { background: #fafaf7; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .seo-nav { display: block; }
+  .seo-nav .burger { display: inline-flex; }
+  .seo-nav[open] .burger span { background: transparent; }
+  .seo-nav[open] .burger span::before { transform: translateY(6px) rotate(45deg); }
+  .seo-nav[open] .burger span::after { transform: translateY(-6px) rotate(-45deg); }
+  .seo-nav .mobile-menu { display: flex; z-index: 70; }
+  .seo-nav[open] .mobile-menu { transform: none; opacity: 1; visibility: visible; }
+  body.no-scroll .mbar { display: none; }
 }
 
 /* Breadcrumb */

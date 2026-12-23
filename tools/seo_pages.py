@@ -39,7 +39,7 @@ def av(name):
     with open(os.path.join(ROOT, "assets", name), "rb") as f:
         return hashlib.sha1(f.read()).hexdigest()[:10]
 
-ICONS = ["i-wa", "i-arrow", "i-check", "i-tag", "i-chat", "i-shield", "i-clock", "i-pin", "i-mail", "i-phone", "i-globe"]
+ICONS = ["i-wa", "i-arrow", "i-check", "i-tag", "i-chat", "i-shield", "i-clock", "i-pin", "i-mail", "i-phone", "i-globe", "i-caret"]
 
 
 def sprite():
@@ -365,7 +365,7 @@ def lang_menu(p, site):
         cur = ' aria-current="true"' if l == site.lang else ""
         rows.append(f'<a href="{href}" hreflang="{l}" lang="{l}"{cur}><span>{l.upper()}</span>{LANG_NAMES[l]}</a>')
     return (f'<details class="lang lang--details"><summary class="lang__btn" aria-label="{site.t("lp.lang")}">'
-            f'{icon("i-globe", 16)}<span>{site.lang.upper()}</span></summary>'
+            f'{icon("i-globe", 16)}<span>{site.lang.upper()}</span>{icon("i-caret", 12)}</summary>'
             f'<div class="lang__menu">' + "".join(rows) + "</div></details>")
 
 
@@ -524,14 +524,30 @@ def page(p, sprite_svg, site=None):
     </a>
     <nav class="nav" aria-label="{t("nav.main")}">
       <a class="nav__link" href="{home}">{t("nav.home")}</a>
-      <a class="nav__link" href="{site.page_url(site.pages[0])}">{t("nav.services")}</a>
+      <a class="nav__link{' is-active' if not p.get('plain') and not notfound else ''}" href="{site.page_url(site.pages[0])}">{t("nav.services")}</a>
       <a class="nav__link" href="{site.core("projecten")}">{t("nav.projects")}</a>
       <a class="nav__link" href="{site.core("over-ons")}">{t("nav.about")}</a>
-      <a class="nav__link" href="{quote}">{t("nav.contact")}</a>
+      <a class="nav__link" href="{site.core("contact")}">{t("nav.contact")}</a>
     </nav>
     <div class="header__actions">{langmenu}
       <a class="btn btn--ink btn--sm header__cta" href="{quote}">{t("cta.quote")}</a>
-      <a class="btn btn--ink btn--sm header__wa" href="{wa}" data-cta="header" target="_blank" rel="noopener noreferrer">{icon("i-wa", 16)}WhatsApp</a>
+      <details class="seo-nav" ontoggle="var h=document.getElementById('header');if(h)document.documentElement.style.setProperty('--header-h',h.getBoundingClientRect().bottom+'px');document.body.classList.toggle('no-scroll',this.open)">
+        <summary class="burger" aria-label="{t("nav.menu")}"><span></span></summary>
+        <div class="mobile-menu">
+          <nav aria-label="{t("nav.mobile")}">
+            <a href="{home}"><span>{t("nav.home")}</span>{icon("i-arrow", 22)}</a>
+            <a{' class="is-active"' if not p.get('plain') and not notfound else ''} href="{site.page_url(site.pages[0])}"><span>{t("nav.services")}</span>{icon("i-arrow", 22)}</a>
+            <a href="{site.core("projecten")}"><span>{t("nav.projects")}</span>{icon("i-arrow", 22)}</a>
+            <a href="{site.core("over-ons")}"><span>{t("nav.about")}</span>{icon("i-arrow", 22)}</a>
+            <a href="{site.core("contact")}"><span>{t("nav.contact")}</span>{icon("i-arrow", 22)}</a>
+          </nav>
+          <div class="mobile-menu__foot">
+            <a class="btn btn--ink btn--block" href="{quote}">{t("cta.quote")}</a>
+            <a class="btn btn--line btn--block" href="{wa}" data-cta="mobile-menu" target="_blank" rel="noopener noreferrer">{icon("i-wa", 18)}<bdi dir="ltr">WhatsApp {PHONE_DISPLAY}</bdi></a>
+            <a class="btn btn--line btn--block" href="mailto:{EMAIL}">{icon("i-mail", 18)}{EMAIL}</a>
+          </div>
+        </div>
+      </details>
     </div>
   </div>
 </header>
