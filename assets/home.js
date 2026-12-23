@@ -159,29 +159,56 @@
     form.addEventListener('focusout', function () { root.classList.remove('typt'); });
   }
 
-  /* ---------- Interactive WhatsApp + Call conversation widget (#hulp) ---------- */
+  /* ---------- Separate Call + WhatsApp dock & interactive composer (#hulp) ---------- */
   (function () {
     var hulp = $('#hulp');
     if (!hulp) return;
     var knop = $('.hulp__knop', hulp);
     var kaart = $('.hulp__kaart', hulp);
     var dicht = $('.hulp__dicht', hulp);
+    var teaser = $('.hulp__teaser', hulp);
+    var teaserX = $('.hulp__teaser-x', hulp);
     var chips = $$('.hulp__chip', hulp);
     var veld = $('.hulp__veld', hulp);
     var stuur = $('.hulp__stuur', hulp);
     var triggers = $$('[data-open-hulp]');
     var laatste = knop;
 
+    function verbergTeaser(onthoud) {
+      hulp.classList.add('heeft-gezien');
+      if (teaser) teaser.classList.remove('is-show');
+      if (onthoud) { try { sessionStorage.setItem('ak_teaser', '0'); } catch (e) {} }
+    }
     function zet(open) {
       kaart.hidden = !open;
       hulp.classList.toggle('is-open', open);
       knop.setAttribute('aria-expanded', open ? 'true' : 'false');
       triggers.forEach(function (t) { t.setAttribute('aria-expanded', open ? 'true' : 'false'); });
+      if (open) verbergTeaser(true);
     }
     function syncWa() {
       if (!stuur || !veld) return;
       var tekst = veld.value.trim() || stuur.getAttribute('data-default') || '';
       stuur.href = 'https://wa.me/31685484000?text=' + encodeURIComponent(tekst);
+    }
+
+    // Gently surface the closed-state WhatsApp preview bubble unless already dismissed this session
+    if (teaser) {
+      var gedempt = false;
+      try { gedempt = sessionStorage.getItem('ak_teaser') === '0'; } catch (e) {}
+      if (gedempt) {
+        hulp.classList.add('heeft-gezien');
+      } else {
+        setTimeout(function () {
+          if (kaart.hidden && !hulp.classList.contains('heeft-gezien')) teaser.classList.add('is-show');
+        }, rustig ? 0 : 600);
+      }
+    }
+    if (teaserX) {
+      teaserX.addEventListener('click', function (e) {
+        e.stopPropagation();
+        verbergTeaser(true);
+      });
     }
 
     knop.addEventListener('click', function (e) {
@@ -195,7 +222,7 @@
       t.addEventListener('click', function (e) {
         e.preventDefault();
         e.stopPropagation();
-        laatste = t;
+        laatste = t.closest('.hulp__teaser') ? knop : t;
         var open = kaart.hidden;
         zet(open);
         if (open && dicht) dicht.focus();

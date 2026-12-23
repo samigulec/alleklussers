@@ -2958,5 +2958,37 @@
     "ar": "تحققوا أولاً مما إذا كانت الكهرباء مقطوعة لدى الجيران أيضاً؛ حينها يكون العطل في الشبكة العامة وتُتصلون بالرقم الوطني 0800-9009. أما إذا كان الانقطاع لديكم فقط فافحصوا لوحة الكهرباء لمعرفة القاطع الذي نزل. <a href=\"/storing-elektra-rotterdam/\">عرض خطوات التعامل مع انقطاع الكهرباء</a>.",
     "pl": "Najpierw sprawdź, czy sąsiedzi też nie mają prądu. Jeśli tak, to awaria sieci — zadzwoń na krajowy numer alarmowy 0800-9009. Jeśli brak prądu jest tylko u Ciebie, sprawdź w rozdzielnicy, który bezpiecznik wybił. <a href=\"/storing-elektra-rotterdam/\">Zobacz instrukcję przy braku prądu</a>.",
     "de": "Prüfen Sie zuerst, ob bei den Nachbarn ebenfalls der Strom weg ist. Dann liegt eine Netzstörung vor und Sie rufen die landesweite Störungsnummer 0800-9009 an. Betrifft es nur Sie, schauen Sie im Sicherungskasten nach dem ausgelösten Schalter. <a href=\"/storing-elektra-rotterdam/\">Schritte bei Stromausfall ansehen</a>."
+  },
+  "h.waTeaser": {
+    "nl": "Hulp nodig? Stuur gerust een foto via WhatsApp",
+    "en": "Need help? Feel free to send a photo on WhatsApp",
+    "tr": "Yardım mı lazım? WhatsApp’tan fotoğraf gönderin",
+    "ar": "تحتاجون مساعدة؟ أرسلوا صورة عبر واتساب",
+    "pl": "Potrzebujesz pomocy? Wyślij zdjęcie na WhatsApp",
+    "de": "Hilfe nötig? Gern ein Foto per WhatsApp senden"
+  },
+  "h.waTeaserClose": {
+    "nl": "Melding sluiten",
+    "en": "Close message",
+    "tr": "Mesajı kapat",
+    "ar": "إغلاق الرسالة",
+    "pl": "Zamknij wiadomość",
+    "de": "Hinweis schließen"
+  },
+  "h.waOpen": {
+    "nl": "WhatsApp-bericht opstellen",
+    "en": "Compose WhatsApp message",
+    "tr": "WhatsApp mesajı hazırla",
+    "ar": "كتابة رسالة واتساب",
+    "pl": "Napisz wiadomość WhatsApp",
+    "de": "WhatsApp-Nachricht schreiben"
+  },
+  "h.callSub": {
+    "nl": "Liever direct bellen?",
+    "en": "Prefer to call directly?",
+    "tr": "Doğrudan aramayı mı tercih edersiniz?",
+    "ar": "تفضلون الاتصال مباشرة؟",
+    "pl": "Wolisz zadzwonić bezpośrednio?",
+    "de": "Lieber direkt anrufen?"
   }
 }
