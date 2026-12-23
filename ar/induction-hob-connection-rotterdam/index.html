@@ -212,8 +212,8 @@
   <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
   <link rel="preload" as="style" href="/assets/fonts-ar.css?v=bfb60d66e5" onload="this.onload=null;this.rel='stylesheet'" />
-  <link rel="stylesheet" href="/assets/site.css?v=b38830dcd5" />
-  <link rel="stylesheet" href="/assets/seo.css?v=4cef6e2eff" />
+  <link rel="stylesheet" href="/assets/site.css?v=595766db24" />
+  <link rel="stylesheet" href="/assets/seo.css?v=a6cc2f007e" />
 </head>
 <body class="seo">
 
@@ -296,10 +296,12 @@
 
 <main id="main" tabindex="-1">
 
-  <div class="page-head on-dark">
+  <div class="page-head on-dark page-head--foto">
     <div class="wrap">
       <nav class="crumbs" aria-label="مسار التنقل"><a href="/ar/">الرئيسية</a> <span aria-hidden="true">/</span> <a href="/ar/electrician-rotterdam/">كهربائي في روتردام</a> <span aria-hidden="true">/</span> <span aria-current="page">توصيل موقد الحث</span></nav>
-      <p class="eyebrow eyebrow--dash" style="margin-top: 28px">الطبخ بالحث</p>
+      <div class="kopfoto"><img src="/img/werk-v2-800.webp" width="800" height="600" alt="" fetchpriority="high" /></div>
+      <div class="page-head__tekst">
+      <p class="eyebrow eyebrow--dash">الطبخ بالحث</p>
       <h1 class="h-page">توصيل موقد الحث في <em>روتردام.</em></h1>
       <p class="lede">يحتاج موقد الحث كهرباء أكثر مما يقدّمه المقبس العادي. نتحقق مما تتحمله علبة الكهرباء، ونمد دائرة طبخ عند الحاجة، ونوصل الموقد بأمان.</p>
       <div class="seo-actions">
@@ -308,7 +310,16 @@
         <a class="btn btn--ghost" href="#offerte" data-cta="hero">اطلب عرض سعر</a>
       </div>
       <p class="seo-hint">لا تترددوا في إرسال صورة لعلبة الكهرباء أو للعمل المطلوب، فبذلك تحصلون على سعر واضح بشكل أسرع.</p>
+      </div>
     </div>
+  </div>
+
+  <div class="wrap pluspunten">
+    <ul>
+          <li><svg width="24" height="24" aria-hidden="true"><use href="#i-tag"/></svg>سعر واضح مسبقاً</li>
+          <li><svg width="24" height="24" aria-hidden="true"><use href="#i-clock"/></svg>عرض سعر خلال 24 ساعة</li>
+          <li><svg width="24" height="24" aria-hidden="true"><use href="#i-shield"/></svg>مؤمَّن ووفق معيار NEN 1010</li>
+    </ul>
   </div>
 
   <section class="section">
@@ -381,11 +392,6 @@
         <a class="btn btn--amber btn--block" href="tel:+31685484000" data-cta="card"><svg width="18" height="18" aria-hidden="true"><use href="#i-bel"/></svg><span>اتصلوا الآن: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a>
         <a class="btn btn--ghost btn--block" href="https://wa.me/31685484000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20AlleKlussers%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D9%88%D8%B5%D9%8A%D9%84%20%D9%85%D9%88%D9%82%D8%AF%20%D8%AD%D8%AB.%20%D8%A3%D8%B1%D8%B3%D9%84%20%D9%84%D9%83%D9%85%20%D8%B5%D9%88%D8%B1%D8%A9%20%D8%B9%D9%84%D8%A8%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1." data-cta="card" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg>راسلونا على واتساب</a>
         <a class="btn btn--ghost btn--block" href="mailto:alleklussers@gmail.com" data-cta="card"><svg width="18" height="18" aria-hidden="true"><use href="#i-mail"/></svg>alleklussers@gmail.com</a>
-        <ul>
-          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-tag"/></svg>سعر واضح مسبقاً</li>
-          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-clock"/></svg>عرض سعر خلال 24 ساعة</li>
-          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-shield"/></svg>مؤمَّن ووفق معيار NEN 1010</li>
-        </ul>
       </aside>
     </div>
   </section>
@@ -426,7 +432,7 @@
   </section>
 
   <section class="section section--sand">
-    <div class="wrap prose">
+    <div class="wrap prose vragenblok">
       <h2>الأسئلة <em>الشائعة.</em></h2>
       <div class="faq"><details><summary>هل يمكنني توصيل موقد حث بمقبس عادي؟</summary><p>فقط إن كان موقداً أحادي الطور بقدرة حتى 3680 واط وبقابس عادي. أعطوه عندها دائرة خاصة، كي لا تفصل حين تعمل الغلاية أو غسالة الصحون أيضاً. معظم مواقد الحث تحتاج توصيل بيريلكس بطورين.</p></details><details><summary>ما هو توصيل بيريلكس؟</summary><p>مقبس دائري بخمسة ثقوب لأجهزة المطبخ الثقيلة. يرتبط بدائرة طبخ في علبة الكهرباء: دائرتان متصلتان بذراع واحد، معاً حتى 7360 واط.</p></details><details><summary>هل أحتاج إلى تيار ثلاثي الطور للحث؟</summary><p>غالباً لا. التيار ثلاثي الطور لا يلزم إلا لبعض المواقد والأفران الكبيرة. إن أمكن توصيل موقدكم على طورين أيضاً، فدائرة طبخ عادية تكفي غالباً.</p></details><details><summary>هل يجب أن أرفع قدرة التوصيل لدى Stedin؟</summary><p>في معظم الحالات لا. مع توصيل 3x25A تتسع دائرة الطبخ دون مشكلة. مع طور واحد، أو إن أُضيفت مضخة حرارية أو شاحن سيارة، نحسب أولاً إن كان ذلك ضرورياً قبل أن تتقدموا بأي طلب.</p></details><details><summary>هل تفصلون صنبور الغاز أيضاً؟</summary><p>لا، نعمل في الكهرباء فقط. فصل أنبوب الغاز وإغلاقه يقوم به فني غاز. نحن نضمن أن التوصيل الكهربائي جاهز لموقدكم الجديد.</p></details><details><summary>هل يجب فتح المطبخ لكابل جديد؟</summary><p>ليس دائماً. غالباً يمكن تمرير الكابل عبر الأنابيب الموجودة أو مسار مخفي. وإن لم يمكن، نناقش معكم مسبقاً كيف وأين يمر الكابل.</p></details><details><summary>كم يكلّف توصيل موقد الحث؟</summary><p>يعتمد ذلك على الموجود. مع دائرة طبخ وبيريلكس موجودين يكون العمل صغيراً. إن لزمت دائرة طبخ وكابل جديد، فالعمل أكثر، وإن لزم توسيع اللوحة أو استبدالها أولاً، فأكثر أيضاً. ومسار الكابل وطوران أم ثلاثة يؤثران أيضاً. أرسلوا صورة لعلبة الكهرباء، وستحصلون على سعر واضح مسبقاً.</p></details></div>
     </div>

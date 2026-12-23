@@ -176,6 +176,24 @@ class Site:
         return re.sub(r'href="(/[a-z0-9-]*/?)(#[^"]*)?"', fix, s)
 
 
+# Photo beside the title (decorative, alt=""): real project photos where they fit the subject
+HERO_FOTO = {"kast": ("hero-v2-m", 960, 720), "werk": ("werk-v2-800", 800, 600), "man": ("overons-v2-800", 800, 600),
+             "bad": ("projects/badkamer-1-800", 800, 600), "lamp": ("projects/eettafel-1-800", 800, 600)}
+FOTO_PER_PAGINA = {
+    "elektra-badkamer-rotterdam": "bad", "lampen-ophangen-rotterdam": "lamp", "elektricien-verhuurders-vve-rotterdam": "man",
+    **{s: "werk" for s in ("stopcontact-plaatsen-rotterdam", "perilex-aansluiten-rotterdam", "inductiekookplaat-aansluiten-rotterdam",
+                           "vrije-groep-stekkerbatterij-rotterdam", "bedrading-vervangen-rotterdam", "infraroodpanelen-aansluiten-rotterdam",
+                           "warmtepomp-aansluiten-rotterdam", "laadpaal-installeren-rotterdam", "buitenverlichting-tuinstopcontact-rotterdam")},
+}
+
+
+def hero_foto(p):
+    if p.get("notfound") or p.get("nl_slug") == "privacy":
+        return ""
+    naam, b, h = HERO_FOTO[FOTO_PER_PAGINA.get(p["nl_slug"], "man" if p.get("city") else "kast")]
+    return (f'\n      <div class="kopfoto"><img src="/img/{naam}.webp" width="{b}" height="{h}" alt="" fetchpriority="high" /></div>')
+
+
 def tiles(site, exclude=None):
     items = []
     for p in site.pages:
@@ -419,9 +437,25 @@ def page(p, sprite_svg, site=None):
   </section>"""
 
     hint = "" if p.get("plain") else f'      <p class="seo-hint">{t("lp.hint")}</p>\n'
+    foto = hero_foto(p)
+    punten = f"""<li>{icon("i-tag", 24)}{t("lp.b1")}</li>
+          <li>{icon("i-clock", 24)}{t("trust.reply24")}</li>
+          <li>{icon("i-shield", 24)}{t("lp.b3")}</li>"""
+    # The three promises: on a white card over the dark title block, as on the homepage; pages without a photo keep them in the side card
+    plus = f"""
+  <div class="wrap pluspunten">
+    <ul>
+          {punten}
+    </ul>
+  </div>
+""" if foto else ""
+    plus_kaart = "" if foto else f"""        <ul>
+          {punten}
+        </ul>
+"""
     faq_section = "" if not p["faq"] else f"""
   <section class="section section--sand">
-    <div class="wrap prose">
+    <div class="wrap prose vragenblok">
       <h2>{t("lp.faq")}</h2>
       <div class="faq">{faq}</div>
     </div>
@@ -554,18 +588,20 @@ def page(p, sprite_svg, site=None):
 
 <main id="main" tabindex="-1">
 
-  <div class="page-head on-dark">
+  <div class="page-head on-dark{" page-head--foto" if foto else ""}">
     <div class="wrap">
-      <nav class="crumbs" aria-label="{t("lp.crumbs")}">{crumbs}</nav>
-      <p class="eyebrow eyebrow--dash" style="margin-top: 28px">{p["eyebrow"]}</p>
+      <nav class="crumbs" aria-label="{t("lp.crumbs")}">{crumbs}</nav>{foto}
+      <div class="page-head__tekst">
+      <p class="eyebrow eyebrow--dash">{p["eyebrow"]}</p>
       <h1 class="h-page">{p["h1"]}</h1>
       <p class="lede">{p["lede"]}</p>
       <div class="seo-actions">
         {hero_actions}
       </div>
-{hint}    </div>
+{hint}      </div>
+    </div>
   </div>
-
+{plus}
   <section class="section">
     <div class="wrap seo-body">
       <div class="prose">
@@ -577,12 +613,7 @@ def page(p, sprite_svg, site=None):
         <a class="btn btn--amber btn--block" href="tel:{PHONE_TEL}" data-cta="card">{icon("i-bel")}{bel}</a>
         <a class="btn btn--ghost btn--block" href="{wa}" data-cta="card" target="_blank" rel="noopener noreferrer">{icon("i-wa")}{t("lp.waUs")}</a>
         <a class="btn btn--ghost btn--block" href="mailto:{EMAIL}" data-cta="card">{icon("i-mail")}{EMAIL}</a>
-        <ul>
-          <li>{icon("i-tag")}{t("lp.b1")}</li>
-          <li>{icon("i-clock")}{t("trust.reply24")}</li>
-          <li>{icon("i-shield")}{t("lp.b3")}</li>
-        </ul>
-      </aside>
+{plus_kaart}      </aside>
     </div>
   </section>
 {reviews_section(p, site)}{form_section}

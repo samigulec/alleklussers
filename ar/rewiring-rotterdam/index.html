@@ -220,8 +220,8 @@
   <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
   <link rel="preload" as="style" href="/assets/fonts-ar.css?v=bfb60d66e5" onload="this.onload=null;this.rel='stylesheet'" />
-  <link rel="stylesheet" href="/assets/site.css?v=b38830dcd5" />
-  <link rel="stylesheet" href="/assets/seo.css?v=4cef6e2eff" />
+  <link rel="stylesheet" href="/assets/site.css?v=595766db24" />
+  <link rel="stylesheet" href="/assets/seo.css?v=a6cc2f007e" />
 </head>
 <body class="seo">
 
@@ -304,10 +304,12 @@
 
 <main id="main" tabindex="-1">
 
-  <div class="page-head on-dark">
+  <div class="page-head on-dark page-head--foto">
     <div class="wrap">
       <nav class="crumbs" aria-label="مسار التنقل"><a href="/ar/">الرئيسية</a> <span aria-hidden="true">/</span> <a href="/ar/electrician-rotterdam/">كهربائي في روتردام</a> <span aria-hidden="true">/</span> <span aria-current="page">الأسلاك والتوصيلات</span></nav>
-      <p class="eyebrow eyebrow--dash" style="margin-top: 28px">الأسلاك والتوصيلات</p>
+      <div class="kopfoto"><img src="/img/werk-v2-800.webp" width="800" height="600" alt="" fetchpriority="high" /></div>
+      <div class="page-head__tekst">
+      <p class="eyebrow eyebrow--dash">الأسلاك والتوصيلات</p>
       <h1 class="h-page">استبدال الأسلاك في <em>روتردام.</em></h1>
       <p class="lede">كابلات وتوصيلات جديدة للمطبخ والغسالة والأجهزة، واستبدال الأسلاك القديمة. في المنازل وفي المحلات التجارية الصغيرة مثل المتجر أو المكتب أو الورشة.</p>
       <div class="seo-actions">
@@ -316,7 +318,16 @@
         <a class="btn btn--ghost" href="#offerte" data-cta="hero">اطلب عرض سعر</a>
       </div>
       <p class="seo-hint">لا تترددوا في إرسال صورة لعلبة الكهرباء أو للعمل المطلوب، فبذلك تحصلون على سعر واضح بشكل أسرع.</p>
+      </div>
     </div>
+  </div>
+
+  <div class="wrap pluspunten">
+    <ul>
+          <li><svg width="24" height="24" aria-hidden="true"><use href="#i-tag"/></svg>سعر واضح مسبقاً</li>
+          <li><svg width="24" height="24" aria-hidden="true"><use href="#i-clock"/></svg>عرض سعر خلال 24 ساعة</li>
+          <li><svg width="24" height="24" aria-hidden="true"><use href="#i-shield"/></svg>مؤمَّن ووفق معيار NEN 1010</li>
+    </ul>
   </div>
 
   <section class="section">
@@ -374,11 +385,6 @@
         <a class="btn btn--amber btn--block" href="tel:+31685484000" data-cta="card"><svg width="18" height="18" aria-hidden="true"><use href="#i-bel"/></svg><span>اتصلوا الآن: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a>
         <a class="btn btn--ghost btn--block" href="https://wa.me/31685484000?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20AlleKlussers%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%81%D8%AD%D8%B5%20%D8%A3%D8%B3%D9%84%D8%A7%D9%83%D9%8A%20%D8%A3%D9%88%20%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84%D9%87%D8%A7.%20%D8%A7%D9%84%D8%A3%D9%85%D8%B1%20%D9%8A%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D9%80%3A%20" data-cta="card" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg>راسلونا على واتساب</a>
         <a class="btn btn--ghost btn--block" href="mailto:alleklussers@gmail.com" data-cta="card"><svg width="18" height="18" aria-hidden="true"><use href="#i-mail"/></svg>alleklussers@gmail.com</a>
-        <ul>
-          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-tag"/></svg>سعر واضح مسبقاً</li>
-          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-clock"/></svg>عرض سعر خلال 24 ساعة</li>
-          <li><svg width="18" height="18" aria-hidden="true"><use href="#i-shield"/></svg>مؤمَّن ووفق معيار NEN 1010</li>
-        </ul>
       </aside>
     </div>
   </section>
@@ -419,7 +425,7 @@
   </section>
 
   <section class="section section--sand">
-    <div class="wrap prose">
+    <div class="wrap prose vragenblok">
       <h2>الأسئلة <em>الشائعة.</em></h2>
       <div class="faq"><details><summary>هل يجب استبدال كل الأسلاك في منزل قديم؟</summary><p>ليس دائماً. نختبر التمديدات دائرة دائرة. بعدها تعرفون بالضبط ما يلزم. وأحياناً يكفي استبدال جزء منها.</p></details><details><summary>هل يجب فتح الجدران؟</summary><p>غالباً يمكننا سحب أسلاك جديدة عبر الأنابيب الموجودة. وإن لزم الحفر، نناقشه مسبقاً وننهيه بإتقان. والمجرى على الجدار ممكن أيضاً.</p></details><details><summary>ما ألوان الأسلاك الكهربائية اليوم؟</summary><p>في هولندا يكون الطور بنياً، والمحايد أزرق، والأرضي أخضر وأصفر، وسلك المفتاح أسود. وقد تكون في التمديدات القديمة ألوان أخرى. لا تفترضوا أبداً أي سلك هو أي؛ اطلبوا قياسه.</p></details><details><summary>هل الأسلاك ذات الغلاف القماشي خطيرة؟</summary><p>قد يصبح الغلاف هشاً بعد سنوات كثيرة، فتنكشف الأسلاك. اطلبوا فحصها، خاصة إن كانت هناك أيضاً مقابس متغيرة اللون أو دوائر تفصل كثيراً.</p></details><details><summary>أستأجر منزلي. من يدفع ثمن الأسلاك الجديدة؟</summary><p>التمديدات الكهربائية الثابتة ملك للمالك. أبلغوا مالككم أو جمعية الإسكان. وما ركّبتموه بأنفسكم تصونونه بأنفسكم.</p></details><details><summary>هل تجدّدون الأسلاك في المحلات التجارية أيضاً؟</summary><p>نعم، في المحلات الصغيرة مثل المتجر أو المكتب أو العيادة أو الورشة. نتفق مسبقاً متى يمكن قطع الكهرباء لكل دائرة، كي يتأثر عملكم بأقل قدر. أرسلوا لنا صوراً للوحة التوزيع، وتقرير الفحص إن وُجد.</p></details><details><summary>هل فحص التمديدات الكهربائية في المحل التجاري إلزامي؟</summary><p>بصفتكم صاحب عمل، يُلزمكم مرسوم ظروف العمل الهولندي بإبقاء التمديدات آمنة وفحصها بانتظام، وفي الممارسة وفق NEN 3140. وشركات التأمين تطلب غالباً تقرير Scope 8 أيضاً. شركة فحص تقوم بالفحص نفسه؛ ونحن نصلح نقاط التقرير.</p></details><details><summary>هل يمكنكم تمديد الكهرباء لمطبخي الجديد؟</summary><p>نعم. أرسلوا لنا مخطط المطبخ ونضمن أن يحصل كل جهاز على التوصيل والدائرة الصحيحين.</p></details></div>
     </div>
