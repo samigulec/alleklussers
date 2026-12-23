@@ -158,12 +158,17 @@ def home_faq(lang):
     return open(os.path.join(ROOT, "tools", "templates", "home-faq-nl.html"), encoding="utf-8").read()
 
 
-def home_faq_nieuw(lang):
-    """Styled FAQ section for home-nieuw.html, built from tools/templates/home-faq-nl.html."""
-    raw = home_faq(lang)
-    if not raw:
-        return ""
-    qa = re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", raw, re.S)
+def home_faq_items(lang, T):
+    """Return list of (question, answer_html) pairs for the homepage in any language."""
+    if lang == "nl":
+        return re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", home_faq("nl"), re.S)
+    return [(T[f"h.faq.q{i}"][lang], T[f"h.faq.a{i}"][lang])
+            for i in range(1, 7) if f"h.faq.q{i}" in T and f"h.faq.a{i}" in T]
+
+
+def home_faq_nieuw(lang, T):
+    """Styled FAQ section for home-nieuw.html across all 6 languages."""
+    qa = home_faq_items(lang, T)
     if not qa:
         return ""
     items = "\n".join(
@@ -171,9 +176,9 @@ def home_faq_nieuw(lang):
         for q, a in qa
     )
     return f"""
-  <!-- Vragen (tekst: tools/templates/home-faq-nl.html, ook voor de FAQ-gegevens van Google) -->
+  <!-- Vragen (NL: tools/templates/home-faq-nl.html, overige talen: tools/i18n.json h.faq.*) -->
   <section class="w deel deel--vragen" id="faq" aria-labelledby="home-faq">
-    <div class="vragen__kop"><h2 class="kop2" id="home-faq">Veelgestelde <em>vragen.</em></h2><p class="niet-tel">Staat uw vraag er niet bij? Bel gerust.</p><a class="knop knop--zwart breed" href="tel:+31685484000" data-cta="faq"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></div>
+    <div class="vragen__kop"><h2 class="kop2" id="home-faq" data-i18n="h.faq.title">Veelgestelde <em>vragen.</em></h2><p class="niet-tel" data-i18n="h.faq.sub">Staat uw vraag er niet bij? Bel gerust.</p><a class="knop knop--zwart breed" href="tel:+31685484000" data-cta="faq"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></div>
     <div class="vragen">
 {items}
     </div>
@@ -185,15 +190,13 @@ def home_fonts(lang):
     if lang in RTL:
         return ""
     return (
-        '  <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-rustig-latin.woff2" crossorigin />\n'
-        '  <link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-rustig-italic-latin.woff2" crossorigin />\n'
         '  <link rel="preload" as="font" type="font/woff2" href="/fonts/manrope-normal-latin.woff2" crossorigin />'
     )
 
 
-def home_faq_schema(lang):
-    qa = re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", home_faq(lang), re.S)
-    return [{"@type": "FAQPage", "@id": f"{BASE}/#faq", "mainEntity": [
+def home_faq_schema(lang, T):
+    qa = home_faq_items(lang, T)
+    return [{"@type": "FAQPage", "@id": f"{BASE}{page_url('home', lang)}#faq", "mainEntity": [
         {"@type": "Question", "name": html.unescape(q),
          "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub(r"<[^>]+>", "", a))}} for q, a in qa]}] if qa else []
 
@@ -229,7 +232,7 @@ def json_ld(pid, lang, T):
     url = BASE + page_url(pid, lang)
     if pid == "home":
         graph = [business, {"@type": "WebSite", "url": url, "name": "AlleKlussers", "inLanguage": lang,
-                            "publisher": {"@id": f"{BASE}/#business"}}] + home_faq_schema(lang)
+                            "publisher": {"@id": f"{BASE}/#business"}}] + home_faq_schema(lang, T)
     else:
         graph = [business,
                  {"@type": SCHEMA_TYPE[pid], "url": url, "name": T[META[pid] + ".title"][lang],
@@ -285,7 +288,7 @@ def resolve_links(s, lang, landing):
 def render(pid, lang, T, landing, av):
     if pid == "home":
         s = open(os.path.join(ROOT, "tools", "templates", "home-nieuw.html"), encoding="utf-8").read()
-        s = s.replace("{{HOMEFAQ}}", home_faq_nieuw(lang))
+        s = s.replace("{{HOMEFAQ}}", home_faq_nieuw(lang, T))
         s = s.replace("{{HOMEFONTS}}", home_fonts(lang))
     else:
         shell = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
