@@ -1111,18 +1111,27 @@ PAGES = [
         "slug": "vrije-groep-stekkerbatterij-rotterdam",
         "short": "Vrije groep stekkerbatterij",
         "sub": "Eigen groep en stopcontact voor uw stekkerbatterij.",
-        "title": "Vrije groep voor stekkerbatterij Rotterdam | AlleKlussers",
-        "desc": "Stekkerbatterij gekocht? Laat in Rotterdam een vrije groep met eigen stopcontact aanleggen, zodat uw bedrading niet overbelast raakt. Duidelijke prijs vooraf.",
+        "title": "Eigen groep voor stekkerbatterij Rotterdam | AlleKlussers",
+        "desc": "Stekkerbatterij boven 800 watt? Verzekeraars vragen een eigen groep volgens NEN 1010. Wij leggen die aan in Rotterdam en omgeving. Duidelijke prijs vooraf.",
         "service": "Vrije groep aanleggen voor stekkerbatterij",
         "char": "dosie",
         "say": "“Eigen stopcontact voor uw batterij? Komt goed.”",
         "eyebrow": "Stekkerbatterij veilig aansluiten",
-        "h1": "Vrije groep voor uw <em>stekkerbatterij.</em>",
-        "lede": "Een stekkerbatterij steekt u zelf in het stopcontact. Op een eigen, vrije groep is dat een stuk veiliger. Wij leggen die groep en het stopcontact voor u aan, in Rotterdam en omgeving.",
+        "h1": "Eigen groep voor uw <em>stekkerbatterij.</em>",
+        "lede": "Levert uw stekkerbatterij meer dan 800 watt? Dan vragen verschillende verzekeraars een eigen groep die voldoet aan NEN 1010. Wij leggen die vrije groep en het stopcontact voor u aan, in Rotterdam en omgeving.",
         "body": """
+<h2 id="verzekering">Wat vraagt <em>uw verzekeraar?</em></h2>
+<p>Een stekkerbatterij valt meestal onder uw inboedelverzekering. FBTO, Interpolis, Centraal Beheer en InShared (vanaf 26 december 2026) stellen daarbij deze eisen:</p>
+<ul class="checks">
+  <li>{check}<span><strong>Tot en met 800 watt:</strong> de batterij heeft een IEC 62619-certificering. Die staat meestal op de sticker van de batterij.</span></li>
+  <li>{check}<span><strong>Meer dan 800 watt:</strong> de batterij heeft die certificering én zit op een aparte elektrische groep die voldoet aan NEN 1010. Die groep leggen wij voor u aan.</span></li>
+</ul>
+<p>Voldoet de batterij niet aan de eisen, dan is schade door de batterij bij deze verzekeraars niet verzekerd. Het gaat om het vermogen dat is ingesteld op de batterij. Bent u ergens anders verzekerd? Kijk dan in uw eigen voorwaarden of bel uw verzekeraar.</p>
+<div class="note-box"><p><strong>Bronnen</strong> (gelezen op 22 december 2026): <a href="https://www.interpolis.nl/verzekeren/woonverzekering/thuisbatterij" target="_blank" rel="noopener noreferrer">Interpolis</a>, <a href="https://www.fbto.nl/woonverzekering/inboedelverzekering" target="_blank" rel="noopener noreferrer">FBTO</a>, <a href="https://www.centraalbeheer.nl/verzekeringen/inboedelverzekering" target="_blank" rel="noopener noreferrer">Centraal Beheer</a> en <a href="https://www.inshared.nl/documenten/download/voorwaarden-woonverzekering-vanaf-26-december-2026.pdf" target="_blank" rel="noopener noreferrer">InShared</a>. Voorwaarden kunnen veranderen; uw eigen polis geldt.</p></div>
+
 <h2>Waarom een <em>vrije groep?</em></h2>
 <p>Een stekkerbatterij laadt op en levert stroom terug via een gewoon stopcontact. Zit dat stopcontact op een groep met andere apparaten, zoals de wasmachine of de oven, dan kan de bedrading van die groep meer stroom te verwerken krijgen dan waarvoor hij is beveiligd. De batterij levert namelijk stroom op de groep zelf, en die stroom ziet de zekering in de meterkast niet.</p>
-<p>Daarom wordt een vrije groep, waar alleen de batterij op zit, sterk aangeraden. Sommige fabrikanten vragen er ook om.</p>
+<p>Daarom is een vrije groep, waar alleen de batterij op zit, ook onder de 800 watt een veilige keuze. Sommige fabrikanten vragen er ook om.</p>
 <p>Veel mensen kopen een stekkerbatterij omdat het salderen op 1 januari 2027 stopt: zonnestroom die u zelf opslaat en 's avonds gebruikt, wordt dan meer waard. Lees wat <a href="/salderen-stopt-2027/">het einde van salderen</a> nog meer betekent voor uw meterkast.</p>
 
 <h2>Wat wij <em>doen.</em></h2>
@@ -1139,8 +1148,12 @@ PAGES = [
 <p>Stuur ons via WhatsApp een foto van uw meterkast en vertel waar de batterij komt te staan. U krijgt binnen 24 uur reactie en een duidelijke prijs vooraf. Meestal is het werk binnen een dagdeel klaar.</p>
 """,
         "faq": [
-            ("Is een vrije groep verplicht voor een stekkerbatterij?",
-             "Niet altijd, maar het wordt sterk aangeraden voor de brandveiligheid, en sommige fabrikanten vragen erom. Zo weet u zeker dat de bedrading niet overbelast raakt."),
+            ("Is een eigen groep verplicht voor een stekkerbatterij?",
+             "Dat hangt af van het vermogen en van uw verzekeraar. FBTO, Interpolis, Centraal Beheer en InShared vragen bij meer dan 800 watt een aparte groep die voldoet aan NEN 1010. Tot en met 800 watt vragen zij die niet, maar een eigen groep is wel veiliger voor uw bedrading."),
+            ("Hoe weet ik hoeveel watt mijn stekkerbatterij levert?",
+             "Dat vindt u in de app, de handleiding of op de sticker van de batterij. Let op het uitgangsvermogen, ook wel ontlaadvermogen: dat is iets anders dan de opslag in kWh. Twijfelt u, stuur ons dan een foto van de sticker."),
+            ("Kan ik bewijzen dat de groep volgens NEN 1010 is aangelegd?",
+             "Interpolis raadt aan om uw installateur om een schriftelijke bevestiging te vragen. Heeft u die nodig voor uw verzekering? Zeg het bij uw aanvraag, dan spreken we dat vooraf met u af."),
             ("Hoe lang duurt het aanleggen van een vrije groep?",
              "Meestal is het binnen een dagdeel klaar. De stroom is daarbij kort uit; dat stemmen we vooraf met u af."),
             ("Wat als er geen ruimte is in mijn groepenkast?",
