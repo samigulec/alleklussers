@@ -525,7 +525,8 @@ textarea.field { height: 120px; padding: 14px 16px; resize: vertical; line-heigh
 .footer a { color: var(--on-dark-3); text-decoration: none; font-size: 14px; display: inline-flex; min-height: 44px; align-items: center; }
 .footer a:hover { color: var(--on-dark); }
 .footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding-block: 22px 28px; border-top: 1px solid var(--ink-3); font-size: 13px; }
-.footer a { min-width: 44px; column-gap: .3em; line-height: 1.35; overflow-wrap: anywhere; }
+.footer a { flex-wrap: wrap; align-content: center; min-width: 44px; column-gap: .3em; line-height: 1.35; overflow-wrap: anywhere; }
+.footer a bdi { white-space: nowrap; }
 @media (max-width: 860px) { .footer__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px 24px; } .footer__brand, .footer nav:first-of-type { grid-column: 1 / -1; } }
 
 /* ---------- Call and WhatsApp buttons: same as the homepage, always visible, always in the same place ---------- */
