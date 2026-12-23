@@ -124,7 +124,6 @@ def build_head(pid, lang, T, av):
     alts = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{BASE}{page_url(pid, l)}" />' for l in LANGS)
     alts += f'\n  <link rel="alternate" hreflang="x-default" href="{BASE}{page_url(pid, "nl")}" />'
     og_alt = "\n".join(f'  <meta property="og:locale:alternate" content="{OG_LOCALE[l]}" />' for l in LANGS if l != lang)
-    og_img_alt = html.escape(T["hero.photoAlt"][lang])
     return f"""  <title>{title}</title>
   <meta name="description" content="{desc}" />
   <link rel="canonical" href="{url}" />
@@ -142,7 +141,6 @@ def build_head(pid, lang, T, av):
   <meta property="og:title" content="{title}" />
   <meta property="og:description" content="{desc}" />
   <meta property="og:image" content="{BASE}/img/hero.jpg" />
-  <meta property="og:image:alt" content="{og_img_alt}" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <script type="application/ld+json">
@@ -195,6 +193,9 @@ def home_fonts(lang):
 
 
 def home_faq_schema(lang, T):
+    """FAQPage schema on the Dutch homepage only, as on the live site. The other languages show the questions without schema."""
+    if lang != "nl":
+        return []
     qa = home_faq_items(lang, T)
     return [{"@type": "FAQPage", "@id": f"{BASE}{page_url('home', lang)}#faq", "mainEntity": [
         {"@type": "Question", "name": html.unescape(q),
@@ -294,6 +295,8 @@ def render(pid, lang, T, landing, av):
         shell = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
         body = open(os.path.join(ROOT, "tools", "templates", f"{pid}.html"), encoding="utf-8").read()
         s = shell.replace("{{BODY}}", body.rstrip("\n"))
+        # the service icons (k-*) in the shell are for the landing pages only
+        s = re.sub(r"<!-- Service icons.*?</defs></svg>\n", "", s, count=1, flags=re.S)
         s = s.replace("{{HOMEFAQ}}", home_faq(lang))
     s = apply_i18n(s, T, lang)
     s = s.replace("{{HEAD}}", build_head(pid, lang, T, av))

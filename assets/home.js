@@ -18,7 +18,7 @@
     window['ga-disable-G-BS4BHXX0XL'] = true;
     var label = document.createElement('div');
     label.textContent = 'TESTVERSIE';
-    label.setAttribute('style', 'position:fixed;top:0;left:50%;z-index:66;transform:translateX(-50%);padding:0 7px;border-radius:0 0 6px 6px;background:#B3261E;color:#fff;font:800 10px/14px sans-serif;pointer-events:none');
+    label.setAttribute('style', 'position:fixed;top:0;left:50%;z-index:60;transform:translateX(-50%);padding:0 7px;border-radius:0 0 6px 6px;background:#B3261E;color:#fff;font:800 10px/14px sans-serif;pointer-events:none');
     document.body.appendChild(label);
   }
 
@@ -130,17 +130,18 @@
 
   /* ---------- Region: point at a town, see it on the map ---------- */
   (function () {
-    var links = $$('#regio .plaatsen a'), stippen = $$('.plaats');
-    if (links.length !== stippen.length) return;
-    function wijs(i) {
-      links.forEach(function (a, j) { a.classList.toggle('is-nu', j === i); });
-      stippen.forEach(function (s, j) { s.classList.toggle('is-nu', j === i); });
+    var links = $$('#regio .plaatsen a[data-pin]'), stippen = $$('#regio .plaats[data-pin]');
+    if (!links.length || !stippen.length) return;
+    function wijs(pin, bron) {
+      links.forEach(function (a) { a.classList.toggle('is-nu', bron ? a === bron : a.getAttribute('data-pin') === pin); });
+      stippen.forEach(function (s) { s.classList.toggle('is-nu', s.getAttribute('data-pin') === pin); });
     }
-    links.forEach(function (a, i) {
-      a.addEventListener('mouseenter', function () { wijs(i); });
-      a.addEventListener('focus', function () { wijs(i); });
+    links.forEach(function (a) {
+      var pin = a.getAttribute('data-pin');
+      a.addEventListener('mouseenter', function () { wijs(pin, a); });
+      a.addEventListener('focus', function () { wijs(pin, a); });
     });
-    wijs(0);
+    wijs('rotterdam', links[0]);
   })();
 
   /* ---------- Quote form in two steps ---------- */
@@ -155,144 +156,11 @@
         if (y < 0 || y > window.innerHeight * 0.5) window.scrollBy({ top: y, behavior: rustig ? 'auto' : 'smooth' });
       });
     });
-    form.addEventListener('focusin', function (e) { root.classList.toggle('typt', /^(INPUT|TEXTAREA)$/.test(e.target.tagName)); });
-    form.addEventListener('focusout', function () { root.classList.remove('typt'); });
   }
-
-  /* ---------- Separate Call + WhatsApp dock & interactive composer (#hulp) ---------- */
-  (function () {
-    var hulp = $('#hulp');
-    if (!hulp) return;
-    var knop = $('.hulp__knop', hulp);
-    var kaart = $('.hulp__kaart', hulp);
-    var dicht = $('.hulp__dicht', hulp);
-    var teaser = $('.hulp__teaser', hulp);
-    var teaserX = $('.hulp__teaser-x', hulp);
-    var chips = $$('.hulp__chip', hulp);
-    var veld = $('.hulp__veld', hulp);
-    var stuur = $('.hulp__stuur', hulp);
-    var triggers = $$('[data-open-hulp]');
-    var laatste = knop;
-
-    function verbergTeaser(onthoud) {
-      hulp.classList.add('heeft-gezien');
-      root.classList.add('heeft-gezien');
-      if (teaser) teaser.classList.remove('is-show');
-      if (onthoud) { try { sessionStorage.setItem('ak_teaser', '0'); } catch (e) {} }
-    }
-    function zet(open) {
-      kaart.hidden = !open;
-      hulp.classList.toggle('is-open', open);
-      knop.setAttribute('aria-expanded', open ? 'true' : 'false');
-      triggers.forEach(function (t) { t.setAttribute('aria-expanded', open ? 'true' : 'false'); });
-      if (open) verbergTeaser(true);
-    }
-    function syncWa() {
-      if (!stuur || !veld) return;
-      var tekst = veld.value.trim() || stuur.getAttribute('data-default') || '';
-      stuur.href = 'https://wa.me/31685484000?text=' + encodeURIComponent(tekst);
-    }
-
-    // Gently surface the closed-state WhatsApp preview bubble unless already dismissed this session
-    if (teaser) {
-      var gedempt = false;
-      try { gedempt = sessionStorage.getItem('ak_teaser') === '0'; } catch (e) {}
-      if (gedempt) {
-        hulp.classList.add('heeft-gezien');
-        root.classList.add('heeft-gezien');
-      } else {
-        setTimeout(function () {
-          if (kaart.hidden && !hulp.classList.contains('heeft-gezien')) teaser.classList.add('is-show');
-        }, rustig ? 0 : 600);
-      }
-    }
-    if (teaserX) {
-      teaserX.addEventListener('click', function (e) {
-        e.stopPropagation();
-        verbergTeaser(true);
-      });
-    }
-    // Keep teaser out of the way when the visitor reaches the quote form or footer
-    var stil = [$('#offerte'), $('footer.voet')].filter(Boolean);
-    if (stil.length && 'IntersectionObserver' in window) {
-      var zicht = new WeakMap();
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) { zicht.set(e.target, e.isIntersecting); });
-        root.classList.toggle('bij-offerte', stil.some(function (el) { return !!zicht.get(el); }));
-      }, { threshold: 0.12 });
-      stil.forEach(function (el) { io.observe(el); });
-    }
-
-    knop.addEventListener('click', function (e) {
-      e.stopPropagation();
-      laatste = knop;
-      var open = kaart.hidden;
-      zet(open);
-      if (open && dicht) dicht.focus();
-    });
-    triggers.forEach(function (t) {
-      t.addEventListener('click', function (e) {
-        e.preventDefault();
-        e.stopPropagation();
-        laatste = t.closest('.hulp__teaser') ? knop : t;
-        var open = kaart.hidden;
-        zet(open);
-        if (open && dicht) dicht.focus();
-      });
-    });
-    chips.forEach(function (c) {
-      c.addEventListener('click', function () {
-        chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
-        if (veld) {
-          veld.value = c.getAttribute('data-msg') || '';
-          syncWa();
-          veld.focus();
-          try { veld.setSelectionRange(veld.value.length, veld.value.length); } catch (e) {}
-        }
-      });
-    });
-    if (veld) {
-      veld.addEventListener('input', syncWa);
-      syncWa();
-    }
-    if (dicht) dicht.addEventListener('click', function () { zet(false); if (laatste) laatste.focus(); });
-    $$('a[href^="#"]', kaart).forEach(function (a) { a.addEventListener('click', function () { zet(false); }); });
-    document.addEventListener('click', function (e) {
-      if (kaart.hidden) return;
-      if (e.target !== hulp && hulp.contains(e.target)) return; // the hulp element itself is the dark backdrop on phones
-      if (e.target.closest && e.target.closest('[data-open-hulp]')) return;
-      zet(false);
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && !kaart.hidden) { zet(false); if (laatste) laatste.focus(); }
-    });
-  })();
 
   /* ---------- Language bar of site.js closed: give its room back ---------- */
   document.addEventListener('click', function (e) {
     if (e.target.closest && e.target.closest('.lang-offer__x')) root.classList.remove('heeft-taalbalk');
   });
 
-  /* ---------- Call bar (phone), phone number in header & consent spacing ---------- */
-  (function () {
-    var bel = $('.held__knoppen a');
-    var kop = $('#header');
-    if (!bel || !kop) return;
-    var bezig = false;
-    function kijk() {
-      bezig = false;
-      var r = bel.getBoundingClientRect();
-      var melding = $('.consent');
-      root.classList.toggle('heeft-consent', !!melding);
-      root.style.setProperty('--consent-h', melding ? Math.ceil(melding.getBoundingClientRect().height) + 'px' : '0px');
-      var onder = melding ? melding.getBoundingClientRect().top : window.innerHeight;
-      root.classList.toggle('balk-aan', r.top < kop.getBoundingClientRect().bottom || r.bottom > onder);
-    }
-    function straks() { if (!bezig) { bezig = true; requestAnimationFrame(kijk); } }
-    window.addEventListener('scroll', straks, { passive: true });
-    window.addEventListener('resize', straks);
-    if (window.MutationObserver) new MutationObserver(straks).observe(document.body, { childList: true });
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(straks);
-    kijk();
-  })();
 })();

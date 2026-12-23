@@ -2280,12 +2280,12 @@
     "de": "Erreichbar bei Notfällen"
   },
   "h.k2": {
-    "nl": "Projecten, uitgevoerd door onze vakmensen",
-    "en": "Projects, carried out by our electricians",
-    "tr": "Ustalarımızın tamamladığı proje",
-    "ar": "مشروعاً نفّذها فنيونا",
-    "pl": "Projektów wykonanych przez naszych fachowców",
-    "de": "Projekte, ausgeführt von unseren Fachkräften"
+    "nl": "Projecten uitgevoerd door onze elektricien",
+    "en": "Projects completed by our electrician",
+    "tr": "Elektrikçimizin tamamladığı proje",
+    "ar": "مشروعًا نفّذه كهربائينا",
+    "pl": "Projektów wykonanych przez naszego elektryka",
+    "de": "Projekte unseres festen Elektrikers"
   },
   "h.k3": {
     "nl": "Beoordeling op Google",
@@ -2512,12 +2512,12 @@
     "de": "Ein fester Ansprechpartner für Ihre Elektrik"
   },
   "h.a2": {
-    "nl": "120+ projecten, uitgevoerd door onze vaste vakmensen",
-    "en": "120+ projects, carried out by our regular electricians",
-    "tr": "Sabit ustalarımızın tamamladığı 120+ proje",
-    "ar": "أكثر من 120 مشروعاً نفّذها فنيونا الدائمون",
-    "pl": "Ponad 120 projektów wykonanych przez naszych stałych fachowców",
-    "de": "Über 120 Projekte, ausgeführt von unseren festen Fachkräften"
+    "nl": "120+ projecten uitgevoerd door onze vaste elektricien",
+    "en": "120+ projects completed by our dedicated electrician",
+    "tr": "Sabit ustamız tarafından tamamlanan 120+ proje",
+    "ar": "أكثر من 120 مشروعًا نفّذه كهربائينا الدائم",
+    "pl": "Ponad 120 projektów wykonanych przez naszego stałego elektryka",
+    "de": "Über 120 Projekte durch unseren festen Elektriker umgesetzt"
   },
   "h.a3": {
     "nl": "Verzekerde vakmensen, werken volgens NEN 1010",
