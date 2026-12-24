@@ -4,7 +4,7 @@ PAGE = {
     "short": "For landlords and VvEs",
     "sub": "One point of contact for faults, tenant changeovers and maintenance.",
     "title": "Electrician for landlords and VvEs Rotterdam | AlleKlussers",
-    "desc": "Landlord, property manager or VvE in Rotterdam? AlleKlussers handles tenant faults, checks between tenants, fuse boxes and lighting. Available 24/7.",
+    "desc": "Landlord, property manager or VvE in Rotterdam? One contact for faults, checks between tenants and fuse boxes. Available 24/7, price up front.",
     "service": "Electrician for landlords, property managers and VvEs",
     "say": "“Your tenant messages, we sort it.”",
     "eyebrow": "Landlords, property managers and VvEs",

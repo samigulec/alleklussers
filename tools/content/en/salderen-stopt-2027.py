@@ -3,17 +3,17 @@ PAGE = {
     "slug": "net-metering-ends-2027",
     "short": "Net metering ends in 2027",
     "title": "Net metering ends in 2027: what does your meter cupboard need?",
-    "desc": "On 1 January 2027 the Dutch net metering scheme ends. What does it mean for your solar panels, meter cupboard, EV charger and battery? An electrician explains.",
+    "desc": "The Dutch net metering scheme ended on 1 January 2027. What does it mean for your solar panels, meter cupboard, EV charger and battery? An electrician explains.",
     "eyebrow": "Explainer",
     "h1": "Net metering ends in 2027. <em>What now?</em>",
-    "lede": "From 1 January 2027 you can no longer offset solar power against what you take from the grid. What is changing, and what can an electrician do in your meter cupboard to help you use more of your own power?",
+    "lede": "Since 1 January 2027 you can no longer offset solar power against what you take from the grid. What has changed, and what can an electrician do in your meter cupboard to help you use more of your own power?",
     "wa": "Hello AlleKlussers, I have a question about the end of net metering and my meter cupboard: ",
     "body": """
-<p><em>Last updated: 18 November 2026.</em></p>
+<p><em>Last updated: 1 January 2027.</em></p>
 
-<h2>What changes <em>on 1 January 2027?</em></h2>
+<h2>What changed <em>on 1 January 2027?</em></h2>
 <ul class="checks">
-  <li>{check}<span><strong>No more offsetting.</strong> Until 2027 you can offset the power you feed back against the power you take from the grid (salderen). From 1 January 2027 that is no longer allowed.</span></li>
+  <li>{check}<span><strong>No more offsetting.</strong> Until 2027 you could offset the power you fed back against the power you took from the grid (salderen). Since 1 January 2027 that is no longer allowed.</span></li>
   <li>{check}<span><strong>A feed-in payment instead.</strong> You get a payment for the power you feed back. Until 2030 it must be at least 50 percent of the bare supply rate.</span></li>
   <li>{check}<span><strong>Feed-in charges remain possible.</strong> Suppliers may only charge costs they actually incur to process the power fed back. The Dutch regulator ACM supervises this.</span></li>
   <li>{check}<span><strong>Solar panels still pay off.</strong> According to the Dutch government, solar panels last 25 years on average and pay for themselves well within that time, even after net metering ends.</span></li>
@@ -51,8 +51,8 @@ PAGE = {
 """,
     "faq": [
         ("When does the net metering scheme end?",
-         "On 1 January 2027. From then on you can no longer offset power you feed back against the power you take from the grid. You do get a feed-in payment."),
-        ("How high is the feed-in payment after 2027?",
+         "On 1 January 2027. Since then you can no longer offset power you feed back against the power you take from the grid. You do get a feed-in payment."),
+        ("How high is the feed-in payment now?",
          "Your energy supplier decides that. According to the Dutch government, until 2030 the payment must be at least 50 percent of the bare supply rate."),
         ("Should I switch off my solar panels?",
          "No. Power you use yourself, you do not have to buy. According to Milieu Centraal, your own solar power is about four times cheaper than bought power."),

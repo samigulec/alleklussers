@@ -4,7 +4,7 @@ PAGE = {
     "short": "Elektrik tesisatı kontrolü",
     "sub": "Alımda, kiraya verirken ya da tadilattan sonra kontrol.",
     "title": "Rotterdam'da elektrik tesisatı kontrolü | AlleKlussers",
-    "desc": "Rotterdam'da elektrik tesisatı kontrolü: alım, satım, kiralama, tadilat sonrası ya da güneş panelleriyle. Ölçer ve anlaşılır tavsiye veririz.",
+    "desc": "Rotterdam'da elektrik tesisatı kontrolü mü? Alımda, kiralamada ya da güneş panellerinde kontrol eder ve ölçeriz. Önceden fiyat, 24 saatte yanıt.",
     "service": "Elektrik tesisatı kontrolü",
     "say": "“Güvenli mi değil mi? Ben araştırırım.”",
     "eyebrow": "Kontrol ve güvenlik",

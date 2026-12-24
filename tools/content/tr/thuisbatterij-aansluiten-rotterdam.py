@@ -2,19 +2,19 @@ PAGE = {
     "nl_slug": "thuisbatterij-aansluiten-rotterdam",
     "slug": "ev-bataryasi-icin-pano-rotterdam",
     "short": "Ev bataryası için pano hazırlığı",
-    "sub": "Ayrı hat ve 2027'ye hazır sayaç dolabı.",
+    "sub": "Ev bataryanız için ayrı hat, koruma ve kablo.",
     "title": "Rotterdam'da ev bataryası için pano hazırlığı | AlleKlussers",
-    "desc": "Rotterdam'da ev bataryası mı? Net mahsuplaşma 1 Ocak 2027'de bitiyor. Sayaç dolabınızı hazırlarız: ayrı hat, kaçak akım koruması ve bataryaya kablo.",
+    "desc": "Rotterdam'da ev bataryası mı? Sayaç dolabınızı hazırlarız: ayrı hat, koruma ve kablolama. Önceden net fiyat, 24 saat içinde yanıt.",
     "service": "Sayaç dolabını ev bataryasına hazırlama",
     "say": "“Güneş enerjisini saklamak mı? Sayaç dolabını ben hazırlarım.”",
     "eyebrow": "Ev bataryası ve sayaç dolabı",
     "h1": "Ev bataryanız için <em>sayaç dolabı hazırlığı.</em>",
-    "lede": "1 Ocak 2027'de net mahsuplaşma (saldering) sona eriyor. Bir ev bataryasıyla kendi güneş enerjinizin daha fazlasını kullanırsınız. Sayaç dolabınızın buna hazır olmasını sağlarız: ayrı bir hat, doğru koruma ve bataryanın yerine giden kablolar.",
+    "lede": "Eve batarya mı alıyorsunuz? Sayaç dolabınızı hazırlarız: ayrı bir hat, doğru koruma ve bataryanın yerine giden kablolar. Böylece tedarikçiniz bataryayı bağlayabilir. Net fiyatı önceden öğrenirsiniz.",
     "wa": "Merhaba AlleKlussers, sayaç dolabımı bir ev bataryasına hazırlatmak istiyorum. Sayaç dolabımın fotoğrafını gönderiyorum.",
     "body": """
 <h2>Neden şimdi <em>bir ev bataryası?</em></h2>
-<p>31 Aralık 2026'ya kadar güneş panellerinizin şebekeye verdiği elektriği şebekeden çektiğiniz elektrikten düşebiliyorsunuz. 1 Ocak 2027'den itibaren bu artık mümkün değil. O zaman yalnızca bir geri besleme ücreti alırsınız ve bu ücret genellikle elektriğe ödediğinizden düşüktür. Yani kendi kullandığınız güneş enerjisi daha değerli hâle gelir.</p>
-<p>Bir ev bataryası gündüz güneş enerjinizi depolar; böylece akşam kendiniz kullanabilirsiniz. Bunun sizin için kârlı olup olmadığı güneş panellerinize ve tüketiminize bağlıdır. Bu yüzden önce iyice hesaplayın; gerekirse tedarikçinizle birlikte.</p>
+<p>1 Ocak 2027'den beri güneş panellerinizin şebekeye verdiği elektriği şebekeden çektiğiniz elektrikten düşemiyorsunuz. Artık yalnızca bir geri besleme ücreti alırsınız ve bu ücret genellikle elektriğe ödediğinizden düşüktür. Yani kendi kullandığınız güneş enerjisi daha değerlidir.</p>
+<p>Bir ev bataryası gündüz güneş enerjinizi depolar; böylece akşam kendiniz kullanabilirsiniz. Bunun için gereken ayrı hattı ve kabloları Rotterdam ve çevresinde biz döşeriz. Bir bataryanın sizin için kârlı olup olmadığı güneş panellerinize ve tüketiminize bağlıdır; önce iyice hesaplayın, gerekirse tedarikçinizle birlikte.</p>
 
 <h2>Fişli batarya mı, <em>sabit batarya mı?</em></h2>
 <ul class="checks">
@@ -30,12 +30,12 @@ PAGE = {
   <li>{check}<span><strong>Tedarikçinizle koordine ederiz;</strong> böylece hat, koruma ve kablo seçtiğiniz bataryaya ve invertöre uyar.</span></li>
 </ul>
 
-<div class="note-box"><p><strong>2027'ye doğru yoğunluk.</strong> Birçok kişi bataryasını 1 Ocak 2027'den önce halletmek istiyor. Bu yüzden zamanında planlayın; bekleme sürelerinin önüne geçersiniz.</p></div>
+<div class="note-box"><p><strong>Önce sayaç dolabı, sonra batarya.</strong> Ayrı hattı batarya teslim edilmeden önce hallettirin. Böylece tedarikçiniz hemen bağlayabilir.</p></div>
 
 <p>Sigorta panonuzun önce değiştirilmesi ya da genişletilmesi mi gerekiyor? <a href="/groepenkast-vervangen-rotterdam/">Rotterdam'da sigorta panosu değişimi</a> hakkında daha fazlasını okuyun. Bir bataryanın kârlı olup olmadığından hâlâ emin değil misiniz? Önce <a href="/salderen-stopt-2027/">net mahsuplaşmanın sona ermesinin ne anlama geldiğini</a> okuyun.</p>
 """,
     "faq": [
-        ("2027'den sonra bir ev bataryasına ihtiyacım var mı?",
+        ("Mahsuplaşma bittiğine göre bir ev bataryasına ihtiyacım var mı?",
          "Mutlaka değil. Ne kadar güneş enerjisini şebekeye verdiğinize ve elektriği ne zaman kullandığınıza bağlıdır. Çok geri besleme yapan ve akşamları çok tüketen biri daha fazla fayda görür. Satın almadan önce iyice hesaplatın."),
         ("Fişli bir bataryayı kendim bağlayabilir miyim?",
          "Evet, fişli bir bataryayı kendiniz prize takarsınız. Yalnız hattın aşırı yüklenmemesine dikkat edin. Emin değilseniz hattınızı biz kontrol ederiz."),

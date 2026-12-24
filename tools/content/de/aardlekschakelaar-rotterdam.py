@@ -4,12 +4,12 @@ PAGE = {
     "short": "FI-Schalter",
     "sub": "Löst er immer wieder aus, oder muss er ersetzt werden?",
     "title": "FI-Schalter löst aus in Rotterdam? | AlleKlussers",
-    "desc": "Löst Ihr FI-Schalter in Rotterdam immer wieder aus? So finden Sie selbst den Stromkreis oder das Gerät. Wir messen die Ursache und beheben sie nach NEN 1010.",
+    "desc": "Löst Ihr FI-Schalter in Rotterdam immer wieder aus? Rufen Sie uns an, rund um die Uhr. Wir messen die Ursache und beheben sie nach NEN 1010.",
     "service": "Störung und Austausch des FI-Schalters",
     "say": "„Ich schütze Sie. Manchmal etwas zu gern.“",
     "eyebrow": "FI-Schalter",
     "h1": "FI-Schalter löst <em>immer wieder aus?</em>",
-    "lede": "Ein FI-Schalter, der auslöst, macht meistens genau seine Arbeit: Er merkt, dass irgendwo Strom abfließt. Mit dieser Anleitung finden Sie den Stromkreis oder das Gerät oft selbst. Klappt das nicht, suchen wir es für Sie heraus.",
+    "lede": "Löst Ihr FI-Schalter immer wieder aus? Wir messen, wo Strom abfließt, und beheben die Ursache sicher. Rufen Sie uns an, wir sind rund um die Uhr erreichbar. Möchten Sie zuerst selbst nachsehen, hilft diese Anleitung.",
     "wa": "Hallo AlleKlussers, mein FI-Schalter löst immer wieder aus. Ich schicke ein Foto von meinem Sicherungskasten mit.",
     "body": """
 <h2>Was macht ein <em>FI-Schalter?</em></h2>

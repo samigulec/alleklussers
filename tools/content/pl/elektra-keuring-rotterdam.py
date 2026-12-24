@@ -4,7 +4,7 @@ PAGE = {
     "short": "Przegląd instalacji",
     "sub": "Kontrola przy kupnie, wynajmie albo po remoncie.",
     "title": "Przegląd instalacji elektrycznej Rotterdam | AlleKlussers",
-    "desc": "Przegląd instalacji elektrycznej w Rotterdamie: przy kupnie, sprzedaży, wynajmie, po remoncie albo z panelami słonecznymi. Mierzymy i jasno doradzamy.",
+    "desc": "Przegląd instalacji elektrycznej w Rotterdamie? Sprawdzamy i mierzymy przy kupnie, wynajmie albo panelach. Cena z góry, odpowiedź w 24 godziny.",
     "service": "Przegląd instalacji elektrycznych",
     "say": "„Bezpiecznie czy nie? Sprawdzę to.”",
     "eyebrow": "Przegląd i bezpieczeństwo",

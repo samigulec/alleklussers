@@ -4,7 +4,7 @@ PAGE = {
     "short": "Panele na podczerwień",
     "sub": "Stały punkt podłączenia na suficie albo ścianie i własny obwód, jeśli trzeba.",
     "title": "Podłączenie paneli na podczerwień Rotterdam | AlleKlussers",
-    "desc": "Montaż i podłączenie panelu na podczerwień w Rotterdamie: stały punkt na suficie albo ścianie, własny obwód, jeśli trzeba, także w łazience. Cena z góry.",
+    "desc": "Panele na podczerwień w Rotterdamie? Zawiesimy je na stałym punkcie, bez wiszącego kabla. Jasna cena z góry, odpowiedź w 24 godziny.",
     "service": "Montaż i podłączenie paneli na podczerwień",
     "say": "„Ciepło, bez kabla po ścianie.”",
     "eyebrow": "Panele na podczerwień",

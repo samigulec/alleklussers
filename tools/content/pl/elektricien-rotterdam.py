@@ -3,7 +3,7 @@ PAGE = {
     "slug": "elektryk-rotterdam",
     "short": "Elektryk w Rotterdamie",
     "title": "Elektryk Rotterdam | AlleKlussers, dostępni 24/7",
-    "desc": "Potrzebujesz elektryka w Rotterdamie? Awaria, rozdzielnica, indukcja, lampy albo ładowarka EV: napisz ze zdjęciem. Ubezpieczeni, NEN 1010, odpowiedź w 24 h.",
+    "desc": "Potrzebujesz elektryka w Rotterdamie? Zadzwoń albo napisz do AlleKlussers, 24/7. Jasna cena z góry, ubezpieczeni fachowcy, praca zgodnie z NEN 1010.",
     "service": "Elektryk",
     "say": "„Elektryka w Rotterdamie? Jesteśmy tuż za rogiem.”",
     "eyebrow": "Elektryk w Rotterdamie",

@@ -4,7 +4,7 @@ PAGE = {
     "short": "Sigorta panosunu genişletme",
     "sub": "Kurutma makinesi, indüksiyon ya da şarj istasyonu için ek hat veya röle.",
     "title": "Rotterdam'da sigorta panosu genişletme | Ek hat | AlleKlussers",
-    "desc": "Rotterdam'da sigorta panosu genişletme: sayaç dolabınıza ek hat, kaçak akım otomatiği ya da ek sıra. Önce sığıp sığmadığına bakarız; NEN 1010, önceden fiyat.",
+    "desc": "Rotterdam'da sigorta panosu genişletme mi? Fotoğraf gönderin: önceden net fiyat, 24 saat içinde yanıt. Ek hat, kaçak akım otomatiği ya da ek sıra.",
     "service": "Sigorta panosu genişletme ve ek hat çekme",
     "say": "“Bir hat mı eksik? Hemen bir tane eklerim.”",
     "eyebrow": "Ek hat çekme",
@@ -24,7 +24,7 @@ PAGE = {
   <li>{check}<span><strong>Klima ya da ısı pompası:</strong> kendi hattı; böylece cihaz çalışmaya başladığında evin geri kalanı elektriksiz kalmaz. <a href="/warmtepomp-aansluiten-rotterdam/">Isı pompasını panoya bağlama</a> sayfasına bakın.</span></li>
   <li>{check}<span><strong>Kızılötesi paneller:</strong> saatlerce açık kalan ısıtma. Küçük tek bir panel çoğu zaman mevcut bir hatta sığar; birden fazla panel tercihen kendi hattını alır. <a href="/infraroodpanelen-aansluiten-rotterdam/">Kızılötesi panel bağlantısı</a> sayfasına bakın.</span></li>
   <li>{check}<span><strong><a href="/laadpaal-installeren-rotterdam/">Şarj istasyonu</a>:</strong> her zaman doğru kaçak akım korumalı kendi hattı.</span></li>
-  <li>{check}<span><strong>Güneş paneli invertörü ya da batarya:</strong> 2017'den beri her zaman kendi hattı. Net mahsuplaşma 1 Ocak 2027'de sona erdiği için gündüz çoğu zaman daha fazla cihaz aynı anda çalışacak; <a href="/salderen-stopt-2027/">net mahsuplaşmanın sona ermesinin</a> sigorta panonuz için ne anlama geldiğini okuyun.</span></li>
+  <li>{check}<span><strong>Güneş paneli invertörü ya da batarya:</strong> 2017'den beri her zaman kendi hattı. Net mahsuplaşma sona erdiği için gündüz çoğu zaman daha fazla cihaz aynı anda çalışıyor; <a href="/salderen-stopt-2027/">net mahsuplaşmanın sona ermesinin</a> sigorta panonuz için ne anlama geldiğini okuyun.</span></li>
   <li>{check}<span><strong>Fişli batarya:</strong> yalnızca bataryanın bağlı olduğu ayrı bir hat. <a href="/vrije-groep-stekkerbatterij-rotterdam/">Fişli batarya için ayrı hat</a> sayfasına bakın.</span></li>
   <li>{check}<span><strong>Yeni bir alan:</strong> ek bina, çatı katı odası ya da bahçe evi kendi hatlarını alır; zaten dolu bir hatta ‘bir priz daha’ değil.</span></li>
 </ul>

@@ -4,7 +4,7 @@ PAGE = {
     "short": "Oświetlenie zewnętrzne i gniazdko ogrodowe",
     "sub": "Światło przy drzwiach i w ogrodzie, prąd na zewnątrz i w szopie.",
     "title": "Oświetlenie zewnętrzne i gniazdko w ogrodzie Rotterdam",
-    "desc": "Lampa zewnętrzna, oświetlenie ogrodu albo gniazdko w ogrodzie czy na balkonie w Rotterdamie? Szczelnie, z różnicówką i zgodnie z NEN 1010. Cena z góry.",
+    "desc": "Oświetlenie zewnętrzne albo gniazdko w ogrodzie w Rotterdamie? Szczelnie i z różnicówką. Jasna cena z góry, odpowiedź w 24 godziny.",
     "service": "Oświetlenie zewnętrzne i gniazdko ogrodowe",
     "say": "„Ciemno na dworze? Włączę ci ogród.”",
     "eyebrow": "Oświetlenie zewnętrzne i ogród",

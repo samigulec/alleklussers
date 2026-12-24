@@ -4,7 +4,7 @@ PAGE = {
     "short": "Podłączenie perilex",
     "sub": "Montaż albo przeniesienie gniazda perilex, albo wtyczka do płyty.",
     "title": "Podłączenie albo przeniesienie perilex Rotterdam | AlleKlussers",
-    "desc": "Podłączenie perilex w Rotterdamie: nowe gniazdo perilex, przeniesienie przy nowej kuchni albo wyspie, wtyczka do płyty. Cena z góry.",
+    "desc": "Podłączenie albo przeniesienie perilex w Rotterdamie? Wyślij zdjęcie: jasna cena z góry, odpowiedź w 24 godziny. Także przy nowej kuchni.",
     "service": "Montaż, przeniesienie i podłączenie gniazda perilex",
     "say": "„Pięć otworów, jedno dobre podłączenie.”",
     "eyebrow": "Perilex",

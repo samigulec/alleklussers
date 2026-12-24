@@ -4,7 +4,7 @@ PAGE = {
     "short": "Leitungen und Anschlüsse",
     "sub": "Alte Leitungen erneuern, Anschlüsse für die Küche.",
     "title": "Leitungen erneuern in Rotterdam, auch Gewerbe | AlleKlussers",
-    "desc": "Alte Leitungen erneuern in Rotterdam, in Wohnung oder Gewerberaum: Warnzeichen, alles oder einen Teil erneuern, Mängel aus einem Prüfbericht beheben.",
+    "desc": "Alte Leitungen erneuern in Rotterdam? In Wohnung oder Gewerberaum, ganz oder teilweise, nach NEN 1010. Preis vorab, Antwort in 24 Stunden.",
     "service": "Leitungen erneuern und Anschlüsse herstellen",
     "say": "„Alte Drähte? Ich mache es wieder sicher.“",
     "eyebrow": "Leitungen und Anschlüsse",

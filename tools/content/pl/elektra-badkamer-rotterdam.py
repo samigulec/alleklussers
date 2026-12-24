@@ -4,7 +4,7 @@ PAGE = {
     "short": "Elektryka w łazience",
     "sub": "Oświetlenie łazienki, gniazdka, wentylator i ogrzewanie podłogowe przy remoncie.",
     "title": "Oświetlenie i elektryka w łazience Rotterdam | AlleKlussers",
-    "desc": "Remont łazienki w Rotterdamie? Robimy elektrykę: oświetlenie i oczka według stref, gniazdka, wentylator i ogrzewanie podłogowe. Cena z góry.",
+    "desc": "Oświetlenie albo elektryka w łazience w Rotterdamie? Robimy oczka, gniazdka, wentylator i ogrzewanie podłogowe. Jasna cena z góry.",
     "service": "Elektryka i oświetlenie w łazience",
     "say": "„Światło przy lustrze, sucho przy prysznicu.”",
     "eyebrow": "Łazienka",

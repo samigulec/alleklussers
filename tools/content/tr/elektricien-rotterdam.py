@@ -3,7 +3,7 @@ PAGE = {
     "slug": "rotterdam-elektrikci",
     "short": "Rotterdam'da elektrikçi",
     "title": "Rotterdam'da elektrikçi | AlleKlussers, 7/24 ulaşılabilir",
-    "desc": "Rotterdam'da elektrikçi: arıza, sigorta panosu, indüksiyon, lamba veya şarj istasyonu. Fotoğrafla yazın; sigortalı, NEN 1010, 24 saatte yanıt.",
+    "desc": "Rotterdam'da elektrikçi mi lazım? AlleKlussers'ı arayın ya da yazın, 7/24 ulaşılabilir. Önceden net fiyat, sigortalı ustalar, NEN 1010'a uygun iş.",
     "service": "Elektrikçi",
     "say": "“Rotterdam'da elektrik mi? Hemen yanı başınızdayız.”",
     "eyebrow": "Rotterdam'da elektrikçi",

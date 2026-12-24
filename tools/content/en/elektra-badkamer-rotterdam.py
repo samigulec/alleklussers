@@ -4,7 +4,7 @@ PAGE = {
     "short": "Bathroom electrics",
     "sub": "Bathroom lighting, sockets, extractor fan and underfloor heating during a renovation.",
     "title": "Bathroom lighting and electrics Rotterdam | AlleKlussers",
-    "desc": "Renovating your bathroom in Rotterdam? We do the electrics: bathroom lighting and spotlights per zone, sockets, extractor fan and underfloor heating.",
+    "desc": "Bathroom lighting or electrics in Rotterdam? We fit spotlights, sockets, extractor fans and underfloor heating. Clear price up front.",
     "service": "Electrics and lighting in the bathroom",
     "say": "“Light by the mirror, dry by the shower.”",
     "eyebrow": "Bathroom",

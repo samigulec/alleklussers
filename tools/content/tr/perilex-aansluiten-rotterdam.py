@@ -4,7 +4,7 @@ PAGE = {
     "short": "Perilex bağlantısı",
     "sub": "Perilex prizi takma, taşıma ya da ocağa fiş bağlama.",
     "title": "Rotterdam'da perilex bağlama veya taşıma | AlleKlussers",
-    "desc": "Rotterdam'da perilex bağlantısı: yeni perilex prizi, yeni mutfakta ya da mutfak adasında taşıma, ocağa fiş bağlama. Önceden fiyat.",
+    "desc": "Rotterdam'da perilex bağlantısı ya da taşıma mı? Fotoğraf gönderin: önceden net fiyat, 24 saat içinde yanıt. Yeni mutfaklarda da.",
     "service": "Perilex prizi takma, taşıma ve bağlama",
     "say": "“Beş delik, tek doğru bağlantı.”",
     "eyebrow": "Perilex",

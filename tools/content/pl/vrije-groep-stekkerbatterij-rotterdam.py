@@ -15,7 +15,7 @@ PAGE = {
 <h2>Dlaczego <em>osobny obwód?</em></h2>
 <p>Magazyn na wtyczkę ładuje się i oddaje prąd przez zwykłe gniazdko. Jeśli to gniazdko jest na obwodzie z innymi urządzeniami, na przykład pralką albo piekarnikiem, przewody tego obwodu mogą nieść więcej prądu, niż wynosi ich zabezpieczenie. Magazyn oddaje bowiem prąd do samego obwodu, a tego prądu bezpiecznik w skrzynce nie widzi.</p>
 <p>Dlatego zdecydowanie zaleca się osobny obwód, na którym jest tylko magazyn. Niektórzy producenci wręcz go wymagają.</p>
-<p>Wiele osób kupuje magazyn na wtyczkę, bo 1 stycznia 2027 kończy się salderowanie (salderen): energia słoneczna, którą sam zmagazynujesz i zużyjesz wieczorem, będzie wtedy więcej warta. Przeczytaj, co jeszcze <a href="/salderen-stopt-2027/">koniec salderowania</a> oznacza dla twojej skrzynki.</p>
+<p>Wiele osób kupuje magazyn na wtyczkę, bo 1 stycznia 2027 skończyło się salderowanie (salderen): energia słoneczna, którą sam zmagazynujesz i zużyjesz wieczorem, jest teraz więcej warta. Przeczytaj, co jeszcze <a href="/salderen-stopt-2027/">koniec salderowania</a> oznacza dla twojej skrzynki.</p>
 
 <h2>Co <em>robimy.</em></h2>
 <ul class="checks">

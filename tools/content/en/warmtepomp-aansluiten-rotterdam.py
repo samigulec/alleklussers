@@ -4,7 +4,7 @@ PAGE = {
     "short": "Connecting a heat pump",
     "sub": "Dedicated circuit, cable and isolator switch for your heat pump.",
     "title": "Heat pump electrical connection Rotterdam | AlleKlussers",
-    "desc": "Heat pump on the way? We get your meter cupboard ready in Rotterdam: dedicated circuit, RCD protection, cable to the outdoor unit and an isolator. Clear price.",
+    "desc": "Heat pump on the way in Rotterdam? We install the dedicated circuit, cable and isolator switch. Clear price up front, reply within 24 hours.",
     "service": "Electrical connection of a heat pump: dedicated circuit and cabling",
     "say": "“A heat pump runs for hours. So I want it on its own circuit.”",
     "eyebrow": "Electrics for the heat pump",
@@ -43,12 +43,12 @@ PAGE = {
 <div class="note-box"><p><strong>Not just "another circuit".</strong> In July 2026 experts told the Dutch broadcasters RTL Nieuws and NOS that heat pumps and EV chargers are increasingly being connected to the meter cupboard wrongly. A heat pump draws power for hours, which makes an old or overfull box warm; with loose or too-thin wiring the risk of fire increases. That is why we look at the whole box first, not just at one empty space. And: do not use the meter cupboard as a storage cupboard.</p></div>
 
 <h2>Smart control <em>and the ISDE subsidy.</em></h2>
-<p>For a heat pump in an owner-occupied home you can apply for the ISDE subsidy from RVO. According to RVO, the ISDE changes on 1 January 2027 (planned changes, always check rvo.nl for the current position):</p>
+<p>For a heat pump in an owner-occupied home you can apply for the ISDE subsidy from RVO. According to RVO, new rules have applied since 1 January 2027 (always check rvo.nl for the current position):</p>
 <ul class="checks">
-  <li>{check}<span><strong>Less subsidy for air-to-water heat pumps.</strong> The amount per kW drops sharply. If you buy the heat pump on or before 31 December 2026 and have it installed in 2027, a transitional arrangement with the 2026 amount applies. You then need proof, such as a signed quote or order confirmation from 2026.</span></li>
-  <li>{check}<span><strong>A bonus for a smart heat pump.</strong> From 2027 there will be a one-off bonus for heat pumps that can communicate with other devices, such as your smart meter or solar panels, via EEBus, S2 or Matter. This does not apply to heat pumps bought in 2026.</span></li>
+  <li>{check}<span><strong>Less subsidy for air-to-water heat pumps.</strong> The amount per kW has dropped sharply. If you bought the heat pump on or before 31 December 2026 and have it installed in 2027, a transitional arrangement with the 2026 amount applies. You then need proof, such as a signed quote or order confirmation from 2026.</span></li>
+  <li>{check}<span><strong>A bonus for a smart heat pump.</strong> There is now a one-off bonus for heat pumps that can communicate with other devices, such as your smart meter or solar panels, via EEBus, S2 or Matter. This does not apply to heat pumps bought in 2026.</span></li>
 </ul>
-<p>You apply for the subsidy yourself; it does not go through us. It does help if the meter cupboard is ready in time, so the heat pump installer does not have to wait. If you are going to use more of your own power after 2027, also read <a href="/salderen-stopt-2027/">what the end of net metering means</a>.</p>
+<p>You apply for the subsidy yourself; it does not go through us. It does help if the meter cupboard is ready in time, so the heat pump installer does not have to wait. If you are going to use more of your own solar power, also read <a href="/salderen-stopt-2027/">what the end of net metering means</a>.</p>
 
 <h2>Heat pump in a flat, <em>rented home or VvE.</em></h2>
 <p>In Rotterdam many people live in a flat or walk-up apartment. The outdoor unit then often goes on the balcony, the roof or against the façade, and the meter cupboard is sometimes far away in the hall. Then the cable route determines the work: through a ceiling, along a window frame or via a cable duct. For the façade, the roof and other shared parts you usually need permission from the owners' association (VvE), and in a rented home always from the landlord. Arrange that first; we are then happy to coordinate the work with the VvE or the property manager. See also <a href="/elektricien-verhuurders-vve-rotterdam/">electrician for landlords and VvEs</a>.</p>
@@ -77,8 +77,8 @@ PAGE = {
          "Preferably not, and many manufacturers ask you not to. We give the heat pump an RCBO or a dedicated RCD. Then a fault in, say, the washing machine does not switch off your heating as well."),
         ("Does my fuse box need replacing for a heat pump?",
          "Not always. If there is a free space and the box is in good condition, an extra circuit is enough. If the box is old, full or already warm, we advise extending or replacing it. You hear that from us beforehand, with a price."),
-        ("What changes in the heat pump subsidy in 2027?",
-         "According to RVO's planned changes, the ISDE for air-to-water heat pumps drops sharply per kW, and there will be a bonus for smart heat pumps. If you buy on or before 31 December 2026 and have it installed in 2027, a transitional arrangement applies. Check rvo.nl for the current rules."),
+        ("What has changed in the heat pump subsidy in 2027?",
+         "According to RVO, the ISDE for air-to-water heat pumps has dropped sharply per kW, and there is a bonus for smart heat pumps. If you bought on or before 31 December 2026 and have it installed in 2027, a transitional arrangement applies. Check rvo.nl for the current rules."),
         ("What does the electrical connection of a heat pump cost?",
          "That depends on the room in your fuse box, the distance to the outdoor unit and what the manufacturer prescribes. Send photos of the meter cupboard and the type of heat pump on WhatsApp and you will get a clear price up front."),
     ],

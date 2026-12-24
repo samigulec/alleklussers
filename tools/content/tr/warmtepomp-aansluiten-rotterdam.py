@@ -4,7 +4,7 @@ PAGE = {
     "short": "Isı pompası bağlantısı",
     "sub": "Isı pompanız için ayrı hat, kablo ve servis şalteri.",
     "title": "Rotterdam'da ısı pompasını panoya bağlama | AlleKlussers",
-    "desc": "Isı pompası mı geliyor? Rotterdam'da sayaç dolabınızı hazırlarız: ayrı hat, kaçak akım koruması, dış üniteye kablo ve servis şalteri. Önceden fiyat.",
+    "desc": "Rotterdam'da ısı pompası bağlantısı mı? Ayrı hattı, kabloyu ve servis şalterini biz döşeriz. Önceden net fiyat, 24 saat içinde yanıt.",
     "service": "Isı pompasının elektrik bağlantısı: ayrı hat ve kablolama",
     "say": "“Isı pompası saatlerce çalışır. O yüzden kendi hattını isterim.”",
     "eyebrow": "Isı pompası için elektrik",
@@ -43,12 +43,12 @@ PAGE = {
 <div class="note-box"><p><strong>Öylesine "bir hat ekleyelim" değil.</strong> Temmuz 2026'da uzmanlar RTL Nieuws ve NOS'a, ısı pompalarının ve şarj istasyonlarının giderek daha sık sayaç dolabına yanlış bağlandığını söyledi. Bir ısı pompası saatlerce akım çeker; bu da eski ya da aşırı dolu bir panonun ısınmasına yol açar. Gevşek ya da çok ince kablolarla yangın riski artar. Bu yüzden yalnızca tek bir boş yere değil, önce bütün panoya bakarız. Ayrıca: sayaç dolabını eşya dolabı olarak kullanmayın.</p></div>
 
 <h2>Akıllı kontrol <em>ve ISDE desteği.</em></h2>
-<p>Kendi evinizdeki bir ısı pompası için RVO'ya ISDE desteği başvurusu yapabilirsiniz. RVO'ya göre ISDE 1 Ocak 2027'de değişiyor (planlanan değişiklikler; güncel durum için her zaman rvo.nl'ye bakın):</p>
+<p>Kendi evinizdeki bir ısı pompası için RVO'ya ISDE desteği başvurusu yapabilirsiniz. RVO'ya göre 1 Ocak 2027'den beri yeni kurallar geçerli (güncel durum için her zaman rvo.nl'ye bakın):</p>
 <ul class="checks">
-  <li>{check}<span><strong>Havadan suya ısı pompaları için daha az destek.</strong> kW başına tutar önemli ölçüde düşüyor. Isı pompasını 31 Aralık 2026'da ya da öncesinde satın alır ve 2027'de taktırırsanız 2026 tutarıyla bir geçiş düzenlemesi geçerli olur. Bunun için imzalı bir teklif ya da 2026 tarihli bir sipariş onayı gibi bir kanıta ihtiyacınız olur.</span></li>
-  <li>{check}<span><strong>Akıllı ısı pompası için bonus.</strong> 2027'den itibaren akıllı sayacınız ya da güneş panelleriniz gibi başka cihazlarla EEBus, S2 ya da Matter üzerinden iletişim kurabilen ısı pompaları için tek seferlik bir bonus geliyor. Bu, 2026'da satın alınan ısı pompaları için geçerli değildir.</span></li>
+  <li>{check}<span><strong>Havadan suya ısı pompaları için daha az destek.</strong> kW başına tutar önemli ölçüde düştü. Isı pompasını 31 Aralık 2026'da ya da öncesinde satın aldıysanız ve 2027'de taktırırsanız 2026 tutarıyla bir geçiş düzenlemesi geçerli olur. Bunun için imzalı bir teklif ya da 2026 tarihli bir sipariş onayı gibi bir kanıta ihtiyacınız olur.</span></li>
+  <li>{check}<span><strong>Akıllı ısı pompası için bonus.</strong> Artık akıllı sayacınız ya da güneş panelleriniz gibi başka cihazlarla EEBus, S2 ya da Matter üzerinden iletişim kurabilen ısı pompaları için tek seferlik bir bonus var. Bu, 2026'da satın alınan ısı pompaları için geçerli değildir.</span></li>
 </ul>
-<p>Desteğe başvuruyu kendiniz yaparsınız; bizim üzerimizden yürümez. Ama sayaç dolabının zamanında hazır olması, ısı pompası tesisatçısının beklemesini önler. 2027'den sonra akımın daha fazlasını kendiniz kullanacaksanız <a href="/salderen-stopt-2027/">net mahsuplaşmanın sona ermesinin ne anlama geldiğini</a> de okuyun.</p>
+<p>Desteğe başvuruyu kendiniz yaparsınız; bizim üzerimizden yürümez. Ama sayaç dolabının zamanında hazır olması, ısı pompası tesisatçısının beklemesini önler. Güneş enerjinizin daha fazlasını kendiniz kullanacaksanız <a href="/salderen-stopt-2027/">net mahsuplaşmanın sona ermesinin ne anlama geldiğini</a> de okuyun.</p>
 
 <h2>Apartmanda, <em>kiralık evde ya da sitede ısı pompası.</em></h2>
 <p>Rotterdam'da birçok kişi apartman dairesinde ya da merdiven boşluklu bir evde oturuyor. Dış ünite bu durumda çoğu zaman balkona, çatıya ya da cepheye gelir ve sayaç dolabı bazen holde uzak bir yerdedir. O zaman işi kablo güzergâhı belirler: bir tavandan, bir pencere kasası boyunca ya da bir kablo kanalından. Cephe, çatı ve diğer ortak alanlar için genellikle site yönetiminden (VvE), kiralık bir evde ise her zaman ev sahibinden izin gerekir. Önce bunu halledin; ardından işi site yönetimi ya da yöneticiyle memnuniyetle koordine ederiz. <a href="/elektricien-verhuurders-vve-rotterdam/">Ev sahipleri ve site yönetimleri için elektrikçi</a> sayfasına da bakın.</p>
@@ -77,8 +77,8 @@ PAGE = {
          "Tercihen hayır; birçok üretici de bunu yapmamanızı ister. Isı pompasına bir kaçak akım otomatiği ya da ayrı bir kaçak akım rölesi veririz. Böylece örneğin çamaşır makinesindeki bir arıza ısıtmanızı da kapatmaz."),
         ("Isı pompası için sigorta panomun değişmesi gerekir mi?",
          "Her zaman değil. Boş bir yer varsa ve pano iyi durumdaysa ek bir hat yeterlidir. Pano eski, dolu ya da zaten ısınıyorsa genişletmeyi ya da değiştirmeyi öneririz. Bunu fiyatıyla birlikte önceden bizden öğrenirsiniz."),
-        ("2027'de ısı pompası desteğinde neler değişiyor?",
-         "RVO'nun planladığı değişikliklere göre havadan suya ısı pompaları için kW başına ISDE desteği önemli ölçüde düşüyor ve akıllı ısı pompaları için bir bonus geliyor. 31 Aralık 2026'da ya da öncesinde satın alıp 2027'de taktıranlar bir geçiş düzenlemesine tabi olur. Güncel kurallar için rvo.nl'ye bakın."),
+        ("2027'de ısı pompası desteğinde neler değişti?",
+         "RVO'ya göre havadan suya ısı pompaları için kW başına ISDE desteği önemli ölçüde düştü ve akıllı ısı pompaları için bir bonus var. 31 Aralık 2026'da ya da öncesinde satın alıp 2027'de taktıranlar bir geçiş düzenlemesine tabi olur. Güncel kurallar için rvo.nl'ye bakın."),
         ("Bir ısı pompasının elektrik bağlantısı ne kadar tutar?",
          "Sigorta panonuzdaki boş yere, dış üniteye olan mesafeye ve üreticinin öngördüklerine bağlıdır. Sayaç dolabının fotoğraflarını ve ısı pompasının türünü WhatsApp'tan gönderin, önceden net bir fiyat alırsınız."),
     ],

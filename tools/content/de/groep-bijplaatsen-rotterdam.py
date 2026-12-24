@@ -4,7 +4,7 @@ PAGE = {
     "short": "Sicherungskasten erweitern",
     "sub": "Zusätzlicher Stromkreis oder FI-Schalter, für Trockner, Induktion oder Wallbox.",
     "title": "Sicherungskasten erweitern Rotterdam | Stromkreis | AlleKlussers",
-    "desc": "Sicherungskasten erweitern in Rotterdam: zusätzlicher Stromkreis, FI/LS-Schalter oder neue Reihe im Zählerschrank. Erst prüfen, ob es passt, nach NEN 1010.",
+    "desc": "Sicherungskasten erweitern in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort in 24 Stunden. Neuer Stromkreis oder FI/LS-Schalter.",
     "service": "Sicherungskasten erweitern und zusätzlichen Stromkreis setzen",
     "say": "„Ein Stromkreis zu wenig? Ich setze einen dazu.“",
     "eyebrow": "Zusätzlicher Stromkreis",
@@ -24,7 +24,7 @@ PAGE = {
   <li>{check}<span><strong>Klimaanlage oder Wärmepumpe:</strong> ein eigener Stromkreis, damit der Rest des Hauses nicht ausfällt, wenn das Gerät anläuft. Siehe <a href="/warmtepomp-aansluiten-rotterdam/">Wärmepumpe an den Zählerschrank anschließen</a>.</span></li>
   <li>{check}<span><strong>Infrarotheizungen:</strong> Heizung, die stundenlang läuft. Eine kleine Platte passt oft an einen bestehenden Stromkreis, mehrere Platten bekommen lieber einen eigenen. Siehe <a href="/infraroodpanelen-aansluiten-rotterdam/">Infrarotheizungen anschließen</a>.</span></li>
   <li>{check}<span><strong><a href="/laadpaal-installeren-rotterdam/">Wallbox</a>:</strong> immer ein eigener Stromkreis mit dem passenden FI-Schutz.</span></li>
-  <li>{check}<span><strong>Wechselrichter einer Solaranlage oder eines Speichers:</strong> seit 2017 immer ein eigener Stromkreis. Da die Saldierung (salderen) am 1. Januar 2027 endet, laufen tagsüber oft mehr Geräte gleichzeitig; lesen Sie, was <a href="/salderen-stopt-2027/">das Ende der Saldierung</a> für Ihren Sicherungskasten bedeutet.</span></li>
+  <li>{check}<span><strong>Wechselrichter einer Solaranlage oder eines Speichers:</strong> seit 2017 immer ein eigener Stromkreis. Seit die Saldierung (salderen) beendet ist, laufen tagsüber oft mehr Geräte gleichzeitig; lesen Sie, was <a href="/salderen-stopt-2027/">das Ende der Saldierung</a> für Ihren Sicherungskasten bedeutet.</span></li>
   <li>{check}<span><strong>Steckerspeicher:</strong> ein eigener Stromkreis, an dem nur der Speicher hängt. Siehe <a href="/vrije-groep-stekkerbatterij-rotterdam/">eigener Stromkreis für einen Steckerspeicher</a>.</span></li>
   <li>{check}<span><strong>Neuer Raum:</strong> Ein Anbau, ein Dachzimmer oder ein Gartenhaus bekommt eigene Stromkreise und nicht ‚noch eine Steckdose‘ an einem Stromkreis, der schon voll ist.</span></li>
 </ul>

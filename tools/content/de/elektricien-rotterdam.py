@@ -3,7 +3,7 @@ PAGE = {
     "slug": "elektriker-rotterdam",
     "short": "Elektriker in Rotterdam",
     "title": "Elektriker Rotterdam | AlleKlussers, rund um die Uhr",
-    "desc": "Elektriker gesucht in Rotterdam? Störung, Sicherungskasten, Induktion, Lampen oder Wallbox: Schreiben Sie uns mit Foto. Versichert, NEN 1010, Antwort in 24 h.",
+    "desc": "Elektriker in Rotterdam gesucht? Rufen Sie AlleKlussers an, rund um die Uhr erreichbar. Klarer Preis vorab, versicherte Fachkräfte, nach NEN 1010.",
     "service": "Elektriker",
     "say": "„Elektrik in Rotterdam? Wir sind gleich um die Ecke.“",
     "eyebrow": "Elektriker in Rotterdam",

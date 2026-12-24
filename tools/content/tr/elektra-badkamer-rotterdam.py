@@ -4,7 +4,7 @@ PAGE = {
     "short": "Banyo elektriği",
     "sub": "Tadilatta banyo aydınlatması, prizler, aspiratör ve yerden ısıtma.",
     "title": "Rotterdam'da banyo aydınlatması ve elektriği | AlleKlussers",
-    "desc": "Rotterdam'da banyo mu yeniliyorsunuz? Elektriği biz yaparız: bölgeye uygun aydınlatma ve spotlar, prizler, aspiratör ve yerden ısıtma. Önceden fiyat.",
+    "desc": "Rotterdam'da banyo aydınlatması ya da elektriği mi? Spotları, prizleri, aspiratörü ve yerden ısıtmayı biz yaparız. Önceden net fiyat.",
     "service": "Banyoda elektrik ve aydınlatma",
     "say": "“Aynada ışık, duşta kuruluk.”",
     "eyebrow": "Banyo",

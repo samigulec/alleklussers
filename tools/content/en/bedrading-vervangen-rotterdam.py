@@ -4,7 +4,7 @@ PAGE = {
     "short": "Wiring and connections",
     "sub": "Replacing old wiring, connections for the kitchen.",
     "title": "Rewiring in Rotterdam, also commercial premises | AlleKlussers",
-    "desc": "Replacing old wiring in Rotterdam, at home or in commercial premises: warning signs, full or partial rewiring, fixing points from an inspection report.",
+    "desc": "Replacing old wiring in Rotterdam? At home or in commercial premises, all or part of it, to NEN 1010. Clear price up front, reply within 24 hours.",
     "service": "Replacing wiring and making connections",
     "say": "“Old wires? I'll make it safe again.”",
     "eyebrow": "Wiring and connections",

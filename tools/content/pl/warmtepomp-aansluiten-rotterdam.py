@@ -4,7 +4,7 @@ PAGE = {
     "short": "Podłączenie pompy ciepła",
     "sub": "Własny obwód, kabel i wyłącznik serwisowy dla twojej pompy ciepła.",
     "title": "Podłączenie pompy ciepła do skrzynki Rotterdam | AlleKlussers",
-    "desc": "Planujesz pompę ciepła? W Rotterdamie przygotujemy twoją skrzynkę: własny obwód, ochrona różnicowoprądowa, kabel do jednostki zewnętrznej i wyłącznik serwisowy.",
+    "desc": "Podłączenie pompy ciepła w Rotterdamie? Zrobimy własny obwód, kabel i wyłącznik serwisowy. Jasna cena z góry, odpowiedź w 24 godziny.",
     "service": "Podłączenie elektryczne pompy ciepła: własny obwód i okablowanie",
     "say": "„Pompa ciepła chodzi godzinami. Chcę dla niej własny obwód.”",
     "eyebrow": "Elektryka dla pompy ciepła",
@@ -43,12 +43,12 @@ PAGE = {
 <div class="note-box"><p><strong>Nie po prostu „jeszcze jeden obwód”.</strong> W lipcu 2026 eksperci mówili w holenderskich mediach RTL Nieuws i NOS, że pompy ciepła i ładowarki EV coraz częściej są źle podłączane do skrzynki. Pompa pobiera prąd godzinami, przez co stara albo przepełniona skrzynka się nagrzewa; przy luźnych albo za cienkich przewodach rośnie ryzyko pożaru. Dlatego najpierw patrzymy na całą skrzynkę, a nie tylko na jedno wolne miejsce. I: nie używaj skrzynki elektrycznej jako schowka.</p></div>
 
 <h2>Inteligentne sterowanie <em>i dotacja ISDE.</em></h2>
-<p>Na pompę ciepła w mieszkaniu własnościowym możesz złożyć wniosek o dotację ISDE w RVO. Według RVO ISDE zmienia się 1 stycznia 2027 (planowane zmiany, aktualny stan zawsze sprawdź na rvo.nl):</p>
+<p>Na pompę ciepła w mieszkaniu własnościowym możesz złożyć wniosek o dotację ISDE w RVO. Według RVO od 1 stycznia 2027 obowiązują nowe zasady (aktualny stan zawsze sprawdź na rvo.nl):</p>
 <ul class="checks">
-  <li>{check}<span><strong>Mniejsza dotacja na pompy powietrze-woda.</strong> Kwota za kW mocno spada. Jeśli kupisz pompę do 31 grudnia 2026 włącznie i zamontujesz ją w 2027, obowiązuje przepis przejściowy z kwotą z 2026. Potrzebujesz wtedy dowodu, na przykład podpisanej oferty albo potwierdzenia zamówienia z 2026.</span></li>
-  <li>{check}<span><strong>Bonus za inteligentną pompę ciepła.</strong> Od 2027 będzie jednorazowy bonus za pompy, które komunikują się z innymi urządzeniami, na przykład z inteligentnym licznikiem albo panelami słonecznymi, przez EEBus, S2 albo Matter. Nie dotyczy pomp kupionych w 2026.</span></li>
+  <li>{check}<span><strong>Mniejsza dotacja na pompy powietrze-woda.</strong> Kwota za kW mocno spadła. Jeśli pompa została kupiona do 31 grudnia 2026 włącznie i zamontujesz ją w 2027, obowiązuje przepis przejściowy z kwotą z 2026. Potrzebujesz wtedy dowodu, na przykład podpisanej oferty albo potwierdzenia zamówienia z 2026.</span></li>
+  <li>{check}<span><strong>Bonus za inteligentną pompę ciepła.</strong> Jest teraz jednorazowy bonus za pompy, które komunikują się z innymi urządzeniami, na przykład z inteligentnym licznikiem albo panelami słonecznymi, przez EEBus, S2 albo Matter. Nie dotyczy pomp kupionych w 2026.</span></li>
 </ul>
-<p>O dotację wnioskujesz sam; nie idzie przez nas. Pomaga jednak, gdy skrzynka jest gotowa na czas, żeby instalator pomp nie musiał czekać. Jeśli po 2027 chcesz sam zużywać więcej prądu, przeczytaj też, <a href="/salderen-stopt-2027/">co oznacza koniec salderowania</a>.</p>
+<p>O dotację wnioskujesz sam; nie idzie przez nas. Pomaga jednak, gdy skrzynka jest gotowa na czas, żeby instalator pomp nie musiał czekać. Jeśli chcesz sam zużywać więcej energii słonecznej, przeczytaj też, <a href="/salderen-stopt-2027/">co oznacza koniec salderowania</a>.</p>
 
 <h2>Pompa ciepła w bloku, <em>mieszkaniu na wynajem albo VvE.</em></h2>
 <p>W Rotterdamie wiele osób mieszka w bloku albo w kamienicy z klatką. Jednostka zewnętrzna trafia wtedy często na balkon, dach albo elewację, a skrzynka elektryczna bywa daleko w przedpokoju. Wtedy pracę wyznacza trasa kabla: przez strop, wzdłuż ramy okna albo korytem kablowym. Na elewację, dach i inne części wspólne zwykle potrzebujesz zgody wspólnoty właścicieli (VvE), a w mieszkaniu na wynajem zawsze właściciela. Załatw to najpierw; potem chętnie uzgodnimy pracę z VvE albo zarządcą. Zobacz też <a href="/elektricien-verhuurders-vve-rotterdam/">elektryk dla wynajmujących i VvE</a>.</p>
@@ -77,8 +77,8 @@ PAGE = {
          "Lepiej nie, i wielu producentów o to prosi. Dajemy pompie wyłącznik różnicowo-nadprądowy albo osobną różnicówkę. Wtedy awaria na przykład pralki nie wyłącza też ogrzewania."),
         ("Czy pod pompę ciepła trzeba wymienić rozdzielnicę?",
          "Nie zawsze. Jeśli jest wolne miejsce, a skrzynka w dobrym stanie, wystarczy dodatkowy obwód. Jeśli skrzynka jest stara, pełna albo już się nagrzewa, doradzamy rozbudowę albo wymianę. Dowiesz się tego od nas z góry, z ceną."),
-        ("Co zmienia się w 2027 w dotacji do pompy ciepła?",
-         "Według planowanych zmian RVO ISDE na pompy powietrze-woda mocno spada za kW i pojawia się bonus za inteligentne pompy. Kto kupi do 31 grudnia 2026 włącznie i zamontuje w 2027, podlega przepisowi przejściowemu. Aktualne zasady są na rvo.nl."),
+        ("Co zmieniło się w 2027 w dotacji do pompy ciepła?",
+         "Według RVO ISDE na pompy powietrze-woda mocno spadła za kW i jest bonus za inteligentne pompy. Kto kupił do 31 grudnia 2026 włącznie i zamontuje w 2027, podlega przepisowi przejściowemu. Aktualne zasady są na rvo.nl."),
         ("Ile kosztuje podłączenie elektryczne pompy ciepła?",
          "To zależy od miejsca w rozdzielnicy, odległości do jednostki zewnętrznej i tego, co przepisuje producent. Wyślij na WhatsAppie zdjęcia skrzynki i typ pompy, a dostaniesz jasną cenę z góry."),
     ],

@@ -4,7 +4,7 @@ PAGE = {
     "short": "Hausanschluss verstärken",
     "sub": "Von einphasig auf dreiphasig, oder clever am heutigen Anschluss.",
     "title": "Hausanschluss verstärken Rotterdam | 3-phasig | AlleKlussers",
-    "desc": "Anschluss verstärken in Rotterdam? Erst prüfen, ob es nötig ist. Wir machen Ihren Zählerschrank dreiphasig bereit oder sorgen, dass alles an den heutigen passt.",
+    "desc": "Anschluss auf dreiphasig verstärken in Rotterdam? Wir berechnen Ihren Bedarf und bereiten den Zählerschrank vor. Preis vorab, Antwort in 24 Stunden.",
     "service": "Hausanschluss verstärken und Zählerschrank für dreiphasig vorbereiten",
     "say": "„Erst rechnen, dann verstärken.“",
     "eyebrow": "Hausanschluss verstärken",
@@ -33,7 +33,7 @@ PAGE = {
 </ul>
 <p>An 1x35A passen diese Geräte zusammen oft, wenn die Wallbox und eventuell die Wärmepumpe zurückregeln, sobald das Haus viel Strom braucht. An 1x25A sind Induktion, Wärmepumpe und Elektroauto zusammen meist nur mit so einer intelligenten Begrenzung machbar.</p>
 
-<div class="note-box"><p><strong>Solaranlage und 2027.</strong> Wollen Sie nach dem Ende der Saldierung (salderen) am 1. Januar 2027 mehr eigenen Solarstrom nutzen, mit Wallbox, Wärmepumpe oder Speicher? Dann ist eine kluge Verteilung über den Tag, etwa Laden bei Sonnenschein, oft eine Alternative zum Verstärken. Lesen Sie, was <a href="/salderen-stopt-2027/">das Ende der Saldierung</a> für Ihren Zählerschrank bedeutet.</p></div>
+<div class="note-box"><p><strong>Solaranlage ohne Saldierung.</strong> Wollen Sie, seit die Saldierung (salderen) am 1. Januar 2027 geendet hat, mehr eigenen Solarstrom nutzen, mit Wallbox, Wärmepumpe oder Speicher? Dann ist eine kluge Verteilung über den Tag, etwa Laden bei Sonnenschein, oft eine Alternative zum Verstärken. Lesen Sie, was <a href="/salderen-stopt-2027/">das Ende der Saldierung</a> für Ihren Zählerschrank bedeutet.</p></div>
 
 <h2>Wann dreiphasig <em>sinnvoll ist.</em></h2>
 <ul class="checks">

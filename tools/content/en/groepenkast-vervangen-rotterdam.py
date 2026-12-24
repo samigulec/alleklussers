@@ -4,7 +4,7 @@ PAGE = {
     "short": "Replacing the fuse box",
     "sub": "A new box with main switch, RCDs and room for later.",
     "title": "Fuse box replacement Rotterdam | AlleKlussers",
-    "desc": "Old fuse box with screw-in fuses or no RCD? We fit a new fuse box in Rotterdam and the surrounding area, with a main switch and room for later.",
+    "desc": "Need a new fuse box in Rotterdam? Send us a photo: clear price up front, reply within 24 hours. We replace old boxes to the NEN 1010 standard.",
     "service": "Replacing the fuse box and fitting a new one",
     "say": "“Need more circuits? I'll sort it.”",
     "eyebrow": "Fuse boxes",

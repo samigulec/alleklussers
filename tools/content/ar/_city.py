@@ -8,7 +8,7 @@ def services(town):
   <li>{{check}}<span><a href="/groepenkast-vervangen-rotterdam/">استبدال لوحة التوزيع</a> أو <a href="/groep-bijplaatsen-rotterdam/">توسيعها</a>، مثلاً لموقد <a href="/inductiekookplaat-aansluiten-rotterdam/">الحث</a> مع <a href="/perilex-aansluiten-rotterdam/">مقبس بيريلكس</a> أو لمضخة حرارية.</span></li>
   <li>{{check}}<span><a href="/groep-bijplaatsen-rotterdam/">دائرة إضافية</a> للغسالة أو المجفف أو الفرن أو المكيّف، أو <a href="/infraroodpanelen-aansluiten-rotterdam/">لألواح الأشعة تحت الحمراء</a>.</span></li>
   <li>{{check}}<span><a href="/meterkast-verzwaren-rotterdam/">رفع قدرة التوصيل</a> أو <a href="/krachtstroom-aansluiten-rotterdam/">توصيل تيار ثلاثي الطور</a> لورشة أو ساونا أو آلة ثقيلة.</span></li>
-  <li>{{check}}<span><a href="/vrije-groep-stekkerbatterij-rotterdam/">دائرة مستقلة لبطارية القابس</a>، أو تجهيز علبة الكهرباء <a href="/thuisbatterij-aansluiten-rotterdam/">لبطارية منزلية</a>، قبل عام 2027.</span></li>
+  <li>{{check}}<span><a href="/vrije-groep-stekkerbatterij-rotterdam/">دائرة مستقلة لبطارية القابس</a>، أو تجهيز علبة الكهرباء <a href="/thuisbatterij-aansluiten-rotterdam/">لبطارية منزلية</a>.</span></li>
   <li>{{check}}<span><a href="/lampen-ophangen-rotterdam/">تعليق المصابيح</a> والسبوتات ومخفّتات الإضاءة، و<a href="/elektra-badkamer-rotterdam/">كهرباء الحمّام الجديد</a>.</span></li>
   <li>{{check}}<span><a href="/stopcontact-plaatsen-rotterdam/">تركيب المقابس</a> أو نقلها، داخل المنزل و<a href="/buitenverlichting-tuinstopcontact-rotterdam/">خارجه في الحديقة</a>.</span></li>
   <li>{{check}}<span><a href="/laadpaal-installeren-rotterdam/">تركيب شاحن السيارة الكهربائية</a> عند منزلكم أو شركتكم.</span></li>

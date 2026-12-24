@@ -4,7 +4,7 @@ PAGE = {
     "short": "Wallbox installieren",
     "sub": "Eine Wallbox am Haus, an einem eigenen Stromkreis.",
     "title": "Wallbox installieren Rotterdam | Zu Hause laden | AlleKlussers",
-    "desc": "Wallbox zu Hause in Rotterdam? Eigener Stromkreis mit passendem FI, ein- oder dreiphasig, intelligent laden. Ohne Einfahrt: kein Kabel über den Gehweg.",
+    "desc": "Wallbox zu Hause in Rotterdam? Wir legen den eigenen Stromkreis mit passendem FI, ein- oder dreiphasig. Preis vorab, Antwort in 24 Stunden.",
     "service": "Wallbox installieren",
     "say": "„Zu Hause laden? Ich schließe sie an.“",
     "eyebrow": "Wallboxen und smarte Elektrik",
@@ -57,14 +57,14 @@ PAGE = {
   <li>{check}<span><strong>Platz im Sicherungskasten.</strong> Ist Platz für einen eigenen Stromkreis, ist es eine kleine Anpassung. Ist der Kasten voll oder alt, muss er zuerst erweitert oder erneuert werden. Auch laut ANWB hängt das von Alter und Typ des Zählerschranks ab.</span></li>
   <li>{check}<span><strong>Die Art des FI-Schutzes.</strong> Hat die Wallbox selbst eine DC-Fehlerstromerkennung, reicht oft ein normaler FI/LS-Schalter. Ohne diese Erkennung ist ein FI-Schalter Typ B nötig, und der ist teurer.</span></li>
   <li>{check}<span><strong>Ein- oder dreiphasig.</strong> Haben Sie schon dreiphasig, kann die Wallbox meist direkt daran. Muss der Anschluss noch verstärkt werden, kommen Kosten und Wartezeit beim Netzbetreiber dazu. Mit Lastmanagement ist das oft nicht nötig.</span></li>
-  <li>{check}<span><strong>Lastmanagement und intelligentes Laden.</strong> Eine Messzange oder Kopplung mit dem Smart Meter ist zusätzliche Arbeit, erspart aber oft die Verstärkung. Nach dem Ende der Saldierung 2027 macht intelligentes Laden mit Solarstrom es auch interessanter.</span></li>
+  <li>{check}<span><strong>Lastmanagement und intelligentes Laden.</strong> Eine Messzange oder Kopplung mit dem Smart Meter ist zusätzliche Arbeit, erspart aber oft die Verstärkung. Seit die Saldierung beendet ist, macht intelligentes Laden mit Solarstrom es auch interessanter.</span></li>
   <li>{check}<span><strong>VvE oder Tiefgarage.</strong> Läuft das Kabel durch Gemeinschaftsflächen, sind Absprachen mit der VvE nötig und der Weg ist oft länger.</span></li>
 </ul>
 <p>Kaufen Sie die Wallbox selbst, installieren wir sie; haben Sie noch keine, empfehlen wir, was zu Ihrem Auto und Zählerschrank passt. Im Preis, den Sie vorab bekommen, sehen Sie getrennt, was Stromkreis im Zählerschrank, Kabel sowie Montage und Einrichtung kosten.</p>
 <div class="note-box"><p><strong>Schnell einen Preis?</strong> Schicken Sie per WhatsApp ein Foto des offenen Zählerschranks, ein Foto der Stelle für die Wallbox, ungefähr wie viele Meter das vom Zählerschrank entfernt ist und welche Marke und welchen Typ Wallbox Sie haben oder wollen. Dann bekommen Sie innerhalb von 24 Stunden eine Antwort.</p></div>
 
-<h2>Intelligent laden <em>und Solaranlage nach 2027.</em></h2>
-<p>Am 1. Januar 2027 endet die niederländische Saldierungsregelung (<a href="https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>, auf Niederländisch). Solarstrom, den Sie einspeisen, können Sie dann nicht mehr mit dem Strom verrechnen, den Sie abends nutzen. Es wird also interessanter, Ihren eigenen Solarstrom direkt zu nutzen, etwa indem Sie tagsüber laden, wenn die Module liefern. Mit einer intelligenten Wallbox können Sie das einstellen oder zu den Stunden laden, in denen Strom günstig ist, wenn Sie einen dynamischen Vertrag haben. Wir helfen auch mit anderen smarten Schaltungen für Licht und Geräte. Mehr dazu in <a href="/salderen-stopt-2027/">Saldierung endet 2027: was braucht Ihr Zählerschrank?</a></p>
+<h2>Intelligent laden <em>und Solaranlage ohne Saldierung.</em></h2>
+<p>Am 1. Januar 2027 ist die niederländische Saldierungsregelung ausgelaufen (<a href="https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>, auf Niederländisch). Solarstrom, den Sie einspeisen, können Sie nicht mehr mit dem Strom verrechnen, den Sie abends nutzen. Es ist also interessanter, Ihren eigenen Solarstrom direkt zu nutzen, etwa indem Sie tagsüber laden, wenn die Module liefern. Mit einer intelligenten Wallbox können Sie das einstellen oder zu den Stunden laden, in denen Strom günstig ist, wenn Sie einen dynamischen Vertrag haben. Wir helfen auch mit anderen smarten Schaltungen für Licht und Geräte. Mehr dazu in <a href="/salderen-stopt-2027/">Saldierung endet 2027: was braucht Ihr Zählerschrank?</a></p>
 
 <h2>So <em>gehen wir vor.</em></h2>
 <ol class="steps-list">
@@ -93,7 +93,7 @@ PAGE = {
         ("Was ist Lastmanagement?",
          "Lastmanagement sorgt dafür, dass die Wallbox weniger Leistung nimmt, wenn andere Geräte viel Strom brauchen. So löst Ihre Hauptsicherung nicht aus, und ein stärkerer Anschluss ist oft nicht nötig."),
         ("Welche Wallbox soll ich wählen?",
-         "Das hängt von Ihrem Auto, Ihrem Anschluss ab und davon, ob Sie intelligent laden wollen, etwa mit Solarstrom nach dem Ende der Saldierung 2027. Achten Sie auf Lastmanagement und DC-Fehlerstromerkennung. Wir beraten Sie gern."),
+         "Das hängt von Ihrem Auto, Ihrem Anschluss ab und davon, ob Sie intelligent laden wollen, etwa mit Solarstrom, seit die Saldierung beendet ist. Achten Sie auf Lastmanagement und DC-Fehlerstromerkennung. Wir beraten Sie gern."),
         ("Was kostet die Installation einer Wallbox?",
          "Das hängt vor allem von der Entfernung zwischen Zählerschrank und Wallbox ab, davon, wodurch das Kabel muss, ob Platz für einen eigenen Stromkreis ist, welchen FI-Schutz die Wallbox braucht und ob Sie Lastmanagement wollen. Schicken Sie Fotos von Zählerschrank und Stelle, mit Entfernung und Typ der Wallbox, dann bekommen Sie vorab einen klaren Preis."),
     ],

@@ -4,7 +4,7 @@ PAGE = {
     "short": "Priz montajı",
     "sub": "Ek ya da yeri değişen prizler ve anahtarlar.",
     "title": "Rotterdam'da priz takma veya taşıma | AlleKlussers",
-    "desc": "Rotterdam'da priz taktırmak ya da taşıtmak mı istiyorsunuz, yoksa bir priz mi çalışmıyor? Topraklı, banyo ve mutfak, iç ve dış mekân. Önceden fiyat.",
+    "desc": "Rotterdam'da priz taktırmak ya da taşıtmak mı istiyorsunuz? Fotoğraf gönderin: önceden net fiyat, 24 saat içinde yanıt. İç ve dış mekân, topraklı.",
     "service": "Priz ve anahtar montajı",
     "say": "“Priz mi yetmiyor? Artık yetecek.”",
     "eyebrow": "Prizler ve anahtarlar",

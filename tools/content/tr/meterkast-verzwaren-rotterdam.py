@@ -4,7 +4,7 @@ PAGE = {
     "short": "Bağlantıyı güçlendirme",
     "sub": "Tek fazdan üç faza ya da mevcut bağlantınızda akıllı çözüm.",
     "title": "Rotterdam'da elektrik bağlantısı güçlendirme | AlleKlussers",
-    "desc": "Rotterdam'da bağlantınızı güçlendirmek mi istiyorsunuz? Önce gerekip gerekmediğine bakarız. Panonuzu üç faza hazırlar ya da mevcut bağlantınıza sığdırırız.",
+    "desc": "Rotterdam'da üç faza geçiş mi? Neye ihtiyacınız olduğunu hesaplar, sayaç dolabınızı hazırlarız. Önceden net fiyat, 24 saat içinde yanıt.",
     "service": "Elektrik bağlantısını güçlendirme ve üç faza hazırlama",
     "say": "“Önce hesap, sonra güçlendirme.”",
     "eyebrow": "Bağlantıyı güçlendirme",
@@ -33,7 +33,7 @@ PAGE = {
 </ul>
 <p>1x35A'da bu cihazlar, ev çok akım çektiğinde şarj istasyonu ve gerekirse ısı pompası gücü düşürdüğü sürece çoğu zaman birlikte sığar. 1x25A'da indüksiyon, ısı pompası ve elektrikli araç bir arada genellikle ancak böyle akıllı bir sınırlamayla mümkündür.</p>
 
-<div class="note-box"><p><strong>Güneş panelleri ve 2027.</strong> Net mahsuplaşma 1 Ocak 2027'de sona erdikten sonra şarj istasyonu, ısı pompası ya da bataryayla güneş enerjinizin daha fazlasını kendiniz mi kullanmak istiyorsunuz? O zaman tüketimi güne akıllıca yaymak, örneğin güneş varken şarj etmek, çoğu zaman güçlendirmeye bir alternatiftir. <a href="/salderen-stopt-2027/">Net mahsuplaşmanın sona ermesinin</a> sayaç dolabınız için ne anlama geldiğini okuyun.</p></div>
+<div class="note-box"><p><strong>Mahsuplaşma olmadan güneş panelleri.</strong> Net mahsuplaşma 1 Ocak 2027'de sona erdi. Şarj istasyonu, ısı pompası ya da bataryayla güneş enerjinizin daha fazlasını kendiniz mi kullanmak istiyorsunuz? O zaman tüketimi güne akıllıca yaymak, örneğin güneş varken şarj etmek, çoğu zaman güçlendirmeye bir alternatiftir. <a href="/salderen-stopt-2027/">Net mahsuplaşmanın sona ermesinin</a> sayaç dolabınız için ne anlama geldiğini okuyun.</p></div>
 
 <h2>Üç faz <em>ne zaman mantıklı?</em></h2>
 <ul class="checks">

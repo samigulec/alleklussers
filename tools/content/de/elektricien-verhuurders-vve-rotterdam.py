@@ -4,7 +4,7 @@ PAGE = {
     "short": "Für Vermieter und VvEs",
     "sub": "Ein Ansprechpartner für Störungen, Mieterwechsel und Wartung.",
     "title": "Elektriker für Vermieter und VvE Rotterdam | AlleKlussers",
-    "desc": "Vermieter, Verwalter oder VvE in Rotterdam? AlleKlussers kümmert sich um Störungen bei Mietern, Prüfung beim Mieterwechsel, Sicherungskästen und Beleuchtung.",
+    "desc": "Vermieter, Verwalter oder VvE in Rotterdam? Ein Ansprechpartner für Störungen, Prüfung beim Mieterwechsel und Sicherungskästen. Rund um die Uhr.",
     "service": "Elektriker für Vermieter, Verwalter und VvEs",
     "say": "„Ihr Mieter schreibt, wir regeln es.“",
     "eyebrow": "Vermieter, Verwalter und VvEs",

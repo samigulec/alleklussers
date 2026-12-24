@@ -3,17 +3,17 @@ PAGE = {
     "slug": "saldierung-endet-2027",
     "short": "Saldierung endet 2027",
     "title": "Saldierung endet 2027: was braucht Ihr Zählerschrank?",
-    "desc": "Am 1. Januar 2027 endet die Saldierungsregelung. Was heißt das für Solaranlage, Zählerschrank, Wallbox und (Stecker-)Speicher? Ein Elektriker erklärt es.",
+    "desc": "Die Saldierungsregelung ist am 1. Januar 2027 ausgelaufen. Was heißt das für Solaranlage, Zählerschrank, Wallbox und (Stecker-)Speicher? Ein Elektriker erklärt es.",
     "eyebrow": "Erklärung",
     "h1": "Saldierung endet 2027. <em>Was nun?</em>",
-    "lede": "Ab dem 1. Januar 2027 dürfen Sie Solarstrom nicht mehr mit dem verrechnen, was Sie aus dem Netz beziehen. Was ändert sich, und was kann ein Elektriker in Ihrem Zählerschrank tun, damit Sie mehr eigenen Strom nutzen?",
+    "lede": "Seit dem 1. Januar 2027 dürfen Sie Solarstrom nicht mehr mit dem verrechnen, was Sie aus dem Netz beziehen. Was hat sich geändert, und was kann ein Elektriker in Ihrem Zählerschrank tun, damit Sie mehr eigenen Strom nutzen?",
     "wa": "Hallo AlleKlussers, ich habe eine Frage zum Ende der Saldierung und meinem Zählerschrank: ",
     "body": """
-<p><em>Zuletzt aktualisiert: 18. November 2026.</em></p>
+<p><em>Zuletzt aktualisiert: 1. Januar 2027.</em></p>
 
-<h2>Was ändert sich <em>am 1. Januar 2027?</em></h2>
+<h2>Was hat sich <em>am 1. Januar 2027 geändert?</em></h2>
 <ul class="checks">
-  <li>{check}<span><strong>Keine Verrechnung mehr.</strong> Bis 2027 dürfen Sie den Strom, den Sie einspeisen, mit dem Strom verrechnen, den Sie beziehen (salderen). Ab dem 1. Januar 2027 ist das nicht mehr erlaubt.</span></li>
+  <li>{check}<span><strong>Keine Verrechnung mehr.</strong> Bis 2027 durften Sie den Strom, den Sie einspeisten, mit dem Strom verrechnen, den Sie bezogen (salderen). Seit dem 1. Januar 2027 ist das nicht mehr erlaubt.</span></li>
   <li>{check}<span><strong>Dafür eine Einspeisevergütung.</strong> Sie bekommen eine Vergütung für den Strom, den Sie einspeisen. Bis 2030 muss sie mindestens 50 Prozent des reinen Liefertarifs betragen.</span></li>
   <li>{check}<span><strong>Einspeisekosten bleiben möglich.</strong> Versorger dürfen nur Kosten berechnen, die ihnen für die Verarbeitung des eingespeisten Stroms wirklich entstehen. Die niederländische Aufsichtsbehörde ACM wacht darüber.</span></li>
   <li>{check}<span><strong>Solaranlagen lohnen sich weiter.</strong> Laut der niederländischen Regierung halten Solarmodule im Schnitt 25 Jahre und amortisieren sich deutlich innerhalb dieser Zeit, auch nach dem Ende der Saldierung.</span></li>
@@ -51,8 +51,8 @@ PAGE = {
 """,
     "faq": [
         ("Wann endet die Saldierungsregelung?",
-         "Am 1. Januar 2027. Ab dann dürfen Sie eingespeisten Strom nicht mehr mit dem verrechnen, was Sie aus dem Netz beziehen. Sie bekommen aber eine Einspeisevergütung."),
-        ("Wie hoch ist die Einspeisevergütung nach 2027?",
+         "Am 1. Januar 2027. Seitdem dürfen Sie eingespeisten Strom nicht mehr mit dem verrechnen, was Sie aus dem Netz beziehen. Sie bekommen aber eine Einspeisevergütung."),
+        ("Wie hoch ist die Einspeisevergütung jetzt?",
          "Das bestimmt Ihr Energieversorger. Laut der niederländischen Regierung muss die Vergütung bis 2030 mindestens 50 Prozent des reinen Liefertarifs betragen."),
         ("Soll ich meine Solaranlage abschalten?",
          "Nein. Strom, den Sie selbst nutzen, müssen Sie nicht zukaufen. Laut Milieu Centraal ist Ihr eigener Solarstrom etwa viermal günstiger als zugekaufter Strom."),

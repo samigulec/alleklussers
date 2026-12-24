@@ -4,7 +4,7 @@ PAGE = {
     "short": "Kızılötesi panel bağlantısı",
     "sub": "Tavanda ya da duvarda sabit bağlantı noktası, gerekirse ayrı hat.",
     "title": "Rotterdam'da kızılötesi panel bağlantısı | AlleKlussers",
-    "desc": "Rotterdam'da kızılötesi panel montajı ve bağlantısı: tavanda ya da duvarda sabit bağlantı noktası, gerekirse ayrı hat, banyoda da. Önceden fiyat.",
+    "desc": "Rotterdam'da kızılötesi panel bağlantısı mı? Sabit bağlantı noktasıyla, sarkan kablo olmadan takarız. Önceden net fiyat, 24 saat içinde yanıt.",
     "service": "Kızılötesi panel montajı ve elektrik bağlantısı",
     "say": "“Sıcacık, duvarda kablo olmadan.”",
     "eyebrow": "Kızılötesi paneller",

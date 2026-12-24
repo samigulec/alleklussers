@@ -4,7 +4,7 @@ PAGE = {
     "short": "Montaż ładowarki EV",
     "sub": "Ładowarka przy domu, na własnym obwodzie.",
     "title": "Montaż ładowarki EV Rotterdam | Ładowanie w domu | AlleKlussers",
-    "desc": "Ładowarka EV w domu w Rotterdamie? Własny obwód z właściwą różnicówką, jedna albo trzy fazy, inteligentne ładowanie. Bez podjazdu: żadnego kabla przez chodnik.",
+    "desc": "Ładowarka EV w domu w Rotterdamie? Zrobimy własny obwód z właściwą różnicówką, 1 albo 3 fazy. Jasna cena z góry, odpowiedź w 24 godziny.",
     "service": "Montaż ładowarki EV",
     "say": "„Ładowanie w domu? Podłączę ją.”",
     "eyebrow": "Ładowarki EV i inteligentna elektryka",
@@ -57,14 +57,14 @@ PAGE = {
   <li>{check}<span><strong>Miejsce w rozdzielnicy.</strong> Jeśli jest miejsce na własny obwód, to mała zmiana. Jeśli skrzynka jest pełna albo stara, trzeba ją najpierw rozbudować albo wymienić. Według ANWB zależy to też od wieku i typu skrzynki.</span></li>
   <li>{check}<span><strong>Rodzaj ochrony różnicowoprądowej.</strong> Jeśli ładowarka sama ma wykrywanie upływu DC, często wystarczy zwykły wyłącznik różnicowo-nadprądowy. Bez tego potrzebna jest różnicówka typu B, a ta jest droższa.</span></li>
   <li>{check}<span><strong>Jedna czy trzy fazy.</strong> Jeśli masz już trzy fazy, ładowarka zwykle może od razu z nich korzystać. Jeśli przyłącze trzeba jeszcze wzmocnić, dochodzą koszty i czas oczekiwania u operatora. Z równoważeniem obciążenia często nie jest to potrzebne.</span></li>
-  <li>{check}<span><strong>Równoważenie obciążenia i inteligentne ładowanie.</strong> Cęgi pomiarowe albo połączenie z licznikiem inteligentnym to dodatkowa praca, ale często oszczędza zwiększenia mocy. Po końcu salderowania w 2027 inteligentne ładowanie energią słoneczną jest też bardziej opłacalne.</span></li>
+  <li>{check}<span><strong>Równoważenie obciążenia i inteligentne ładowanie.</strong> Cęgi pomiarowe albo połączenie z licznikiem inteligentnym to dodatkowa praca, ale często oszczędza zwiększenia mocy. Odkąd skończyło się salderowanie, inteligentne ładowanie energią słoneczną jest też bardziej opłacalne.</span></li>
   <li>{check}<span><strong>VvE albo garaż podziemny.</strong> Jeśli kabel biegnie przez części wspólne, potrzebne są ustalenia z VvE, a trasa jest często dłuższa.</span></li>
 </ul>
 <p>Jeśli kupisz ładowarkę sam, zamontujemy ją; jeśli jeszcze jej nie masz, doradzimy, co pasuje do twojego auta i skrzynki. W cenie z góry widzisz osobno obwód w skrzynce, kabel oraz montaż i konfigurację.</p>
 <div class="note-box"><p><strong>Szybka wycena?</strong> Wyślij na WhatsAppie zdjęcie otwartej skrzynki elektrycznej, zdjęcie miejsca na ładowarkę, mniej więcej ile metrów to od skrzynki i jaką markę i model ładowarki masz albo chcesz. Odpowiedź dostaniesz w ciągu 24 godzin.</p></div>
 
-<h2>Inteligentne ładowanie <em>i panele po 2027.</em></h2>
-<p>1 stycznia 2027 kończy się holenderskie salderowanie (<a href="https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>, po niderlandzku). Prądu oddanego do sieci nie rozliczysz już wtedy z prądem zużytym wieczorem. Bardziej opłaca się więc od razu zużywać własną energię słoneczną, na przykład ładując w dzień, gdy panele produkują. Inteligentna ładowarka pozwala to ustawić albo ładować w godzinach, gdy prąd jest tani, jeśli masz umowę dynamiczną. Pomagamy też przy innych inteligentnych sterowaniach światłem i urządzeniami. Więcej w <a href="/salderen-stopt-2027/">koniec salderowania w 2027: czego potrzebuje twoja skrzynka?</a></p>
+<h2>Inteligentne ładowanie <em>i panele bez salderowania.</em></h2>
+<p>1 stycznia 2027 skończyło się holenderskie salderowanie (<a href="https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>, po niderlandzku). Prądu oddanego do sieci nie rozliczysz już z prądem zużytym wieczorem. Bardziej opłaca się więc od razu zużywać własną energię słoneczną, na przykład ładując w dzień, gdy panele produkują. Inteligentna ładowarka pozwala to ustawić albo ładować w godzinach, gdy prąd jest tani, jeśli masz umowę dynamiczną. Pomagamy też przy innych inteligentnych sterowaniach światłem i urządzeniami. Więcej w <a href="/salderen-stopt-2027/">koniec salderowania w 2027: czego potrzebuje twoja skrzynka?</a></p>
 
 <h2>Jak <em>to robimy.</em></h2>
 <ol class="steps-list">
@@ -93,7 +93,7 @@ PAGE = {
         ("Co to jest równoważenie obciążenia?",
          "Równoważenie obciążenia sprawia, że ładowarka bierze mniej mocy, gdy inne urządzenia pobierają dużo prądu. Wtedy bezpiecznik główny nie wybija, a mocniejsze przyłącze często nie jest potrzebne."),
         ("Jaką ładowarkę wybrać?",
-         "To zależy od auta, przyłącza i tego, czy chcesz ładować inteligentnie, na przykład energią słoneczną po końcu salderowania w 2027. Zwróć uwagę na równoważenie obciążenia i wykrywanie upływu DC. Chętnie doradzimy."),
+         "To zależy od auta, przyłącza i tego, czy chcesz ładować inteligentnie, na przykład energią słoneczną, skoro salderowanie się skończyło. Zwróć uwagę na równoważenie obciążenia i wykrywanie upływu DC. Chętnie doradzimy."),
         ("Ile kosztuje montaż ładowarki?",
          "To zależy głównie od odległości między skrzynką a ładowarką, tego, przez co musi przejść kabel, czy jest miejsce na własny obwód, jakiej ochrony różnicowoprądowej wymaga ładowarka i czy chcesz równoważenie obciążenia. Wyślij zdjęcia skrzynki i miejsca, z odległością i typem ładowarki, a dostaniesz jasną cenę z góry."),
     ],

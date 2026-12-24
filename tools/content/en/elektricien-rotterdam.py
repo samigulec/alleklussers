@@ -3,7 +3,7 @@ PAGE = {
     "slug": "electrician-rotterdam",
     "short": "Electrician in Rotterdam",
     "title": "Electrician Rotterdam | AlleKlussers, available 24/7",
-    "desc": "Need an electrician in Rotterdam? Fault, fuse box, induction, lights or EV charger: message us with a photo. Insured, to NEN 1010, reply within 24 hours.",
+    "desc": "Need an electrician in Rotterdam? Call or message AlleKlussers, available 24/7. Clear price up front, insured professionals, work to NEN 1010.",
     "service": "Electrician",
     "say": "“Electrics in Rotterdam? We're just around the corner.”",
     "eyebrow": "Electrician in Rotterdam",

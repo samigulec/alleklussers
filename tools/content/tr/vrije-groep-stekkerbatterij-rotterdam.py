@@ -15,7 +15,7 @@ PAGE = {
 <h2>Neden <em>ayrı bir hat?</em></h2>
 <p>Fişli bir batarya normal bir priz üzerinden şarj olur ve elektriği geri verir. O priz çamaşır makinesi ya da fırın gibi başka cihazların da bulunduğu bir hattaysa, o hattın kabloları korunduğundan fazla akım taşımak zorunda kalabilir. Çünkü batarya akımı doğrudan hattın kendisine verir ve sayaç dolabındaki sigorta bu akımı görmez.</p>
 <p>Bu yüzden yalnızca bataryanın bağlı olduğu ayrı bir hat şiddetle önerilir. Bazı üreticiler bunu şart da koşar.</p>
-<p>Birçok kişi, net mahsuplaşma 1 Ocak 2027'de sona erdiği için fişli batarya alıyor: kendiniz depolayıp akşam kullandığınız güneş enerjisi o zaman daha değerli olur. <a href="/salderen-stopt-2027/">Net mahsuplaşmanın sona ermesinin</a> sayaç dolabınız için başka neler ifade ettiğini okuyun.</p>
+<p>Birçok kişi, net mahsuplaşma 1 Ocak 2027'de sona erdiği için fişli batarya alıyor: kendiniz depolayıp akşam kullandığınız güneş enerjisi artık daha değerli. <a href="/salderen-stopt-2027/">Net mahsuplaşmanın sona ermesinin</a> sayaç dolabınız için başka neler ifade ettiğini okuyun.</p>
 
 <h2>Biz <em>ne yapıyoruz?</em></h2>
 <ul class="checks">

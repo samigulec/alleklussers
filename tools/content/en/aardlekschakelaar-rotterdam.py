@@ -4,12 +4,12 @@ PAGE = {
     "short": "RCD (earth leakage switch)",
     "sub": "Keeps tripping, or due for replacement?",
     "title": "RCD keeps tripping in Rotterdam? | AlleKlussers",
-    "desc": "Does your RCD keep tripping in Rotterdam? How to find the circuit or appliance yourself. We measure the cause and fix it to the NEN 1010 standard.",
+    "desc": "Does your RCD keep tripping in Rotterdam? Call us, available 24/7. We measure where the current leaks and fix it to the NEN 1010 standard.",
     "service": "RCD fault and replacement",
     "say": "“I protect you. Sometimes a bit too eagerly.”",
     "eyebrow": "RCD",
     "h1": "RCD keeps <em>tripping?</em>",
-    "lede": "An RCD that trips is usually doing exactly its job: it detects current leaking away somewhere. With this step-by-step plan you can often find the circuit or appliance yourself. If not, we track it down for you.",
+    "lede": "Does your RCD keep tripping? We measure where the current is leaking and fix it safely. Call us, we are available 24/7. Want to have a look yourself first? This step-by-step plan helps.",
     "wa": "Hello AlleKlussers, my RCD keeps tripping. I'm sending a photo of my fuse box.",
     "body": """
 <h2>What does an <em>RCD do?</em></h2>

@@ -42,8 +42,8 @@ PAGE = {
 </ul>
 <div class="note-box"><p><strong>Source (in Dutch):</strong> <a href="https://lokaleregelgeving.overheid.nl/CVDR663334" target="_blank" rel="noopener noreferrer">EV charger implementation plan Barendrecht 2021</a> (municipality of Barendrecht, in force since 27 October 2021).</p></div>
 
-<h2>Solar panels <em>and 2027.</em></h2>
-<p>Do you have solar panels? From 1 January 2027 the Dutch net metering scheme ends: what you feed back can then no longer be offset against what you use. Using more power yourself when the sun shines then becomes more important, for example with smart charging of the car or a plug-in battery. For a plug-in battery we install a <a href="/vrije-groep-stekkerbatterij-rotterdam/">dedicated circuit</a>, so it is not on a circuit that is already full of other appliances. Also read what <a href="/salderen-stopt-2027/">the end of net metering</a> means for your meter cupboard.</p>
+<h2>Solar panels <em>without net metering.</em></h2>
+<p>Do you have solar panels? On 1 January 2027 the Dutch net metering scheme ended: what you feed back can no longer be offset against what you use. Using more power yourself when the sun shines is now more important, for example with smart charging of the car or a plug-in battery. For a plug-in battery we install a <a href="/vrije-groep-stekkerbatterij-rotterdam/">dedicated circuit</a>, so it is not on a circuit that is already full of other appliances. Also read what <a href="/salderen-stopt-2027/">the end of net metering</a> means for your meter cupboard.</p>
 
 <h2>Renting <em>or VvE?</em></h2>
 <p>If you rent, you can usually have work inside your own home, such as an extra socket or light, done yourself. For the fuse box, the wiring or a new circuit, talk to your landlord first. In an apartment building the owners' association (VvE) decides on shared parts, such as the hall lighting or EV chargers in the car park. For landlords and VvEs we have a <a href="/elektricien-verhuurders-vve-rotterdam/">separate page</a>.</p>
@@ -63,8 +63,8 @@ PAGE = {
          "Often yes, but it is set up for the appliances of that time. If you want to add induction, a dryer, a heat pump or an EV charger, an extra circuit is often needed, or a roomier box if there is no space left. Send a photo of your meter cupboard on WhatsApp and we will tell you what is needed."),
         ("Can you install an EV charger and a circuit for a plug-in battery at the same time?",
          "Yes. We first check whether your meter cupboard and connection can handle it and give the charger and the battery each their own circuit."),
-        ("What changes when net metering ends in 2027?",
-         "From 1 January 2027 you can no longer offset the power from your solar panels against what you use. It then pays more to use it yourself, for example by charging the car during the day or switching appliances on when the sun shines. For a plug-in battery we install a dedicated circuit."),
+        ("What has changed now that net metering has ended?",
+         "Since 1 January 2027 you can no longer offset the power from your solar panels against what you use. It now pays more to use it yourself, for example by charging the car during the day or switching appliances on when the sun shines. For a plug-in battery we install a dedicated circuit."),
         ("I live in the old village. What do you look out for?",
          "In older homes we first look at the wiring and the fuse box: how old is it, is everything earthed and are there RCDs? Then we discuss what is needed for your plans. You get a price up front."),
         ("Do you also work in Smitshoek and Rhoon?",

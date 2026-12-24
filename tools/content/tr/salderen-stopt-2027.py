@@ -3,17 +3,17 @@ PAGE = {
     "slug": "mahsuplasma-2027de-bitiyor",
     "short": "Mahsuplaşma 2027'de bitiyor",
     "title": "Mahsuplaşma 2027'de bitiyor: sayaç dolabınızda ne gerekir?",
-    "desc": "1 Ocak 2027'de mahsuplaşma (salderen) bitiyor. Güneş panelleri, sayaç dolabı, şarj istasyonu ve batarya için ne anlama geliyor? Bir elektrikçi anlatıyor.",
+    "desc": "Mahsuplaşma (salderen) 1 Ocak 2027'de bitti. Güneş panelleri, sayaç dolabı, şarj istasyonu ve batarya için ne anlama geliyor? Bir elektrikçi anlatıyor.",
     "eyebrow": "Açıklama",
     "wa": "Merhaba AlleKlussers, mahsuplaşmanın bitmesi ve sayaç dolabım hakkında bir sorum var: ",
     "h1": "Mahsuplaşma 2027'de bitiyor. <em>Şimdi ne olacak?</em>",
-    "lede": "1 Ocak 2027'den itibaren güneş elektriğinizi şebekeden çektiğinizle artık mahsup edemeyeceksiniz. Ne değişiyor ve kendi elektriğinizi daha çok kullanmanız için bir elektrikçi sayaç dolabınızda ne yapabilir?",
+    "lede": "1 Ocak 2027'den beri güneş elektriğinizi şebekeden çektiğinizle artık mahsup edemiyorsunuz. Ne değişti ve kendi elektriğinizi daha çok kullanmanız için bir elektrikçi sayaç dolabınızda ne yapabilir?",
     "body": """
-<p><em>Son güncelleme: 18 Kasım 2026.</em></p>
+<p><em>Son güncelleme: 1 Ocak 2027.</em></p>
 
-<h2>1 Ocak 2027'de <em>ne değişiyor?</em></h2>
+<h2>1 Ocak 2027'de <em>ne değişti?</em></h2>
 <ul class="checks">
-  <li>{check}<span><strong>Artık mahsup yok.</strong> 2027'ye kadar şebekeye verdiğiniz elektriği şebekeden çektiğiniz elektrikle mahsup edebilirsiniz. 1 Ocak 2027'den itibaren buna izin yok.</span></li>
+  <li>{check}<span><strong>Artık mahsup yok.</strong> 2027'ye kadar şebekeye verdiğiniz elektriği şebekeden çektiğiniz elektrikle mahsup edebiliyordunuz. 1 Ocak 2027'den beri buna izin yok.</span></li>
   <li>{check}<span><strong>Ama bir geri satış ücreti var.</strong> Şebekeye verdiğiniz elektrik için bir ücret alırsınız. 2030'a kadar bu ücret, vergisiz çıplak tedarik tarifesinin en az yüzde 50'si olmalıdır.</span></li>
   <li>{check}<span><strong>Geri verme maliyetleri hâlâ olabilir.</strong> Tedarikçiler yalnızca verilen elektriği işlemek için gerçekten yaptıkları masrafları alabilir. Denetimi ACM yapar.</span></li>
   <li>{check}<span><strong>Güneş panelleri yine kârlı.</strong> Hollanda hükümetine göre güneş panelleri ortalama 25 yıl dayanır ve mahsuplaşma bittikten sonra da bu sürenin çok öncesinde kendini amorti eder.</span></li>
@@ -51,8 +51,8 @@ PAGE = {
 """,
     "faq": [
         ("Mahsuplaşma düzenlemesi ne zaman bitiyor?",
-         "1 Ocak 2027'de. O tarihten itibaren şebekeye verdiğiniz elektriği şebekeden çektiğinizle artık mahsup edemezsiniz. Ama bir geri satış ücreti alırsınız."),
-        ("2027'den sonra geri satış ücreti ne kadar olacak?",
+         "1 Ocak 2027'de. O tarihten beri şebekeye verdiğiniz elektriği şebekeden çektiğinizle artık mahsup edemezsiniz. Ama bir geri satış ücreti alırsınız."),
+        ("Geri satış ücreti şimdi ne kadar?",
          "Bunu enerji tedarikçiniz belirler. Hollanda hükümetine göre ücret 2030'a kadar vergisiz çıplak tedarik tarifesinin en az yüzde 50'si olmalıdır."),
         ("Güneş panellerimi kapatmalı mıyım?",
          "Hayır. Kendiniz kullandığınız elektriği satın almanız gerekmez. Milieu Centraal'e göre kendi güneş elektriğiniz, satın alınan elektrikten yaklaşık dört kat daha ucuzdur."),

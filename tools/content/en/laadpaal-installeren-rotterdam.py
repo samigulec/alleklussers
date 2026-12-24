@@ -4,7 +4,7 @@ PAGE = {
     "short": "Installing an EV charger",
     "sub": "An EV charger at home, on its own circuit.",
     "title": "EV charger installation Rotterdam | Charge at home | AlleKlussers",
-    "desc": "EV charger at home in Rotterdam? Dedicated circuit with the right RCD, single or three-phase, smart charging. No driveway? No cable across the pavement.",
+    "desc": "EV charger at home in Rotterdam? We install the dedicated circuit with the right RCD, single or three-phase. Price up front, reply within 24 hours.",
     "service": "Installing an EV charger",
     "say": "“Charging at home? I'll connect it.”",
     "eyebrow": "EV chargers and smart electrics",
@@ -57,14 +57,14 @@ PAGE = {
   <li>{check}<span><strong>Room in the fuse box.</strong> If there is room for a dedicated circuit, it is a small change. If the box is full or old, it first needs extending or replacing. The ANWB also says this depends on the age and type of meter cupboard.</span></li>
   <li>{check}<span><strong>The type of RCD protection.</strong> If the charger itself has DC leakage detection, an ordinary RCBO is often enough. Without that detection a type B RCD is needed, and that is more expensive.</span></li>
   <li>{check}<span><strong>Single-phase or three-phase.</strong> If you already have three-phase, the charger can usually go straight onto it. If the connection still needs upgrading, the grid operator's costs and waiting time are added. With load balancing that is often not needed.</span></li>
-  <li>{check}<span><strong>Load balancing and smart charging.</strong> A current clamp or link to the smart meter is extra work, but often saves you from upgrading. After net metering ends in 2027, smart charging on solar power also makes it more attractive.</span></li>
+  <li>{check}<span><strong>Load balancing and smart charging.</strong> A current clamp or link to the smart meter is extra work, but often saves you from upgrading. Now that net metering has ended, smart charging on solar power also makes it more attractive.</span></li>
   <li>{check}<span><strong>VvE or car park.</strong> If the cable runs through shared space, arrangements with the VvE are needed and the route is often longer.</span></li>
 </ul>
 <p>If you buy the charger yourself, we install it; if you do not have one yet, we advise what suits your car and meter cupboard. In the price up front you see separately what the circuit in the meter cupboard, the cable and the mounting and set-up cost.</p>
 <div class="note-box"><p><strong>A quick price?</strong> Send on WhatsApp a photo of the open meter cupboard, a photo of where the charger goes, roughly how many metres that is from the meter cupboard and which make and model of charger you have or want. You get a reply within 24 hours.</p></div>
 
-<h2>Smart charging <em>and solar panels after 2027.</em></h2>
-<p>On 1 January 2027 the Dutch net metering scheme ends (<a href="https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>, in Dutch). Solar power that you feed back can then no longer be offset against the power you use in the evening. So it becomes more attractive to use your own solar power directly, for example by charging during the day when the panels are producing. With a smart charger you can set that up, or charge at the hours when power is cheap if you have a dynamic contract. We also help with other smart switching for lights and appliances. More explanation in <a href="/salderen-stopt-2027/">net metering ends in 2027: what does your meter cupboard need?</a></p>
+<h2>Smart charging <em>and solar panels without net metering.</em></h2>
+<p>On 1 January 2027 the Dutch net metering scheme ended (<a href="https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>, in Dutch). Solar power that you feed back can no longer be offset against the power you use in the evening. So it is more attractive to use your own solar power directly, for example by charging during the day when the panels are producing. With a smart charger you can set that up, or charge at the hours when power is cheap if you have a dynamic contract. We also help with other smart switching for lights and appliances. More explanation in <a href="/salderen-stopt-2027/">net metering ends in 2027: what does your meter cupboard need?</a></p>
 
 <h2>How we <em>go about it.</em></h2>
 <ol class="steps-list">
@@ -93,7 +93,7 @@ PAGE = {
         ("What is load balancing?",
          "Load balancing makes the charger use less power when other appliances draw a lot. That way your main fuse does not trip, and a heavier connection is often not needed."),
         ("Which charger should I choose?",
-         "That depends on your car, your connection and whether you want to charge smartly, for example on solar power after net metering ends in 2027. Look for load balancing and DC leakage detection. We are happy to advise you."),
+         "That depends on your car, your connection and whether you want to charge smartly, for example on solar power now that net metering has ended. Look for load balancing and DC leakage detection. We are happy to advise you."),
         ("What does installing an EV charger cost?",
          "That depends mainly on the distance between the meter cupboard and the charger, what the cable has to go through, whether there is room for a dedicated circuit, which RCD protection the charger needs and whether you want load balancing. Send photos of the meter cupboard and the spot, with the distance and the type of charger, and you will get a clear price up front."),
     ],

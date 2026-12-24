@@ -2,19 +2,19 @@ PAGE = {
     "nl_slug": "thuisbatterij-aansluiten-rotterdam",
     "slug": "skrzynka-pod-magazyn-energii-rotterdam",
     "short": "Skrzynka pod magazyn energii",
-    "sub": "Własny obwód i skrzynka gotowa na 2027.",
+    "sub": "Własny obwód, zabezpieczenie i kabel do magazynu energii.",
     "title": "Skrzynka gotowa pod magazyn energii Rotterdam | AlleKlussers",
-    "desc": "Magazyn energii w Rotterdamie? 1 stycznia 2027 kończy się salderowanie. Przygotujemy twoją skrzynkę: własny obwód, ochrona różnicowoprądowa i kabel do magazynu.",
+    "desc": "Magazyn energii w Rotterdamie? Przygotujemy twoją skrzynkę: własny obwód, zabezpieczenie i kabel. Jasna cena z góry, odpowiedź w 24 godziny.",
     "service": "Przygotowanie skrzynki pod domowy magazyn energii",
     "say": "„Chcesz magazynować energię słońca? Przygotuję skrzynkę.”",
     "eyebrow": "Magazyn energii i skrzynka",
     "h1": "Skrzynka gotowa pod twój <em>magazyn energii.</em>",
-    "lede": "1 stycznia 2027 kończy się holenderskie salderowanie (salderen). Z domowym magazynem energii zużywasz więcej własnej energii słonecznej. Dbamy o to, żeby twoja skrzynka była na to gotowa: własny obwód, właściwe zabezpieczenie i kabel do miejsca magazynu.",
+    "lede": "Kupujesz domowy magazyn energii? Przygotujemy twoją skrzynkę: własny obwód, właściwe zabezpieczenie i kabel do miejsca magazynu. Dzięki temu dostawca może podłączyć magazyn. Jasną cenę poznasz z góry.",
     "wa": "Cześć AlleKlussers, chciałbym przygotować skrzynkę pod domowy magazyn energii. Wysyłam zdjęcie mojej skrzynki elektrycznej.",
     "body": """
 <h2>Dlaczego magazyn energii <em>teraz?</em></h2>
-<p>Do 31 grudnia 2026 włącznie możesz jeszcze rozliczać prąd oddawany przez panele z prądem pobieranym z sieci. Od 1 stycznia 2027 to już nie będzie możliwe. Dostaniesz wtedy tylko wynagrodzenie za oddany prąd, a jest ono zwykle niższe niż to, co płacisz za prąd. Energia słoneczna, którą zużyjesz sam, staje się więc więcej warta.</p>
-<p>Domowy magazyn gromadzi w dzień twoją energię słoneczną, żebyś wieczorem mógł ją sam zużyć. Czy to się opłaca, zależy od twoich paneli i zużycia. Najpierw więc dobrze to przelicz, ewentualnie ze swoim dostawcą.</p>
+<p>Od 1 stycznia 2027 nie możesz już rozliczać prądu oddawanego przez panele z prądem pobieranym z sieci. Dostajesz tylko wynagrodzenie za oddany prąd, a jest ono zwykle niższe niż to, co płacisz za prąd. Energia słoneczna, którą zużyjesz sam, jest więc więcej warta.</p>
+<p>Domowy magazyn gromadzi w dzień twoją energię słoneczną, żebyś wieczorem mógł ją sam zużyć. Zrobimy do niego własny obwód i okablowanie, w Rotterdamie i okolicach. Czy magazyn się opłaca, zależy od twoich paneli i zużycia; najpierw dobrze to przelicz, ewentualnie ze swoim dostawcą.</p>
 
 <h2>Magazyn na wtyczkę <em>czy stały?</em></h2>
 <ul class="checks">
@@ -30,12 +30,12 @@ PAGE = {
   <li>{check}<span><strong>Uzgadniamy z dostawcą,</strong> żeby obwód, zabezpieczenie i kabel pasowały do wybranego magazynu i falownika.</span></li>
 </ul>
 
-<div class="note-box"><p><strong>Tłok przed 2027.</strong> Wiele osób chce załatwić magazyn przed 1 stycznia 2027. Zaplanuj więc na czas, a unikniesz czekania.</p></div>
+<div class="note-box"><p><strong>Najpierw skrzynka, potem magazyn.</strong> Załatw własny obwód, zanim przyjedzie magazyn. Wtedy dostawca od razu go podłączy.</p></div>
 
 <p>Rozdzielnicę trzeba najpierw wymienić albo rozbudować? Przeczytaj więcej o <a href="/groepenkast-vervangen-rotterdam/">wymianie rozdzielnicy w Rotterdamie</a>. Nie wiesz jeszcze, czy magazyn się opłaca? Przeczytaj najpierw, <a href="/salderen-stopt-2027/">co oznacza koniec salderowania</a>.</p>
 """,
     "faq": [
-        ("Czy po 2027 potrzebuję domowego magazynu energii?",
+        ("Czy potrzebuję domowego magazynu energii, skoro salderowanie się skończyło?",
          "Niekoniecznie. To zależy od tego, ile energii słonecznej oddajesz i kiedy zużywasz prąd. Kto dużo oddaje i wieczorem dużo zużywa, ma z niego więcej. Dobrze to przelicz przed zakupem."),
         ("Mogę sam podłączyć magazyn na wtyczkę?",
          "Tak, magazyn na wtyczkę sam wkładasz do gniazdka. Uważaj jednak, żeby obwód nie był przeciążony. W razie wątpliwości sprawdzimy twój obwód."),

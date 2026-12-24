@@ -4,7 +4,7 @@ PAGE = {
     "short": "Connecting a perilex socket",
     "sub": "Fitting or moving a perilex socket, or a plug on the hob.",
     "title": "Perilex connection or moving it, Rotterdam | AlleKlussers",
-    "desc": "Perilex connection in Rotterdam: a new perilex socket, moving it for a new kitchen or kitchen island, a plug on the hob. Price up front.",
+    "desc": "Perilex socket connected or moved in Rotterdam? Send us a photo: clear price up front, reply within 24 hours. Also for a new kitchen.",
     "service": "Fitting, moving and connecting a perilex socket",
     "say": "“Five holes, one good connection.”",
     "eyebrow": "Perilex",

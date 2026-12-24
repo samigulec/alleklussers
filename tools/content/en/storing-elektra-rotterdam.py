@@ -4,12 +4,12 @@ PAGE = {
     "short": "Fixing faults",
     "sub": "Power cuts and an RCD that keeps tripping.",
     "title": "Electrical fault Rotterdam | Power out? AlleKlussers",
-    "desc": "Power out in Rotterdam? How to tell whether it is the grid or your fuse box, what you can check yourself and when to message us. Available 24/7.",
+    "desc": "Power out or an electrical fault in Rotterdam? Call 06 8548 4000, available 24/7. We find the cause in your fuse box and fix it safely.",
     "service": "Fixing an electrical fault",
     "say": "“Power out? We're available 24/7.”",
     "eyebrow": "Faults and emergencies",
     "h1": "Electrical fault or power cut in <em>Rotterdam?</em>",
-    "lede": "Has the power gone off, or does something keep tripping in the fuse box? With the steps below you can tell in a few minutes whether the problem is in your home or in the grid. If it is in your home, we find the cause and fix it safely.",
+    "lede": "Has the power gone off, or does something keep tripping in the fuse box? Call us, we are available 24/7. We find the cause and fix it safely. Want to have a look yourself first? Follow the steps below.",
     "wa": "Hello AlleKlussers, I have an electrical fault. I'm sending a photo of my fuse box. What's happening: ",
     "body": """
 <div class="note-box"><p><strong>Do you smell burning, see smoke or sparks, or does the meter cupboard feel warm?</strong> Switch off the main switch in the meter cupboard if it is safe to do so, and call 112 straight away if there is danger. If water gets into or near the meter cupboard, do not touch anything.</p></div>

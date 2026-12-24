@@ -3,17 +3,17 @@ PAGE = {
     "slug": "koniec-salderowania-2027",
     "short": "Koniec salderowania w 2027",
     "title": "Koniec salderowania w 2027: czego potrzebuje twoja skrzynka?",
-    "desc": "1 stycznia 2027 kończy się holenderskie salderowanie. Co to oznacza dla paneli, skrzynki, ładowarki i magazynu energii? Wyjaśnia elektryk.",
+    "desc": "Holenderskie salderowanie skończyło się 1 stycznia 2027. Co to oznacza dla paneli, skrzynki, ładowarki i magazynu energii? Wyjaśnia elektryk.",
     "eyebrow": "Wyjaśnienie",
     "h1": "Salderowanie kończy się w 2027. <em>Co teraz?</em>",
-    "lede": "Od 1 stycznia 2027 nie rozliczysz już energii słonecznej z tym, co pobierasz z sieci. Co się zmienia i co elektryk może zrobić w twojej skrzynce, żebyś zużywał więcej własnego prądu?",
+    "lede": "Od 1 stycznia 2027 nie rozliczysz już energii słonecznej z tym, co pobierasz z sieci. Co się zmieniło i co elektryk może zrobić w twojej skrzynce, żebyś zużywał więcej własnego prądu?",
     "wa": "Cześć AlleKlussers, mam pytanie o koniec salderowania i moją skrzynkę: ",
     "body": """
-<p><em>Ostatnia aktualizacja: 18 listopada 2026.</em></p>
+<p><em>Ostatnia aktualizacja: 1 stycznia 2027.</em></p>
 
-<h2>Co się zmienia <em>1 stycznia 2027?</em></h2>
+<h2>Co się zmieniło <em>1 stycznia 2027?</em></h2>
 <ul class="checks">
-  <li>{check}<span><strong>Koniec rozliczania.</strong> Do 2027 roku możesz rozliczać prąd oddany do sieci z prądem pobranym (salderen). Od 1 stycznia 2027 nie będzie to już dozwolone.</span></li>
+  <li>{check}<span><strong>Koniec rozliczania.</strong> Do 2027 roku można było rozliczać prąd oddany do sieci z prądem pobranym (salderen). Od 1 stycznia 2027 nie jest to już dozwolone.</span></li>
   <li>{check}<span><strong>Za to wynagrodzenie za oddany prąd.</strong> Dostajesz zapłatę za prąd, który oddajesz. Do 2030 roku musi ona wynosić co najmniej 50 procent gołej stawki za dostawę.</span></li>
   <li>{check}<span><strong>Opłaty za oddawanie są nadal możliwe.</strong> Dostawcy mogą naliczać tylko koszty, które naprawdę ponoszą na obsługę oddanego prądu. Nadzoruje to holenderski regulator ACM.</span></li>
   <li>{check}<span><strong>Panele nadal się opłacają.</strong> Według holenderskiego rządu panele działają średnio 25 lat i zwracają się na długo przed tym czasem, także po końcu salderowania.</span></li>
@@ -52,7 +52,7 @@ PAGE = {
     "faq": [
         ("Kiedy kończy się salderowanie?",
          "1 stycznia 2027. Od tego dnia nie możesz już rozliczać oddanego prądu z prądem pobranym z sieci. Dostajesz za to wynagrodzenie za oddany prąd."),
-        ("Ile wyniesie wynagrodzenie za oddany prąd po 2027?",
+        ("Ile teraz wynosi wynagrodzenie za oddany prąd?",
          "Decyduje o tym twój dostawca energii. Według holenderskiego rządu do 2030 roku musi ono wynosić co najmniej 50 procent gołej stawki za dostawę."),
         ("Czy powinienem wyłączyć panele?",
          "Nie. Prądu, który zużywasz sam, nie musisz kupować. Według Milieu Centraal twoja energia słoneczna jest około cztery razy tańsza niż kupowana."),

@@ -4,7 +4,7 @@ PAGE = {
     "short": "Elektroprüfung",
     "sub": "Prüfung beim Kauf, bei Vermietung oder nach einem Umbau.",
     "title": "Prüfung der Elektroinstallation Rotterdam | AlleKlussers",
-    "desc": "Elektroprüfung in Rotterdam: beim Kauf, Verkauf oder bei Vermietung, nach einem Umbau oder mit Solaranlage. Wir messen nach und beraten klar.",
+    "desc": "Elektroprüfung in Rotterdam? Wir prüfen und messen Ihre Installation bei Kauf, Vermietung oder Solaranlage. Preis vorab, Antwort in 24 Stunden.",
     "service": "Prüfung von Elektroinstallationen",
     "say": "„Sicher oder nicht? Ich finde es heraus.“",
     "eyebrow": "Prüfung und Sicherheit",

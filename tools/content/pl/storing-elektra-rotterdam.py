@@ -4,12 +4,12 @@ PAGE = {
     "short": "Usuwanie awarii",
     "sub": "Brak prądu i różnicówka, która ciągle wybija.",
     "title": "Awaria prądu Rotterdam | Nie ma prądu? AlleKlussers",
-    "desc": "Nie ma prądu w Rotterdamie? Sprawdź, czy to sieć, czy twoja rozdzielnica, co możesz zrobić sam i kiedy do nas napisać. Jesteśmy dostępni 24/7.",
+    "desc": "Nie ma prądu albo awaria w Rotterdamie? Zadzwoń: 06 8548 4000, dostępni 24/7. Znajdziemy przyczynę w rozdzielnicy i bezpiecznie ją usuniemy.",
     "service": "Usuwanie awarii elektrycznej",
     "say": "„Nie ma prądu? Jesteśmy dostępni 24/7.”",
     "eyebrow": "Awarie i pilne sprawy",
     "h1": "Awaria albo brak prądu w <em>Rotterdamie?</em>",
-    "lede": "Zgasł prąd albo w skrzynce coś ciągle wybija? Dzięki krokom poniżej w kilka minut sprawdzisz, czy problem jest u ciebie, czy w sieci. Jeśli u ciebie, znajdziemy przyczynę i bezpiecznie ją usuniemy.",
+    "lede": "Zgasł prąd albo w skrzynce coś ciągle wybija? Zadzwoń, jesteśmy dostępni 24/7. Znajdziemy przyczynę i bezpiecznie ją usuniemy. Chcesz najpierw sprawdzić sam? Zrób kroki poniżej.",
     "wa": "Cześć AlleKlussers, mam awarię elektryki. Wysyłam zdjęcie mojej rozdzielnicy. Co się dzieje: ",
     "body": """
 <div class="note-box"><p><strong>Czujesz swąd spalenizny, widzisz dym albo iskry, albo skrzynka elektryczna jest ciepła?</strong> Wyłącz wyłącznik główny w skrzynce, jeśli możesz to zrobić bezpiecznie, a w razie zagrożenia od razu dzwoń pod 112. Jeśli do skrzynki albo obok niej dostaje się woda, niczego nie dotykaj.</p></div>

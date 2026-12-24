@@ -4,7 +4,7 @@ PAGE = {
     "short": "Rozbudowa rozdzielnicy",
     "sub": "Dodatkowy obwód albo różnicówka, pod suszarkę, indukcję albo ładowarkę EV.",
     "title": "Rozbudowa rozdzielnicy Rotterdam | Dodatkowy obwód | AlleKlussers",
-    "desc": "Rozbudowa rozdzielnicy w Rotterdamie: dodatkowy obwód, wyłącznik różnicowo-nadprądowy albo nowy rząd w skrzynce. Najpierw sprawdzamy, czy się zmieści.",
+    "desc": "Rozbudowa rozdzielnicy w Rotterdamie? Wyślij zdjęcie: jasna cena z góry, odpowiedź w 24 godziny. Dodatkowy obwód albo cały nowy rząd.",
     "service": "Rozbudowa rozdzielnicy i dodatkowy obwód",
     "say": "„Brakuje jednego obwodu? Dołożę.”",
     "eyebrow": "Dodatkowy obwód",
@@ -24,7 +24,7 @@ PAGE = {
   <li>{check}<span><strong>Klimatyzacja albo pompa ciepła:</strong> własny obwód, żeby reszta domu nie gasła, gdy urządzenie się uruchamia. Zobacz <a href="/warmtepomp-aansluiten-rotterdam/">podłączenie pompy ciepła do skrzynki</a>.</span></li>
   <li>{check}<span><strong>Panele na podczerwień:</strong> ogrzewanie, które działa godzinami. Jeden mały panel często zmieści się na istniejącym obwodzie, kilka paneli lepiej dać na osobny obwód. Zobacz <a href="/infraroodpanelen-aansluiten-rotterdam/">podłączenie paneli na podczerwień</a>.</span></li>
   <li>{check}<span><strong><a href="/laadpaal-installeren-rotterdam/">Ładowarka EV</a>:</strong> zawsze własny obwód z odpowiednią ochroną różnicowoprądową.</span></li>
-  <li>{check}<span><strong>Falownik paneli słonecznych albo magazynu energii:</strong> od 2017 roku zawsze własny obwód. Ponieważ 1 stycznia 2027 kończy się salderowanie (net metering), w dzień często działa naraz więcej urządzeń; przeczytaj, co <a href="/salderen-stopt-2027/">koniec salderowania</a> oznacza dla twojej rozdzielnicy.</span></li>
+  <li>{check}<span><strong>Falownik paneli słonecznych albo magazynu energii:</strong> od 2017 roku zawsze własny obwód. Odkąd skończyło się salderowanie (net metering), w dzień często działa naraz więcej urządzeń; przeczytaj, co <a href="/salderen-stopt-2027/">koniec salderowania</a> oznacza dla twojej rozdzielnicy.</span></li>
   <li>{check}<span><strong>Magazyn energii na wtyczkę:</strong> osobny obwód, na którym jest tylko magazyn. Zobacz <a href="/vrije-groep-stekkerbatterij-rotterdam/">osobny obwód dla magazynu na wtyczkę</a>.</span></li>
   <li>{check}<span><strong>Nowe pomieszczenie:</strong> dobudówka, pokój na poddaszu albo domek w ogrodzie dostaje własne obwody, a nie ‚jeszcze jedno gniazdko’ na obwodzie, który już jest pełny.</span></li>
 </ul>

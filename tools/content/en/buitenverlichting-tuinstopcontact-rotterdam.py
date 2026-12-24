@@ -4,7 +4,7 @@ PAGE = {
     "short": "Outdoor lighting and garden socket",
     "sub": "Light by the door and in the garden, power outdoors and in the shed.",
     "title": "Outdoor lighting and garden socket Rotterdam | AlleKlussers",
-    "desc": "An outdoor light, garden lighting or a socket in the garden or on the balcony in Rotterdam? Watertight, RCD-protected and to NEN 1010. Price up front.",
+    "desc": "Outdoor lighting or a garden socket in Rotterdam? Installed watertight and with RCD protection. Clear price up front, reply within 24 hours.",
     "service": "Installing outdoor lighting and a garden socket",
     "say": "“Dark outside? I'll switch the garden on.”",
     "eyebrow": "Outdoor lighting and garden",

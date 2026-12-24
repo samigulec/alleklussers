@@ -4,7 +4,7 @@ PAGE = {
     "short": "Şarj istasyonu kurulumu",
     "sub": "Evinizin yanında, kendi hattında bir şarj istasyonu.",
     "title": "Rotterdam'da şarj istasyonu kurulumu | Evde şarj | AlleKlussers",
-    "desc": "Rotterdam'da evde şarj istasyonu: doğru kaçak akım korumalı ayrı hat, tek ya da üç faz, akıllı şarj. Garaj yolu yoksa kaldırımdan kablo olmaz. Önceden fiyat.",
+    "desc": "Rotterdam'da evde şarj istasyonu mu? Doğru kaçak akım korumalı ayrı hattı döşeriz, tek ya da üç faz. Önceden net fiyat, 24 saat içinde yanıt.",
     "service": "Şarj istasyonu kurulumu",
     "say": "“Evde şarj mı? Ben bağlarım.”",
     "eyebrow": "Şarj istasyonları ve akıllı elektrik",
@@ -57,14 +57,14 @@ PAGE = {
   <li>{check}<span><strong>Sigorta panosunda yer.</strong> Kendi hattı için yer varsa küçük bir değişikliktir. Pano dolu ya da eskiyse önce genişletilmesi ya da değiştirilmesi gerekir. ANWB'ye göre de bu sayaç dolabının yaşına ve türüne bağlıdır.</span></li>
   <li>{check}<span><strong>Kaçak akım korumasının türü.</strong> Şarj istasyonunun kendisinde DC kaçak akım algılama varsa normal bir kaçak akım otomatiği çoğu zaman yeterlidir. Bu algılama yoksa B tipi bir kaçak akım rölesi gerekir ve o daha pahalıdır.</span></li>
   <li>{check}<span><strong>Tek faz ya da üç faz.</strong> Zaten üç fazınız varsa şarj istasyonu genellikle doğrudan buna bağlanabilir. Bağlantının hâlâ güçlendirilmesi gerekiyorsa şebeke işletmecisinin maliyetleri ve bekleme süresi eklenir. Yük dengelemeyle çoğu zaman gerekmez.</span></li>
-  <li>{check}<span><strong>Yük dengeleme ve akıllı şarj.</strong> Bir ölçüm kıskacı ya da akıllı sayaçla bağlantı ek iştir, ama çoğu zaman güçlendirme gereğini önler. 2027'de net mahsuplaşma sona erdikten sonra güneş enerjisiyle akıllı şarj da daha cazip hâle gelir.</span></li>
+  <li>{check}<span><strong>Yük dengeleme ve akıllı şarj.</strong> Bir ölçüm kıskacı ya da akıllı sayaçla bağlantı ek iştir, ama çoğu zaman güçlendirme gereğini önler. Net mahsuplaşma sona erdiği için güneş enerjisiyle akıllı şarj da daha cazip.</span></li>
   <li>{check}<span><strong>Site yönetimi ya da otopark.</strong> Kablo ortak alanlardan geçiyorsa site yönetimiyle anlaşmalar gerekir ve güzergâh çoğu zaman daha uzundur.</span></li>
 </ul>
 <p>Şarj istasyonunu kendiniz alırsanız biz kurarız; henüz yoksa aracınıza ve sayaç dolabınıza neyin uyduğu konusunda tavsiye veririz. Önceden aldığınız fiyatta sayaç dolabındaki hattı, kabloyu ve montaj ile ayarı ayrı ayrı görürsünüz.</p>
 <div class="note-box"><p><strong>Hızlıca fiyat mı istiyorsunuz?</strong> WhatsApp'tan açık sayaç dolabının bir fotoğrafını, şarj istasyonunun yerinin bir fotoğrafını, oranın sayaç dolabından yaklaşık kaç metre uzakta olduğunu ve sahip olduğunuz ya da istediğiniz şarj istasyonunun marka ve modelini gönderin. 24 saat içinde yanıt alırsınız.</p></div>
 
-<h2>2027'den sonra akıllı şarj <em>ve güneş panelleri.</em></h2>
-<p>1 Ocak 2027'de net mahsuplaşma düzenlemesi sona eriyor (<a href="https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>). Şebekeye verdiğiniz güneş enerjisini o zaman akşam kullandığınız elektrikten düşemezsiniz. Yani kendi güneş enerjinizi doğrudan kullanmak, örneğin paneller üretirken gündüz şarj etmek, daha cazip hâle gelir. Akıllı bir şarj istasyonuyla bunu ayarlayabilir ya da dinamik bir sözleşmeniz varsa elektriğin ucuz olduğu saatlerde şarj edebilirsiniz. Işık ve cihazlar için başka akıllı bağlantılarda da yardımcı oluyoruz. Daha fazla açıklama <a href="/salderen-stopt-2027/">2027'de net mahsuplaşma bitiyor: sayaç dolabınızda neler gerekli?</a> sayfasında.</p>
+<h2>Akıllı şarj <em>ve mahsuplaşma olmadan güneş panelleri.</em></h2>
+<p>1 Ocak 2027'de net mahsuplaşma düzenlemesi sona erdi (<a href="https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>). Şebekeye verdiğiniz güneş enerjisini akşam kullandığınız elektrikten artık düşemezsiniz. Yani kendi güneş enerjinizi doğrudan kullanmak, örneğin paneller üretirken gündüz şarj etmek, artık daha cazip. Akıllı bir şarj istasyonuyla bunu ayarlayabilir ya da dinamik bir sözleşmeniz varsa elektriğin ucuz olduğu saatlerde şarj edebilirsiniz. Işık ve cihazlar için başka akıllı bağlantılarda da yardımcı oluyoruz. Daha fazla açıklama <a href="/salderen-stopt-2027/">2027'de net mahsuplaşma bitiyor: sayaç dolabınızda neler gerekli?</a> sayfasında.</p>
 
 <h2>İşi <em>nasıl yapıyoruz?</em></h2>
 <ol class="steps-list">
@@ -93,7 +93,7 @@ PAGE = {
         ("Yük dengeleme nedir?",
          "Yük dengeleme, diğer cihazlar çok akım çektiğinde şarj istasyonunun daha az güç kullanmasını sağlar. Böylece ana sigortanız atmaz ve daha güçlü bir bağlantıya çoğu zaman gerek kalmaz."),
         ("Hangi şarj istasyonunu seçmeliyim?",
-         "Aracınıza, bağlantınıza ve örneğin 2027'de net mahsuplaşma sona erdikten sonra güneş enerjisiyle akıllı şarj etmek isteyip istemediğinize bağlıdır. Yük dengelemeye ve DC kaçak akım algılamaya dikkat edin. Size memnuniyetle tavsiye veririz."),
+         "Aracınıza, bağlantınıza ve örneğin net mahsuplaşma sona erdiğine göre güneş enerjisiyle akıllı şarj etmek isteyip istemediğinize bağlıdır. Yük dengelemeye ve DC kaçak akım algılamaya dikkat edin. Size memnuniyetle tavsiye veririz."),
         ("Bir şarj istasyonu kurdurmak ne kadar tutar?",
          "Büyük ölçüde sayaç dolabı ile şarj istasyonu arasındaki mesafeye, kablonun nereden geçeceğine, kendi hattı için yer olup olmadığına, şarj istasyonunun hangi kaçak akım korumasını gerektirdiğine ve yük dengeleme isteyip istemediğinize bağlıdır. Sayaç dolabının ve yerin fotoğraflarını mesafe ve şarj istasyonu modeliyle birlikte gönderin, önceden net bir fiyat alırsınız."),
     ],

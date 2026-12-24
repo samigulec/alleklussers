@@ -4,7 +4,7 @@ PAGE = {
     "short": "Upgrading your connection",
     "sub": "From single-phase to three-phase, or smart on your current connection.",
     "title": "Upgrade your connection Rotterdam | 1 to 3-phase | AlleKlussers",
-    "desc": "Upgrading your connection in Rotterdam? First check whether it is needed. We prepare your meter cupboard for three-phase or make it all fit your current one.",
+    "desc": "Upgrading to three-phase in Rotterdam? We work out what you need and get your meter cupboard ready. Clear price up front, reply within 24 hours.",
     "service": "Upgrading the connection and preparing the meter cupboard for three-phase",
     "say": "“Calculate first, upgrade later.”",
     "eyebrow": "Upgrading the connection",
@@ -33,7 +33,7 @@ PAGE = {
 </ul>
 <p>On 1x35A these appliances often fit together, if the EV charger and possibly the heat pump scale back when the house needs a lot of power. On 1x25A, induction, a heat pump and an electric car together are usually only feasible with that kind of smart limiting.</p>
 
-<div class="note-box"><p><strong>Solar panels and 2027.</strong> Do you want to use more of your own solar power after net metering (salderen) ends on 1 January 2027, with an EV charger, heat pump or battery? Then spreading use smartly over the day, for example charging when the sun shines, is often an alternative to upgrading. Read what <a href="/salderen-stopt-2027/">the end of net metering</a> means for your meter cupboard.</p></div>
+<div class="note-box"><p><strong>Solar panels without net metering.</strong> Do you want to use more of your own solar power now that net metering (salderen) ended on 1 January 2027, with an EV charger, heat pump or battery? Then spreading use smartly over the day, for example charging when the sun shines, is often an alternative to upgrading. Read what <a href="/salderen-stopt-2027/">the end of net metering</a> means for your meter cupboard.</p></div>
 
 <h2>When three-phase <em>does make sense.</em></h2>
 <ul class="checks">

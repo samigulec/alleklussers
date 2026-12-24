@@ -42,8 +42,8 @@ PAGE = {
 </ul>
 <div class="note-box"><p><strong>Źródło (po niderlandzku):</strong> <a href="https://lokaleregelgeving.overheid.nl/CVDR663334" target="_blank" rel="noopener noreferrer">Plan wdrożenia ładowarek Barendrecht 2021</a> (gmina Barendrecht, obowiązuje od 27 października 2021).</p></div>
 
-<h2>Panele słoneczne <em>i 2027.</em></h2>
-<p>Masz panele słoneczne? Od 1 stycznia 2027 kończy się holenderskie salderowanie: tego, co oddajesz, nie rozliczysz już z tym, co pobierasz. Bardziej liczy się wtedy zużywanie prądu samemu, gdy świeci słońce, na przykład przez inteligentne ładowanie auta albo magazyn na wtyczkę. Do magazynu na wtyczkę kładziemy <a href="/vrije-groep-stekkerbatterij-rotterdam/">osobny obwód</a>, żeby nie wisiał na obwodzie pełnym innych urządzeń. Przeczytaj też, co <a href="/salderen-stopt-2027/">koniec salderowania</a> oznacza dla twojej skrzynki.</p>
+<h2>Panele słoneczne <em>bez salderowania.</em></h2>
+<p>Masz panele słoneczne? 1 stycznia 2027 skończyło się holenderskie salderowanie: tego, co oddajesz, nie rozliczysz już z tym, co pobierasz. Bardziej liczy się teraz zużywanie prądu samemu, gdy świeci słońce, na przykład przez inteligentne ładowanie auta albo magazyn na wtyczkę. Do magazynu na wtyczkę kładziemy <a href="/vrije-groep-stekkerbatterij-rotterdam/">osobny obwód</a>, żeby nie wisiał na obwodzie pełnym innych urządzeń. Przeczytaj też, co <a href="/salderen-stopt-2027/">koniec salderowania</a> oznacza dla twojej skrzynki.</p>
 
 <h2>Najem <em>czy VvE?</em></h2>
 <p>Jeśli wynajmujesz, prace w swoim mieszkaniu, jak dodatkowe gniazdko albo lampę, zwykle możesz zlecić sam. W sprawie rozdzielnicy, okablowania albo nowego obwodu najpierw porozmawiaj z właścicielem. W budynku mieszkalnym o częściach wspólnych, jak oświetlenie korytarza czy ładowarki w garażu, decyduje wspólnota (VvE). Dla wynajmujących i VvE mamy <a href="/elektricien-verhuurders-vve-rotterdam/">osobną stronę</a>.</p>
@@ -63,8 +63,8 @@ PAGE = {
          "Często tak, ale jest dostosowana do urządzeń z tamtego czasu. Jeśli chcesz dodać indukcję, suszarkę, pompę ciepła albo ładowarkę, często potrzebny jest dodatkowy obwód albo większa skrzynka, gdy nie ma już miejsca. Wyślij zdjęcie skrzynki na WhatsAppie, a powiemy, co jest potrzebne."),
         ("Czy możecie położyć naraz ładowarkę i obwód dla magazynu na wtyczkę?",
          "Tak. Najpierw sprawdzamy, czy skrzynka i przyłącze dadzą radę, i dajemy ładowarce i magazynowi osobne obwody."),
-        ("Co się zmienia, gdy w 2027 kończy się salderowanie?",
-         "Od 1 stycznia 2027 nie możesz już rozliczać prądu z paneli z tym, co pobierasz. Bardziej opłaca się wtedy zużywać go samemu, na przykład ładując auto w dzień albo włączając urządzenia, gdy świeci słońce. Do magazynu na wtyczkę kładziemy osobny obwód."),
+        ("Co się zmieniło, odkąd skończyło się salderowanie?",
+         "Od 1 stycznia 2027 nie możesz już rozliczać prądu z paneli z tym, co pobierasz. Bardziej opłaca się teraz zużywać go samemu, na przykład ładując auto w dzień albo włączając urządzenia, gdy świeci słońce. Do magazynu na wtyczkę kładziemy osobny obwód."),
         ("Mieszkam w starej wsi. Na co zwracacie uwagę?",
          "W starszych domach najpierw patrzymy na okablowanie i rozdzielnicę: ile mają lat, czy wszystko jest uziemione i czy są różnicówki. Potem omawiamy, co jest potrzebne do twoich planów. Cenę dostajesz z góry."),
         ("Czy pracujecie też w Smitshoek i Rhoon?",

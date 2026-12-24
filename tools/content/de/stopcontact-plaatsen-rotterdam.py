@@ -4,7 +4,7 @@ PAGE = {
     "short": "Steckdose setzen",
     "sub": "Zusätzliche oder versetzte Steckdosen und Schalter.",
     "title": "Steckdose setzen oder versetzen Rotterdam | AlleKlussers",
-    "desc": "Steckdose setzen oder versetzen lassen in Rotterdam, oder funktioniert eine Steckdose nicht? Mit Schutzkontakt, Bad und Küche, drinnen und draußen. Preis vorab.",
+    "desc": "Steckdose setzen oder versetzen in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort in 24 Stunden. Drinnen und draußen, geerdet.",
     "service": "Steckdosen und Schalter setzen",
     "say": "„Zu wenig Steckdosen? Nicht mehr.“",
     "eyebrow": "Steckdosen und Schalter",

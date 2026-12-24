@@ -4,12 +4,12 @@ PAGE = {
     "short": "Arıza giderme",
     "sub": "Elektrik kesintisi ve sürekli atan kaçak akım rölesi.",
     "title": "Rotterdam'da elektrik arızası | Elektrik mi kesildi? AlleKlussers",
-    "desc": "Rotterdam'da elektrik mi kesildi? Sorunun şebekede mi yoksa panonuzda mı olduğunu, neyi kontrol edebileceğinizi ve ne zaman yazmanız gerektiğini görün. 7/24.",
+    "desc": "Rotterdam'da elektrik mi kesildi, arıza mı var? 06 8548 4000'ı arayın, 7/24 ulaşılabiliriz. Nedenini panonuzda bulur ve güvenle gideririz.",
     "service": "Elektrik arızası giderme",
     "say": "“Elektrik mi kesildi? 7/24 ulaşılabiliriz.”",
     "eyebrow": "Arıza ve acil durum",
     "h1": "Rotterdam'da arıza ya da <em>elektrik kesintisi mi?</em>",
-    "lede": "Elektrik mi kesildi, yoksa sayaç dolabında bir şey sürekli mi atıyor? Aşağıdaki adımlarla sorunun evinizde mi yoksa şebekede mi olduğunu birkaç dakikada anlarsınız. Sorun sizdeyse nedenini bulur ve güvenle gideririz.",
+    "lede": "Elektrik mi kesildi, yoksa sayaç dolabında bir şey sürekli mi atıyor? Bizi arayın, 7/24 ulaşılabiliriz. Nedenini bulur ve güvenle gideririz. Önce kendiniz bakmak isterseniz aşağıdaki adımları izleyin.",
     "wa": "Merhaba AlleKlussers, elektrik tesisatımda bir arıza var. Sayaç dolabımın fotoğrafını gönderiyorum. Durum şu: ",
     "body": """
 <div class="note-box"><p><strong>Yanık kokusu mu alıyorsunuz, duman ya da kıvılcım mı görüyorsunuz, yoksa sayaç dolabı ısınmış mı?</strong> Güvenliyse sayaç dolabındaki ana şalteri kapatın; tehlike varsa hemen 112'yi arayın. Sayaç dolabına ya da yakınına su geliyorsa hiçbir şeye dokunmayın.</p></div>

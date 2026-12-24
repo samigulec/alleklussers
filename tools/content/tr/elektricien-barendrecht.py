@@ -42,8 +42,8 @@ PAGE = {
 </ul>
 <div class="note-box"><p><strong>Kaynak (Felemenkçe):</strong> <a href="https://lokaleregelgeving.overheid.nl/CVDR663334" target="_blank" rel="noopener noreferrer">Barendrecht şarj istasyonu uygulama planı 2021</a> (Barendrecht Belediyesi, 27 Ekim 2021'den beri yürürlükte).</p></div>
 
-<h2>Güneş panelleri <em>ve 2027.</em></h2>
-<p>Güneş panelleriniz mi var? 1 Ocak 2027'den itibaren net mahsuplaşma düzenlemesi sona eriyor: şebekeye verdiğinizi çektiğinizden düşemeyeceksiniz. O zaman güneş varken elektriğin daha fazlasını kendiniz kullanmak daha önemli olur; örneğin aracı akıllı şarj ederek ya da fişli bir bataryayla. Fişli bir batarya için <a href="/vrije-groep-stekkerbatterij-rotterdam/">ayrı bir hat</a> çekeriz; böylece başka cihazlarla zaten dolu bir hatta durmaz. <a href="/salderen-stopt-2027/">Net mahsuplaşmanın sona ermesinin</a> sayaç dolabınız için ne anlama geldiğini de okuyun.</p>
+<h2>Güneş panelleri <em>ve mahsuplaşmanın sonu.</em></h2>
+<p>Güneş panelleriniz mi var? 1 Ocak 2027'de net mahsuplaşma düzenlemesi sona erdi: şebekeye verdiğinizi çektiğinizden artık düşemiyorsunuz. Güneş varken elektriğin daha fazlasını kendiniz kullanmak şimdi daha önemli; örneğin aracı akıllı şarj ederek ya da fişli bir bataryayla. Fişli bir batarya için <a href="/vrije-groep-stekkerbatterij-rotterdam/">ayrı bir hat</a> çekeriz; böylece başka cihazlarla zaten dolu bir hatta durmaz. <a href="/salderen-stopt-2027/">Net mahsuplaşmanın sona ermesinin</a> sayaç dolabınız için ne anlama geldiğini de okuyun.</p>
 
 <h2>Kira <em>ya da site yönetimi mi?</em></h2>
 <p>Kiracıysanız kendi evinizin içindeki ek bir priz ya da lamba gibi işleri genellikle kendiniz yaptırabilirsiniz. Sigorta panosu, tesisat ya da yeni bir hat için önce ev sahibinizle görüşün. Bir apartmanda holdeki aydınlatma ya da otoparktaki şarj istasyonları gibi ortak alanlara site yönetimi (VvE) karar verir. Ev sahipleri ve site yönetimleri için <a href="/elektricien-verhuurders-vve-rotterdam/">ayrı bir sayfamız</a> var.</p>
@@ -63,8 +63,8 @@ PAGE = {
          "Çoğu zaman evet, ama o dönemin cihazlarına göre düzenlenmiştir. İndüksiyon, kurutma makinesi, ısı pompası ya da şarj istasyonu eklemek istiyorsanız çoğu zaman ek bir hat ya da yer kalmadıysa daha geniş bir pano gerekir. Sayaç dolabınızın fotoğrafını WhatsApp'tan gönderin, neyin gerektiğini söyleyelim."),
         ("Şarj istasyonunu ve fişli batarya için hattı aynı anda çekebilir misiniz?",
          "Evet. Önce sayaç dolabınızın ve bağlantınızın bunu kaldırıp kaldırmadığına bakar, şarj istasyonuna ve bataryaya ayrı ayrı kendi hatlarını veririz."),
-        ("2027'de net mahsuplaşma sona erince ne değişiyor?",
-         "1 Ocak 2027'den itibaren güneş panellerinizin elektriğini çektiğinizden düşemeyeceksiniz. O zaman kendiniz tüketmek daha kârlı olur; örneğin aracı gündüz şarj ederek ya da güneş varken cihazları çalıştırarak. Fişli bir batarya için ayrı bir hat çekeriz."),
+        ("Net mahsuplaşma sona erince ne değişti?",
+         "1 Ocak 2027'den beri güneş panellerinizin elektriğini çektiğinizden düşemiyorsunuz. Artık kendiniz tüketmek daha kârlı; örneğin aracı gündüz şarj ederek ya da güneş varken cihazları çalıştırarak. Fişli bir batarya için ayrı bir hat çekeriz."),
         ("Eski köyde oturuyorum. Nelere dikkat ediyorsunuz?",
          "Eski evlerde önce tesisata ve sigorta panosuna bakarız: ne kadar eski, her şey topraklı mı ve kaçak akım röleleri var mı? Ardından planlarınız için neyin gerektiğini konuşuruz. Önceden bir fiyat alırsınız."),
         ("Smitshoek ve Rhoon'da da çalışıyor musunuz?",

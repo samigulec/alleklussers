@@ -4,7 +4,7 @@ PAGE = {
     "short": "Wärmepumpe anschließen",
     "sub": "Eigener Stromkreis, Kabel und Reparaturschalter für Ihre Wärmepumpe.",
     "title": "Wärmepumpe anschließen Rotterdam | Zählerschrank | AlleKlussers",
-    "desc": "Wärmepumpe geplant? Wir machen in Rotterdam Ihren Zählerschrank bereit: eigener Stromkreis, FI-Schutz, Kabel zum Außengerät und ein Reparaturschalter.",
+    "desc": "Wärmepumpe anschließen in Rotterdam? Wir legen den eigenen Stromkreis, das Kabel und den Reparaturschalter. Preis vorab, Antwort in 24 Stunden.",
     "service": "Elektroanschluss einer Wärmepumpe: eigener Stromkreis und Verkabelung",
     "say": "„Eine Wärmepumpe läuft stundenlang. Da will ich einen eigenen Stromkreis.“",
     "eyebrow": "Elektrik für die Wärmepumpe",
@@ -43,12 +43,12 @@ PAGE = {
 <div class="note-box"><p><strong>Nicht einfach „ein Stromkreis dazu“.</strong> Im Juli 2026 berichteten Fachleute bei den niederländischen Sendern RTL Nieuws und NOS, dass Wärmepumpen und Wallboxen immer häufiger falsch an den Zählerschrank angeschlossen werden. Eine Wärmepumpe zieht stundenlang Strom, wodurch ein alter oder überfüllter Kasten warm wird; mit losen oder zu dünnen Leitungen steigt die Brandgefahr. Deshalb schauen wir zuerst auf den ganzen Kasten, nicht nur auf einen freien Platz. Und: Nutzen Sie den Zählerschrank nicht als Abstellschrank.</p></div>
 
 <h2>Intelligente Steuerung <em>und die ISDE-Förderung.</em></h2>
-<p>Für eine Wärmepumpe in einer Eigentumswohnung können Sie bei RVO die ISDE-Förderung beantragen. Laut RVO ändert sich die ISDE am 1. Januar 2027 (geplante Änderungen, den aktuellen Stand finden Sie immer auf rvo.nl):</p>
+<p>Für eine Wärmepumpe in einer Eigentumswohnung können Sie bei RVO die ISDE-Förderung beantragen. Laut RVO gelten seit dem 1. Januar 2027 neue Regeln (den aktuellen Stand finden Sie immer auf rvo.nl):</p>
 <ul class="checks">
-  <li>{check}<span><strong>Weniger Förderung für Luft-Wasser-Wärmepumpen.</strong> Der Betrag pro kW sinkt deutlich. Kaufen Sie die Wärmepumpe bis einschließlich 31. Dezember 2026 und lassen Sie sie 2027 einbauen, gilt eine Übergangsregelung mit dem Betrag von 2026. Sie brauchen dann einen Nachweis, etwa ein unterschriebenes Angebot oder eine Auftragsbestätigung aus 2026.</span></li>
-  <li>{check}<span><strong>Bonus für eine intelligente Wärmepumpe.</strong> Ab 2027 gibt es einen einmaligen Bonus für Wärmepumpen, die mit anderen Geräten kommunizieren können, etwa mit Ihrem Smart Meter oder Ihrer Solaranlage, über EEBus, S2 oder Matter. Das gilt nicht für 2026 gekaufte Wärmepumpen.</span></li>
+  <li>{check}<span><strong>Weniger Förderung für Luft-Wasser-Wärmepumpen.</strong> Der Betrag pro kW ist deutlich gesunken. Haben Sie die Wärmepumpe bis einschließlich 31. Dezember 2026 gekauft und lassen Sie sie 2027 einbauen, gilt eine Übergangsregelung mit dem Betrag von 2026. Sie brauchen dann einen Nachweis, etwa ein unterschriebenes Angebot oder eine Auftragsbestätigung aus 2026.</span></li>
+  <li>{check}<span><strong>Bonus für eine intelligente Wärmepumpe.</strong> Es gibt jetzt einen einmaligen Bonus für Wärmepumpen, die mit anderen Geräten kommunizieren können, etwa mit Ihrem Smart Meter oder Ihrer Solaranlage, über EEBus, S2 oder Matter. Das gilt nicht für 2026 gekaufte Wärmepumpen.</span></li>
 </ul>
-<p>Die Förderung beantragen Sie selbst; sie läuft nicht über uns. Es hilft aber, wenn der Zählerschrank rechtzeitig bereit ist, damit der Wärmepumpen-Installateur nicht warten muss. Wollen Sie nach 2027 mehr eigenen Strom nutzen, lesen Sie auch, <a href="/salderen-stopt-2027/">was das Ende der Saldierung bedeutet</a>.</p>
+<p>Die Förderung beantragen Sie selbst; sie läuft nicht über uns. Es hilft aber, wenn der Zählerschrank rechtzeitig bereit ist, damit der Wärmepumpen-Installateur nicht warten muss. Wollen Sie mehr eigenen Solarstrom nutzen, lesen Sie auch, <a href="/salderen-stopt-2027/">was das Ende der Saldierung bedeutet</a>.</p>
 
 <h2>Wärmepumpe in Wohnung, <em>Mietwohnung oder VvE.</em></h2>
 <p>In Rotterdam wohnen viele Menschen in einer Etagen- oder Treppenhauswohnung. Das Außengerät kommt dann oft auf den Balkon, das Dach oder an die Fassade, und der Zählerschrank sitzt manchmal weit weg im Flur. Dann bestimmt der Kabelweg die Arbeit: durch eine Decke, an einem Fensterrahmen entlang oder über einen Kabelkanal. Für Fassade, Dach und andere Gemeinschaftsteile brauchen Sie meist die Erlaubnis der Eigentümergemeinschaft (VvE), in einer Mietwohnung immer die des Vermieters. Klären Sie das zuerst; wir stimmen die Arbeit danach gern mit der VvE oder der Verwaltung ab. Siehe auch <a href="/elektricien-verhuurders-vve-rotterdam/">Elektriker für Vermieter und VvEs</a>.</p>
@@ -77,8 +77,8 @@ PAGE = {
          "Lieber nicht, und viele Hersteller bitten auch darum. Wir geben der Wärmepumpe einen FI/LS-Schalter oder einen eigenen FI-Schalter. Dann schaltet eine Störung etwa in der Waschmaschine nicht auch Ihre Heizung ab."),
         ("Muss mein Sicherungskasten für eine Wärmepumpe erneuert werden?",
          "Nicht immer. Ist ein Platz frei und der Kasten in gutem Zustand, reicht ein zusätzlicher Stromkreis. Ist der Kasten alt, voll oder schon warm, raten wir zu Erweitern oder Erneuern. Das hören Sie vorher von uns, mit Preis."),
-        ("Was ändert sich 2027 an der Förderung für Wärmepumpen?",
-         "Laut den geplanten Änderungen von RVO sinkt die ISDE für Luft-Wasser-Wärmepumpen pro kW deutlich, und es kommt ein Bonus für intelligente Wärmepumpen. Wer bis einschließlich 31. Dezember 2026 kauft und 2027 einbauen lässt, fällt unter eine Übergangsregelung. Die aktuellen Regeln stehen auf rvo.nl."),
+        ("Was hat sich 2027 an der Förderung für Wärmepumpen geändert?",
+         "Laut RVO ist die ISDE für Luft-Wasser-Wärmepumpen pro kW deutlich gesunken, und es gibt einen Bonus für intelligente Wärmepumpen. Wer bis einschließlich 31. Dezember 2026 gekauft hat und 2027 einbauen lässt, fällt unter eine Übergangsregelung. Die aktuellen Regeln stehen auf rvo.nl."),
         ("Was kostet der Elektroanschluss einer Wärmepumpe?",
          "Das hängt vom Platz in Ihrem Sicherungskasten ab, von der Entfernung zum Außengerät und davon, was der Hersteller vorschreibt. Schicken Sie Fotos des Zählerschranks und den Typ der Wärmepumpe per WhatsApp, dann bekommen Sie vorab einen klaren Preis."),
     ],
