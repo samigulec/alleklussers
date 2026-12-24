@@ -401,19 +401,19 @@ def lang_menu(p, site):
 # Foto's van eigen werk, met bijschrift, in de lopende tekst. Alleen echte klussen; bijschrift zegt niet meer dan wat er te zien is.
 WERKFOTO = {
     "groepenkast-vervangen-rotterdam": ("projects/groepenkast-hafonorm-800", {
-        "nl": ("Uit ons werk:", "groepenkast met hoofdschakelaar, twee aardlekschakelaars en genummerde groepen."),
-        "en": ("From our work:", "fuse box with main switch, two RCDs and numbered circuits."),
-        "de": ("Aus unserer Arbeit:", "Sicherungskasten mit Hauptschalter, zwei FI-Schaltern und nummerierten Stromkreisen."),
-        "tr": ("Yaptığımız işlerden:", "ana şalteri, iki kaçak akım rölesi ve numaralı hatları olan sigorta panosu."),
-        "pl": ("Z naszych prac:", "rozdzielnica z wyłącznikiem głównym, dwiema różnicówkami i ponumerowanymi obwodami."),
-        "ar": ("من أعمالنا:", "لوحة توزيع بمفتاح رئيسي وقاطعَي تسرّب ودوائر مرقّمة.")}),
+        "nl": ("Uit ons werk:", "groepenkast in Rotterdam Centrum, met hoofdschakelaar, twee aardlekschakelaars en genummerde groepen."),
+        "en": ("From our work:", "fuse box in Rotterdam city centre, with main switch, two RCDs and numbered circuits."),
+        "de": ("Aus unserer Arbeit:", "Sicherungskasten im Zentrum von Rotterdam, mit Hauptschalter, zwei FI-Schaltern und nummerierten Stromkreisen."),
+        "tr": ("Yaptığımız işlerden:", "Rotterdam merkezde, ana şalteri, iki kaçak akım rölesi ve numaralı hatları olan sigorta panosu."),
+        "pl": ("Z naszych prac:", "rozdzielnica w centrum Rotterdamu, z wyłącznikiem głównym, dwiema różnicówkami i ponumerowanymi obwodami."),
+        "ar": ("من أعمالنا:", "لوحة توزيع في وسط روتردام، بمفتاح رئيسي وقاطعَي تسرّب ودوائر مرقّمة.")}),
     "lampen-ophangen-rotterdam": ("projects/plafondlamp-800", {
-        "nl": ("Uit ons werk:", "plafondlamp opgehangen en aangesloten."),
-        "en": ("From our work:", "ceiling light hung and connected."),
-        "de": ("Aus unserer Arbeit:", "Deckenleuchte montiert und angeschlossen."),
-        "tr": ("Yaptığımız işlerden:", "tavan lambası takıldı ve bağlandı."),
-        "pl": ("Z naszych prac:", "lampa sufitowa zawieszona i podłączona."),
-        "ar": ("من أعمالنا:", "مصباح سقف علّقناه ووصلناه.")}),
+        "nl": ("Uit ons werk:", "plafondlamp opgehangen en aangesloten in Rotterdam Centrum."),
+        "en": ("From our work:", "ceiling light hung and connected in Rotterdam city centre."),
+        "de": ("Aus unserer Arbeit:", "Deckenleuchte im Zentrum von Rotterdam montiert und angeschlossen."),
+        "tr": ("Yaptığımız işlerden:", "Rotterdam merkezde tavan lambası taktık ve bağladık."),
+        "pl": ("Z naszych prac:", "lampa sufitowa zawieszona i podłączona w centrum Rotterdamu."),
+        "ar": ("من أعمالنا:", "مصباح سقف علّقناه ووصلناه في وسط روتردام.")}),
 }
 
 
