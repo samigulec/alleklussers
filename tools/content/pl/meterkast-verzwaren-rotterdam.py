@@ -4,7 +4,7 @@ PAGE = {
     "short": "Zwiększenie mocy przyłącza",
     "sub": "Z jednej fazy na trzy albo sprytnie na obecnym przyłączu.",
     "title": "Zwiększenie mocy przyłącza Rotterdam | 3 fazy | AlleKlussers",
-    "desc": "Przejście na trzy fazy w Rotterdamie? Policzymy, czego potrzebujesz, i przygotujemy twoją skrzynkę. Jasna cena z góry, odpowiedź w 24 godziny.",
+    "desc": "Przejście na trzy fazy w Rotterdamie? Policzymy, czego potrzebujesz. Wyślij zdjęcie: jasna cena z góry, odpowiedź w 24 godziny.",
     "service": "Zwiększenie mocy przyłącza i przygotowanie skrzynki pod trzy fazy",
     "say": "„Najpierw liczymy, potem zwiększamy.”",
     "eyebrow": "Zwiększenie mocy przyłącza",

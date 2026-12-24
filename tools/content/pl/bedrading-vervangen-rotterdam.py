@@ -4,7 +4,7 @@ PAGE = {
     "short": "Okablowanie i podłączenia",
     "sub": "Wymiana starego okablowania, podłączenia w kuchni.",
     "title": "Wymiana okablowania Rotterdam, także lokale | AlleKlussers",
-    "desc": "Wymiana starego okablowania w Rotterdamie? W domu albo lokalu firmowym, całość albo część, zgodnie z NEN 1010. Jasna cena z góry.",
+    "desc": "Wymiana starego okablowania w Rotterdamie? W domu albo firmie, w całości albo części, wg NEN 1010. Jasna cena z góry, odpowiedź w 24 godziny.",
     "service": "Wymiana okablowania i nowe podłączenia",
     "say": "„Stare przewody? Zrobię to znów bezpiecznie.”",
     "eyebrow": "Okablowanie i podłączenia",

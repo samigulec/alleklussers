@@ -4,7 +4,7 @@ PAGE = {
     "short": "Infrarotheizung anschließen",
     "sub": "Fester Anschlusspunkt an Decke oder Wand und ein eigener Stromkreis, wenn nötig.",
     "title": "Infrarotheizung anschließen Rotterdam | AlleKlussers",
-    "desc": "Infrarotheizung anschließen in Rotterdam? Wir montieren sie an einem festen Anschlusspunkt, ohne loses Kabel. Preis vorab, Antwort in 24 Stunden.",
+    "desc": "Infrarotheizung anschließen in Rotterdam? Wir montieren sie an einem festen Anschlusspunkt, ohne loses Kabel. Preis vorab, Antwort binnen 24 Stunden.",
     "service": "Infrarotheizungen aufhängen und elektrisch anschließen",
     "say": "„Warm, ohne Kabel an der Wand.“",
     "eyebrow": "Infrarotheizungen",

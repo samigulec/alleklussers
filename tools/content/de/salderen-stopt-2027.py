@@ -3,7 +3,7 @@ PAGE = {
     "slug": "saldierung-endet-2027",
     "short": "Saldierung endet 2027",
     "title": "Saldierung endet 2027: was braucht Ihr Zählerschrank?",
-    "desc": "Die Saldierungsregelung ist am 1. Januar 2027 ausgelaufen. Was heißt das für Solaranlage, Zählerschrank, Wallbox und (Stecker-)Speicher? Ein Elektriker erklärt es.",
+    "desc": "Die Saldierungsregelung endete am 1. Januar 2027. Was heißt das für Solaranlage, Zählerschrank, Wallbox und (Stecker-)Speicher? Rat vom Elektriker.",
     "eyebrow": "Erklärung",
     "h1": "Saldierung endet 2027. <em>Was nun?</em>",
     "lede": "Seit dem 1. Januar 2027 dürfen Sie Solarstrom nicht mehr mit dem verrechnen, was Sie aus dem Netz beziehen. Was hat sich geändert, und was kann ein Elektriker in Ihrem Zählerschrank tun, damit Sie mehr eigenen Strom nutzen?",
@@ -50,7 +50,7 @@ PAGE = {
 </ol>
 """,
     "faq": [
-        ("Wann endet die Saldierungsregelung?",
+        ("Wann ist die Saldierungsregelung ausgelaufen?",
          "Am 1. Januar 2027. Seitdem dürfen Sie eingespeisten Strom nicht mehr mit dem verrechnen, was Sie aus dem Netz beziehen. Sie bekommen aber eine Einspeisevergütung."),
         ("Wie hoch ist die Einspeisevergütung jetzt?",
          "Das bestimmt Ihr Energieversorger. Laut der niederländischen Regierung muss die Vergütung bis 2030 mindestens 50 Prozent des reinen Liefertarifs betragen."),

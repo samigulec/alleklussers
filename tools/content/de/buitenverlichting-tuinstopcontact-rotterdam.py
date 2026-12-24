@@ -4,7 +4,7 @@ PAGE = {
     "short": "Außenbeleuchtung und Gartensteckdose",
     "sub": "Licht an der Tür und im Garten, Strom draußen und im Schuppen.",
     "title": "Außenbeleuchtung und Gartensteckdose Rotterdam | AlleKlussers",
-    "desc": "Außenbeleuchtung oder Gartensteckdose in Rotterdam? Wasserdicht und mit FI-Schutz angelegt. Klarer Preis vorab, Antwort in 24 Stunden.",
+    "desc": "Außenbeleuchtung oder Gartensteckdose in Rotterdam? Wasserdicht und mit FI-Schutz installiert. Klarer Preis vorab, Antwort binnen 24 Stunden.",
     "service": "Außenbeleuchtung und Gartensteckdose legen",
     "say": "„Dunkel draußen? Ich schalte den Garten an.“",
     "eyebrow": "Außenbeleuchtung und Garten",

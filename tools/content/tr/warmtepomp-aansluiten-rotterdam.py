@@ -4,7 +4,7 @@ PAGE = {
     "short": "Isı pompası bağlantısı",
     "sub": "Isı pompanız için ayrı hat, kablo ve servis şalteri.",
     "title": "Rotterdam'da ısı pompasını panoya bağlama | AlleKlussers",
-    "desc": "Rotterdam'da ısı pompası bağlantısı mı? Ayrı hattı, kabloyu ve servis şalterini biz döşeriz. Önceden net fiyat, 24 saat içinde yanıt.",
+    "desc": "Rotterdam'da ısı pompası bağlantısı mı? Fotoğraf gönderin: önceden net fiyat, 24 saat içinde yanıt. Ayrı hat, kablo ve servis şalteri.",
     "service": "Isı pompasının elektrik bağlantısı: ayrı hat ve kablolama",
     "say": "“Isı pompası saatlerce çalışır. O yüzden kendi hattını isterim.”",
     "eyebrow": "Isı pompası için elektrik",

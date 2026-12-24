@@ -4,7 +4,7 @@ PAGE = {
     "short": "Podłączenie siły (400 V)",
     "sub": "Obwód 400 V i gniazdo siłowe do garażu, warsztatu albo sauny.",
     "title": "Podłączenie siły 400 V Rotterdam | AlleKlussers",
-    "desc": "Podłączenie siły w Rotterdamie? Zrobimy obwód 400 V i gniazdo do garażu, warsztatu albo sauny. Jasna cena z góry, odpowiedź w 24 godziny.",
+    "desc": "Podłączenie siły w Rotterdamie? Wyślij zdjęcie skrzynki: jasna cena z góry, odpowiedź w 24 godziny. Do garażu, warsztatu albo sauny.",
     "service": "Instalacja siły: obwód siłowy i gniazdo siłowe",
     "say": "„Trzy fazy dla ciężkiego sprzętu.”",
     "eyebrow": "Siła (400 V)",

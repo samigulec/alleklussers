@@ -4,7 +4,7 @@ PAGE = {
     "short": "Skrzynka pod magazyn energii",
     "sub": "Własny obwód, zabezpieczenie i kabel do magazynu energii.",
     "title": "Skrzynka gotowa pod magazyn energii Rotterdam | AlleKlussers",
-    "desc": "Magazyn energii w Rotterdamie? Przygotujemy twoją skrzynkę: własny obwód, zabezpieczenie i kabel. Jasna cena z góry, odpowiedź w 24 godziny.",
+    "desc": "Magazyn energii w Rotterdamie? Przygotujemy do niego twoją skrzynkę. Wyślij zdjęcie: jasna cena z góry, odpowiedź w 24 godziny.",
     "service": "Przygotowanie skrzynki pod domowy magazyn energii",
     "say": "„Chcesz magazynować energię słońca? Przygotuję skrzynkę.”",
     "eyebrow": "Magazyn energii i skrzynka",

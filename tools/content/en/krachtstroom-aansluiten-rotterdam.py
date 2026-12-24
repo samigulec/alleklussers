@@ -4,7 +4,7 @@ PAGE = {
     "short": "Connecting three-phase power",
     "sub": "A 400V circuit and three-phase socket for a garage, workshop or sauna.",
     "title": "Three-phase power installation Rotterdam | AlleKlussers",
-    "desc": "Three-phase power in Rotterdam? We install the 400V circuit and socket for your garage, workshop or sauna. Clear price up front, reply within 24 hours.",
+    "desc": "Three-phase power in Rotterdam? Send a photo of your meter cupboard: clear price up front, reply within 24 hours. For garage, workshop or sauna.",
     "service": "Installing three-phase power: power circuit and three-phase socket",
     "say": "“Three phases for the heavy hitters.”",
     "eyebrow": "Three-phase power (400 volts)",

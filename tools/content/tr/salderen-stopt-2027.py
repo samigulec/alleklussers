@@ -50,7 +50,7 @@ PAGE = {
 </ol>
 """,
     "faq": [
-        ("Mahsuplaşma düzenlemesi ne zaman bitiyor?",
+        ("Mahsuplaşma düzenlemesi ne zaman bitti?",
          "1 Ocak 2027'de. O tarihten beri şebekeye verdiğiniz elektriği şebekeden çektiğinizle artık mahsup edemezsiniz. Ama bir geri satış ücreti alırsınız."),
         ("Geri satış ücreti şimdi ne kadar?",
          "Bunu enerji tedarikçiniz belirler. Hollanda hükümetine göre ücret 2030'a kadar vergisiz çıplak tedarik tarifesinin en az yüzde 50'si olmalıdır."),

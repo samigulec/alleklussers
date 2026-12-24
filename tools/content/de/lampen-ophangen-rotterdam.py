@@ -4,7 +4,7 @@ PAGE = {
     "short": "Lampen aufhängen",
     "sub": "Deckenlampen, Spots, Dimmer und Außenbeleuchtung.",
     "title": "Elektriker zum Lampen aufhängen Rotterdam | AlleKlussers",
-    "desc": "Lampen aufhängen lassen in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort in 24 Stunden. Pendelleuchten, Spots und Dimmer.",
+    "desc": "Lampen aufhängen lassen in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort binnen 24 Stunden. Pendelleuchten, Spots und Dimmer.",
     "service": "Lampen aufhängen und Beleuchtung installieren",
     "say": "„Mehr Licht? Dafür bin ich da.“",
     "eyebrow": "Beleuchtung",

@@ -4,7 +4,7 @@ PAGE = {
     "short": "Arıza giderme",
     "sub": "Elektrik kesintisi ve sürekli atan kaçak akım rölesi.",
     "title": "Rotterdam'da elektrik arızası | Elektrik mi kesildi? AlleKlussers",
-    "desc": "Rotterdam'da elektrik mi kesildi, arıza mı var? 06 8548 4000'ı arayın, 7/24 ulaşılabiliriz. Nedenini panonuzda bulur ve güvenle gideririz.",
+    "desc": "Rotterdam'da elektrik mi kesildi, arıza mı var? Hemen arayın: 06 8548 4000, 7/24 ulaşılabiliriz. Nedenini panonuzda bulur ve güvenle gideririz.",
     "service": "Elektrik arızası giderme",
     "say": "“Elektrik mi kesildi? 7/24 ulaşılabiliriz.”",
     "eyebrow": "Arıza ve acil durum",

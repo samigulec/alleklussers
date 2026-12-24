@@ -50,7 +50,7 @@ PAGE = {
 </ol>
 """,
     "faq": [
-        ("Kiedy kończy się salderowanie?",
+        ("Kiedy skończyło się salderowanie?",
          "1 stycznia 2027. Od tego dnia nie możesz już rozliczać oddanego prądu z prądem pobranym z sieci. Dostajesz za to wynagrodzenie za oddany prąd."),
         ("Ile teraz wynosi wynagrodzenie za oddany prąd?",
          "Decyduje o tym twój dostawca energii. Według holenderskiego rządu do 2030 roku musi ono wynosić co najmniej 50 procent gołej stawki za dostawę."),

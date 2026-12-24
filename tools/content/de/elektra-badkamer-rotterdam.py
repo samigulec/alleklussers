@@ -4,7 +4,7 @@ PAGE = {
     "short": "Elektrik im Bad",
     "sub": "Badbeleuchtung, Steckdosen, Lüfter und Fußbodenheizung beim Umbau.",
     "title": "Badbeleuchtung und Elektrik im Bad Rotterdam | AlleKlussers",
-    "desc": "Badbeleuchtung oder Elektrik im Bad in Rotterdam? Wir machen Spots, Steckdosen, Lüfter und Fußbodenheizung. Klarer Preis vorab.",
+    "desc": "Badbeleuchtung oder Elektrik im Bad in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort binnen 24 Stunden. Nach NEN 1010.",
     "service": "Elektrik und Beleuchtung im Bad",
     "say": "„Licht am Spiegel, trocken an der Dusche.“",
     "eyebrow": "Bad",

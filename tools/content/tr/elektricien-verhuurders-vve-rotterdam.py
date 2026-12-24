@@ -4,7 +4,7 @@ PAGE = {
     "short": "Ev sahipleri ve site yönetimleri için",
     "sub": "Arıza, kiracı değişimi ve bakım için tek muhatap.",
     "title": "Ev sahipleri ve siteler için elektrikçi Rotterdam | AlleKlussers",
-    "desc": "Rotterdam'da ev sahibi, yönetici ya da VvE misiniz? Arızalar, kiracı değişiminde kontrol ve panolar için tek muhatap. 7/24, önceden fiyat.",
+    "desc": "Rotterdam'da ev sahibi, yönetici ya da site yönetimi misiniz? Bizi arayın: arıza, kiracı değişimi ve panolar için tek muhatap. 7/24, önceden fiyat.",
     "service": "Ev sahipleri, yöneticiler ve site yönetimleri için elektrikçi",
     "say": "“Kiracınız yazar, biz hallederiz.”",
     "eyebrow": "Ev sahipleri, yöneticiler ve site yönetimleri",

@@ -4,7 +4,7 @@ PAGE = {
     "short": "Sicherungskasten erweitern",
     "sub": "Zusätzlicher Stromkreis oder FI-Schalter, für Trockner, Induktion oder Wallbox.",
     "title": "Sicherungskasten erweitern Rotterdam | Stromkreis | AlleKlussers",
-    "desc": "Sicherungskasten erweitern in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort in 24 Stunden. Neuer Stromkreis oder FI/LS-Schalter.",
+    "desc": "Sicherungskasten erweitern in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort binnen 24 Stunden. Neuer Stromkreis oder FI/LS-Schalter.",
     "service": "Sicherungskasten erweitern und zusätzlichen Stromkreis setzen",
     "say": "„Ein Stromkreis zu wenig? Ich setze einen dazu.“",
     "eyebrow": "Zusätzlicher Stromkreis",

@@ -4,7 +4,7 @@ PAGE = {
     "short": "Ev bataryası için pano hazırlığı",
     "sub": "Ev bataryanız için ayrı hat, koruma ve kablo.",
     "title": "Rotterdam'da ev bataryası için pano hazırlığı | AlleKlussers",
-    "desc": "Rotterdam'da ev bataryası mı? Sayaç dolabınızı hazırlarız: ayrı hat, koruma ve kablolama. Önceden net fiyat, 24 saat içinde yanıt.",
+    "desc": "Rotterdam'da ev bataryası mı? Sayaç dolabınızı bataryaya hazırlarız. Fotoğraf gönderin: önceden net fiyat, 24 saat içinde yanıt. NEN 1010'a uygun.",
     "service": "Sayaç dolabını ev bataryasına hazırlama",
     "say": "“Güneş enerjisini saklamak mı? Sayaç dolabını ben hazırlarım.”",
     "eyebrow": "Ev bataryası ve sayaç dolabı",

@@ -4,7 +4,7 @@ PAGE = {
     "short": "Induktionskochfeld anschließen",
     "sub": "Kochstromkreis und Perilex, auch beim Umstieg von Gas.",
     "title": "Induktionskochfeld anschließen Rotterdam | AlleKlussers",
-    "desc": "Induktionskochfeld anschließen in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort in 24 Stunden. Mit Kochstromkreis und Perilex.",
+    "desc": "Induktionskochfeld anschließen in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort binnen 24 Stunden. Mit Kochstromkreis und Perilex.",
     "service": "Induktionskochfeld anschließen und Kochstromkreis setzen",
     "say": "„Von Gas auf Induktion? Ich kümmere mich um den Strom.“",
     "eyebrow": "Induktion kochen",

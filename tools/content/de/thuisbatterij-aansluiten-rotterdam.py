@@ -4,7 +4,7 @@ PAGE = {
     "short": "Zählerschrank für Heimspeicher",
     "sub": "Eigener Stromkreis, Schutz und Kabel für Ihren Heimspeicher.",
     "title": "Zählerschrank bereit für Heimspeicher Rotterdam | AlleKlussers",
-    "desc": "Heimspeicher in Rotterdam? Wir bereiten Ihren Zählerschrank vor: eigener Stromkreis, Schutz und Kabel. Klarer Preis vorab, Antwort in 24 Stunden.",
+    "desc": "Heimspeicher in Rotterdam? Wir bereiten Ihren Zählerschrank darauf vor. Schicken Sie ein Foto: klarer Preis vorab, Antwort binnen 24 Stunden.",
     "service": "Zählerschrank für einen Heimspeicher vorbereiten",
     "say": "„Solarstrom speichern? Ich mache den Zählerschrank bereit.“",
     "eyebrow": "Heimspeicher und Zählerschrank",
@@ -35,7 +35,7 @@ PAGE = {
 <p>Muss Ihr Sicherungskasten zuerst erneuert oder erweitert werden? Mehr dazu unter <a href="/groepenkast-vervangen-rotterdam/">Sicherungskasten erneuern in Rotterdam</a>. Noch unsicher, ob sich ein Speicher lohnt? Lesen Sie zuerst, <a href="/salderen-stopt-2027/">was das Ende der Saldierung bedeutet</a>.</p>
 """,
     "faq": [
-        ("Brauche ich einen Heimspeicher, jetzt wo die Saldierung beendet ist?",
+        ("Brauche ich nach dem Ende der Saldierung einen Heimspeicher?",
          "Nicht unbedingt. Es hängt davon ab, wie viel Solarstrom Sie einspeisen und wann Sie Strom verbrauchen. Wer viel einspeist und abends viel verbraucht, hat mehr davon. Lassen Sie es gut durchrechnen, bevor Sie kaufen."),
         ("Darf ich einen Steckerspeicher selbst anschließen?",
          "Ja, einen Steckerspeicher stecken Sie selbst in die Steckdose. Achten Sie aber darauf, dass der Stromkreis nicht überlastet wird. Im Zweifel prüfen wir Ihren Stromkreis."),

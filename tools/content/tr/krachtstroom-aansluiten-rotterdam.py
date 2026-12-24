@@ -4,7 +4,7 @@ PAGE = {
     "short": "Trifaze elektrik bağlantısı",
     "sub": "Garaj, atölye ya da sauna için 400 V hat ve kuvvet akımı prizi.",
     "title": "Rotterdam'da trifaze (kuvvet akımı) bağlantısı | AlleKlussers",
-    "desc": "Rotterdam'da trifaze elektrik mi? Garaj, atölye ya da sauna için 400 V hattı ve prizi döşeriz. Önceden net fiyat, 24 saat içinde yanıt.",
+    "desc": "Rotterdam'da trifaze elektrik mi? Sayaç dolabınızın fotoğrafını gönderin: önceden net fiyat, 24 saat içinde yanıt. Garaj, atölye ya da sauna için.",
     "service": "Trifaze elektrik: kuvvet hattı ve kuvvet akımı prizi",
     "say": "“Ağır abiler için üç faz.”",
     "eyebrow": "Kuvvet akımı (400 volt)",

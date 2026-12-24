@@ -4,7 +4,7 @@ PAGE = {
     "short": "Installing an EV charger",
     "sub": "An EV charger at home, on its own circuit.",
     "title": "EV charger installation Rotterdam | Charge at home | AlleKlussers",
-    "desc": "EV charger at home in Rotterdam? We install the dedicated circuit with the right RCD, single or three-phase. Price up front, reply within 24 hours.",
+    "desc": "EV charger at home in Rotterdam? Send a photo of your meter cupboard: clear price up front, reply within 24 hours. With its own circuit and RCD.",
     "service": "Installing an EV charger",
     "say": "“Charging at home? I'll connect it.”",
     "eyebrow": "EV chargers and smart electrics",

@@ -4,7 +4,7 @@ PAGE = {
     "short": "Dla wynajmujących i VvE",
     "sub": "Jeden kontakt w sprawie awarii, zmian najemców i konserwacji.",
     "title": "Elektryk dla wynajmujących i VvE Rotterdam | AlleKlussers",
-    "desc": "Wynajmujesz, zarządzasz budynkiem albo masz VvE w Rotterdamie? Jeden kontakt: awarie, kontrola przy zmianie najemcy, rozdzielnice. 24/7, cena z góry.",
+    "desc": "Właściciel, zarządca albo VvE w Rotterdamie? Zadzwoń albo napisz: jeden kontakt do awarii, zmiany najemcy i rozdzielnic. 24/7, cena z góry.",
     "service": "Elektryk dla wynajmujących, zarządców i VvE",
     "say": "„Twój najemca pisze, my to załatwiamy.”",
     "eyebrow": "Wynajmujący, zarządcy i VvE",

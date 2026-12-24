@@ -4,7 +4,7 @@ PAGE = {
     "short": "Meter cupboard for a home battery",
     "sub": "A dedicated circuit, protection and cable for your home battery.",
     "title": "Meter cupboard ready for a home battery Rotterdam | AlleKlussers",
-    "desc": "Home battery in Rotterdam? We get your meter cupboard ready: dedicated circuit, protection and cabling. Clear price up front, reply within 24 hours.",
+    "desc": "Home battery in Rotterdam? We get your meter cupboard ready for it. Send us a photo: clear price up front, reply within 24 hours. To NEN 1010.",
     "service": "Getting the meter cupboard ready for a home battery",
     "say": "“Storing solar power? I'll get the meter cupboard ready.”",
     "eyebrow": "Home battery and meter cupboard",

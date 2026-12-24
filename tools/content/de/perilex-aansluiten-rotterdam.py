@@ -4,7 +4,7 @@ PAGE = {
     "short": "Perilex anschließen",
     "sub": "Perilex-Dose setzen oder versetzen, oder ein Stecker ans Kochfeld.",
     "title": "Perilex anschließen oder versetzen Rotterdam | AlleKlussers",
-    "desc": "Perilex anschließen oder versetzen in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort in 24 Stunden. Auch bei einer neuen Küche.",
+    "desc": "Perilex anschließen oder versetzen in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort binnen 24 Stunden. Auch bei einer neuen Küche.",
     "service": "Perilex-Anschluss setzen, versetzen und anschließen",
     "say": "„Fünf Löcher, ein guter Anschluss.“",
     "eyebrow": "Perilex",

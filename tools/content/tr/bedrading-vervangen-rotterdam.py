@@ -4,7 +4,7 @@ PAGE = {
     "short": "Tesisat ve bağlantılar",
     "sub": "Eski tesisatı yenileme, mutfak için bağlantılar.",
     "title": "Rotterdam'da elektrik tesisatı yenileme, işyeri de | AlleKlussers",
-    "desc": "Rotterdam'da eski tesisatı yenilemek mi istiyorsunuz? Evde ya da işyerinde, tamamı ya da bir kısmı, NEN 1010'a uygun. Önceden net fiyat.",
+    "desc": "Rotterdam'da eski tesisat mı yenilenecek? Evde ya da işyerinde, kısmen ya da tamamen, NEN 1010'a uygun. Önceden net fiyat, 24 saat içinde yanıt.",
     "service": "Tesisat yenileme ve bağlantı yapma",
     "say": "“Eski teller mi? Yeniden güvenli hâle getiririm.”",
     "eyebrow": "Tesisat ve bağlantılar",
