@@ -398,35 +398,61 @@ def lang_menu(p, site):
             f'<div class="lang__menu">' + "".join(rows) + "</div></details>")
 
 
-# Foto's van eigen werk, met bijschrift, in de lopende tekst. Alleen echte klussen; bijschrift zegt niet meer dan wat er te zien is.
+# Eigen werk op de dienstpagina: foto, plaats, wat er gedaan is. Alleen echte klussen, op de pagina waar de klus bij hoort,
+# en niet meer beweren dan de eigenaar heeft gezegd. (bestand, breedte, hoogte, aantal koppen van onderen, teksten)
+# teksten per taal: (plaatsregel, kop, zin, alt)
 WERKFOTO = {
-    "groepenkast-vervangen-rotterdam": ("projects/groepenkast-hafonorm-800", {
-        "nl": ("Uit ons werk:", "groepenkast in Rotterdam Centrum, met hoofdschakelaar, twee aardlekschakelaars en genummerde groepen."),
-        "en": ("From our work:", "fuse box in Rotterdam city centre, with main switch, two RCDs and numbered circuits."),
-        "de": ("Aus unserer Arbeit:", "Sicherungskasten im Zentrum von Rotterdam, mit Hauptschalter, zwei FI-Schaltern und nummerierten Stromkreisen."),
-        "tr": ("Yaptığımız işlerden:", "Rotterdam merkezde, ana şalteri, iki kaçak akım rölesi ve numaralı hatları olan sigorta panosu."),
-        "pl": ("Z naszych prac:", "rozdzielnica w centrum Rotterdamu, z wyłącznikiem głównym, dwiema różnicówkami i ponumerowanymi obwodami."),
-        "ar": ("من أعمالنا:", "لوحة توزيع في وسط روتردام، بمفتاح رئيسي وقاطعَي تسرّب ودوائر مرقّمة.")}),
-    "lampen-ophangen-rotterdam": ("projects/plafondlamp-800", {
-        "nl": ("Uit ons werk:", "plafondlamp opgehangen en aangesloten in Rotterdam Centrum."),
-        "en": ("From our work:", "ceiling light hung and connected in Rotterdam city centre."),
-        "de": ("Aus unserer Arbeit:", "Deckenleuchte im Zentrum von Rotterdam montiert und angeschlossen."),
-        "tr": ("Yaptığımız işlerden:", "Rotterdam merkezde tavan lambası taktık ve bağladık."),
-        "pl": ("Z naszych prac:", "lampa sufitowa zawieszona i podłączona w centrum Rotterdamu."),
-        "ar": ("من أعمالنا:", "مصباح سقف علّقناه ووصلناه في وسط روتردام.")}),
+    "storing-elektra-rotterdam": ("projects/storing-groepenkast-640", 640, 800, 1, {
+        "nl": ("Uit ons werk · Rotterdam Centrum", "Storing in de groepenkast verholpen",
+               "Een klant had een storing in de groepenkast. Onze elektricien heeft de oorzaak gezocht en het probleem opgelost.",
+               "Open kast met ABB-groepenkast en genummerde groepen"),
+        "en": ("From our work · Rotterdam city centre", "Fault in the fuse box fixed",
+               "A customer had a fault in the fuse box. Our electrician traced the cause and solved the problem.",
+               "Open cabinet with ABB fuse box and numbered circuits"),
+        "de": ("Aus unserer Arbeit · Rotterdam Zentrum", "Störung im Sicherungskasten behoben",
+               "Ein Kunde hatte eine Störung im Sicherungskasten. Unser Elektriker hat die Ursache gesucht und das Problem behoben.",
+               "Offener Schrank mit ABB-Sicherungskasten und nummerierten Stromkreisen"),
+        "tr": ("Yaptığımız işlerden · Rotterdam merkez", "Sigorta panosundaki arıza giderildi",
+               "Müşterimizin sigorta panosunda arıza vardı. Elektrikçimiz nedenini araştırıp sorunu giderdi.",
+               "Açık dolapta numaralı hatları olan ABB sigorta panosu"),
+        "pl": ("Z naszych prac · centrum Rotterdamu", "Usunięta awaria w rozdzielnicy",
+               "Klient miał awarię w rozdzielnicy. Nasz elektryk poszukał przyczyny i rozwiązał problem.",
+               "Otwarta szafka z rozdzielnicą ABB i ponumerowanymi obwodami"),
+        "ar": ("من أعمالنا · وسط روتردام", "إصلاح عطل في لوحة التوزيع",
+               "كان لدى أحد الزبائن عطل في لوحة التوزيع. بحث الكهربائي لدينا عن السبب وحلّ المشكلة.",
+               "خزانة مفتوحة فيها لوحة توزيع ABB بدوائر مرقّمة")}),
+    "lampen-ophangen-rotterdam": ("projects/plafondlamp-kamer-660", 660, 495, 4, {
+        "nl": ("Uit ons werk · Rotterdam Centrum", "Plafondlamp opgehangen",
+               "Deze plafondlamp met drie glazen kappen hebben wij opgehangen en aangesloten.",
+               "Brandende plafondlamp met drie glazen kappen in een kamer"),
+        "en": ("From our work · Rotterdam city centre", "Ceiling light hung",
+               "We hung and connected this ceiling light with three glass shades.",
+               "Lit ceiling light with three glass shades in a room"),
+        "de": ("Aus unserer Arbeit · Rotterdam Zentrum", "Deckenleuchte montiert",
+               "Diese Deckenleuchte mit drei Glasschirmen haben wir montiert und angeschlossen.",
+               "Leuchtende Deckenlampe mit drei Glasschirmen in einem Zimmer"),
+        "tr": ("Yaptığımız işlerden · Rotterdam merkez", "Tavan lambası takıldı",
+               "Üç cam başlıklı bu tavan lambasını taktık ve bağladık.",
+               "Odada yanan, üç cam başlıklı tavan lambası"),
+        "pl": ("Z naszych prac · centrum Rotterdamu", "Zawieszona lampa sufitowa",
+               "Tę lampę sufitową z trzema szklanymi kloszami zawiesiliśmy i podłączyliśmy.",
+               "Świecąca lampa sufitowa z trzema szklanymi kloszami w pokoju"),
+        "ar": ("من أعمالنا · وسط روتردام", "تعليق مصباح سقف",
+               "علّقنا هذا المصباح السقفي بأغطيته الزجاجية الثلاثة ووصلناه.",
+               "مصباح سقف مضاء بثلاثة أغطية زجاجية في غرفة")}),
 }
 
 
 def werkfoto(p, lang, body):
-    """Zet de foto vóór de vierde kop van onderen: in alle talen dezelfde plek."""
+    """Zet het blok vóór een vaste kop, van onderen geteld: in alle talen dezelfde plek."""
     if p["nl_slug"] not in WERKFOTO:
         return body
-    naam, tekst = WERKFOTO[p["nl_slug"]]
-    kop, zin = tekst[lang]
-    fig = (f'<figure class="werkfoto"><img src="/img/{naam}.webp" width="800" height="600" loading="lazy" alt="{html.escape(zin[0].upper() + zin[1:].rstrip("."))}" />'
-           f'<figcaption><strong>{kop}</strong> {html.escape(zin)}</figcaption></figure>\n\n')
+    naam, b, h, plek, tekst = WERKFOTO[p["nl_slug"]]
+    waar, kop, zin, alt = (html.escape(x) for x in tekst[lang])
+    fig = (f'<figure class="werkfoto{" werkfoto--staand" if h > b else ""}"><img src="/img/{naam}.webp" width="{b}" height="{h}" loading="lazy" alt="{alt}" />'
+           f'<figcaption><span class="werkfoto__waar">{waar}</span><strong class="werkfoto__kop">{kop}</strong><span class="werkfoto__zin">{zin}</span></figcaption></figure>\n\n')
     delen = re.split(r"(?=<h2)", body)
-    return "".join(delen[:-4]) + fig + "".join(delen[-4:])
+    return "".join(delen[:-plek]) + fig + "".join(delen[-plek:])
 
 
 def page(p, sprite_svg, site=None):
