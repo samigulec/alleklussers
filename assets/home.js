@@ -158,9 +158,4 @@
     });
   }
 
-  /* ---------- Language bar of site.js closed: give its room back ---------- */
-  document.addEventListener('click', function (e) {
-    if (e.target.closest && e.target.closest('.lang-offer__x')) root.classList.remove('heeft-taalbalk');
-  });
-
 })();

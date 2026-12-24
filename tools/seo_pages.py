@@ -194,6 +194,12 @@ def hero_foto(p):
     return (f'\n      <div class="kopfoto"><img src="/img/{naam}.webp" width="{b}" height="{h}" alt="" fetchpriority="high" /></div>')
 
 
+def titel_klasse(h1):
+    """One word of 16 letters or more (Aardlekschakelaar) does not fit a phone at full title size."""
+    woorden = re.split(r"[\s-]+", html.unescape(strip_tags(h1)))
+    return "h-page h-page--lang" if max(map(len, woorden)) >= 16 else "h-page"
+
+
 def tiles(site, exclude=None):
     items = []
     for p in site.pages:
@@ -593,7 +599,7 @@ def page(p, sprite_svg, site=None):
       <nav class="crumbs" aria-label="{t("lp.crumbs")}">{crumbs}</nav>{foto}
       <div class="page-head__tekst">
       <p class="eyebrow eyebrow--dash">{p["eyebrow"]}</p>
-      <h1 class="h-page">{p["h1"]}</h1>
+      <h1 class="{titel_klasse(p["h1"])}">{p["h1"]}</h1>
       <p class="lede">{p["lede"]}</p>
       <div class="seo-actions">
         {hero_actions}
