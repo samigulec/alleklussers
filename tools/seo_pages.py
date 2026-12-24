@@ -398,6 +398,37 @@ def lang_menu(p, site):
             f'<div class="lang__menu">' + "".join(rows) + "</div></details>")
 
 
+# Foto's van eigen werk, met bijschrift, in de lopende tekst. Alleen echte klussen; bijschrift zegt niet meer dan wat er te zien is.
+WERKFOTO = {
+    "groepenkast-vervangen-rotterdam": ("projects/groepenkast-abb-800", {
+        "nl": ("Uit ons werk:", "groepenkast met hoofdschakelaar, twee aardlekschakelaars en genummerde groepen."),
+        "en": ("From our work:", "fuse box with main switch, two RCDs and numbered circuits."),
+        "de": ("Aus unserer Arbeit:", "Sicherungskasten mit Hauptschalter, zwei FI-Schaltern und nummerierten Stromkreisen."),
+        "tr": ("Yaptığımız işlerden:", "ana şalteri, iki kaçak akım rölesi ve numaralı hatları olan sigorta panosu."),
+        "pl": ("Z naszych prac:", "rozdzielnica z wyłącznikiem głównym, dwiema różnicówkami i ponumerowanymi obwodami."),
+        "ar": ("من أعمالنا:", "لوحة توزيع بمفتاح رئيسي وقاطعَي تسرّب ودوائر مرقّمة.")}),
+    "lampen-ophangen-rotterdam": ("projects/plafondlamp-800", {
+        "nl": ("Uit ons werk:", "plafondlamp opgehangen en aangesloten."),
+        "en": ("From our work:", "ceiling light hung and connected."),
+        "de": ("Aus unserer Arbeit:", "Deckenleuchte montiert und angeschlossen."),
+        "tr": ("Yaptığımız işlerden:", "tavan lambası takıldı ve bağlandı."),
+        "pl": ("Z naszych prac:", "lampa sufitowa zawieszona i podłączona."),
+        "ar": ("من أعمالنا:", "مصباح سقف علّقناه ووصلناه.")}),
+}
+
+
+def werkfoto(p, lang, body):
+    """Zet de foto vóór de vierde kop van onderen: in alle talen dezelfde plek."""
+    if p["nl_slug"] not in WERKFOTO:
+        return body
+    naam, tekst = WERKFOTO[p["nl_slug"]]
+    kop, zin = tekst[lang]
+    fig = (f'<figure class="werkfoto"><img src="/img/{naam}.webp" width="800" height="600" loading="lazy" alt="{html.escape(zin[0].upper() + zin[1:].rstrip("."))}" />'
+           f'<figcaption><strong>{kop}</strong> {html.escape(zin)}</figcaption></figure>\n\n')
+    delen = re.split(r"(?=<h2)", body)
+    return "".join(delen[:-4]) + fig + "".join(delen[-4:])
+
+
 def page(p, sprite_svg, site=None):
     site = site or SITES["nl"]
     p = dict(p)
@@ -407,6 +438,7 @@ def page(p, sprite_svg, site=None):
     url = f"{BASE}{site.page_url(p)}"
     wa = html.escape(wa_link(p))
     body = site.resolve(p["body"].format(check=CHECK, tiles=tiles(site), areas=areas(site)))
+    body = werkfoto(p, lang, body)
     faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in p["faq"])
 
     home = site.core("home")
