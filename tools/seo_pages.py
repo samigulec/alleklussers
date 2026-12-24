@@ -402,24 +402,24 @@ def lang_menu(p, site):
 # en niet meer beweren dan de eigenaar heeft gezegd. (bestand, breedte, hoogte, aantal koppen van onderen, teksten)
 # teksten per taal: (plaatsregel, kop, zin, alt)
 WERKFOTO = {
-    "storing-elektra-rotterdam": ("projects/storing-groepenkast-640", 640, 800, 1, {
+    "storing-elektra-rotterdam": ("projects/storing-groepenkast-660", 660, 495, 4, {
         "nl": ("Uit ons werk · Rotterdam Centrum", "Storing in de groepenkast verholpen",
-               "Een klant had een storing in de groepenkast. Onze elektricien heeft de oorzaak gezocht en het probleem opgelost.",
+               "Onze elektricien heeft de oorzaak gevonden en het probleem opgelost.",
                "Open kast met ABB-groepenkast en genummerde groepen"),
         "en": ("From our work · Rotterdam city centre", "Fault in the fuse box fixed",
-               "A customer had a fault in the fuse box. Our electrician traced the cause and solved the problem.",
+               "Our electrician found the cause and solved the problem.",
                "Open cabinet with ABB fuse box and numbered circuits"),
         "de": ("Aus unserer Arbeit · Rotterdam Zentrum", "Störung im Sicherungskasten behoben",
-               "Ein Kunde hatte eine Störung im Sicherungskasten. Unser Elektriker hat die Ursache gesucht und das Problem behoben.",
+               "Unser Elektriker hat die Ursache gefunden und das Problem gelöst.",
                "Offener Schrank mit ABB-Sicherungskasten und nummerierten Stromkreisen"),
         "tr": ("Yaptığımız işlerden · Rotterdam merkez", "Sigorta panosundaki arıza giderildi",
-               "Müşterimizin sigorta panosunda arıza vardı. Elektrikçimiz nedenini araştırıp sorunu giderdi.",
+               "Elektrikçimiz nedenini buldu ve sorunu çözdü.",
                "Açık dolapta numaralı hatları olan ABB sigorta panosu"),
         "pl": ("Z naszych prac · centrum Rotterdamu", "Usunięta awaria w rozdzielnicy",
-               "Klient miał awarię w rozdzielnicy. Nasz elektryk poszukał przyczyny i rozwiązał problem.",
+               "Nasz elektryk znalazł przyczynę i rozwiązał problem.",
                "Otwarta szafka z rozdzielnicą ABB i ponumerowanymi obwodami"),
         "ar": ("من أعمالنا · وسط روتردام", "إصلاح عطل في لوحة التوزيع",
-               "كان لدى أحد الزبائن عطل في لوحة التوزيع. بحث الكهربائي لدينا عن السبب وحلّ المشكلة.",
+               "وجد الكهربائي لدينا السبب وحلّ المشكلة.",
                "خزانة مفتوحة فيها لوحة توزيع ABB بدوائر مرقّمة")}),
     "lampen-ophangen-rotterdam": ("projects/plafondlamp-kamer-660", 660, 495, 4, {
         "nl": ("Uit ons werk · Rotterdam Centrum", "Plafondlamp opgehangen",
