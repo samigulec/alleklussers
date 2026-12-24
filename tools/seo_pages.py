@@ -400,7 +400,7 @@ def lang_menu(p, site):
 
 # Foto's van eigen werk, met bijschrift, in de lopende tekst. Alleen echte klussen; bijschrift zegt niet meer dan wat er te zien is.
 WERKFOTO = {
-    "groepenkast-vervangen-rotterdam": ("projects/groepenkast-abb-800", {
+    "groepenkast-vervangen-rotterdam": ("projects/groepenkast-hafonorm-800", {
         "nl": ("Uit ons werk:", "groepenkast met hoofdschakelaar, twee aardlekschakelaars en genummerde groepen."),
         "en": ("From our work:", "fuse box with main switch, two RCDs and numbered circuits."),
         "de": ("Aus unserer Arbeit:", "Sicherungskasten mit Hauptschalter, zwei FI-Schaltern und nummerierten Stromkreisen."),
