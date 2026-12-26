@@ -823,8 +823,20 @@ NOT_FOUND_TR = {
 }
 
 
+# Only for llms.txt (owner confirmed on 2026-12-24 that the team works there).
+# Not in AREAS_REGION: that list also feeds the schema and the text of every page.
+LLMS_AREAS_EXTRA = ["Delft", "Dordrecht", "Spijkenisse", "Maassluis", "Lansingerland", "Nieuwerkerk aan den IJssel"]
+# Dutch slugs of the pages that llms.txt also lists per language, besides the homepage.
+LLMS_LANG_PAGES = [
+    "elektricien-rotterdam", "storing-elektra-rotterdam", "groepenkast-vervangen-rotterdam",
+    "groep-bijplaatsen-rotterdam", "perilex-aansluiten-rotterdam", "inductiekookplaat-aansluiten-rotterdam",
+    "elektra-keuring-rotterdam",
+]
+
+
 def llms_txt():
-    """Plain overview for AI assistants (llmstxt.org format), built from the same page list."""
+    """Plain overview for AI assistants (llmstxt.org format), built from the same page list.
+    No rating and no claim about languages the team speaks: only the website is in six languages."""
     lines = [
         "# AlleKlussers",
         "",
@@ -832,7 +844,10 @@ def llms_txt():
         "Alleen elektra: storingen, groepenkasten, verlichting, stopcontacten, bedrading, keuringen en laadpalen. "
         "Werken volgens NEN 1010, verzekerde vakmensen, spoed 24/7 bereikbaar (bellen of WhatsApp), offerte binnen 24 uur en een duidelijke prijs vooraf.",
         "",
-        f"Contact: WhatsApp {PHONE_DISPLAY}, {EMAIL}. Werkgebied: Rotterdam, " + ", ".join(AREAS_REGION) + ".",
+        f"Contact: WhatsApp {PHONE_DISPLAY}, {EMAIL}. Werkgebied: Rotterdam, " + ", ".join(AREAS_REGION + LLMS_AREAS_EXTRA) + ".",
+        "",
+        "De website is er in 6 talen: Nederlands, Engels, Turks, Arabisch, Pools en Duits. "
+        "This website is available in 6 languages: Dutch, English, Turkish, Arabic, Polish and German.",
         "",
         "## Diensten",
         "",
@@ -848,6 +863,12 @@ def llms_txt():
     lines += ["", "## Overig", "", f"- [Homepage]({BASE}/): offerte aanvragen, projecten en over ons."]
     for p in INFO_PAGES:
         lines.append(f"- [{p['short']}]({BASE}/{p['slug']}/): {p['desc']}")
+    for lang, pages in load_translations().items():
+        lines += ["", f"## {LANG_NAMES[lang]}", "", f"- [AlleKlussers]({BASE}/{lang}/)"]
+        for nl_slug in LLMS_LANG_PAGES:
+            p = pages[nl_slug]
+            sub = f": {p['sub']}" if p.get("sub") else ""
+            lines.append(f"- [{p['short']}]({BASE}/{lang}/{p['slug']}/){sub}")
     lines.append("")
     return "\n".join(lines)
 

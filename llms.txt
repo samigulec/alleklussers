@@ -2,7 +2,9 @@
 
 > Elektricien in Rotterdam en omgeving (Boss Tech VOF, 2e Pioenstraat 5, 3073 EM Rotterdam). Alleen elektra: storingen, groepenkasten, verlichting, stopcontacten, bedrading, keuringen en laadpalen. Werken volgens NEN 1010, verzekerde vakmensen, spoed 24/7 bereikbaar (bellen of WhatsApp), offerte binnen 24 uur en een duidelijke prijs vooraf.
 
-Contact: WhatsApp +31 6 8548 4000, alleklussers@gmail.com. Werkgebied: Rotterdam, Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel, Albrandswaard.
+Contact: WhatsApp +31 6 8548 4000, alleklussers@gmail.com. Werkgebied: Rotterdam, Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel, Albrandswaard, Delft, Dordrecht, Spijkenisse, Maassluis, Lansingerland, Nieuwerkerk aan den IJssel.
+
+De website is er in 6 talen: Nederlands, Engels, Turks, Arabisch, Pools en Duits. This website is available in 6 languages: Dutch, English, Turkish, Arabic, Polish and German.
 
 ## Diensten
 
@@ -46,3 +48,58 @@ Contact: WhatsApp +31 6 8548 4000, alleklussers@gmail.com. Werkgebied: Rotterdam
 - [Homepage](https://www.alleklussers.nl/): offerte aanvragen, projecten en over ons.
 - [Salderen stopt in 2027](https://www.alleklussers.nl/salderen-stopt-2027/): Op 1 januari 2027 stopt de salderingsregeling. Wat betekent dat voor uw zonnepanelen, meterkast, laadpaal en (stekker)batterij? Uitleg van een elektricien.
 - [Privacyverklaring](https://www.alleklussers.nl/privacy/): Hoe AlleKlussers (Boss Tech VOF) omgaat met uw gegevens: offerteaanvragen via formulier, WhatsApp of e-mail, Analytics, bewaartermijnen en uw rechten.
+
+## English
+
+- [AlleKlussers](https://www.alleklussers.nl/en/)
+- [Electrician in Rotterdam](https://www.alleklussers.nl/en/electrician-rotterdam/)
+- [Fixing faults](https://www.alleklussers.nl/en/electrical-fault-rotterdam/): Power cuts and an RCD that keeps tripping.
+- [Replacing the fuse box](https://www.alleklussers.nl/en/fuse-box-replacement-rotterdam/): A new box with main switch, RCDs and room for later.
+- [Extending the fuse box](https://www.alleklussers.nl/en/extra-circuit-fuse-box-rotterdam/): An extra circuit or RCD, for a dryer, induction or EV charger.
+- [Connecting a perilex socket](https://www.alleklussers.nl/en/perilex-connection-rotterdam/): Fitting or moving a perilex socket, or a plug on the hob.
+- [Connecting an induction hob](https://www.alleklussers.nl/en/induction-hob-connection-rotterdam/): Cooking circuit and perilex, also when switching from gas.
+- [Electrical inspection](https://www.alleklussers.nl/en/electrical-inspection-rotterdam/): A check when buying, letting or after a renovation.
+
+## Türkçe
+
+- [AlleKlussers](https://www.alleklussers.nl/tr/)
+- [Rotterdam'da elektrikçi](https://www.alleklussers.nl/tr/rotterdam-elektrikci/)
+- [Arıza giderme](https://www.alleklussers.nl/tr/elektrik-arizasi-rotterdam/): Elektrik kesintisi ve sürekli atan kaçak akım rölesi.
+- [Sigorta panosu değişimi](https://www.alleklussers.nl/tr/sigorta-panosu-degisimi-rotterdam/): Ana şalterli, kaçak akım korumalı, ileriye yer bırakan yeni pano.
+- [Sigorta panosunu genişletme](https://www.alleklussers.nl/tr/sigorta-panosu-genisletme-rotterdam/): Kurutma makinesi, indüksiyon ya da şarj istasyonu için ek hat veya röle.
+- [Perilex bağlantısı](https://www.alleklussers.nl/tr/perilex-baglantisi-rotterdam/): Perilex prizi takma, taşıma ya da ocağa fiş bağlama.
+- [İndüksiyon ocak bağlantısı](https://www.alleklussers.nl/tr/induksiyon-ocak-baglantisi-rotterdam/): Ocak hattı ve perilex prizi; doğalgazdan geçişte de.
+- [Elektrik tesisatı kontrolü](https://www.alleklussers.nl/tr/elektrik-tesisati-kontrolu-rotterdam/): Alımda, kiraya verirken ya da tadilattan sonra kontrol.
+
+## العربية
+
+- [AlleKlussers](https://www.alleklussers.nl/ar/)
+- [كهربائي في روتردام](https://www.alleklussers.nl/ar/electrician-rotterdam/)
+- [إصلاح الأعطال](https://www.alleklussers.nl/ar/electrical-fault-rotterdam/): انقطاع الكهرباء وقاطع تسرّب يفصل باستمرار.
+- [استبدال لوحة التوزيع](https://www.alleklussers.nl/ar/fuse-box-replacement-rotterdam/): لوحة جديدة بمفتاح رئيسي وقواطع تسرّب ومساحة للمستقبل.
+- [توسيع لوحة التوزيع](https://www.alleklussers.nl/ar/extra-circuit-fuse-box-rotterdam/): دائرة إضافية أو قاطع تسرّب، للمجفف أو موقد الحث أو شاحن السيارة.
+- [توصيل بيريلكس](https://www.alleklussers.nl/ar/perilex-connection-rotterdam/): تركيب مقبس بيريلكس أو نقله، أو قابس للموقد.
+- [توصيل موقد الحث](https://www.alleklussers.nl/ar/induction-hob-connection-rotterdam/): دائرة طبخ ومقبس بيريلكس، وأيضاً عند الانتقال من الغاز.
+- [فحص الكهرباء](https://www.alleklussers.nl/ar/electrical-inspection-rotterdam/): فحص عند الشراء أو التأجير أو بعد التجديد.
+
+## Polski
+
+- [AlleKlussers](https://www.alleklussers.nl/pl/)
+- [Elektryk w Rotterdamie](https://www.alleklussers.nl/pl/elektryk-rotterdam/)
+- [Usuwanie awarii](https://www.alleklussers.nl/pl/awaria-pradu-rotterdam/): Brak prądu i różnicówka, która ciągle wybija.
+- [Wymiana rozdzielnicy](https://www.alleklussers.nl/pl/wymiana-rozdzielnicy-rotterdam/): Nowa skrzynka z wyłącznikiem głównym, różnicówkami i miejscem na później.
+- [Rozbudowa rozdzielnicy](https://www.alleklussers.nl/pl/rozbudowa-rozdzielnicy-rotterdam/): Dodatkowy obwód albo różnicówka, pod suszarkę, indukcję albo ładowarkę EV.
+- [Podłączenie perilex](https://www.alleklussers.nl/pl/podlaczenie-perilex-rotterdam/): Montaż albo przeniesienie gniazda perilex, albo wtyczka do płyty.
+- [Podłączenie płyty indukcyjnej](https://www.alleklussers.nl/pl/podlaczenie-plyty-indukcyjnej-rotterdam/): Obwód kuchenny i perilex, także przy przejściu z gazu.
+- [Przegląd instalacji](https://www.alleklussers.nl/pl/przeglad-instalacji-elektrycznej-rotterdam/): Kontrola przy kupnie, wynajmie albo po remoncie.
+
+## Deutsch
+
+- [AlleKlussers](https://www.alleklussers.nl/de/)
+- [Elektriker in Rotterdam](https://www.alleklussers.nl/de/elektriker-rotterdam/)
+- [Störungen beheben](https://www.alleklussers.nl/de/stromausfall-elektrostoerung-rotterdam/): Stromausfall und ein FI-Schalter, der immer wieder auslöst.
+- [Sicherungskasten erneuern](https://www.alleklussers.nl/de/sicherungskasten-erneuern-rotterdam/): Neuer Kasten mit Hauptschalter, FI-Schutz und Platz für später.
+- [Sicherungskasten erweitern](https://www.alleklussers.nl/de/sicherungskasten-erweitern-rotterdam/): Zusätzlicher Stromkreis oder FI-Schalter, für Trockner, Induktion oder Wallbox.
+- [Perilex anschließen](https://www.alleklussers.nl/de/perilex-anschliessen-rotterdam/): Perilex-Dose setzen oder versetzen, oder ein Stecker ans Kochfeld.
+- [Induktionskochfeld anschließen](https://www.alleklussers.nl/de/induktionskochfeld-anschliessen-rotterdam/): Kochstromkreis und Perilex, auch beim Umstieg von Gas.
+- [Elektroprüfung](https://www.alleklussers.nl/de/elektropruefung-rotterdam/): Prüfung beim Kauf, bei Vermietung oder nach einem Umbau.
