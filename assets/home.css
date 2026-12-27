@@ -215,27 +215,21 @@ html[lang=ar] .held__oog{letter-spacing:0;text-transform:none;font-size:15px}
 .deel--offerte .kop2{grid-area:kop}.deel--offerte .kop2 em{font-style:normal;color:var(--amber)}
 .offerte__intro{grid-area:intro;max-width:420px;margin-top:16px;font-size:18px;line-height:1.55;color:var(--licht2)}
 .offerte__contact{grid-area:contact;margin-top:26px;border-bottom:1px solid #4A4950}.offerte__contact a{display:flex;align-items:center;gap:16px;padding:14px 0;border-top:1px solid #4A4950;text-decoration:none}
-.offerte__contact a>span{font-size:15.5px;line-height:1.5;color:var(--licht2)}.offerte__contact b{display:block;font-size:18.5px;font-weight:800;line-height:1.3;color:var(--creme)}.offerte__contact li:first-child b{font-size:23px}.offerte__contact .ic{color:var(--amber)}.offerte__contact li:nth-child(2) .ic{color:#34D399}.offerte__contact a:hover b{color:#FFC562}
+.offerte__contact a>span{font-size:15.5px;line-height:1.5;color:var(--licht2)}.offerte__contact b{display:block;font-size:18.5px;font-weight:800;line-height:1.3;color:var(--creme)}.offerte__contact li:first-child b{font-size:23px}.offerte__contact .ic{color:var(--amber)}.offerte__contact a:hover b{color:#FFC562}
 .qform{grid-area:vorm;scroll-margin-top:100px;padding:32px 34px 28px;border-radius:22px;background:#fff;color:var(--zwart);box-shadow:0 28px 70px rgba(0,0,0,.38)}.donker .qform a:hover{color:#8F3F04}
-.js .qform[data-stap="1"] .bij-2,.js .qform[data-stap="2"] .bij-1{display:none}
-.stand{display:none;align-items:center;gap:14px;margin-bottom:16px}.js .stand{display:flex}
-.stand__balk{flex:1;height:7px;border-radius:4px;background:linear-gradient(90deg,var(--amber) calc(50% - 3px),#fff calc(50% - 3px) calc(50% + 3px),#DEDACF calc(50% + 3px))}.qform[data-stap="2"] .stand__balk{background:linear-gradient(90deg,var(--amber) calc(50% - 3px),#fff calc(50% - 3px) calc(50% + 3px),var(--amber) calc(50% + 3px))}
-.stand__tekst{font-size:15.5px;font-weight:700;color:var(--inkt3)}
-.qform__kop{font-size:25px;line-height:1.2}.qform legend{margin-bottom:14px}
+.qform__kies{display:none}.js .qform__kies{display:block}
+.qform__kop{margin-bottom:14px;font-size:25px;line-height:1.2}
 .chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
 .chip{display:flex;align-items:center;gap:11px;min-height:58px;padding:8px 13px;border:2px solid var(--rand);border-radius:12px;background:#fff;font:700 15.5px/1.25 var(--tekst);text-align:start;cursor:pointer}
 .qform .knop{width:100%;min-height:58px;margin-top:16px;font-size:17.5px}
-.qform__velden{display:flex;flex-direction:column;gap:14px}.qform__velden .knop{margin-top:0}
-.veld label{display:block;font-size:16px;font-weight:700}
-.field{display:block;width:100%;height:54px;margin-top:5px;padding:0 14px;border:2px solid #77736A;border-radius:11px;background:#fff;font:500 17px var(--tekst);color:var(--zwart)}textarea.field{height:auto;padding:12px 14px;line-height:1.5;resize:vertical}.field::placeholder{color:#6B675E;opacity:1}
-.field[aria-invalid=true]{border-color:#B42318;background:#FFF6F5}
-.qform__hp{position:absolute;inset-inline-start:-9999px;width:1px;height:1px;overflow:hidden}
-.qform__error{order:-1;display:none}.qform__error.is-shown,.qform__fail{display:block;padding:12px 14px;border-radius:11px;background:#FDECEA;font-size:15.5px;font-weight:700;line-height:1.45;color:#8A1C12}
+.qform__uitleg{margin-top:14px;font-size:16px;line-height:1.5}
 .qform__zeker{margin-top:12px;font-size:15.5px;font-weight:600;line-height:1.5;color:#2B2A27}.qform__zeker span{display:block}
-.qform__terug{display:none}.js .qform__terug{display:inline-flex;align-items:center;gap:8px;min-height:46px;margin-top:6px;padding:0;border:0;background:none;font:700 16px var(--tekst);text-decoration:underline;text-underline-offset:5px;cursor:pointer}[dir=rtl] .qform__terug .ic{transform:scaleX(-1)}
-.qform.is-done>:not(.qform__done){display:none!important}
-.qform__done{padding:18px 0;scroll-margin-top:120px}.qform__done .qform__kop{margin:18px 0 10px;font-size:28px}.qform__done p:last-child{color:var(--inkt2)}.qform__done a{font-weight:700;white-space:nowrap}
-.qform__vink{display:grid;place-items:center;width:68px;height:68px;border-radius:50%;background:#DDF1E5;color:#0F6B40}
+
+/* ---------- volg ons ---------- */
+.volg{font-size:15px;font-weight:600}.volg ul{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.volg a{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 15px;border:1.5px solid currentColor;border-radius:999px;font-weight:700;text-decoration:none}
+.voet .volg{grid-column:1/-1;margin-top:12px;color:var(--creme)}.voet .volg a{border-color:#5A5962}.voet .volg a:hover{border-color:var(--amber);color:#FFC562}
+.vragen__kop .volg{margin-top:34px}.vragen__kop .volg ul{gap:6px}.vragen__kop .volg a{gap:7px;padding:0 10px;font-size:14.5px}.vragen__kop .volg .ic{color:inherit}.vragen__kop .volg a{border-color:var(--rand);background:#fff}.vragen__kop .volg a:hover{border-color:var(--zwart)}
 
 /* ---------- voet (donkere architectuur, in lijn met alleklussers.nl) ---------- */
 .voet{background:#09090B;border-top:1px solid rgba(255,255,255,.11);color:#D6D2C9;font-size:15px}
@@ -247,7 +241,7 @@ html[lang=ar] .held__oog{letter-spacing:0;text-transform:none;font-size:15px}
 .voet__keur{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:8px;font-size:14px;font-weight:600;color:var(--creme)}
 .voet__keur li,.voet__keur a{display:inline-flex;align-items:center;gap:7px;min-height:44px;text-decoration:none}
 .voet__keur .ic{color:var(--amber)}.voet__keur a:hover{color:#FFC562}
-.voet__acties{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.voet__acties{display:grid;grid-template-columns:repeat(2,auto);gap:10px;align-items:center;justify-content:start}
 .voet__acties .knop{min-height:50px;padding:0 20px;font-size:15.5px}
 .gegevens{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
 .gegevens div{padding:16px 18px;border:1px solid rgba(255,255,255,.09);border-radius:16px;background:#131317}
@@ -370,7 +364,7 @@ html[lang=ar] .voet h2{letter-spacing:0;text-transform:none;font-size:15px}
   .vragen summary{min-height:58px;padding:10px 16px;font-size:17px}.vragen details p{padding:0 16px 18px}
   .deel--regio{padding-top:14px}.plaatsen{display:none}.kaart{margin-inline:-8px;aspect-ratio:1.08}.plaats{font-size:11px;gap:2px;transform:translate(-50%,-5px)}.plaats::before{width:10px;height:10px;border-width:2px}.plaats.is-nu::before{width:16px;height:16px}.plaats--boven{transform:translate(-50%,calc(-100% + 5px))}
   .chip{min-height:54px;padding:5px 12px;font-size:15.5px}.qform{padding:20px 16px}.offerte__contact a{padding:11px 0}
-  .voet__in{padding-top:38px}.voet__top{gap:18px;padding-bottom:24px}.voet__acties{width:100%}.voet__acties .knop{flex:1 1 auto;min-height:52px}.gegevens{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:20px}.gegevens div{padding:14px 16px}.voet__diensten ul,.voet__plaatsen ul{columns:1}.voet__onder{margin-top:24px;padding-top:18px}
+  .voet__in{padding-top:38px}.voet__top{gap:18px;padding-bottom:24px}.voet__acties{display:flex;flex-wrap:wrap;width:100%}.voet__acties .knop{flex:1 1 auto;min-height:52px}.voet .volg{flex:1 1 100%}.volg ul{gap:6px}.volg a{gap:7px;padding:0 9px;font-size:14.5px}.gegevens{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:20px}.gegevens div{padding:14px 16px}.voet__diensten ul,.voet__plaatsen ul{columns:1}.voet__onder{margin-top:24px;padding-top:18px}
   .consent{flex-wrap:wrap;gap:10px;padding:12px clamp(8px,calc(50vw - 172px),16px) calc(12px + env(safe-area-inset-bottom));line-height:1.35}.consent__btns{flex:1 1 100%}.consent .btn{flex:1;min-width:0;min-height:46px}
 }
 @media (max-width:640px) and (max-height:700px){
@@ -379,7 +373,7 @@ html[lang=ar] .voet h2{letter-spacing:0;text-transform:none;font-size:15px}
 }
 @media (max-width:420px){.kop__merk img{height:32px}.lang__btn{padding:0 10px}}
 @media (max-width:420px){:lang(de) .chips{grid-template-columns:minmax(0,1fr);gap:8px}:lang(de) .chip{min-height:50px}}
-@media (max-width:380px){.tabs .knop{padding:0 7px;font-size:15px}.chip{padding-inline:7px;font-size:15px}.keus{gap:6px;padding:0 7px}.keus .ic{width:24px;height:24px}.held__knoppen .knop--donker{gap:8px;padding:0 8px;font-size:16px}}
+@media (max-width:380px){.volg ul{gap:5px}.volg a{gap:6px;padding:0 6px}.tabs .knop{padding:0 7px;font-size:15px}.chip{padding-inline:7px;font-size:15px}.keus{gap:6px;padding:0 7px}.keus .ic{width:24px;height:24px}.held__knoppen .knop--donker{gap:8px;padding:0 8px;font-size:16px}}
 @media (max-width:355px){
   .w{padding-inline:16px}.project__foto{margin-inline:-16px}.knop{white-space:normal;text-align:center}.kop__merk img{height:28px}.kop__in{gap:8px}.boven__in{gap:8px}.boven__feiten{font-size:clamp(12px,3.8vw,13px)}.oordeel__bron .sterren{width:120px;height:24px}
   .held h1{font-size:11.5vw}.held__knoppen .knop,.held__knoppen .knop--amber,.kiezer__knoppen .knop{padding:8px 12px;font-size:17px}

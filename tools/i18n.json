@@ -2920,12 +2920,12 @@
     "de": "Wie schnell erhalte ich einen Preis?"
   },
   "h.faq.a4": {
-    "nl": "Bel ons, of stuur een paar foto's en een korte omschrijving via WhatsApp of het offerteformulier. U krijgt binnen 24 uur een reactie met een duidelijke prijs vooraf, zodat u weet waar u aan toe bent.",
-    "en": "Call us, or send a few photos and a short description via WhatsApp or the quote form. You will receive a reply within 24 hours with a clear price up front, so you know where you stand.",
-    "tr": "Bizi arayın ya da WhatsApp veya teklif formu üzerinden birkaç fotoğraf ve kısa açıklama gönderin. 24 saat içinde önceden net bir fiyatla dönüş yaparız, böylece ne ödeyeceğinizi baştan bilirsiniz.",
-    "ar": "اتصلوا بنا أو أرسلوا بضع صور ووصفاً قصيراً عبر واتساب أو نموذج عرض السعر. ستحصلون على رد خلال 24 ساعة مع سعر واضح مسبقاً حتى تعرفوا التكلفة قبل البدء.",
-    "pl": "Zadzwoń do nas albo wyślij kilka zdjęć i krótki opis przez WhatsApp lub formularz. W ciągu 24 godzin otrzymasz odpowiedź z jasną ceną z góry.",
-    "de": "Rufen Sie uns an oder senden Sie ein paar Fotos und eine kurze Beschreibung per WhatsApp oder Formular. Innerhalb von 24 Stunden erhalten Sie eine Antwort mit klarem Preis vorab."
+    "nl": "Bel ons, of stuur een paar foto's en een korte omschrijving via WhatsApp. U krijgt binnen 24 uur een reactie met een duidelijke prijs vooraf, zodat u weet waar u aan toe bent.",
+    "en": "Call us, or send a few photos and a short description via WhatsApp. You will receive a reply within 24 hours with a clear price up front, so you know where you stand.",
+    "tr": "Bizi arayın ya da WhatsApp üzerinden birkaç fotoğraf ve kısa açıklama gönderin. 24 saat içinde önceden net bir fiyatla dönüş yaparız, böylece ne ödeyeceğinizi baştan bilirsiniz.",
+    "ar": "اتصلوا بنا أو أرسلوا بضع صور ووصفاً قصيراً عبر واتساب. ستحصلون على رد خلال 24 ساعة مع سعر واضح مسبقاً حتى تعرفوا التكلفة قبل البدء.",
+    "pl": "Zadzwoń do nas albo wyślij kilka zdjęć i krótki opis przez WhatsApp. W ciągu 24 godzin otrzymasz odpowiedź z jasną ceną z góry.",
+    "de": "Rufen Sie uns an oder senden Sie ein paar Fotos und eine kurze Beschreibung per WhatsApp. Innerhalb von 24 Stunden erhalten Sie eine Antwort mit klarem Preis vorab."
   },
   "h.faq.q5": {
     "nl": "Werken jullie volgens de norm?",
@@ -2990,5 +2990,29 @@
     "ar": "تفضلون الاتصال مباشرة؟",
     "pl": "Wolisz zadzwonić bezpośrednio?",
     "de": "Lieber direkt anrufen?"
+  },
+  "h.waUitleg": {
+    "nl": "Uw bericht staat al klaar in WhatsApp. Stuur gerust een foto mee van uw meterkast of de klus.",
+    "en": "Your message is ready in WhatsApp. Feel free to add a photo of your fuse box or the job.",
+    "tr": "Mesajınız WhatsApp’ta hazır açılır. Sigorta panonuzun veya yapılacak işin fotoğrafını da ekleyebilirsiniz.",
+    "ar": "تُفتح رسالتكم جاهزة في واتساب. يمكنكم إرفاق صورة للوحة الكهرباء أو للعمل المطلوب.",
+    "pl": "Wiadomość w WhatsApp jest już przygotowana. Możesz dołączyć zdjęcie rozdzielnicy lub miejsca pracy.",
+    "de": "Ihre Nachricht ist in WhatsApp schon vorbereitet. Senden Sie gern ein Foto vom Sicherungskasten oder von der Arbeit mit."
+  },
+  "h.volg": {
+    "nl": "Volg ons",
+    "en": "Follow us",
+    "tr": "Bizi takip edin",
+    "ar": "تابعونا",
+    "pl": "Obserwuj nas",
+    "de": "Folgen Sie uns"
+  },
+  "h.volgTips": {
+    "nl": "Handige tips over elektra? Volg ons.",
+    "en": "Handy tips about electrics? Follow us.",
+    "tr": "Elektrikle ilgili pratik ipuçları için bizi takip edin.",
+    "ar": "نصائح مفيدة حول الكهرباء؟ تابعونا.",
+    "pl": "Praktyczne porady o elektryce? Obserwuj nas.",
+    "de": "Praktische Tipps rund um Elektrik? Folgen Sie uns."
   }
 }

@@ -1,6 +1,6 @@
-// AlleKlussers — homepage: quick picker, services list, project photos, form in
-// two steps, call bar and interactive WhatsApp/Call conversation widget. Loaded
-// before assets/site.js, which does the menus, language offer and sending the form.
+// AlleKlussers — homepage: quick picker, services list, project photos and
+// the quote request via WhatsApp. Loaded before assets/site.js, which does the
+// menus, the language offer and the subject choices.
 (function () {
   'use strict';
 
@@ -144,18 +144,17 @@
     wijs('rotterdam', links[0]);
   })();
 
-  /* ---------- Quote form in two steps ---------- */
-  var form = $('.qform');
-  if (form) {
-    $$('[data-naar]', form).forEach(function (b) {
-      b.addEventListener('click', function () {
-        form.setAttribute('data-stap', b.getAttribute('data-naar'));
-        var kop = $$('.qform__kop', form).filter(function (k) { return k.offsetParent; })[0];
-        if (kop) kop.focus({ preventScroll: true });
-        var y = form.getBoundingClientRect().top - 100;
-        if (y < 0 || y > window.innerHeight * 0.5) window.scrollBy({ top: y, behavior: rustig ? 'auto' : 'smooth' });
-      });
-    });
+  /* ---------- Quote via WhatsApp: the chosen subject is put in the message ----------
+     site.js makes the choices and also picks one for buttons with data-service. */
+  var offerteWa = $('.js-wa-offerte');
+  if (offerteWa) {
+    var basis = offerteWa.href;
+    var onderwerp = function () {
+      var c = $('.qform .chip[aria-pressed="true"]');
+      offerteWa.href = basis + (c ? encodeURIComponent(c.textContent.trim() + '. ') : '');
+    };
+    document.addEventListener('click', onderwerp);
+    document.addEventListener('DOMContentLoaded', onderwerp);
   }
 
   /* ---------- Language bar of site.js closed: give its room back ---------- */
