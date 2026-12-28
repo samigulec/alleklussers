@@ -13,8 +13,8 @@ PAGE = {
     "wa": "Hello AlleKlussers, I'd like to have my meter cupboard prepared for a home battery. I'm sending a photo of my meter cupboard.",
     "body": """
 <h2>Why a home battery <em>now?</em></h2>
-<p>Until 31 December 2026 you can still offset the power your solar panels feed back against the power you use from the grid. From 1 January 2027 that is no longer possible. You then only get a feed-in payment, which is usually lower than what you pay for electricity. So solar power that you use yourself becomes worth more.</p>
-<p>A home battery stores your solar power during the day, so you can use it yourself in the evening. Whether that pays off for you depends on your solar panels and your consumption. So work it out carefully first, possibly with your supplier.</p>
+<p>Since 1 January 2027 you can no longer offset the power your solar panels feed back against the power you use from the grid. You only get a feed-in payment, which is usually lower than what you pay for electricity. So solar power that you use yourself is worth more.</p>
+<p>A home battery stores your solar power during the day, so you can use it yourself in the evening. We install the dedicated circuit and the cabling for it, in and around Rotterdam. Whether a battery pays off for you depends on your solar panels and your consumption; work that out carefully first, possibly with your supplier.</p>
 
 <h2>Plug-in battery or <em>fixed battery?</em></h2>
 <ul class="checks">
@@ -30,12 +30,12 @@ PAGE = {
   <li>{check}<span><strong>Coordinating with your supplier,</strong> so the circuit, the protection and the cable match the battery and inverter you choose.</span></li>
 </ul>
 
-<div class="note-box"><p><strong>Busy towards 2027.</strong> Many people want to sort out their battery before 1 January 2027. So plan in good time to avoid waiting.</p></div>
+<div class="note-box"><p><strong>First the meter cupboard, then the battery.</strong> Arrange the dedicated circuit before the battery is delivered. Then your supplier can connect it straight away.</p></div>
 
 <p>Does your fuse box need replacing or extending first? Read more about <a href="/groepenkast-vervangen-rotterdam/">replacing the fuse box in Rotterdam</a>. Still not sure whether a battery pays off? First read <a href="/salderen-stopt-2027/">what the end of net metering means</a>.</p>
 """,
     "faq": [
-        ("Do I need a home battery after 2027?",
+        ("Do I need a home battery now that net metering has ended?",
          "Not necessarily. It depends on how much solar power you feed back and when you use electricity. If you feed back a lot and use a lot in the evening, you get more out of it. Have it worked out properly before you buy."),
         ("Can I connect a plug-in battery myself?",
          "Yes, you plug a plug-in battery into the socket yourself. Do make sure the circuit does not get overloaded. If in doubt, we check your circuit."),

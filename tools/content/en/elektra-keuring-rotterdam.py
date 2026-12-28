@@ -20,7 +20,7 @@ PAGE = {
   <li>{check}<span><strong>After a renovation,</strong> or if a previous owner or a handyman has worked on the electrics themselves.</span></li>
   <li>{check}<span><strong>Before you get heavier appliances,</strong> such as an induction hob, heat pump or EV charger. Then we know whether the fuse box and the connection can handle it.</span></li>
   <li>{check}<span><strong>In an older house,</strong> or if circuits or the RCD often trip.</span></li>
-  <li>{check}<span><strong>If you have solar panels,</strong> especially if they are a few years old or if you want to use more of your own solar power after net metering ends. Read below <a href="#zonnepanelen-controleren">what we check with solar panels</a>.</span></li>
+  <li>{check}<span><strong>If you have solar panels,</strong> especially if they are a few years old or if you want to use more of your own solar power after the end of net metering. Read below <a href="#zonnepanelen-controleren">what we check with solar panels</a>.</span></li>
 </ul>
 
 <h2>Is an inspection <em>mandatory?</em></h2>

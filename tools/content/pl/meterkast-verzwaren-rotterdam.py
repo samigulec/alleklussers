@@ -33,7 +33,7 @@ PAGE = {
 </ul>
 <p>Przy 1x35A te urządzenia często mieszczą się razem, jeśli ładowarka i ewentualnie pompa ciepła zmniejszają moc, gdy dom pobiera dużo prądu. Przy 1x25A indukcja, pompa ciepła i auto elektryczne razem są zwykle wykonalne tylko z takim inteligentnym ograniczaniem.</p>
 
-<div class="note-box"><p><strong>Panele słoneczne i 2027.</strong> Chcesz po końcu salderowania (salderen) 1 stycznia 2027 sam zużywać więcej energii słonecznej, z ładowarką EV, pompą ciepła albo magazynem energii? Wtedy sprytne rozłożenie zużycia w ciągu dnia, na przykład ładowanie, gdy świeci słońce, często zastępuje zwiększenie mocy. Przeczytaj, co <a href="/salderen-stopt-2027/">koniec salderowania</a> oznacza dla twojej skrzynki.</p></div>
+<div class="note-box"><p><strong>Panele słoneczne bez salderowania.</strong> Salderowanie (salderen) skończyło się 1 stycznia 2027. Chcesz sam zużywać więcej energii słonecznej, z ładowarką EV, pompą ciepła albo magazynem energii? Wtedy sprytne rozłożenie zużycia w ciągu dnia, na przykład ładowanie, gdy świeci słońce, często zastępuje zwiększenie mocy. Przeczytaj, co <a href="/salderen-stopt-2027/">koniec salderowania</a> oznacza dla twojej skrzynki.</p></div>
 
 <h2>Kiedy trzy fazy <em>mają sens.</em></h2>
 <ul class="checks">

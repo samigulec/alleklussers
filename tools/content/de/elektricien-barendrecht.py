@@ -42,8 +42,8 @@ PAGE = {
 </ul>
 <div class="note-box"><p><strong>Quelle (auf Niederländisch):</strong> <a href="https://lokaleregelgeving.overheid.nl/CVDR663334" target="_blank" rel="noopener noreferrer">Umsetzungsplan Ladesäulen Barendrecht 2021</a> (Gemeinde Barendrecht, gültig seit dem 27. Oktober 2021).</p></div>
 
-<h2>Solaranlage <em>und 2027.</em></h2>
-<p>Haben Sie eine Solaranlage? Ab dem 1. Januar 2027 endet die niederländische Saldierungsregelung: Was Sie einspeisen, dürfen Sie dann nicht mehr mit dem verrechnen, was Sie beziehen. Mehr Strom selbst zu nutzen, wenn die Sonne scheint, wird dann wichtiger, etwa durch intelligentes Laden des Autos oder einen Steckerspeicher. Für einen Steckerspeicher legen wir einen <a href="/vrije-groep-stekkerbatterij-rotterdam/">eigenen Stromkreis</a>, damit er nicht an einem Stromkreis hängt, der schon voller anderer Geräte ist. Lesen Sie auch, was <a href="/salderen-stopt-2027/">das Ende der Saldierung</a> für Ihren Zählerschrank bedeutet.</p>
+<h2>Solaranlage <em>ohne Saldierung.</em></h2>
+<p>Haben Sie eine Solaranlage? Am 1. Januar 2027 ist die niederländische Saldierungsregelung ausgelaufen: Was Sie einspeisen, dürfen Sie nicht mehr mit dem verrechnen, was Sie beziehen. Mehr Strom selbst zu nutzen, wenn die Sonne scheint, ist jetzt wichtiger, etwa durch intelligentes Laden des Autos oder einen Steckerspeicher. Für einen Steckerspeicher legen wir einen <a href="/vrije-groep-stekkerbatterij-rotterdam/">eigenen Stromkreis</a>, damit er nicht an einem Stromkreis hängt, der schon voller anderer Geräte ist. Lesen Sie auch, was <a href="/salderen-stopt-2027/">das Ende der Saldierung</a> für Ihren Zählerschrank bedeutet.</p>
 
 <h2>Miete <em>oder VvE?</em></h2>
 <p>Wohnen Sie zur Miete, können Sie Arbeiten in Ihrer eigenen Wohnung, etwa eine zusätzliche Steckdose oder Lampe, meist selbst machen lassen. Für Sicherungskasten, Leitungen oder einen neuen Stromkreis sprechen Sie zuerst mit Ihrem Vermieter. In einem Wohngebäude entscheidet die Eigentümergemeinschaft (VvE) über Gemeinschaftsteile, etwa die Flurbeleuchtung oder Wallboxen in der Tiefgarage. Für Vermieter und VvEs haben wir eine <a href="/elektricien-verhuurders-vve-rotterdam/">eigene Seite</a>.</p>
@@ -63,8 +63,8 @@ PAGE = {
          "Oft ja, aber er ist auf die Geräte von damals ausgelegt. Wollen Sie Induktion, einen Trockner, eine Wärmepumpe oder eine Wallbox dazu, ist oft ein zusätzlicher Stromkreis nötig oder ein größerer Kasten, wenn kein Platz mehr ist. Schicken Sie ein Foto Ihres Zählerschranks per WhatsApp, dann sagen wir, was nötig ist."),
         ("Können Sie eine Wallbox und einen Stromkreis für einen Steckerspeicher gleichzeitig legen?",
          "Ja. Wir prüfen zuerst, ob Zählerschrank und Anschluss das schaffen, und geben Wallbox und Speicher jeweils einen eigenen Stromkreis."),
-        ("Was ändert sich, wenn die Saldierung 2027 endet?",
-         "Ab dem 1. Januar 2027 dürfen Sie den Strom Ihrer Solaranlage nicht mehr mit dem verrechnen, was Sie beziehen. Dann lohnt es sich mehr, ihn selbst zu nutzen, etwa indem Sie das Auto tagsüber laden oder Geräte einschalten, wenn die Sonne scheint. Für einen Steckerspeicher legen wir einen eigenen Stromkreis."),
+        ("Was hat sich geändert, seit die Saldierung beendet ist?",
+         "Seit dem 1. Januar 2027 dürfen Sie den Strom Ihrer Solaranlage nicht mehr mit dem verrechnen, was Sie beziehen. Jetzt lohnt es sich mehr, ihn selbst zu nutzen, etwa indem Sie das Auto tagsüber laden oder Geräte einschalten, wenn die Sonne scheint. Für einen Steckerspeicher legen wir einen eigenen Stromkreis."),
         ("Ich wohne im alten Dorf. Worauf achten Sie?",
          "In älteren Wohnungen schauen wir zuerst auf Leitungen und Sicherungskasten: Wie alt ist alles, ist alles geerdet und gibt es FI-Schalter? Danach besprechen wir, was für Ihre Pläne nötig ist. Sie bekommen vorab einen Preis."),
         ("Arbeiten Sie auch in Smitshoek und Rhoon?",

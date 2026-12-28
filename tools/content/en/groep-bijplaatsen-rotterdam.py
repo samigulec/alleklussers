@@ -24,7 +24,7 @@ PAGE = {
   <li>{check}<span><strong>Air conditioning or heat pump:</strong> its own circuit, so the rest of the house does not go off when the unit starts up. See <a href="/warmtepomp-aansluiten-rotterdam/">connecting a heat pump to the meter cupboard</a>.</span></li>
   <li>{check}<span><strong>Infrared panels:</strong> heating that stays on for hours. One small panel often fits on an existing circuit; several panels are better on their own circuit. See <a href="/infraroodpanelen-aansluiten-rotterdam/">connecting infrared panels</a>.</span></li>
   <li>{check}<span><strong><a href="/laadpaal-installeren-rotterdam/">EV charger</a>:</strong> always its own circuit with the right RCD protection.</span></li>
-  <li>{check}<span><strong>Inverter for solar panels or a battery:</strong> always its own circuit since 2017. Now that net metering (salderen) ends on 1 January 2027, more appliances often run at the same time during the day; read what <a href="/salderen-stopt-2027/">the end of net metering</a> means for your fuse box.</span></li>
+  <li>{check}<span><strong>Inverter for solar panels or a battery:</strong> always its own circuit since 2017. Now that net metering (salderen) has ended, more appliances often run at the same time during the day; read what <a href="/salderen-stopt-2027/">the end of net metering</a> means for your fuse box.</span></li>
   <li>{check}<span><strong>Plug-in battery:</strong> a dedicated circuit with only the battery on it. See <a href="/vrije-groep-stekkerbatterij-rotterdam/">dedicated circuit for a plug-in battery</a>.</span></li>
   <li>{check}<span><strong>A new space:</strong> an extension, attic room or garden room gets its own circuits, not ‘one more socket’ on a circuit that is already full.</span></li>
 </ul>

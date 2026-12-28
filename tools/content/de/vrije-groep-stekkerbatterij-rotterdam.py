@@ -15,7 +15,7 @@ PAGE = {
 <h2>Warum ein <em>eigener Stromkreis?</em></h2>
 <p>Ein Steckerspeicher lädt und speist Strom über eine normale Steckdose zurück. Hängt diese Steckdose an einem Stromkreis mit anderen Geräten, etwa Waschmaschine oder Backofen, kann die Leitung dieses Stromkreises mehr Strom tragen müssen, als wofür sie abgesichert ist. Der Speicher speist nämlich Strom in den Stromkreis selbst ein, und diesen Strom sieht die Sicherung im Zählerschrank nicht.</p>
 <p>Deshalb wird ein eigener Stromkreis, an dem nur der Speicher hängt, dringend empfohlen. Manche Hersteller verlangen ihn auch.</p>
-<p>Viele kaufen einen Steckerspeicher, weil die Saldierung (salderen) am 1. Januar 2027 endet: Solarstrom, den Sie selbst speichern und abends nutzen, wird dann mehr wert. Lesen Sie, was <a href="/salderen-stopt-2027/">das Ende der Saldierung</a> sonst noch für Ihren Zählerschrank bedeutet.</p>
+<p>Viele kaufen einen Steckerspeicher, weil die Saldierung (salderen) am 1. Januar 2027 geendet hat: Solarstrom, den Sie selbst speichern und abends nutzen, ist jetzt mehr wert. Lesen Sie, was <a href="/salderen-stopt-2027/">das Ende der Saldierung</a> sonst noch für Ihren Zählerschrank bedeutet.</p>
 
 <h2>Was wir <em>tun.</em></h2>
 <ul class="checks">

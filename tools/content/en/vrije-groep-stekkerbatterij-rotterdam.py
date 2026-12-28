@@ -15,7 +15,7 @@ PAGE = {
 <h2>Why a <em>dedicated circuit?</em></h2>
 <p>A plug-in battery charges and feeds power back through an ordinary socket. If that socket is on a circuit with other appliances, such as the washing machine or the oven, the wiring of that circuit can end up carrying more current than it is protected for. The battery feeds power onto the circuit itself, and the fuse in the meter cupboard does not see that current.</p>
 <p>That is why a dedicated circuit with only the battery on it is strongly recommended. Some manufacturers require it too.</p>
-<p>Many people buy a plug-in battery because net metering (salderen) ends on 1 January 2027: solar power that you store yourself and use in the evening then becomes worth more. Read what else <a href="/salderen-stopt-2027/">the end of net metering</a> means for your meter cupboard.</p>
+<p>Many people buy a plug-in battery because net metering (salderen) ended on 1 January 2027: solar power that you store yourself and use in the evening is now worth more. Read what else <a href="/salderen-stopt-2027/">the end of net metering</a> means for your meter cupboard.</p>
 
 <h2>What we <em>do.</em></h2>
 <ul class="checks">

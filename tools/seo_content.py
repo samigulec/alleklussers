@@ -477,7 +477,7 @@ PAGES = [
   <li>{check}<span><strong>Airco of warmtepomp:</strong> een eigen groep, zodat de rest van het huis niet uitvalt als het apparaat opstart. Zie <a href="/warmtepomp-aansluiten-rotterdam/">warmtepomp aansluiten op de meterkast</a>.</span></li>
   <li>{check}<span><strong>Infraroodpanelen:</strong> verwarming die urenlang aanstaat. Eén klein paneel past vaak op een bestaande groep, meerdere panelen krijgen liever een eigen groep. Zie <a href="/infraroodpanelen-aansluiten-rotterdam/">infraroodpanelen aansluiten</a>.</span></li>
   <li>{check}<span><strong><a href="/laadpaal-installeren-rotterdam/">Laadpaal</a>:</strong> altijd een eigen groep met de juiste aardlekbeveiliging.</span></li>
-  <li>{check}<span><strong>Omvormer van zonnepanelen of een batterij:</strong> sinds 2017 altijd een eigen groep. Nu het salderen op 1 januari 2027 stopt, gaan er overdag vaak meer apparaten tegelijk aan; lees wat <a href="/salderen-stopt-2027/">het einde van salderen</a> betekent voor uw groepenkast.</span></li>
+  <li>{check}<span><strong>Omvormer van zonnepanelen of een batterij:</strong> sinds 2017 altijd een eigen groep. Nu het salderen is gestopt, gaan er overdag vaak meer apparaten tegelijk aan; lees wat <a href="/salderen-stopt-2027/">het einde van salderen</a> betekent voor uw groepenkast.</span></li>
   <li>{check}<span><strong>Stekkerbatterij:</strong> een vrije groep waar alleen de batterij op zit. Zie <a href="/vrije-groep-stekkerbatterij-rotterdam/">vrije groep voor stekkerbatterij</a>.</span></li>
   <li>{check}<span><strong>Nieuwe ruimte:</strong> een aanbouw, zolderkamer of tuinhuis krijgt eigen groepen, en niet ‘nog een stopcontact erbij’ op een groep die al vol zit.</span></li>
 </ul>
@@ -763,7 +763,7 @@ PAGES = [
 </ul>
 <p>Op 1x35A passen deze apparaten samen vaak, als de laadpaal en eventueel de warmtepomp terugschakelen wanneer het huis veel stroom vraagt. Op 1x25A is dat bij inductie, een warmtepomp én een elektrische auto meestal alleen haalbaar met zo'n slimme begrenzing.</p>
 
-<div class="note-box"><p><strong>Zonnepanelen en 2027.</strong> Wilt u na het einde van het salderen op 1 januari 2027 meer zonnestroom zelf gebruiken, met een laadpaal, warmtepomp of batterij? Dan is slim verdelen over de dag, bijvoorbeeld laden als de zon schijnt, vaak een alternatief voor verzwaren. Lees wat <a href="/salderen-stopt-2027/">het einde van salderen</a> betekent voor uw meterkast.</p></div>
+<div class="note-box"><p><strong>Zonnepanelen zonder salderen.</strong> Wilt u meer zonnestroom zelf gebruiken nu het salderen op 1 januari 2027 is gestopt, met een laadpaal, warmtepomp of batterij? Dan is slim verdelen over de dag, bijvoorbeeld laden als de zon schijnt, vaak een alternatief voor verzwaren. Lees wat <a href="/salderen-stopt-2027/">het einde van salderen</a> betekent voor uw meterkast.</p></div>
 
 <h2>Wanneer 3-fase <em>wel verstandig is.</em></h2>
 <ul class="checks">
@@ -857,12 +857,12 @@ PAGES = [
 <div class="note-box"><p><strong>Niet zomaar "een groep erbij".</strong> In juli 2026 meldden experts bij RTL Nieuws en de NOS dat warmtepompen en laadpalen steeds vaker verkeerd op de meterkast worden aangesloten. Een warmtepomp vraagt urenlang stroom, waardoor een oude of overvolle kast warm wordt; met losse of te dunne bedrading neemt de kans op brand toe. Daarom kijken wij eerst naar de hele kast, niet alleen naar één lege plek. En: gebruik de meterkast niet als opbergkast.</p></div>
 
 <h2>Slim aansturen <em>en de ISDE-subsidie.</em></h2>
-<p>Voor een warmtepomp in een koopwoning kunt u ISDE-subsidie aanvragen bij RVO. Volgens RVO wijzigt de ISDE op 1 januari 2027 (voorgenomen wijzigingen, kijk voor de actuele stand altijd op rvo.nl):</p>
+<p>Voor een warmtepomp in een koopwoning kunt u ISDE-subsidie aanvragen bij RVO. Volgens RVO gelden sinds 1 januari 2027 nieuwe regels (kijk voor de actuele stand altijd op rvo.nl):</p>
 <ul class="checks">
-  <li>{check}<span><strong>Minder subsidie voor lucht-waterwarmtepompen.</strong> Het bedrag per kW gaat flink omlaag. Koopt u de warmtepomp vóór of op 31 december 2026 en laat u hem in 2027 installeren, dan geldt een overgangsregeling met het bedrag van 2026. U heeft dan bewijs nodig, zoals een getekende offerte of opdrachtbevestiging uit 2026.</span></li>
-  <li>{check}<span><strong>Bonus voor een slimme warmtepomp.</strong> Vanaf 2027 komt er een eenmalige bonus voor warmtepompen die met andere apparaten kunnen communiceren, zoals uw slimme meter of zonnepanelen, via EEBus, S2 of Matter. Dat geldt niet voor warmtepompen die in 2026 zijn gekocht.</span></li>
+  <li>{check}<span><strong>Minder subsidie voor lucht-waterwarmtepompen.</strong> Het bedrag per kW is flink omlaag gegaan. Heeft u de warmtepomp vóór of op 31 december 2026 gekocht en laat u hem in 2027 installeren, dan geldt een overgangsregeling met het bedrag van 2026. U heeft dan bewijs nodig, zoals een getekende offerte of opdrachtbevestiging uit 2026.</span></li>
+  <li>{check}<span><strong>Bonus voor een slimme warmtepomp.</strong> Er is nu een eenmalige bonus voor warmtepompen die met andere apparaten kunnen communiceren, zoals uw slimme meter of zonnepanelen, via EEBus, S2 of Matter. Dat geldt niet voor warmtepompen die in 2026 zijn gekocht.</span></li>
 </ul>
-<p>De subsidie vraagt u zelf aan; die loopt niet via ons. Wel helpt het als de meterkast op tijd klaar is, zodat de warmtepompinstallateur niet hoeft te wachten. Gaat u na 2027 meer stroom zelf gebruiken, lees dan ook <a href="/salderen-stopt-2027/">wat het einde van salderen betekent</a>.</p>
+<p>De subsidie vraagt u zelf aan; die loopt niet via ons. Wel helpt het als de meterkast op tijd klaar is, zodat de warmtepompinstallateur niet hoeft te wachten. Gaat u meer zonnestroom zelf gebruiken, lees dan ook <a href="/salderen-stopt-2027/">wat het einde van salderen betekent</a>.</p>
 
 <h2>Warmtepomp in een flat, <em>huurhuis of VvE.</em></h2>
 <p>In Rotterdam wonen veel mensen in een appartement of portiekwoning. De buitenunit komt dan vaak op het balkon, het dak of tegen de gevel, en de meterkast zit soms ver weg in de hal. Dan bepaalt de kabelroute het werk: door een plafond, langs een kozijn of via een leidinggoot. Voor de gevel, het dak en andere gemeenschappelijke delen heeft u meestal toestemming van de VvE nodig, en in een huurwoning altijd van de verhuurder. Regel dat eerst; wij stemmen het werk daarna graag af met de VvE of de beheerder. Zie ook <a href="/elektricien-verhuurders-vve-rotterdam/">elektricien voor verhuurders en VvE's</a>.</p>
@@ -891,8 +891,8 @@ PAGES = [
              "Liever niet, en veel fabrikanten vragen het ook niet te doen. Wij geven de warmtepomp een aardlekautomaat of een eigen aardlekschakelaar. Dan schakelt een storing in bijvoorbeeld de wasmachine niet ook uw verwarming uit."),
             ("Moet mijn groepenkast vervangen worden voor een warmtepomp?",
              "Niet altijd. Is er een plek vrij en is de kast in goede staat, dan is een extra groep genoeg. Is de kast oud, vol of al warm, dan adviseren we uitbreiden of vervangen. Dat hoort u vooraf van ons, met een prijs."),
-            ("Wat verandert er in 2027 aan de subsidie voor een warmtepomp?",
-             "Volgens de voorgenomen wijzigingen van RVO gaat de ISDE voor lucht-waterwarmtepompen per kW flink omlaag, en komt er een bonus voor slimme warmtepompen. Wie vóór of op 31 december 2026 koopt en in 2027 laat installeren, valt onder een overgangsregeling. Kijk voor de actuele regels op rvo.nl."),
+            ("Wat is er in 2027 veranderd aan de subsidie voor een warmtepomp?",
+             "Volgens RVO is de ISDE voor lucht-waterwarmtepompen per kW flink omlaag gegaan, en is er een bonus voor slimme warmtepompen. Wie vóór of op 31 december 2026 kocht en in 2027 laat installeren, valt onder een overgangsregeling. Kijk voor de actuele regels op rvo.nl."),
             ("Wat kost de elektrische aansluiting van een warmtepomp?",
              "Dat hangt af van de ruimte in uw groepenkast, de afstand naar de buitenunit en wat de fabrikant voorschrijft. Stuur foto's van de meterkast en het type warmtepomp via WhatsApp, dan krijgt u vooraf een duidelijke prijs."),
         ],
@@ -1094,8 +1094,8 @@ PAGES = [
         "lede": "Krijgt u een thuisbatterij? Wij maken uw meterkast klaar: een eigen groep, de juiste beveiliging en de bekabeling naar de plek van de batterij. Zo kan uw leverancier de batterij aansluiten. U krijgt vooraf een duidelijke prijs.",
         "body": """
 <h2>Waarom nu <em>een thuisbatterij?</em></h2>
-<p>Tot en met 31 december 2026 mag u de stroom die uw zonnepanelen terugleveren nog wegstrepen tegen de stroom die u van het net gebruikt. Vanaf 1 januari 2027 kan dat niet meer. U krijgt dan alleen een terugleververgoeding, en die is meestal lager dan wat u voor stroom betaalt. Zonnestroom die u zelf gebruikt, wordt dus meer waard.</p>
-<p>Een thuisbatterij slaat overdag uw zonnestroom op, zodat u die 's avonds zelf kunt gebruiken. Of dat voor u loont, hangt af van uw zonnepanelen en uw verbruik. Reken het daarom eerst goed door, eventueel met uw leverancier.</p>
+<p>Sinds 1 januari 2027 kunt u de stroom die uw zonnepanelen terugleveren niet meer wegstrepen tegen de stroom die u van het net gebruikt. U krijgt alleen nog een terugleververgoeding, en die is meestal lager dan wat u voor stroom betaalt. Zonnestroom die u zelf gebruikt, is dus meer waard.</p>
+<p>Een thuisbatterij slaat overdag uw zonnestroom op, zodat u die 's avonds zelf kunt gebruiken. Wij leggen de eigen groep en de bekabeling ervoor aan, in Rotterdam en omgeving. Of een batterij voor u loont, hangt af van uw zonnepanelen en uw verbruik; reken dat eerst goed door, eventueel met uw leverancier.</p>
 
 <h2>Stekkerbatterij of <em>vaste batterij?</em></h2>
 <ul class="checks">
@@ -1111,12 +1111,12 @@ PAGES = [
   <li>{check}<span><strong>Afstemmen met uw leverancier,</strong> zodat de groep, de beveiliging en de kabel passen bij de batterij en omvormer die u kiest.</span></li>
 </ul>
 
-<div class="note-box"><p><strong>Druk richting 2027.</strong> Veel mensen willen hun batterij vóór 1 januari 2027 regelen. Plan daarom op tijd, dan voorkomt u wachttijden.</p></div>
+<div class="note-box"><p><strong>Eerst de meterkast, dan de batterij.</strong> Regel de eigen groep voordat de batterij wordt geleverd. Dan kan uw leverancier meteen aansluiten.</p></div>
 
 <p>Moet uw groepenkast eerst worden vervangen of uitgebreid? Lees meer over <a href="/groepenkast-vervangen-rotterdam/">groepenkast vervangen in Rotterdam</a> of <a href="/groep-bijplaatsen-rotterdam/">groepenkast uitbreiden</a>. Twijfelt u nog of een batterij loont? Lees eerst <a href="/salderen-stopt-2027/">wat het einde van salderen betekent</a>.</p>
 """,
         "faq": [
-            ("Heb ik na 2027 een thuisbatterij nodig?",
+            ("Heb ik een thuisbatterij nodig nu het salderen is gestopt?",
              "Niet per se. Het hangt af van hoeveel zonnestroom u teruglevert en wanneer u stroom gebruikt. Wie veel teruglevert en 's avonds veel verbruikt, heeft er meer aan. Laat het goed doorrekenen voordat u koopt."),
             ("Mag ik een stekkerbatterij zelf aansluiten?",
              "Ja, een stekkerbatterij steekt u zelf in het stopcontact. Let wel op dat de groep niet overbelast raakt. Twijfelt u, dan controleren wij uw groep."),
@@ -1154,7 +1154,7 @@ PAGES = [
 <h2>Waarom een <em>vrije groep?</em></h2>
 <p>Een stekkerbatterij laadt op en levert stroom terug via een gewoon stopcontact. Zit dat stopcontact op een groep met andere apparaten, zoals de wasmachine of de oven, dan kan de bedrading van die groep meer stroom te verwerken krijgen dan waarvoor hij is beveiligd. De batterij levert namelijk stroom op de groep zelf, en die stroom ziet de zekering in de meterkast niet.</p>
 <p>Daarom is een vrije groep, waar alleen de batterij op zit, ook onder de 800 watt een veilige keuze. Sommige fabrikanten vragen er ook om.</p>
-<p>Veel mensen kopen een stekkerbatterij omdat het salderen op 1 januari 2027 stopt: zonnestroom die u zelf opslaat en 's avonds gebruikt, wordt dan meer waard. Lees wat <a href="/salderen-stopt-2027/">het einde van salderen</a> nog meer betekent voor uw meterkast.</p>
+<p>Veel mensen kopen een stekkerbatterij omdat het salderen op 1 januari 2027 is gestopt: zonnestroom die u zelf opslaat en 's avonds gebruikt, is nu meer waard. Lees wat <a href="/salderen-stopt-2027/">het einde van salderen</a> nog meer betekent voor uw meterkast.</p>
 
 <h2>Wat wij <em>doen.</em></h2>
 <ul class="checks">
@@ -1787,14 +1787,14 @@ PAGES = [
   <li>{check}<span><strong>Ruimte in de groepenkast.</strong> Is er plek voor een eigen groep, dan is het een kleine aanpassing. Is de kast vol of oud, dan moet hij eerst worden uitgebreid of vervangen. Ook volgens de ANWB hangt dit af van de leeftijd en het type meterkast.</span></li>
   <li>{check}<span><strong>Het soort aardlekbeveiliging.</strong> Heeft de laadpaal zelf DC-lekstroomdetectie, dan volstaat vaak een gewone aardlekautomaat. Zonder die detectie is een aardlekschakelaar type B nodig, en die is duurder.</span></li>
   <li>{check}<span><strong>1-fase of 3-fase.</strong> Heeft u al 3-fase, dan kan de laadpaal daar meestal direct op. Moet de aansluiting nog worden verzwaard, dan komen daar kosten en wachttijd van de netbeheerder bij. Met loadbalancing is dat vaak niet nodig.</span></li>
-  <li>{check}<span><strong>Loadbalancing en slim laden.</strong> Een meetklem of koppeling met de slimme meter is extra werk, maar voorkomt vaak dat u moet verzwaren. Na het einde van het salderen in 2027 maakt slim laden op zonnestroom het ook interessanter.</span></li>
+  <li>{check}<span><strong>Loadbalancing en slim laden.</strong> Een meetklem of koppeling met de slimme meter is extra werk, maar voorkomt vaak dat u moet verzwaren. Nu het salderen is gestopt, maakt slim laden op zonnestroom het ook interessanter.</span></li>
   <li>{check}<span><strong>VvE of parkeergarage.</strong> Loopt de kabel door gemeenschappelijke ruimte, dan zijn er afspraken met de VvE nodig en is de route vaak langer.</span></li>
 </ul>
 <p>Koopt u de laadpaal zelf, dan installeren wij hem; heeft u er nog geen, dan adviseren we wat bij uw auto en meterkast past. In de prijs vooraf ziet u apart wat de groep in de meterkast, de kabel en het monteren en instellen zijn.</p>
 <div class="note-box"><p><strong>Snel een prijs?</strong> Stuur via WhatsApp een foto van de open meterkast, een foto van de plek van de laadpaal, ongeveer hoeveel meter dat van de meterkast is en welk merk en type laadpaal u heeft of wilt. Dan krijgt u binnen 24 uur reactie.</p></div>
 
-<h2>Slim laden <em>en zonnepanelen na 2027.</em></h2>
-<p>Op 1 januari 2027 stopt de salderingsregeling (<a href="https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>). Zonnestroom die u teruglevert, kunt u dan niet meer wegstrepen tegen de stroom die u 's avonds gebruikt. Het wordt dus interessanter om uw eigen zonnestroom direct te gebruiken, bijvoorbeeld door overdag te laden als de panelen leveren. Met een slimme laadpaal kunt u dat instellen, of laden op de uren dat stroom goedkoop is als u een dynamisch contract heeft. We helpen ook met andere slimme schakelingen voor licht en apparaten. Meer uitleg staat in <a href="/salderen-stopt-2027/">salderen stopt in 2027: wat moet er in uw meterkast?</a></p>
+<h2>Slim laden <em>en zonnepanelen zonder salderen.</em></h2>
+<p>Op 1 januari 2027 is de salderingsregeling gestopt (<a href="https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>). Zonnestroom die u teruglevert, kunt u niet meer wegstrepen tegen de stroom die u 's avonds gebruikt. Het is dus interessanter om uw eigen zonnestroom direct te gebruiken, bijvoorbeeld door overdag te laden als de panelen leveren. Met een slimme laadpaal kunt u dat instellen, of laden op de uren dat stroom goedkoop is als u een dynamisch contract heeft. We helpen ook met andere slimme schakelingen voor licht en apparaten. Meer uitleg staat in <a href="/salderen-stopt-2027/">salderen stopt in 2027: wat moet er in uw meterkast?</a></p>
 
 <h2>Zo <em>pakken we het aan.</em></h2>
 <ol class="steps-list">
@@ -1823,7 +1823,7 @@ PAGES = [
             ("Wat is loadbalancing?",
              "Loadbalancing zorgt dat de laadpaal minder vermogen gebruikt als andere apparaten veel stroom vragen. Zo slaat uw hoofdzekering niet door, en is een zwaardere aansluiting vaak niet nodig."),
             ("Welke laadpaal moet ik kiezen?",
-             "Dat hangt af van uw auto, uw aansluiting en of u slim wilt laden, bijvoorbeeld op zonnestroom na het einde van de salderingsregeling in 2027. Let op loadbalancing en DC-lekstroomdetectie. We adviseren u graag."),
+             "Dat hangt af van uw auto, uw aansluiting en of u slim wilt laden, bijvoorbeeld op zonnestroom nu de salderingsregeling is gestopt. Let op loadbalancing en DC-lekstroomdetectie. We adviseren u graag."),
             ("Wat kost het installeren van een laadpaal?",
              "Dat hangt vooral af van de afstand tussen meterkast en laadpaal, waar de kabel doorheen moet, of er ruimte is voor een eigen groep, welke aardlekbeveiliging de laadpaal nodig heeft en of u loadbalancing wilt. Stuur foto's van de meterkast en de plek, met de afstand en het type laadpaal, dan krijgt u vooraf een duidelijke prijs."),
         ],
@@ -2081,8 +2081,8 @@ CITY_PAGES = [
             "Vaak wel, maar hij is wel ingericht op de apparaten van toen. Wilt u inductie, een droger, een warmtepomp of een laadpaal erbij, dan is er vaak een extra groep nodig, of een ruimere kast als er geen plek meer is. Stuur een foto van uw meterkast via WhatsApp, dan zeggen we wat er nodig is."),
            ("Kunnen jullie een laadpaal en een groep voor een stekkerbatterij tegelijk aanleggen?",
             "Ja. We kijken eerst of uw meterkast en aansluiting dat aankunnen en geven de laadpaal en de batterij elk een eigen groep."),
-           ("Wat verandert er als het salderen in 2027 stopt?",
-            "Vanaf 1 januari 2027 mag u de stroom van uw zonnepanelen niet meer wegstrepen tegen wat u afneemt. Het loont dan meer om zelf op te gebruiken, bijvoorbeeld door de auto overdag te laden of apparaten aan te zetten als de zon schijnt. Voor een stekkerbatterij leggen we een vrije groep aan."),
+           ("Wat is er veranderd nu het salderen is gestopt?",
+            "Sinds 1 januari 2027 mag u de stroom van uw zonnepanelen niet meer wegstrepen tegen wat u afneemt. Het loont nu meer om zelf op te gebruiken, bijvoorbeeld door de auto overdag te laden of apparaten aan te zetten als de zon schijnt. Voor een stekkerbatterij leggen we een vrije groep aan."),
            ("Ik woon in het oude dorp. Waar let u op?",
             "In oudere woningen kijken we eerst naar de bedrading en de groepenkast: hoe oud is het, is alles geaard en zitten er aardlekschakelaars in? Daarna bespreken we wat nodig is voor uw plannen. U krijgt vooraf een prijs."),
            ("Werken jullie ook in Smitshoek en Rhoon?",
@@ -2110,8 +2110,8 @@ CITY_PAGES = [
 </ul>
 <div class="note-box"><p><strong>Bron:</strong> <a href="https://lokaleregelgeving.overheid.nl/CVDR663334" target="_blank" rel="noopener noreferrer">Uitvoeringsplan laadpalen Barendrecht 2021</a> (gemeente Barendrecht, geldend sinds 27 oktober 2021).</p></div>
 
-<h2>Zonnepanelen <em>en 2027.</em></h2>
-<p>Heeft u zonnepanelen? Vanaf 1 januari 2027 stopt de salderingsregeling: wat u teruglevert, mag u dan niet meer wegstrepen tegen wat u afneemt. Zelf meer stroom gebruiken als de zon schijnt wordt dan belangrijker, bijvoorbeeld met slim laden van de auto of een stekkerbatterij. Voor een stekkerbatterij leggen we een <a href="/vrije-groep-stekkerbatterij-rotterdam/">vrije groep</a> aan, zodat hij niet op een groep hangt die al vol zit met andere apparaten. Lees ook wat <a href="/salderen-stopt-2027/">het einde van salderen</a> betekent voor uw meterkast.</p>
+<h2>Zonnepanelen <em>zonder salderen.</em></h2>
+<p>Heeft u zonnepanelen? Op 1 januari 2027 is de salderingsregeling gestopt: wat u teruglevert, mag u niet meer wegstrepen tegen wat u afneemt. Zelf meer stroom gebruiken als de zon schijnt is nu belangrijker, bijvoorbeeld met slim laden van de auto of een stekkerbatterij. Voor een stekkerbatterij leggen we een <a href="/vrije-groep-stekkerbatterij-rotterdam/">vrije groep</a> aan, zodat hij niet op een groep hangt die al vol zit met andere apparaten. Lees ook wat <a href="/salderen-stopt-2027/">het einde van salderen</a> betekent voor uw meterkast.</p>
 
 <h2>Huur <em>of VvE?</em></h2>
 <p>Huurt u, dan kunt u werk binnen uw eigen woning, zoals een extra stopcontact of lamp, meestal zelf laten doen. Voor de groepenkast, de bedrading of een nieuwe groep overlegt u eerst met uw verhuurder. In een appartementengebouw beslist de VvE over gemeenschappelijke delen, zoals de verlichting in de hal of laadpalen in de parkeergarage. Voor verhuurders en VvE's hebben we een <a href="/elektricien-verhuurders-vve-rotterdam/">aparte pagina</a>.</p>
@@ -2205,16 +2205,16 @@ INFO_PAGES = [
         "plain": True,
         "short": "Salderen stopt in 2027",
         "title": "Salderen stopt in 2027: wat moet er in uw meterkast?",
-        "desc": "Op 1 januari 2027 stopt de salderingsregeling. Wat betekent dat voor uw zonnepanelen, meterkast, laadpaal en (stekker)batterij? Uitleg van een elektricien.",
+        "desc": "De salderingsregeling is op 1 januari 2027 gestopt. Wat betekent dat voor uw zonnepanelen, meterkast, laadpaal en (stekker)batterij? Uitleg en advies.",
         "eyebrow": "Uitleg",
         "h1": "Salderen stopt in 2027. <em>Wat nu?</em>",
-        "lede": "Vanaf 1 januari 2027 mag u zonnestroom niet meer wegstrepen tegen wat u afneemt. Wat verandert er, en wat kan een elektricien in uw meterkast doen om meer van uw eigen stroom te gebruiken?",
+        "lede": "Sinds 1 januari 2027 mag u zonnestroom niet meer wegstrepen tegen wat u afneemt. Wat is er veranderd, en wat kan een elektricien in uw meterkast doen om meer van uw eigen stroom te gebruiken?",
         "body": """
-<p><em>Laatst bijgewerkt: 18 november 2026.</em></p>
+<p><em>Laatst bijgewerkt: 1 januari 2027.</em></p>
 
-<h2>Wat verandert er <em>op 1 januari 2027?</em></h2>
+<h2>Wat is er veranderd <em>op 1 januari 2027?</em></h2>
 <ul class="checks">
-  <li>{check}<span><strong>Niet meer wegstrepen.</strong> Tot 2027 mag u de stroom die u teruglevert verrekenen met de stroom die u afneemt. Vanaf 1 januari 2027 mag dat niet meer.</span></li>
+  <li>{check}<span><strong>Niet meer wegstrepen.</strong> Tot 2027 mocht u de stroom die u terugleverde verrekenen met de stroom die u afnam. Sinds 1 januari 2027 mag dat niet meer.</span></li>
   <li>{check}<span><strong>Wel een terugleververgoeding.</strong> U krijgt een vergoeding voor de stroom die u teruglevert. Tot 2030 moet die minimaal 50 procent van het kale leveringstarief zijn.</span></li>
   <li>{check}<span><strong>Terugleverkosten blijven mogelijk.</strong> Leveranciers mogen alleen kosten rekenen die ze echt maken om de teruggeleverde stroom te verwerken. De ACM houdt toezicht.</span></li>
   <li>{check}<span><strong>Zonnepanelen blijven lonen.</strong> Volgens de Rijksoverheid gaan zonnepanelen gemiddeld 25 jaar mee en verdienen ze zich ruim binnen die tijd terug, ook na het einde van het salderen.</span></li>
@@ -2251,9 +2251,9 @@ INFO_PAGES = [
 </ol>
 """,
         "faq": [
-            ("Wanneer stopt de salderingsregeling?",
-             "Op 1 januari 2027. Vanaf dan mag u teruggeleverde stroom niet meer verrekenen met de stroom die u afneemt. U krijgt wel een terugleververgoeding."),
-            ("Hoe hoog is de terugleververgoeding na 2027?",
+            ("Wanneer is de salderingsregeling gestopt?",
+             "Op 1 januari 2027. Sindsdien mag u teruggeleverde stroom niet meer verrekenen met de stroom die u afneemt. U krijgt wel een terugleververgoeding."),
+            ("Hoe hoog is de terugleververgoeding nu?",
              "Dat bepaalt uw energieleverancier. Volgens de Rijksoverheid moet de vergoeding tot 2030 minimaal 50 procent van het kale leveringstarief zijn."),
             ("Moet ik mijn zonnepanelen uitzetten?",
              "Nee. Stroom die u zelf gebruikt, hoeft u niet in te kopen. Volgens Milieu Centraal is uw eigen zonnestroom ongeveer vier keer goedkoper dan ingekochte stroom."),
