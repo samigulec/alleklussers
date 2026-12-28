@@ -3,7 +3,7 @@ PAGE = {
     "slug": "gizlilik",
     "short": "Gizlilik bildirimi",
     "title": "Gizlilik bildirimi | AlleKlussers",
-    "desc": "AlleKlussers (Boss Tech VOF) verilerinizi nasıl kullanır: form, WhatsApp ya da e-postayla teklif talepleri, Analytics, saklama süreleri ve haklarınız.",
+    "desc": "AlleKlussers (Boss Tech VOF) verilerinizi nasıl kullanır: WhatsApp, telefon ya da e-postayla teklif talepleri, Analytics, saklama süreleri ve haklarınız.",
     "eyebrow": "Gizlilik",
     "h1": "Gizlilik <em>bildirimi.</em>",
     "lede": "Sizden hangi verileri aldığımız, bunları ne için kullandığımız ve haklarınızın neler olduğu. Kısa ve sade bir dille.",

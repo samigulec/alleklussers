@@ -4,7 +4,7 @@ PAGE = {
     "short": "Starkstrom anschließen",
     "sub": "400-V-Stromkreis und Starkstromdose für Garage, Werkstatt oder Sauna.",
     "title": "Starkstrom legen oder anschließen Rotterdam | AlleKlussers",
-    "desc": "Starkstrom anschließen in Rotterdam: 400-V-Stromkreis und Starkstromdose für Garage, Werkstatt oder Sauna. Erst prüfen, ob Sie ihn brauchen. Klarer Preis.",
+    "desc": "Starkstrom anschließen in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort binnen 24 Stunden. Für Garage, Werkstatt oder Sauna.",
     "service": "Starkstrom legen: Starkstromkreis und Starkstromdose",
     "say": "„Drei Phasen für die schweren Jungs.“",
     "eyebrow": "Starkstrom (400 Volt)",

@@ -2,14 +2,14 @@ PAGE = {
     "nl_slug": "thuisbatterij-aansluiten-rotterdam",
     "slug": "skrzynka-pod-magazyn-energii-rotterdam",
     "short": "Skrzynka pod magazyn energii",
-    "sub": "Własny obwód i skrzynka gotowa na 2027.",
+    "sub": "Własny obwód, zabezpieczenie i kabel do magazynu energii.",
     "title": "Skrzynka gotowa pod magazyn energii Rotterdam | AlleKlussers",
-    "desc": "Magazyn energii w Rotterdamie? 1 stycznia 2027 kończy się salderowanie. Przygotujemy twoją skrzynkę: własny obwód, ochrona różnicowoprądowa i kabel do magazynu.",
+    "desc": "Magazyn energii w Rotterdamie? Przygotujemy do niego twoją skrzynkę. Wyślij zdjęcie: jasna cena z góry, odpowiedź w 24 godziny.",
     "service": "Przygotowanie skrzynki pod domowy magazyn energii",
     "say": "„Chcesz magazynować energię słońca? Przygotuję skrzynkę.”",
     "eyebrow": "Magazyn energii i skrzynka",
     "h1": "Skrzynka gotowa pod twój <em>magazyn energii.</em>",
-    "lede": "1 stycznia 2027 kończy się holenderskie salderowanie (salderen). Z domowym magazynem energii zużywasz więcej własnej energii słonecznej. Dbamy o to, żeby twoja skrzynka była na to gotowa: własny obwód, właściwe zabezpieczenie i kabel do miejsca magazynu.",
+    "lede": "Kupujesz domowy magazyn energii? Przygotujemy twoją skrzynkę: własny obwód, właściwe zabezpieczenie i kabel do miejsca magazynu. Dzięki temu dostawca może podłączyć magazyn. Jasną cenę poznasz z góry.",
     "wa": "Cześć AlleKlussers, chciałbym przygotować skrzynkę pod domowy magazyn energii. Wysyłam zdjęcie mojej skrzynki elektrycznej.",
     "body": """
 <h2>Dlaczego magazyn energii <em>teraz?</em></h2>

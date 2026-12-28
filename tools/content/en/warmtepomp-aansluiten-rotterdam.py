@@ -4,7 +4,7 @@ PAGE = {
     "short": "Connecting a heat pump",
     "sub": "Dedicated circuit, cable and isolator switch for your heat pump.",
     "title": "Heat pump electrical connection Rotterdam | AlleKlussers",
-    "desc": "Heat pump on the way? We get your meter cupboard ready in Rotterdam: dedicated circuit, RCD protection, cable to the outdoor unit and an isolator. Clear price.",
+    "desc": "Heat pump on the way in Rotterdam? Send us a photo: clear price up front, reply within 24 hours. Dedicated circuit, cable and isolator switch.",
     "service": "Electrical connection of a heat pump: dedicated circuit and cabling",
     "say": "“A heat pump runs for hours. So I want it on its own circuit.”",
     "eyebrow": "Electrics for the heat pump",

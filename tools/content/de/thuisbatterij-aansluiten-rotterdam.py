@@ -2,14 +2,14 @@ PAGE = {
     "nl_slug": "thuisbatterij-aansluiten-rotterdam",
     "slug": "zaehlerschrank-fuer-heimspeicher-rotterdam",
     "short": "Zählerschrank für Heimspeicher",
-    "sub": "Eigener Stromkreis und ein Zählerschrank bereit für 2027.",
+    "sub": "Eigener Stromkreis, Schutz und Kabel für Ihren Heimspeicher.",
     "title": "Zählerschrank bereit für Heimspeicher Rotterdam | AlleKlussers",
-    "desc": "Heimspeicher in Rotterdam? Die Saldierung endet am 1. Januar 2027. Wir machen Ihren Zählerschrank bereit: eigener Stromkreis, FI-Schutz und Kabel zum Speicher.",
+    "desc": "Heimspeicher in Rotterdam? Wir bereiten Ihren Zählerschrank darauf vor. Schicken Sie ein Foto: klarer Preis vorab, Antwort binnen 24 Stunden.",
     "service": "Zählerschrank für einen Heimspeicher vorbereiten",
     "say": "„Solarstrom speichern? Ich mache den Zählerschrank bereit.“",
     "eyebrow": "Heimspeicher und Zählerschrank",
     "h1": "Zählerschrank bereit für Ihren <em>Heimspeicher.</em>",
-    "lede": "Am 1. Januar 2027 endet die niederländische Saldierungsregelung (salderen). Mit einem Heimspeicher nutzen Sie mehr von Ihrem eigenen Solarstrom. Wir sorgen dafür, dass Ihr Zählerschrank dafür bereit ist: ein eigener Stromkreis, die richtige Absicherung und das Kabel zum Standort des Speichers.",
+    "lede": "Bekommen Sie einen Heimspeicher? Wir bereiten Ihren Zählerschrank vor: ein eigener Stromkreis, die richtige Absicherung und das Kabel zum Standort des Speichers. So kann Ihr Anbieter den Speicher anschließen. Den Preis erfahren Sie vorab.",
     "wa": "Hallo AlleKlussers, ich möchte meinen Zählerschrank für einen Heimspeicher vorbereiten lassen. Ich schicke ein Foto von meinem Zählerschrank mit.",
     "body": """
 <h2>Warum jetzt <em>ein Heimspeicher?</em></h2>

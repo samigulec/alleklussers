@@ -2,14 +2,14 @@ PAGE = {
     "nl_slug": "thuisbatterij-aansluiten-rotterdam",
     "slug": "home-battery-meter-cupboard-rotterdam",
     "short": "Meter cupboard for a home battery",
-    "sub": "A dedicated circuit and a meter cupboard ready for 2027.",
+    "sub": "A dedicated circuit, protection and cable for your home battery.",
     "title": "Meter cupboard ready for a home battery Rotterdam | AlleKlussers",
-    "desc": "Home battery in Rotterdam? Net metering ends on 1 January 2027. We get your meter cupboard ready: dedicated circuit, RCD protection and cabling to the battery.",
+    "desc": "Home battery in Rotterdam? We get your meter cupboard ready for it. Send us a photo: clear price up front, reply within 24 hours. To NEN 1010.",
     "service": "Getting the meter cupboard ready for a home battery",
     "say": "“Storing solar power? I'll get the meter cupboard ready.”",
     "eyebrow": "Home battery and meter cupboard",
     "h1": "A meter cupboard ready for your <em>home battery.</em>",
-    "lede": "On 1 January 2027 the Dutch net metering scheme (salderen) ends. With a home battery you use more of your own solar power. We make sure your meter cupboard is ready for it: a dedicated circuit, the right protection and the cabling to where the battery goes.",
+    "lede": "Getting a home battery? We get your meter cupboard ready: a dedicated circuit, the right protection and the cabling to where the battery goes. Your supplier can then connect the battery. You get a clear price up front.",
     "wa": "Hello AlleKlussers, I'd like to have my meter cupboard prepared for a home battery. I'm sending a photo of my meter cupboard.",
     "body": """
 <h2>Why a home battery <em>now?</em></h2>

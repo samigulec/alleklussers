@@ -4,12 +4,12 @@ PAGE = {
     "short": "Kaçak akım rölesi",
     "sub": "Sürekli mi atıyor, yoksa değişme zamanı mı geldi?",
     "title": "Rotterdam'da kaçak akım rölesi atıyor mu? | AlleKlussers",
-    "desc": "Kaçak akım röleniz Rotterdam'da sürekli mi atıyor? Hattı ya da cihazı kendiniz nasıl bulacağınızı görün. Nedeni ölçer, NEN 1010'a uygun şekilde gideririz.",
+    "desc": "Rotterdam'da kaçak akım röleniz sürekli mi atıyor? Bizi arayın, 7/24 ulaşılabiliriz. Nedenini ölçer, NEN 1010'a uygun şekilde gideririz.",
     "service": "Kaçak akım rölesi arızası ve değişimi",
     "say": "“Sizi korurum. Bazen biraz fazla hevesle.”",
     "eyebrow": "Kaçak akım rölesi",
     "h1": "Kaçak akım rölesi <em>sürekli mi atıyor?</em>",
-    "lede": "Atan bir kaçak akım rölesi genellikle tam olarak görevini yapıyordur: bir yerde akımın kaçtığını fark eder. Bu adım adım planla hattı ya da cihazı çoğu zaman kendiniz bulursunuz. Bulamazsanız biz sizin için araştırırız.",
+    "lede": "Kaçak akım röleniz sürekli mi atıyor? Akımın nereden kaçtığını ölçer ve sorunu güvenle gideririz. Bizi arayın, 7/24 ulaşılabiliriz. Önce kendiniz bakmak isterseniz bu adım adım plan yardımcı olur.",
     "wa": "Merhaba AlleKlussers, kaçak akım rölem sürekli atıyor. Sayaç dolabımın fotoğrafını gönderiyorum.",
     "body": """
 <h2>Kaçak akım rölesi <em>ne işe yarar?</em></h2>

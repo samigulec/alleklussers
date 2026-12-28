@@ -3,7 +3,7 @@ PAGE = {
     "slug": "prywatnosc",
     "short": "Polityka prywatności",
     "title": "Polityka prywatności | AlleKlussers",
-    "desc": "Jak AlleKlussers (Boss Tech VOF) obchodzi się z twoimi danymi: zapytania przez formularz, WhatsApp albo e-mail, Analytics, okresy przechowywania i twoje prawa.",
+    "desc": "Jak AlleKlussers (Boss Tech VOF) obchodzi się z twoimi danymi: zapytania przez WhatsApp, telefon albo e-mail, Analytics, okresy przechowywania i twoje prawa.",
     "eyebrow": "Prywatność",
     "h1": "Polityka <em>prywatności.</em>",
     "lede": "Jakie dane od ciebie dostajemy, do czego ich używamy i jakie masz prawa. Krótko i prostym językiem.",

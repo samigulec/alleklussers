@@ -4,7 +4,7 @@ PAGE = {
     "short": "Hausanschluss verstärken",
     "sub": "Von einphasig auf dreiphasig, oder clever am heutigen Anschluss.",
     "title": "Hausanschluss verstärken Rotterdam | 3-phasig | AlleKlussers",
-    "desc": "Anschluss verstärken in Rotterdam? Erst prüfen, ob es nötig ist. Wir machen Ihren Zählerschrank dreiphasig bereit oder sorgen, dass alles an den heutigen passt.",
+    "desc": "Anschluss auf dreiphasig verstärken in Rotterdam? Wir berechnen Ihren Bedarf. Schicken Sie ein Foto: klarer Preis vorab, Antwort binnen 24 Stunden.",
     "service": "Hausanschluss verstärken und Zählerschrank für dreiphasig vorbereiten",
     "say": "„Erst rechnen, dann verstärken.“",
     "eyebrow": "Hausanschluss verstärken",

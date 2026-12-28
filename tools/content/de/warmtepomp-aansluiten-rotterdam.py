@@ -4,7 +4,7 @@ PAGE = {
     "short": "Wärmepumpe anschließen",
     "sub": "Eigener Stromkreis, Kabel und Reparaturschalter für Ihre Wärmepumpe.",
     "title": "Wärmepumpe anschließen Rotterdam | Zählerschrank | AlleKlussers",
-    "desc": "Wärmepumpe geplant? Wir machen in Rotterdam Ihren Zählerschrank bereit: eigener Stromkreis, FI-Schutz, Kabel zum Außengerät und ein Reparaturschalter.",
+    "desc": "Wärmepumpe anschließen in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort binnen 24 Stunden. Stromkreis, Kabel, Reparaturschalter.",
     "service": "Elektroanschluss einer Wärmepumpe: eigener Stromkreis und Verkabelung",
     "say": "„Eine Wärmepumpe läuft stundenlang. Da will ich einen eigenen Stromkreis.“",
     "eyebrow": "Elektrik für die Wärmepumpe",

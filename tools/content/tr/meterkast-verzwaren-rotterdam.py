@@ -4,7 +4,7 @@ PAGE = {
     "short": "Bağlantıyı güçlendirme",
     "sub": "Tek fazdan üç faza ya da mevcut bağlantınızda akıllı çözüm.",
     "title": "Rotterdam'da elektrik bağlantısı güçlendirme | AlleKlussers",
-    "desc": "Rotterdam'da bağlantınızı güçlendirmek mi istiyorsunuz? Önce gerekip gerekmediğine bakarız. Panonuzu üç faza hazırlar ya da mevcut bağlantınıza sığdırırız.",
+    "desc": "Rotterdam'da üç faza geçiş mi? Neye ihtiyacınız olduğunu hesaplarız. Fotoğraf gönderin: önceden net fiyat, 24 saat içinde yanıt.",
     "service": "Elektrik bağlantısını güçlendirme ve üç faza hazırlama",
     "say": "“Önce hesap, sonra güçlendirme.”",
     "eyebrow": "Bağlantıyı güçlendirme",

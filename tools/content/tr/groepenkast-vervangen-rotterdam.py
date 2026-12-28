@@ -4,7 +4,7 @@ PAGE = {
     "short": "Sigorta panosu değişimi",
     "sub": "Ana şalterli, kaçak akım korumalı, ileriye yer bırakan yeni pano.",
     "title": "Rotterdam'da sigorta panosu değişimi ve montajı | AlleKlussers",
-    "desc": "Vidalı sigortalı ya da kaçak akım korumasız eski bir pano mu? Rotterdam ve çevresinde ana şalterli, ileriye yer bırakan yeni bir sigorta panosu takıyoruz.",
+    "desc": "Rotterdam'da yeni sigorta panosu mu gerekiyor? Fotoğraf gönderin: önceden net fiyat, 24 saat içinde yanıt. İş NEN 1010'a uygun yapılır.",
     "service": "Sigorta panosu değişimi ve yeni pano montajı",
     "say": "“Daha fazla hat mı lazım? Ben hallederim.”",
     "eyebrow": "Sigorta panoları",

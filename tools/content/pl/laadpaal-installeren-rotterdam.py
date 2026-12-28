@@ -4,7 +4,7 @@ PAGE = {
     "short": "Montaż ładowarki EV",
     "sub": "Ładowarka przy domu, na własnym obwodzie.",
     "title": "Montaż ładowarki EV Rotterdam | Ładowanie w domu | AlleKlussers",
-    "desc": "Ładowarka EV w domu w Rotterdamie? Własny obwód z właściwą różnicówką, jedna albo trzy fazy, inteligentne ładowanie. Bez podjazdu: żadnego kabla przez chodnik.",
+    "desc": "Ładowarka EV w domu w Rotterdamie? Wyślij zdjęcie skrzynki: jasna cena z góry, odpowiedź w 24 godziny. Z własnym obwodem i różnicówką.",
     "service": "Montaż ładowarki EV",
     "say": "„Ładowanie w domu? Podłączę ją.”",
     "eyebrow": "Ładowarki EV i inteligentna elektryka",

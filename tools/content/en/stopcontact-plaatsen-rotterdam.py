@@ -4,7 +4,7 @@ PAGE = {
     "short": "Fitting sockets",
     "sub": "Extra or moved sockets and switches.",
     "title": "Fitting or moving a socket Rotterdam | AlleKlussers",
-    "desc": "Have a socket fitted or moved in Rotterdam, or is a socket not working? Earthed, bathroom and kitchen, indoors and outdoors. Price up front.",
+    "desc": "Need a socket fitted or moved in Rotterdam? Send us a photo: clear price up front, reply within 24 hours. Indoors and outdoors, earthed.",
     "service": "Fitting sockets and switches",
     "say": "“Not enough sockets? Not any more.”",
     "eyebrow": "Sockets and switches",

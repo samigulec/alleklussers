@@ -4,7 +4,7 @@ PAGE = {
     "short": "Şarj istasyonu kurulumu",
     "sub": "Evinizin yanında, kendi hattında bir şarj istasyonu.",
     "title": "Rotterdam'da şarj istasyonu kurulumu | Evde şarj | AlleKlussers",
-    "desc": "Rotterdam'da evde şarj istasyonu: doğru kaçak akım korumalı ayrı hat, tek ya da üç faz, akıllı şarj. Garaj yolu yoksa kaldırımdan kablo olmaz. Önceden fiyat.",
+    "desc": "Rotterdam'da evde şarj istasyonu mu? Sayaç dolabınızın fotoğrafını gönderin: önceden net fiyat, 24 saat içinde yanıt. Ayrı hat ve kaçak akım koruması.",
     "service": "Şarj istasyonu kurulumu",
     "say": "“Evde şarj mı? Ben bağlarım.”",
     "eyebrow": "Şarj istasyonları ve akıllı elektrik",

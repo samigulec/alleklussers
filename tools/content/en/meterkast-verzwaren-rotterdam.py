@@ -4,7 +4,7 @@ PAGE = {
     "short": "Upgrading your connection",
     "sub": "From single-phase to three-phase, or smart on your current connection.",
     "title": "Upgrade your connection Rotterdam | 1 to 3-phase | AlleKlussers",
-    "desc": "Upgrading your connection in Rotterdam? First check whether it is needed. We prepare your meter cupboard for three-phase or make it all fit your current one.",
+    "desc": "Upgrading to three-phase in Rotterdam? We work out what you need. Send us a photo: clear price up front, reply within 24 hours.",
     "service": "Upgrading the connection and preparing the meter cupboard for three-phase",
     "say": "“Calculate first, upgrade later.”",
     "eyebrow": "Upgrading the connection",

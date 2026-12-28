@@ -4,7 +4,7 @@ PAGE = {
     "short": "Connecting an induction hob",
     "sub": "Cooking circuit and perilex, also when switching from gas.",
     "title": "Induction hob connection Rotterdam | AlleKlussers",
-    "desc": "Connecting an induction hob in Rotterdam: an extra cooking circuit in the meter cupboard, a perilex socket in the kitchen, safely connected. Price via WhatsApp.",
+    "desc": "Connecting an induction hob in Rotterdam? Send us a photo: clear price up front, reply within 24 hours. We arrange the circuit and perilex socket.",
     "service": "Connecting an induction hob and fitting a cooking circuit",
     "say": "“From gas to induction? I'll sort the power.”",
     "eyebrow": "Induction cooking",

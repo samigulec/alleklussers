@@ -4,12 +4,12 @@ PAGE = {
     "short": "Różnicówka",
     "sub": "Ciągle wybija albo trzeba ją wymienić?",
     "title": "Różnicówka wybija w Rotterdamie? | AlleKlussers",
-    "desc": "Twoja różnicówka ciągle wybija w Rotterdamie? Tak sam znajdziesz obwód albo urządzenie. Mierzymy przyczynę i usuwamy ją zgodnie z NEN 1010.",
+    "desc": "Różnicówka ciągle wybija w Rotterdamie? Zadzwoń, jesteśmy dostępni 24/7. Mierzymy, gdzie ucieka prąd, i usuwamy przyczynę zgodnie z NEN 1010.",
     "service": "Awaria i wymiana różnicówki",
     "say": "„Chronię cię. Czasem trochę za gorliwie.”",
     "eyebrow": "Różnicówka",
     "h1": "Różnicówka <em>ciągle wybija?</em>",
-    "lede": "Różnicówka, która wybija, zwykle robi dokładnie to, co powinna: wykrywa, że gdzieś ucieka prąd. Dzięki tej instrukcji często sam znajdziesz obwód albo urządzenie. Jeśli się nie uda, ustalimy to za ciebie.",
+    "lede": "Różnicówka ciągle wybija? Mierzymy, gdzie ucieka prąd, i bezpiecznie usuwamy przyczynę. Zadzwoń, jesteśmy dostępni 24/7. Chcesz najpierw sprawdzić sam? Pomoże ci ta instrukcja.",
     "wa": "Cześć AlleKlussers, moja różnicówka ciągle wybija. Wysyłam zdjęcie mojej rozdzielnicy.",
     "body": """
 <h2>Co robi <em>różnicówka?</em></h2>

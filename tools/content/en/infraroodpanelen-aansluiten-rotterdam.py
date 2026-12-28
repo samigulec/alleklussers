@@ -4,7 +4,7 @@ PAGE = {
     "short": "Connecting infrared panels",
     "sub": "A fixed connection point on the ceiling or wall, and a dedicated circuit if needed.",
     "title": "Infrared panel installation Rotterdam | AlleKlussers",
-    "desc": "Hanging and connecting an infrared panel in Rotterdam: a fixed connection point on the ceiling or wall, a dedicated circuit if needed, also in the bathroom.",
+    "desc": "Infrared panels connected in Rotterdam? We hang them on a fixed connection point, with no loose cord. Clear price up front, reply within 24 hours.",
     "service": "Hanging and electrically connecting infrared panels",
     "say": "“Warm, without a cord down the wall.”",
     "eyebrow": "Infrared panels",

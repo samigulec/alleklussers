@@ -4,12 +4,12 @@ PAGE = {
     "short": "Störungen beheben",
     "sub": "Stromausfall und ein FI-Schalter, der immer wieder auslöst.",
     "title": "Elektrostörung Rotterdam | Strom weg? AlleKlussers",
-    "desc": "Strom weg in Rotterdam? So sehen Sie, ob es am Netz oder am Sicherungskasten liegt, was Sie selbst prüfen können und wann Sie uns schreiben. Rund um die Uhr.",
+    "desc": "Strom weg oder Elektrostörung in Rotterdam? Rufen Sie an: 06 8548 4000, rund um die Uhr. Wir finden die Ursache und beheben sie sicher.",
     "service": "Elektrostörung beheben",
     "say": "„Strom weg? Wir sind rund um die Uhr erreichbar.“",
     "eyebrow": "Störungen und Notfälle",
     "h1": "Störung oder Stromausfall in <em>Rotterdam?</em>",
-    "lede": "Ist der Strom weg oder löst im Sicherungskasten immer wieder etwas aus? Mit den Schritten unten sehen Sie in wenigen Minuten, ob es an Ihrer Wohnung oder am Netz liegt. Liegt es bei Ihnen, suchen wir die Ursache und beheben sie sicher.",
+    "lede": "Ist der Strom weg oder löst im Sicherungskasten immer wieder etwas aus? Rufen Sie uns an, wir sind rund um die Uhr erreichbar. Wir suchen die Ursache und beheben sie sicher. Möchten Sie zuerst selbst nachsehen? Dann folgen Sie den Schritten unten.",
     "wa": "Hallo AlleKlussers, ich habe eine Störung an der Elektrik. Ich schicke ein Foto von meinem Sicherungskasten mit. Was passiert ist: ",
     "body": """
 <div class="note-box"><p><strong>Riecht es verbrannt, sehen Sie Rauch oder Funken, oder fühlt sich der Zählerschrank warm an?</strong> Schalten Sie den Hauptschalter im Zählerschrank aus, wenn das gefahrlos geht, und rufen Sie bei Gefahr sofort die 112. Kommt Wasser in oder an den Zählerschrank, fassen Sie nichts an.</p></div>

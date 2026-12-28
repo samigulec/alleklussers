@@ -4,7 +4,7 @@ PAGE = {
     "short": "Electrical inspection",
     "sub": "A check when buying, letting or after a renovation.",
     "title": "Electrical installation inspection Rotterdam | AlleKlussers",
-    "desc": "Electrical inspection in Rotterdam: when buying, selling or letting, after a renovation or with solar panels. We test the installation and give clear advice.",
+    "desc": "Electrical inspection in Rotterdam? We check and test your installation when buying, letting or with solar panels. Price up front, reply within 24 hours.",
     "service": "Inspection of electrical installations",
     "say": "“Safe or not? I'll find out.”",
     "eyebrow": "Inspection and safety",

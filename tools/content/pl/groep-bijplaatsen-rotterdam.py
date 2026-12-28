@@ -4,7 +4,7 @@ PAGE = {
     "short": "Rozbudowa rozdzielnicy",
     "sub": "Dodatkowy obwód albo różnicówka, pod suszarkę, indukcję albo ładowarkę EV.",
     "title": "Rozbudowa rozdzielnicy Rotterdam | Dodatkowy obwód | AlleKlussers",
-    "desc": "Rozbudowa rozdzielnicy w Rotterdamie: dodatkowy obwód, wyłącznik różnicowo-nadprądowy albo nowy rząd w skrzynce. Najpierw sprawdzamy, czy się zmieści.",
+    "desc": "Rozbudowa rozdzielnicy w Rotterdamie? Wyślij zdjęcie: jasna cena z góry, odpowiedź w 24 godziny. Dodatkowy obwód albo cały nowy rząd.",
     "service": "Rozbudowa rozdzielnicy i dodatkowy obwód",
     "say": "„Brakuje jednego obwodu? Dołożę.”",
     "eyebrow": "Dodatkowy obwód",

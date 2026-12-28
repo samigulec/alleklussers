@@ -4,7 +4,7 @@ PAGE = {
     "short": "Sigorta panosunu genişletme",
     "sub": "Kurutma makinesi, indüksiyon ya da şarj istasyonu için ek hat veya röle.",
     "title": "Rotterdam'da sigorta panosu genişletme | Ek hat | AlleKlussers",
-    "desc": "Rotterdam'da sigorta panosu genişletme: sayaç dolabınıza ek hat, kaçak akım otomatiği ya da ek sıra. Önce sığıp sığmadığına bakarız; NEN 1010, önceden fiyat.",
+    "desc": "Rotterdam'da sigorta panosu genişletme mi? Fotoğraf gönderin: önceden net fiyat, 24 saat içinde yanıt. Ek hat, kaçak akım otomatiği ya da ek sıra.",
     "service": "Sigorta panosu genişletme ve ek hat çekme",
     "say": "“Bir hat mı eksik? Hemen bir tane eklerim.”",
     "eyebrow": "Ek hat çekme",

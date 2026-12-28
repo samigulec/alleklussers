@@ -4,7 +4,7 @@ PAGE = {
     "short": "Extending the fuse box",
     "sub": "An extra circuit or RCD, for a dryer, induction or EV charger.",
     "title": "Extend your fuse box Rotterdam | Extra circuit | AlleKlussers",
-    "desc": "Extending the fuse box in Rotterdam: an extra circuit, RCBO or extra row in your meter cupboard. We check first whether it fits, to NEN 1010. Price up front.",
+    "desc": "Extending your fuse box in Rotterdam? Send us a photo: clear price up front, reply within 24 hours. Extra circuit, RCBO or a whole extra row.",
     "service": "Extending the fuse box and adding an extra circuit",
     "say": "“One circuit short? I'll add one.”",
     "eyebrow": "Extra circuit",

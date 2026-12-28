@@ -4,7 +4,7 @@ PAGE = {
     "short": "İndüksiyon ocak bağlantısı",
     "sub": "Ocak hattı ve perilex prizi; doğalgazdan geçişte de.",
     "title": "İndüksiyon ocak bağlantısı Rotterdam | Ocak hattı | AlleKlussers",
-    "desc": "Rotterdam'da indüksiyon ocak bağlantısı: sayaç dolabında ek ocak hattı, mutfakta perilex prizi ve güvenli bağlantı. WhatsApp'tan önceden fiyat.",
+    "desc": "Rotterdam'da indüksiyon ocak bağlantısı mı? Fotoğraf gönderin: önceden net fiyat, 24 saat içinde yanıt. Ocak hattını ve perilex'i biz hallederiz.",
     "service": "İndüksiyon ocak bağlantısı ve ocak hattı çekme",
     "say": "“Gazdan indüksiyona mı? Elektriği ben hallederim.”",
     "eyebrow": "İndüksiyonla pişirme",

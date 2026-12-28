@@ -4,7 +4,7 @@ PAGE = {
     "short": "Podłączenie płyty indukcyjnej",
     "sub": "Obwód kuchenny i perilex, także przy przejściu z gazu.",
     "title": "Podłączenie płyty indukcyjnej Rotterdam | AlleKlussers",
-    "desc": "Podłączenie płyty indukcyjnej w Rotterdamie: dodatkowy obwód kuchenny w skrzynce, gniazdo perilex w kuchni i bezpieczne podłączenie. Wycena przez WhatsApp.",
+    "desc": "Podłączenie płyty indukcyjnej w Rotterdamie? Wyślij zdjęcie: jasna cena z góry, odpowiedź w 24 godziny. Zrobimy obwód kuchenny i gniazdo perilex.",
     "service": "Podłączenie płyty indukcyjnej i obwód kuchenny",
     "say": "„Z gazu na indukcję? Prąd biorę na siebie.”",
     "eyebrow": "Gotowanie na indukcji",

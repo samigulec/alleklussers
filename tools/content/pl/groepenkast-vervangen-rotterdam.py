@@ -4,7 +4,7 @@ PAGE = {
     "short": "Wymiana rozdzielnicy",
     "sub": "Nowa skrzynka z wyłącznikiem głównym, różnicówkami i miejscem na później.",
     "title": "Wymiana rozdzielnicy elektrycznej Rotterdam | AlleKlussers",
-    "desc": "Stara rozdzielnica z bezpiecznikami wkręcanymi albo bez różnicówki? Montujemy nową w Rotterdamie i okolicach, z wyłącznikiem głównym i zapasem miejsca.",
+    "desc": "Nowa rozdzielnica w Rotterdamie? Wyślij zdjęcie: jasna cena z góry, odpowiedź w 24 godziny. Wymieniamy stare skrzynki zgodnie z NEN 1010.",
     "service": "Wymiana rozdzielnicy i montaż nowej",
     "say": "„Potrzebujesz więcej obwodów? Załatwię to.”",
     "eyebrow": "Rozdzielnice",

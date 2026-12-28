@@ -2,14 +2,14 @@ PAGE = {
     "nl_slug": "thuisbatterij-aansluiten-rotterdam",
     "slug": "ev-bataryasi-icin-pano-rotterdam",
     "short": "Ev bataryası için pano hazırlığı",
-    "sub": "Ayrı hat ve 2027'ye hazır sayaç dolabı.",
+    "sub": "Ev bataryanız için ayrı hat, koruma ve kablo.",
     "title": "Rotterdam'da ev bataryası için pano hazırlığı | AlleKlussers",
-    "desc": "Rotterdam'da ev bataryası mı? Net mahsuplaşma 1 Ocak 2027'de bitiyor. Sayaç dolabınızı hazırlarız: ayrı hat, kaçak akım koruması ve bataryaya kablo.",
+    "desc": "Rotterdam'da ev bataryası mı? Sayaç dolabınızı bataryaya hazırlarız. Fotoğraf gönderin: önceden net fiyat, 24 saat içinde yanıt. NEN 1010'a uygun.",
     "service": "Sayaç dolabını ev bataryasına hazırlama",
     "say": "“Güneş enerjisini saklamak mı? Sayaç dolabını ben hazırlarım.”",
     "eyebrow": "Ev bataryası ve sayaç dolabı",
     "h1": "Ev bataryanız için <em>sayaç dolabı hazırlığı.</em>",
-    "lede": "1 Ocak 2027'de net mahsuplaşma (saldering) sona eriyor. Bir ev bataryasıyla kendi güneş enerjinizin daha fazlasını kullanırsınız. Sayaç dolabınızın buna hazır olmasını sağlarız: ayrı bir hat, doğru koruma ve bataryanın yerine giden kablolar.",
+    "lede": "Eve batarya mı alıyorsunuz? Sayaç dolabınızı hazırlarız: ayrı bir hat, doğru koruma ve bataryanın yerine giden kablolar. Böylece tedarikçiniz bataryayı bağlayabilir. Net fiyatı önceden öğrenirsiniz.",
     "wa": "Merhaba AlleKlussers, sayaç dolabımı bir ev bataryasına hazırlatmak istiyorum. Sayaç dolabımın fotoğrafını gönderiyorum.",
     "body": """
 <h2>Neden şimdi <em>bir ev bataryası?</em></h2>

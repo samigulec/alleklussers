@@ -4,7 +4,7 @@ PAGE = {
     "short": "Sicherungskasten erneuern",
     "sub": "Neuer Kasten mit Hauptschalter, FI-Schutz und Platz für später.",
     "title": "Sicherungskasten erneuern in Rotterdam | AlleKlussers",
-    "desc": "Alter Sicherungskasten mit Schraubsicherungen oder ohne FI? Wir setzen in Rotterdam und Umgebung einen neuen Kasten mit Hauptschalter und Platz für später.",
+    "desc": "Neuer Sicherungskasten in Rotterdam? Schicken Sie ein Foto: klarer Preis vorab, Antwort innerhalb von 24 Stunden. Ausgeführt nach NEN 1010.",
     "service": "Sicherungskasten erneuern und neu einbauen",
     "say": "„Mehr Stromkreise nötig? Ich kümmere mich.“",
     "eyebrow": "Sicherungskästen",

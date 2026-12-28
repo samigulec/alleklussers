@@ -3,7 +3,7 @@ PAGE = {
     "slug": "privacy",
     "short": "Privacy statement",
     "title": "Privacy statement | AlleKlussers",
-    "desc": "How AlleKlussers (Boss Tech VOF) handles your data: quote requests via form, WhatsApp or email, Analytics, retention periods and your rights.",
+    "desc": "How AlleKlussers (Boss Tech VOF) handles your data: quote requests via WhatsApp, phone or email, Analytics, retention periods and your rights.",
     "eyebrow": "Privacy",
     "h1": "Privacy <em>statement.</em>",
     "lede": "What data we receive from you, what we use it for and what your rights are. Short and in plain language.",

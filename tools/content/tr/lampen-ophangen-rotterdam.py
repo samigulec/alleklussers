@@ -4,7 +4,7 @@ PAGE = {
     "short": "Lamba montajı",
     "sub": "Tavan lambaları, spotlar, dimmerler ve dış aydınlatma.",
     "title": "Rotterdam'da lamba montajı için elektrikçi | AlleKlussers",
-    "desc": "Rotterdam'da lamba montajı: sarkıt lambalar, avizeler, spotlar ve LED dimmerler. LED yanıp sönüyor ya da kapalıyken parlıyor mu? Çözeriz. Önceden fiyat.",
+    "desc": "Rotterdam'da lamba montajı mı? Fotoğraf gönderin: önceden net fiyat, 24 saat içinde yanıt. Sarkıt lambalar, avizeler, spotlar ve dimmerler.",
     "service": "Lamba montajı ve aydınlatma kurulumu",
     "say": "“Daha fazla ışık mı? İşte ben bunun için varım.”",
     "eyebrow": "Aydınlatma",

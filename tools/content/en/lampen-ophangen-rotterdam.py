@@ -4,7 +4,7 @@ PAGE = {
     "short": "Hanging lights",
     "sub": "Ceiling lights, spotlights, dimmers and outdoor lighting.",
     "title": "Electrician for hanging lights Rotterdam | AlleKlussers",
-    "desc": "Lights hung in Rotterdam: pendant lights, chandeliers, spotlights and LED dimmers. LED flickering or glowing after switch-off? We fix it. Price up front.",
+    "desc": "Need lights hung in Rotterdam? Send us a photo: clear price up front, reply within 24 hours. Pendant lights, chandeliers, spotlights and dimmers.",
     "service": "Hanging lights and installing lighting",
     "say": "“More light? That's what I'm here for.”",
     "eyebrow": "Lighting",

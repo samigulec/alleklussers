@@ -4,7 +4,7 @@ PAGE = {
     "short": "Podłączenie pompy ciepła",
     "sub": "Własny obwód, kabel i wyłącznik serwisowy dla twojej pompy ciepła.",
     "title": "Podłączenie pompy ciepła do skrzynki Rotterdam | AlleKlussers",
-    "desc": "Planujesz pompę ciepła? W Rotterdamie przygotujemy twoją skrzynkę: własny obwód, ochrona różnicowoprądowa, kabel do jednostki zewnętrznej i wyłącznik serwisowy.",
+    "desc": "Podłączenie pompy ciepła w Rotterdamie? Wyślij zdjęcie: jasna cena z góry, odpowiedź w 24 godziny. Własny obwód, kabel i wyłącznik serwisowy.",
     "service": "Podłączenie elektryczne pompy ciepła: własny obwód i okablowanie",
     "say": "„Pompa ciepła chodzi godzinami. Chcę dla niej własny obwód.”",
     "eyebrow": "Elektryka dla pompy ciepła",

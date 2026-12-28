@@ -4,7 +4,7 @@ PAGE = {
     "short": "Wallbox installieren",
     "sub": "Eine Wallbox am Haus, an einem eigenen Stromkreis.",
     "title": "Wallbox installieren Rotterdam | Zu Hause laden | AlleKlussers",
-    "desc": "Wallbox zu Hause in Rotterdam? Eigener Stromkreis mit passendem FI, ein- oder dreiphasig, intelligent laden. Ohne Einfahrt: kein Kabel über den Gehweg.",
+    "desc": "Wallbox zu Hause in Rotterdam? Schicken Sie ein Foto vom Zählerschrank: klarer Preis vorab, Antwort binnen 24 Stunden. Eigener Stromkreis mit FI.",
     "service": "Wallbox installieren",
     "say": "„Zu Hause laden? Ich schließe sie an.“",
     "eyebrow": "Wallboxen und smarte Elektrik",

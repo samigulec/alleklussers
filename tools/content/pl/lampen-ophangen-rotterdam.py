@@ -4,7 +4,7 @@ PAGE = {
     "short": "Wieszanie lamp",
     "sub": "Lampy sufitowe, oczka, ściemniacze i oświetlenie zewnętrzne.",
     "title": "Elektryk do wieszania lamp Rotterdam | AlleKlussers",
-    "desc": "Wieszanie lamp w Rotterdamie: lampy wiszące, żyrandole, oczka i ściemniacze LED. LED miga albo żarzy się po wyłączeniu? Naprawimy to. Cena z góry.",
+    "desc": "Wieszanie lamp w Rotterdamie? Wyślij zdjęcie: jasna cena z góry, odpowiedź w 24 godziny. Lampy wiszące, żyrandole, oczka i ściemniacze.",
     "service": "Wieszanie lamp i montaż oświetlenia",
     "say": "„Więcej światła? Od tego jestem.”",
     "eyebrow": "Oświetlenie",

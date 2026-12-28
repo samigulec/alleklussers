@@ -4,7 +4,7 @@ PAGE = {
     "short": "Montaż gniazdek",
     "sub": "Dodatkowe albo przeniesione gniazdka i włączniki.",
     "title": "Montaż albo przeniesienie gniazdka Rotterdam | AlleKlussers",
-    "desc": "Montaż albo przeniesienie gniazdka w Rotterdamie, albo gniazdko nie działa? Z uziemieniem, w łazience i kuchni, w środku i na zewnątrz. Cena z góry.",
+    "desc": "Montaż albo przeniesienie gniazdka w Rotterdamie? Wyślij zdjęcie: jasna cena z góry, odpowiedź w 24 godziny. W środku i na zewnątrz, z uziemieniem.",
     "service": "Montaż gniazdek i włączników",
     "say": "„Za mało gniazdek? Już nie.”",
     "eyebrow": "Gniazdka i włączniki",

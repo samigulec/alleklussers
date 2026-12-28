@@ -4,7 +4,7 @@ PAGE = {
     "short": "Dış aydınlatma ve bahçe prizi",
     "sub": "Kapıda ve bahçede ışık, dışarıda ve depoda elektrik.",
     "title": "Rotterdam'da dış aydınlatma ve bahçe prizi | AlleKlussers",
-    "desc": "Rotterdam'da dış lamba, bahçe aydınlatması ya da bahçede veya balkonda priz mi? Su geçirmez, kaçak akım korumalı ve NEN 1010'a uygun. Önceden fiyat.",
+    "desc": "Rotterdam'da bahçe aydınlatması ya da dış priz mi? Su geçirmez ve kaçak akım korumalı döşeriz. Önceden net fiyat, 24 saat içinde yanıt.",
     "service": "Dış aydınlatma ve bahçe prizi kurulumu",
     "say": "“Dışarısı karanlık mı? Bahçeyi ben aydınlatırım.”",
     "eyebrow": "Dış aydınlatma ve bahçe",
