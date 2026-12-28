@@ -401,46 +401,7 @@ def lang_menu(p, site):
 # Eigen werk op de dienstpagina: foto, plaats, wat er gedaan is. Alleen echte klussen, op de pagina waar de klus bij hoort,
 # en niet meer beweren dan de eigenaar heeft gezegd. (bestand, breedte, hoogte, aantal koppen van onderen, teksten)
 # teksten per taal: (plaatsregel, kop, zin, alt)
-WERKFOTO = {
-    "storing-elektra-rotterdam": ("projects/storing-groepenkast-660", 660, 495, 4, {
-        "nl": ("Uit ons werk · Rotterdam Centrum", "Storing in de groepenkast verholpen",
-               "Onze elektricien heeft de oorzaak gevonden en het probleem opgelost.",
-               "Open kast met ABB-groepenkast en genummerde groepen"),
-        "en": ("From our work · Rotterdam city centre", "Fault in the fuse box fixed",
-               "Our electrician found the cause and solved the problem.",
-               "Open cabinet with ABB fuse box and numbered circuits"),
-        "de": ("Aus unserer Arbeit · Rotterdam Zentrum", "Störung im Sicherungskasten behoben",
-               "Unser Elektriker hat die Ursache gefunden und das Problem gelöst.",
-               "Offener Schrank mit ABB-Sicherungskasten und nummerierten Stromkreisen"),
-        "tr": ("Yaptığımız işlerden · Rotterdam merkez", "Sigorta panosundaki arıza giderildi",
-               "Elektrikçimiz nedenini buldu ve sorunu çözdü.",
-               "Açık dolapta numaralı hatları olan ABB sigorta panosu"),
-        "pl": ("Z naszych prac · centrum Rotterdamu", "Usunięta awaria w rozdzielnicy",
-               "Nasz elektryk znalazł przyczynę i rozwiązał problem.",
-               "Otwarta szafka z rozdzielnicą ABB i ponumerowanymi obwodami"),
-        "ar": ("من أعمالنا · وسط روتردام", "إصلاح عطل في لوحة التوزيع",
-               "وجد الكهربائي لدينا السبب وحلّ المشكلة.",
-               "خزانة مفتوحة فيها لوحة توزيع ABB بدوائر مرقّمة")}),
-    "lampen-ophangen-rotterdam": ("projects/plafondlamp-kamer-660", 660, 495, 4, {
-        "nl": ("Uit ons werk · Rotterdam Centrum", "Plafondlamp opgehangen",
-               "Deze plafondlamp met drie glazen kappen hebben wij opgehangen en aangesloten.",
-               "Brandende plafondlamp met drie glazen kappen in een kamer"),
-        "en": ("From our work · Rotterdam city centre", "Ceiling light hung",
-               "We hung and connected this ceiling light with three glass shades.",
-               "Lit ceiling light with three glass shades in a room"),
-        "de": ("Aus unserer Arbeit · Rotterdam Zentrum", "Deckenleuchte montiert",
-               "Diese Deckenleuchte mit drei Glasschirmen haben wir montiert und angeschlossen.",
-               "Leuchtende Deckenlampe mit drei Glasschirmen in einem Zimmer"),
-        "tr": ("Yaptığımız işlerden · Rotterdam merkez", "Tavan lambası takıldı",
-               "Üç cam başlıklı bu tavan lambasını taktık ve bağladık.",
-               "Odada yanan, üç cam başlıklı tavan lambası"),
-        "pl": ("Z naszych prac · centrum Rotterdamu", "Zawieszona lampa sufitowa",
-               "Tę lampę sufitową z trzema szklanymi kloszami zawiesiliśmy i podłączyliśmy.",
-               "Świecąca lampa sufitowa z trzema szklanymi kloszami w pokoju"),
-        "ar": ("من أعمالنا · وسط روتردام", "تعليق مصباح سقف",
-               "علّقنا هذا المصباح السقفي بأغطيته الزجاجية الثلاثة ووصلناه.",
-               "مصباح سقف مضاء بثلاثة أغطية زجاجية في غرفة")}),
-}
+WERKFOTO = {}   # geen foto's uit het huis van een klant (eigenaar, 28 december 2026)
 
 
 def werkfoto(p, lang, body):
