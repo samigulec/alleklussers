@@ -29,7 +29,7 @@ PAGE = {
   <li>{check}<span><strong>Wenige Stromkreise:</strong> zwei bis vier Stromkreise für die ganze Wohnung, in der Küche oft mit einer Steckdosenleiste als Lösung.</span></li>
   <li>{check}<span><strong>Kein Schutzleiter:</strong> Steckdosen ohne Schutzkontakt oder Drähte ohne grün-gelben Schutzleiter deuten auf alte <a href="/bedrading-vervangen-rotterdam/">Leitungen</a> hin. Die nehmen wir dann in die Beratung mit auf.</span></li>
 </ul>
-<p>Auf oder in vielen Kästen klebt ein Aufkleber oder eine Stromkreisliste mit Datum. Schicken Sie uns ein Foto des offenen Zählerschranks, dann sehen wir meist sofort, was darin steckt.</p>
+<p>Auf oder in vielen Kästen klebt ein Aufkleber oder eine Stromkreisliste mit Datum. Schicken Sie uns ein Foto des offenen Zählerschranks, dann sehen wir meist sofort, was darin steckt. Möchten Sie die ganze Installation prüfen lassen, zum Beispiel beim Kauf eines älteren Hauses? Das machen wir mit einer <a href="/elektra-keuring-rotterdam/">Prüfung der Elektroinstallation</a>.</p>
 
 <h2>Was in einen <em>neuen Kasten</em> kommt.</h2>
 <ul class="checks">

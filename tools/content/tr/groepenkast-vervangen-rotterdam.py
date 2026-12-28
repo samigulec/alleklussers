@@ -29,7 +29,7 @@ PAGE = {
   <li>{check}<span><strong>Az sayıda hat:</strong> bütün ev için iki ila dört hat; mutfakta çoğu zaman çözüm olarak bir çoklu priz.</span></li>
   <li>{check}<span><strong>Topraklama yok:</strong> topraklamasız prizler ya da yeşil-sarı topraklama kablosu olmayan teller eski <a href="/bedrading-vervangen-rotterdam/">tesisata</a> işaret eder. Bu durumda bunu da önerimize dahil ederiz.</span></li>
 </ul>
-<p>Birçok panonun üzerinde ya da içinde tarihli bir etiket veya hat listesi (groepenverklaring) bulunur. Açık sayaç dolabının fotoğrafını gönderin; içinde ne olduğunu genellikle hemen görürüz.</p>
+<p>Birçok panonun üzerinde ya da içinde tarihli bir etiket veya hat listesi (groepenverklaring) bulunur. Açık sayaç dolabının fotoğrafını gönderin; içinde ne olduğunu genellikle hemen görürüz. Tüm tesisatı kontrol ettirmek mi istiyorsunuz, örneğin eski bir ev alırken? Bunu <a href="/elektra-keuring-rotterdam/">elektrik tesisatı kontrolüyle</a> yapıyoruz.</p>
 
 <h2>Yeni bir <em>panoda neler olur?</em></h2>
 <ul class="checks">

@@ -227,6 +227,8 @@ MAPS_URL = "https://maps.google.com/?cid=4191167344034971887"
 SAME_AS = [
     MAPS_URL,
     "https://www.facebook.com/alleklussers",
+    "https://www.instagram.com/alleklussers/",
+    "https://www.tiktok.com/@alleklussersnl",
     "https://nl.nextdoor.com/page/alleklussers-rotterdam-zh/",
     "https://www.goudengids.nl/nl/bedrijf/Rotterdam/L530859875/AlleKlussers/",
     "https://www.cylex.nl/bedrijf/alleklussers-14017348.html",
@@ -247,7 +249,7 @@ def jsonld(p, site):
         "email": EMAIL,
         "address": {"@type": "PostalAddress", "streetAddress": "2e Pioenstraat 5", "postalCode": "3073 EM",
                     "addressLocality": "Rotterdam", "addressRegion": "Zuid-Holland", "addressCountry": "NL"},
-        "areaServed": [{"@type": "City", "name": n} for n in ["Rotterdam"] + AREAS_REGION],
+        "areaServed": [{"@type": "City", "name": n} for n in ["Rotterdam"] + AREAS_REGION + LLMS_AREAS_EXTRA],
         # Same profiles as the homepage JSON-LD; hours match the Google Business Profile (open 24 hours, 7 days).
         "hasMap": MAPS_URL,
         "sameAs": SAME_AS,
@@ -383,7 +385,7 @@ def lang_menu(p, site):
 # en niet meer beweren dan de eigenaar heeft gezegd. (bestand, breedte, hoogte, aantal koppen van onderen, teksten)
 # teksten per taal: (plaatsregel, kop, zin, alt)
 WERKFOTO = {
-    "storing-elektra-rotterdam": ("projects/storing-groepenkast-660", 660, 495, 4, {
+    "storing-elektra-rotterdam": ("projects/storing-groepenkast-660", 660, 495, 6, {
         "nl": ("Uit ons werk · Rotterdam Centrum", "Storing in de groepenkast verholpen",
                "Onze elektricien heeft de oorzaak gevonden en het probleem opgelost.",
                "Open kast met ABB-groepenkast en genummerde groepen"),
@@ -483,9 +485,12 @@ def page(p, sprite_svg, site=None):
 
     hint = "" if p.get("plain") else f'      <p class="seo-hint">{t("lp.hint")}</p>\n'
     foto = hero_foto(p)
+    # Pages about faults: available day and night comes first, instead of a quote within 24 hours
+    snel = "top.247" if p.get("spoed") else "trust.reply24"
     punten = f"""<li>{icon("i-tag", 24)}{t("lp.b1")}</li>
-          <li>{icon("i-clock", 24)}{t("trust.reply24")}</li>
+          <li>{icon("i-clock", 24)}{t(snel)}</li>
           <li>{icon("i-shield", 24)}{t("lp.b3")}</li>"""
+    kaart_kop, kaart_tekst = ("lp.formSpoed", "lp.spoedText") if p.get("spoed") else ("lp.cardTitle", "lp.cardText")
     # The three promises: on a white card over the dark title block, as on the homepage; pages without a photo keep them in the side card
     plus = f"""
   <div class="wrap pluspunten">
@@ -647,8 +652,8 @@ def page(p, sprite_svg, site=None):
 {body}
       </div>
       <aside class="seo-card" aria-label="{t("nav.contact")}">
-        <h2>{t("lp.cardTitle")}</h2>
-        <p>{t("lp.cardText")}</p>
+        <h2>{t(kaart_kop)}</h2>
+        <p>{t(kaart_tekst)}</p>
         <a class="btn btn--amber btn--block" href="tel:{PHONE_TEL}" data-cta="card">{icon("i-bel")}{bel}</a>
         <a class="btn btn--ghost btn--block" href="{wa}" data-cta="card" target="_blank" rel="noopener noreferrer">{icon("i-wa")}{t("lp.waUs")}</a>
         <a class="btn btn--ghost btn--block" href="mailto:{EMAIL}" data-cta="card">{icon("i-mail")}{EMAIL}</a>
@@ -894,7 +899,7 @@ NOT_FOUND_TR = {
 
 
 # Only for llms.txt (owner confirmed on 2026-12-24 that the team works there).
-# Not in AREAS_REGION: that list also feeds the schema and the text of every page.
+# Not in AREAS_REGION: that list also feeds the text of every page. Used in the schema and in llms.txt.
 LLMS_AREAS_EXTRA = ["Delft", "Dordrecht", "Spijkenisse", "Maassluis", "Lansingerland", "Nieuwerkerk aan den IJssel"]
 # Dutch slugs of the pages that llms.txt also lists per language, besides the homepage.
 LLMS_LANG_PAGES = [

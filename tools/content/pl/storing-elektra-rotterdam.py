@@ -14,7 +14,38 @@ PAGE = {
     "body": """
 <div class="note-box"><p><strong>Czujesz swąd spalenizny, widzisz dym albo iskry, albo skrzynka elektryczna jest ciepła?</strong> Wyłącz wyłącznik główny w skrzynce, jeśli możesz to zrobić bezpiecznie, a w razie zagrożenia od razu dzwoń pod 112. Jeśli do skrzynki albo obok niej dostaje się woda, niczego nie dotykaj.</p></div>
 
-<h2>Krok 1: <em>u ciebie czy w okolicy?</em></h2>
+<h2>Pilnie potrzebujesz elektryka? <em>Tak pomagamy.</em></h2>
+<p>Sąsiedzi mają prąd, a ty nie? Wtedy usterka jest prawie zawsze w twojej instalacji. Zadzwoń: <a href="tel:+31685484000" data-cta="body"><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a>, jesteśmy dostępni 24/7. Nasz elektryk przyjeżdża z miernikami, szuka przyczyny i usuwa awarię, w Rotterdamie i okolicznych gminach.</p>
+<ul class="checks">
+  <li>{check}<span><strong>Nie ma prądu</strong> w całym domu albo w jego części.</span></li>
+  <li>{check}<span><strong>Zwarcie:</strong> wyłącznik wybija od razu, gdy go włączysz.</span></li>
+  <li>{check}<span><strong><a href="/aardlekschakelaar-rotterdam/">Różnicówka</a> ciągle wybija,</strong> na przykład w nocy, w deszcz albo przy jednym urządzeniu.</span></li>
+  <li>{check}<span><strong>Gniazdko, włącznik albo lampa</strong> nagle przestaje działać, trzeszczy albo się nagrzewa.</span></li>
+  <li>{check}<span><strong>Rozdzielnica buczy albo się nagrzewa.</strong> Wyłącz wyłącznik główny, jeśli możesz to zrobić bezpiecznie, i zadzwoń do nas.</span></li>
+</ul>
+<p>Chcesz najpierw sprawdzić sam? <a href="#zelf-kijken">Zacznij od kroku 1</a>.</p>
+
+<h2>Jak to <em>wygląda?</em></h2>
+<ol class="steps-list">
+  <li><strong>Zadzwoń albo napisz.</strong> Powiedz, który wyłącznik jest w dole, kiedy to się dzieje (zawsze, w deszcz, w nocy albo przy jednym urządzeniu) i co już próbowałeś. Pomoże zdjęcie otwartej skrzynki elektrycznej.</li>
+  <li><strong>Od razu szukamy rozwiązania.</strong> Czasem wystarczy sama rada; jeśli nie, umawiamy się, kiedy przyjedziemy.</li>
+  <li><strong>Sprawdzamy obwód po obwodzie</strong> i ustalamy, gdzie jest usterka: zepsute urządzenie, luźne połączenie w puszce, uszkodzony kabel, wilgoć w punkcie zewnętrznym albo zużyty wyłącznik w rozdzielnicy.</li>
+  <li><strong>Cenę znasz z góry,</strong> zanim zaczniemy naprawę.</li>
+  <li><strong>Usuwamy awarię i wyjaśniamy przyczynę,</strong> z poradą, jak uniknąć powtórki. Jeśli skrzynka jest stara albo pełna, mówimy uczciwie, czy lepiej ją <a href="/groep-bijplaatsen-rotterdam/">rozbudować</a>, czy <a href="/groepenkast-vervangen-rotterdam/">wymienić</a>.</li>
+</ol>
+<p>Wszystko zgodnie z NEN 1010, przez ubezpieczonych fachowców.</p>
+<p>Wynajmujesz? Awarię stałej instalacji zgłoś najpierw właścicielowi albo spółdzielni mieszkaniowej. Właścicielom i wspólnotom (VvE) pomagamy też bezpośrednio, zobacz <a href="/elektricien-verhuurders-vve-rotterdam/">elektryk dla wynajmujących i VvE</a>.</p>
+
+<h2 id="kosten">Ile kosztuje <em>usunięcie awarii?</em></h2>
+<p>To zależy od przyczyny. Różnicę robi:</p>
+<ul class="checks">
+  <li>{check}<span><strong>Ile trzeba szukać.</strong> Jeśli już wiesz, który obwód wybija i przy którym urządzeniu, usterkę znajdziemy szybciej. Pomogą w tym kroki poniżej.</span></li>
+  <li>{check}<span><strong>Co jest zepsute.</strong> Wymiana zużytego wyłącznika albo gniazdka to mniej pracy niż naprawa uszkodzonego kabla w ścianie.</span></li>
+  <li>{check}<span><strong>Stan rozdzielnicy.</strong> W starej albo pełnej skrzynce naprawa nie zawsze jest najlepszym wyborem. Wtedy dostaniesz też cenę rozbudowy albo wymiany.</span></li>
+</ul>
+<p>Zawsze najpierw dostajesz jasną cenę. Naprawę zaczynamy dopiero, gdy się zgodzisz.</p>
+
+<h2 id="zelf-kijken">Krok 1: <em>u ciebie czy w okolicy?</em></h2>
 <p>Najpierw sprawdź, czy sąsiedzi, klatka schodowa albo latarnie też nie mają prądu. Jeśli ciemno jest w całym bloku albo na ulicy, to awaria sieci. Elektryk nic tu nie poradzi; usuwa ją operator sieci. W Rotterdamie i okolicach to Stedin.</p>
 <ul class="checks">
   <li>{check}<span><strong>Zgłoś to:</strong> zadzwoń na krajowy numer awaryjny <strong>0800-9009</strong>. Jest bezpłatny i czynny dzień i noc, dla prądu i gazu. Miej pod ręką kod pocztowy i numer domu. Znane awarie są też na stronie Stedin.</span></li>
@@ -57,21 +88,15 @@ PAGE = {
   <li>{check}<span><strong>Lepiej latarka niż świeczki.</strong> Jeśli jednak używasz świeczek, nie zostawiaj ich bez nadzoru.</span></li>
 </ul>
 
-<h2>Co <em>robimy.</em></h2>
-<p>Jeśli awaria jest w twojej instalacji, nasz elektryk przyjeżdża z miernikami. Sprawdzamy instalację obwód po obwodzie i ustalamy, gdzie jest usterka: zepsute urządzenie, luźne połączenie w puszce, uszkodzony kabel, wilgoć w punkcie zewnętrznym albo zużyty wyłącznik w rozdzielnicy. Potem ją usuwamy. Jeśli naprawa jest większa, najpierw omawiamy z tobą, co trzeba zrobić i ile to kosztuje.</p>
-<p>Wyjaśniamy przyczynę i doradzamy, jak uniknąć powtórki, na przykład przez lepszy podział obwodów. Jeśli skrzynka jest stara albo pełna, mówimy uczciwie, czy lepiej ją <a href="/groep-bijplaatsen-rotterdam/">rozbudować</a>, czy <a href="/groepenkast-vervangen-rotterdam/">wymienić</a>. Wszystko zgodnie z NEN 1010, przez ubezpieczonych fachowców.</p>
-
-<h2>Jak to <em>wygląda?</em></h2>
-<ol class="steps-list">
-  <li><strong>Napisz na WhatsAppie</strong> i wyślij zdjęcie otwartej skrzynki elektrycznej. Napisz, który wyłącznik jest w dole, kiedy to się dzieje (zawsze, w deszcz, w nocy albo przy jednym urządzeniu) i co już próbowałeś.</li>
-  <li><strong>Odpowiadamy jak najszybciej.</strong> Przy awarii jesteśmy dostępni 24/7. Czasem sama rada wystarczy; jeśli nie, umawiamy wizytę.</li>
-  <li><strong>Cenę znasz z góry,</strong> zanim zaczniemy naprawę.</li>
-</ol>
-<p>Wynajmujesz? Awarię stałej instalacji zgłoś najpierw właścicielowi albo spółdzielni mieszkaniowej. Właścicielom i wspólnotom (VvE) pomagamy też bezpośrednio, zobacz <a href="/elektricien-verhuurders-vve-rotterdam/">elektryk dla wynajmujących i VvE</a>.</p>
-
 <div class="note-box"><p><strong>Źródła (po niderlandzku):</strong> Selectra o tym, <a href="https://selectra.nl/energie/netbeheerder/stedin/storing" target="_blank" rel="noopener noreferrer">co robić przy awarii Stedin</a> (numer awaryjny i odszkodowanie), Energievergelijk o <a href="https://www.energievergelijk.nl/onderwerpen/stroomstoring" target="_blank" rel="noopener noreferrer">braku prądu: w domu czy w sieci</a>, Beko o <a href="https://www.beko.com/be-nl/Ondersteuning/vriezer--gebruiken--veelgestelde-vragen/de-stroom-naar-mijn-vriezer-is-uitgevallen-door-een-stroomstoring-hoe-zorg-ik-ervoor-dat-mijn-etenswaren-tijdens-een-stroomstoring-goed-blijven" target="_blank" rel="noopener noreferrer">zamrażarce przy braku prądu</a>.</p></div>
 """,
     "faq": [
+        ("Ile kosztuje usunięcie awarii?",
+         "To zależy od przyczyny: ile trzeba szukać, co jest zepsute i w jakim stanie jest rozdzielnica. Cenę poznasz, zanim zaczniemy naprawę."),
+        ("Czy jesteście dostępni wieczorem i w weekendy?",
+         "Tak, jesteśmy dostępni 24/7. Zadzwoń pod 06 8548 4000 albo wyślij nam na WhatsAppie zdjęcie skrzynki elektrycznej, a zobaczymy, jak szybko możemy przyjechać."),
+        ("Co zrobić przy zwarciu?",
+         "Wyjmij wtyczki wszystkich urządzeń z tego obwodu i raz podnieś wyłącznik. Jeśli od razu znów wybije, zostaw go wyłączony i zadzwoń do nas: usterka jest wtedy zwykle w stałej instalacji. Jeśli czujesz swąd spalenizny albo widzisz iskry, wyłącz wyłącznik główny, jeśli możesz to zrobić bezpiecznie, a w razie zagrożenia dzwoń pod 112."),
         ("Cała ulica nie ma prądu. Mam was wzywać?",
          "Nie, to awaria sieci. Zgłoś ją na krajowy numer awaryjny 0800-9009 (bezpłatnie, dzień i noc). W Rotterdamie awarię usuwa operator sieci Stedin."),
         ("Tylko u mnie nie ma prądu, ale nic nie jest w dole. Co teraz?",
@@ -86,9 +111,5 @@ PAGE = {
          "Trzymaj zamrażarkę zamkniętą. Zamknięta zamrażarka często utrzymuje jedzenie zamrożone przez 10 do 18 godzin; dokładny czas podaje instrukcja twojego modelu. Rozmrożonego jedzenia nie zamrażaj ponownie."),
         ("Dostanę odszkodowanie, jeśli prądu długo nie ma?",
          "Przy awarii sieci trwającej cztery godziny lub dłużej bez przerwy możesz mieć prawo do odszkodowania od operatora sieci. Nie, jeśli przyczyna jest w twojej instalacji albo chodzi o planowane prace."),
-        ("Czy jesteście dostępni wieczorem i w weekendy?",
-         "Tak, jesteśmy dostępni 24/7. Wyślij nam na WhatsAppie zdjęcie skrzynki elektrycznej, a zobaczymy, jak szybko możemy przyjechać."),
-        ("Ile kosztuje usunięcie awarii?",
-         "To zależy od przyczyny. Koszty omawiamy z tobą, zanim zaczniemy naprawę."),
     ],
 }

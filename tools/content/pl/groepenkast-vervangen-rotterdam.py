@@ -29,7 +29,7 @@ PAGE = {
   <li>{check}<span><strong>Mało obwodów:</strong> dwa do czterech obwodów na całe mieszkanie, w kuchni często z listwą jako rozwiązaniem.</span></li>
   <li>{check}<span><strong>Brak uziemienia:</strong> gniazdka bez bolca uziemiającego albo przewody bez żółto-zielonej żyły ochronnej wskazują na stare <a href="/bedrading-vervangen-rotterdam/">okablowanie</a>. Wtedy uwzględniamy je w doradztwie.</span></li>
 </ul>
-<p>Na albo w wielu skrzynkach jest naklejka albo opis obwodów z datą. Wyślij nam zdjęcie otwartej skrzynki elektrycznej, a zwykle od razu zobaczymy, co w niej jest.</p>
+<p>Na albo w wielu skrzynkach jest naklejka albo opis obwodów z datą. Wyślij nam zdjęcie otwartej skrzynki elektrycznej, a zwykle od razu zobaczymy, co w niej jest. Chcesz sprawdzić całą instalację, na przykład przy zakupie starszego domu? Robimy to w ramach <a href="/elektra-keuring-rotterdam/">przeglądu instalacji elektrycznej</a>.</p>
 
 <h2>Co wchodzi do <em>nowej skrzynki.</em></h2>
 <ul class="checks">

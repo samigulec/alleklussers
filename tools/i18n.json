@@ -1887,6 +1887,14 @@
     "pl": "Napisz krótko, co trzeba zrobić, najlepiej ze zdjęciem. Cenę dostaniesz w ciągu 24 godzin.",
     "de": "Schreiben Sie kurz, was zu tun ist, gern mit Foto. Sie bekommen innerhalb von 24 Stunden einen Preis."
   },
+  "lp.spoedText": {
+    "nl": "Bel ons, wij zijn 24/7 bereikbaar. Appen kan ook, liefst met een foto van uw meterkast.",
+    "en": "Call us, we are available 24/7. You can also message us, ideally with a photo of your meter cupboard.",
+    "tr": "Bizi arayın, 7/24 ulaşılabiliriz. WhatsApp'tan da yazabilirsiniz, mümkünse sayaç dolabınızın fotoğrafıyla.",
+    "ar": "اتصلوا بنا، نحن متاحون 24/7. ويمكنكم أيضاً مراسلتنا، ويُفضَّل مع صورة لعلبة الكهرباء.",
+    "pl": "Zadzwoń, jesteśmy dostępni 24/7. Możesz też napisać, najlepiej ze zdjęciem skrzynki elektrycznej.",
+    "de": "Rufen Sie uns an, wir sind rund um die Uhr erreichbar. Sie können uns auch schreiben, am besten mit einem Foto Ihres Zählerschranks."
+  },
   "lp.spoedQ": {
     "nl": "Spoed?",
     "en": "Urgent?",

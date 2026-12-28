@@ -155,10 +155,10 @@ PAGES = [
     # ------------------------------------------------------------- STORING
     {
         "slug": "storing-elektra-rotterdam",
-        "spoed": True,  # hero + mobile bar get a "Bel direct" button
+        "spoed": True,  # promises and side card: available 24/7 first
         "short": "Storing verhelpen",
         "sub": "Stroomuitval en een aardlekschakelaar die steeds doorslaat.",
-        "title": "Storing elektra Rotterdam | Stroom uitgevallen? AlleKlussers",
+        "title": "Spoed elektricien Rotterdam | Storing elektra | AlleKlussers",
         "desc": "Stroom uitgevallen of storing in Rotterdam? Bel 06 8548 4000, 24/7 bereikbaar. Wij zoeken de oorzaak in uw meterkast en lossen het veilig op.",
         "service": "Storing elektra verhelpen",
         "char": "vonk",
@@ -169,7 +169,38 @@ PAGES = [
         "body": """
 <div class="note-box"><p><strong>Ruikt u een brandlucht, ziet u rook of vonken, of voelt de meterkast warm aan?</strong> Zet de hoofdschakelaar in de meterkast uit als dat veilig kan en bel bij gevaar direct 112. Komt er water in of bij de meterkast, raak dan niets aan.</p></div>
 
-<h2>Stap 1: <em>bij u of in de buurt?</em></h2>
+<h2>Spoed elektricien nodig? <em>Zo helpen wij.</em></h2>
+<p>Hebben de buren wel stroom en u niet? Dan zit de storing bijna altijd in uw eigen installatie. Bel <a href="tel:+31685484000" data-cta="body"><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a>, wij zijn 24/7 bereikbaar. Onze elektricien komt met meetapparatuur, zoekt de oorzaak en lost de storing op, in Rotterdam en de gemeenten eromheen.</p>
+<ul class="checks">
+  <li>{check}<span><strong>De stroom is uitgevallen,</strong> in het hele huis of in een deel ervan.</span></li>
+  <li>{check}<span><strong>Kortsluiting:</strong> een groep valt direct weer uit als u hem aanzet.</span></li>
+  <li>{check}<span><strong>De <a href="/aardlekschakelaar-rotterdam/">aardlekschakelaar</a> slaat steeds door,</strong> bijvoorbeeld 's nachts, bij regen of bij één apparaat.</span></li>
+  <li>{check}<span><strong>Een stopcontact, schakelaar of lamp</strong> doet het ineens niet meer, knettert of wordt warm.</span></li>
+  <li>{check}<span><strong>De groepenkast bromt of wordt warm.</strong> Zet de hoofdschakelaar uit als dat veilig kan en bel ons.</span></li>
+</ul>
+<p>Wilt u eerst zelf kijken? <a href="#zelf-kijken">Begin bij stap 1</a>.</p>
+
+<h2>Zo <em>werkt het.</em></h2>
+<ol class="steps-list">
+  <li><strong>Bel of app ons.</strong> Vertel welke schakelaar omlaag staat, wanneer het gebeurt (altijd, bij regen, 's nachts of bij één apparaat) en wat u al geprobeerd heeft. Een foto van uw open meterkast helpt.</li>
+  <li><strong>We denken meteen mee.</strong> Soms is het met een advies al opgelost; anders spreken we af wanneer we komen.</li>
+  <li><strong>We meten groep voor groep door</strong> en zoeken uit waar de fout zit: een defect apparaat, een losse verbinding in een lasdoos, een beschadigde leiding, vocht in een buitenpunt of een versleten schakelaar in de groepenkast.</li>
+  <li><strong>U hoort de prijs vooraf,</strong> voordat we aan de reparatie beginnen.</li>
+  <li><strong>We lossen het op en leggen uit wat het was,</strong> met advies om herhaling te voorkomen. Is de kast oud of vol, dan zeggen we eerlijk of <a href="/groep-bijplaatsen-rotterdam/">uitbreiden</a> of <a href="/groepenkast-vervangen-rotterdam/">vervangen</a> verstandig is.</li>
+</ol>
+<p>Alles volgens NEN 1010, door verzekerde vakmensen.</p>
+<p>Huurt u? Een storing in de vaste installatie meldt u eerst bij uw verhuurder of woningcorporatie. Verhuurders en VvE's helpen we ook rechtstreeks, zie <a href="/elektricien-verhuurders-vve-rotterdam/">elektricien voor verhuurders en VvE's</a>.</p>
+
+<h2 id="kosten">Wat kost het verhelpen <em>van een storing?</em></h2>
+<p>Dat hangt af van de oorzaak. Dit maakt het verschil:</p>
+<ul class="checks">
+  <li>{check}<span><strong>Hoeveel zoekwerk er nodig is.</strong> Weet u al welke groep uitvalt en bij welk apparaat, dan is de fout sneller gevonden. De stappen hieronder helpen daarbij.</span></li>
+  <li>{check}<span><strong>Wat er stuk is.</strong> Een versleten schakelaar of een stopcontact vervangen is minder werk dan een beschadigde leiding in de muur herstellen.</span></li>
+  <li>{check}<span><strong>De staat van de groepenkast.</strong> Bij een oude of volle kast is repareren niet altijd de beste keuze. Dan krijgt u ook een prijs voor uitbreiden of vervangen.</span></li>
+</ul>
+<p>U krijgt altijd eerst een duidelijke prijs. Pas als u akkoord bent, beginnen we met de reparatie.</p>
+
+<h2 id="zelf-kijken">Stap 1: <em>bij u of in de buurt?</em></h2>
 <p>Kijk eerst of de buren, het trappenhuis of de straatverlichting ook geen stroom hebben. Is het hele blok of de straat donker, dan is het een storing in het net. Daar kan geen elektricien iets aan doen; dat lost de netbeheerder op. In Rotterdam en omgeving is dat Stedin.</p>
 <ul class="checks">
   <li>{check}<span><strong>Melden:</strong> bel het landelijke storingsnummer <strong>0800-9009</strong>. Dat is gratis en dag en nacht bereikbaar, voor stroom en gas. Houd uw postcode en huisnummer bij de hand. Bekende storingen staan ook op de website van Stedin.</span></li>
@@ -212,21 +243,15 @@ PAGES = [
   <li>{check}<span><strong>Liever een zaklamp dan kaarsen.</strong> Gebruikt u toch kaarsen, laat ze dan niet alleen branden.</span></li>
 </ul>
 
-<h2>Wat wij <em>doen.</em></h2>
-<p>Zit de storing in uw eigen installatie, dan komt onze elektricien met meetapparatuur. We meten de installatie groep voor groep door en zoeken uit waar de fout zit: een defect apparaat, een losse verbinding in een lasdoos, een beschadigde leiding, vocht in een buitenpunt of een versleten schakelaar in de groepenkast. Daarna lossen we het op. Is de reparatie groter, dan bespreken we eerst met u wat er nodig is en wat het kost.</p>
-<p>U krijgt uitleg over de oorzaak en advies om herhaling te voorkomen, bijvoorbeeld door groepen beter te verdelen. Is de kast oud of vol, dan zeggen we eerlijk of <a href="/groep-bijplaatsen-rotterdam/">uitbreiden</a> of <a href="/groepenkast-vervangen-rotterdam/">vervangen</a> verstandig is. Alles volgens NEN 1010, door verzekerde vakmensen.</p>
-
-<h2>Zo <em>werkt het.</em></h2>
-<ol class="steps-list">
-  <li><strong>Stuur een WhatsApp</strong> met een foto van uw open meterkast. Vertel welke schakelaar omlaag staat, wanneer het gebeurt (altijd, bij regen, 's nachts of bij één apparaat) en wat u al geprobeerd heeft.</li>
-  <li><strong>We reageren zo snel mogelijk.</strong> Bij een storing zijn we 24/7 bereikbaar. Soms is het met dit advies al opgelost; anders plannen we een afspraak.</li>
-  <li><strong>U hoort de prijs vooraf,</strong> voordat we aan de reparatie beginnen.</li>
-</ol>
-<p>Huurt u? Een storing in de vaste installatie meldt u eerst bij uw verhuurder of woningcorporatie. Verhuurders en VvE's helpen we ook rechtstreeks, zie <a href="/elektricien-verhuurders-vve-rotterdam/">elektricien voor verhuurders en VvE's</a>.</p>
-
 <div class="note-box"><p><strong>Bronnen:</strong> Selectra over <a href="https://selectra.nl/energie/netbeheerder/stedin/storing" target="_blank" rel="noopener noreferrer">wat te doen bij een Stedin-storing</a> (storingsnummer en vergoeding), Energievergelijk over <a href="https://www.energievergelijk.nl/onderwerpen/stroomstoring" target="_blank" rel="noopener noreferrer">stroomstoring: thuis of in het net</a>, Beko over <a href="https://www.beko.com/be-nl/Ondersteuning/vriezer--gebruiken--veelgestelde-vragen/de-stroom-naar-mijn-vriezer-is-uitgevallen-door-een-stroomstoring-hoe-zorg-ik-ervoor-dat-mijn-etenswaren-tijdens-een-stroomstoring-goed-blijven" target="_blank" rel="noopener noreferrer">de vriezer bij een stroomstoring</a>.</p></div>
 """,
         "faq": [
+            ("Wat kost het verhelpen van een storing?",
+             "Dat hangt af van de oorzaak: hoeveel zoekwerk er nodig is, wat er stuk is en in welke staat de groepenkast is. U hoort de prijs voordat we aan de reparatie beginnen."),
+            ("Zijn jullie ook 's avonds en in het weekend bereikbaar?",
+             "Ja, we zijn 24/7 bereikbaar. Bel 06 8548 4000 of stuur een WhatsApp met een foto van de meterkast, dan kijken we hoe snel we bij u kunnen zijn."),
+            ("Wat moet ik doen bij kortsluiting?",
+             "Haal de stekkers van alle apparaten op die groep eruit en zet de schakelaar één keer omhoog. Valt hij direct weer uit, laat hem dan uit en bel ons: de fout zit dan meestal in de vaste installatie. Ruikt u een brandlucht of ziet u vonken, zet dan de hoofdschakelaar uit als dat veilig kan en bel bij gevaar 112."),
             ("De hele straat heeft geen stroom. Moet ik jullie inschakelen?",
              "Nee, dan is het een storing in het net. Die meldt u bij het landelijke storingsnummer 0800-9009 (gratis, dag en nacht). In Rotterdam lost netbeheerder Stedin de storing op."),
             ("Alleen bij mij is de stroom uit, maar er staat niets omlaag. Wat nu?",
@@ -241,15 +266,12 @@ PAGES = [
              "Houd de vriezer dicht. Een dichte vriezer houdt eten vaak 10 tot 18 uur bevroren; de handleiding van uw model geeft de precieze tijd. Eten dat ontdooid is, vriest u niet opnieuw in."),
             ("Krijg ik een vergoeding als de stroom lang uitvalt?",
              "Bij een storing in het net van vier uur of langer achter elkaar kunt u recht hebben op een vergoeding van de netbeheerder. Ligt de oorzaak in uw eigen installatie of gaat het om gepland onderhoud, dan niet."),
-            ("Zijn jullie ook 's avonds en in het weekend bereikbaar?",
-             "Ja, we zijn 24/7 bereikbaar. Stuur ons een WhatsApp met een foto van de meterkast, dan kijken we hoe snel we bij u kunnen zijn."),
-            ("Wat kost het verhelpen van een storing?",
-             "Dat hangt af van de oorzaak. We bespreken de kosten met u voordat we aan de reparatie beginnen."),
         ],
     },
     # ------------------------------------------------------------ AARDLEK
     {
         "slug": "aardlekschakelaar-rotterdam",
+        "spoed": True,
         "short": "Aardlekschakelaar",
         "sub": "Slaat hij steeds door, of is hij aan vervanging toe?",
         "title": "Aardlekschakelaar slaat door in Rotterdam? | AlleKlussers",
@@ -358,7 +380,7 @@ PAGES = [
   <li>{check}<span><strong>Weinig groepen:</strong> twee tot vier groepen voor de hele woning, vaak met een stekkerdoos als oplossing in de keuken.</span></li>
   <li>{check}<span><strong>Geen aarde:</strong> stopcontacten zonder randaarde of draden zonder groen-gele aardedraad wijzen op oude <a href="/bedrading-vervangen-rotterdam/">bedrading</a>. Die nemen we dan mee in het advies.</span></li>
 </ul>
-<p>Op of in veel kasten zit een sticker of groepenverklaring met een datum. Stuur ons een foto van de open meterkast, dan zien we meestal meteen wat er in zit.</p>
+<p>Op of in veel kasten zit een sticker of groepenverklaring met een datum. Stuur ons een foto van de open meterkast, dan zien we meestal meteen wat er in zit. Wilt u de hele installatie laten nakijken, bijvoorbeeld bij de koop van een ouder huis? Dat doen we met een <a href="/elektra-keuring-rotterdam/">keuring van de elektrische installatie</a>.</p>
 
 <h2 id="nieuwe-kast">Wat er in een <em>nieuwe kast</em> komt.</h2>
 <ul class="checks">
@@ -1389,7 +1411,7 @@ PAGES = [
 <p>Het oude stopcontact halen we weg of we dekken het netjes af. Verbindingen verdwijnen nooit achter het stucwerk: een las komt altijd in een doos die bereikbaar blijft.</p>
 
 <h2>Geaard <em>of niet?</em></h2>
-<p>Apparaten met een aardesymbool, zoals een wasmachine, koelkast of waterkoker, moeten op een geaard stopcontact. In oudere woningen in Rotterdam komen we nog kamers tegen waar geen aardedraad naar het stopcontact loopt. Een geaard stopcontact op een leiding zonder aarde geeft schijnveiligheid: het lijkt geaard, maar is het niet. We kijken daarom eerst of er een aardedraad is. Is die er niet, dan bespreken we of een nieuwe leiding of nieuwe <a href="/bedrading-vervangen-rotterdam/">bedrading</a> nodig is.</p>
+<p>Apparaten met een aardesymbool, zoals een wasmachine, koelkast of waterkoker, moeten op een geaard stopcontact. In oudere woningen in Rotterdam komen we nog kamers tegen waar geen aardedraad naar het stopcontact loopt. Een geaard stopcontact op een leiding zonder aarde geeft schijnveiligheid: het lijkt geaard, maar is het niet. We kijken daarom eerst of er een aardedraad is. Is die er niet, dan bespreken we of een nieuwe leiding of nieuwe <a href="/bedrading-vervangen-rotterdam/">bedrading</a> nodig is. Weet u niet hoe het in de rest van de woning zit? Een <a href="/elektra-keuring-rotterdam/">NEN 1010-inspectie</a> geeft duidelijkheid.</p>
 
 <h2>Badkamer <em>en keuken.</em></h2>
 <p>In de badkamer gelden strenge regels. Rond het bad en de douche zijn zones; tot 60 centimeter naast het bad of de douchecabine mag geen stopcontact. Daarbuiten mag het wel, maar alleen geaard en achter een aardlekschakelaar. Verbouwt u de badkamer, lees dan <a href="/elektra-badkamer-rotterdam/">elektra in de badkamer</a>. In de keuken zitten stopcontacten boven het aanrecht meestal op ongeveer 105 centimeter hoogte. Zware keukenapparaten, zoals een oven, vaatwasser of <a href="/inductiekookplaat-aansluiten-rotterdam/">inductiekookplaat</a>, horen op een eigen groep.</p>
