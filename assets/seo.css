@@ -119,7 +119,7 @@
 
 /* Long words in a heading (Aardlekschakelaar, Sicherungskasten) get a hyphen on the smallest phones instead of running off the screen */
 @media (max-width: 340px) { .seo-body > * { min-width: 0; } }
-@media (max-width: 374px) { .h-page { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 15 6 5; } }
+@media (max-width: 374px) { .h-page, .prose h2 { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 15 6 5; } }
 
 /* ---------- Look of the homepage (Dec 2026): shapes, colours and spacing only ---------- */
 .checks { gap: 0; border-bottom: 1px solid var(--lijn); }
@@ -165,3 +165,12 @@
   .werkfoto, .werkfoto--staand { grid-template-columns: 1fr; }
   .werkfoto figcaption { padding: 22px 20px 24px; }
 }
+
+/* Sources of the figures: still there, but folded, so the page reads as an offer and not as an article */
+.bronnen { margin-top: 18px; }
+.bronnen summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 16px; font-weight: 700; color: var(--muted); cursor: pointer; list-style: none; }
+.bronnen summary::-webkit-details-marker { display: none; }
+.bronnen summary::after { content: '+'; font-size: 22px; font-weight: 500; line-height: 1; }
+.bronnen[open] summary::after { content: '–'; }
+.bronnen summary:hover { color: var(--ink); }
+.prose .bronnen p { margin-top: 4px; font-size: 16px; line-height: 1.65; }
