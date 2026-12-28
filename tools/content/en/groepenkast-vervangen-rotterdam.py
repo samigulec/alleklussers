@@ -29,7 +29,7 @@ PAGE = {
   <li>{check}<span><strong>Few circuits:</strong> two to four circuits for the whole home, often with an extension block as the solution in the kitchen.</span></li>
   <li>{check}<span><strong>No earth:</strong> sockets without earth contacts or wires without a green-and-yellow earth wire point to old <a href="/bedrading-vervangen-rotterdam/">wiring</a>. We then include that in our advice.</span></li>
 </ul>
-<p>Many boxes have a sticker or circuit chart with a date on or inside them. Send us a photo of the open meter cupboard and we can usually see straight away what is in it.</p>
+<p>Many boxes have a sticker or circuit chart with a date on or inside them. Send us a photo of the open meter cupboard and we can usually see straight away what is in it. Would you like the whole installation checked, for example when buying an older house? We do that with an <a href="/elektra-keuring-rotterdam/">electrical inspection</a>.</p>
 
 <h2>What goes into a <em>new box.</em></h2>
 <ul class="checks">

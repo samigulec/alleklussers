@@ -14,7 +14,38 @@ PAGE = {
     "body": """
 <div class="note-box"><p><strong>Riecht es verbrannt, sehen Sie Rauch oder Funken, oder fühlt sich der Zählerschrank warm an?</strong> Schalten Sie den Hauptschalter im Zählerschrank aus, wenn das gefahrlos geht, und rufen Sie bei Gefahr sofort die 112. Kommt Wasser in oder an den Zählerschrank, fassen Sie nichts an.</p></div>
 
-<h2>Schritt 1: <em>bei Ihnen oder in der Nachbarschaft?</em></h2>
+<h2>Elektriker-Notdienst nötig? <em>So helfen wir.</em></h2>
+<p>Haben die Nachbarn Strom und Sie nicht? Dann liegt die Störung fast immer in Ihrer eigenen Installation. Rufen Sie <a href="tel:+31685484000" data-cta="body"><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a> an, wir sind rund um die Uhr erreichbar. Unser Elektriker kommt mit Messgeräten, sucht die Ursache und behebt die Störung, in Rotterdam und den umliegenden Gemeinden.</p>
+<ul class="checks">
+  <li>{check}<span><strong>Der Strom ist weg,</strong> im ganzen Haus oder in einem Teil davon.</span></li>
+  <li>{check}<span><strong>Kurzschluss:</strong> Ein Sicherungsautomat löst sofort wieder aus, sobald Sie ihn einschalten.</span></li>
+  <li>{check}<span><strong>Der <a href="/aardlekschakelaar-rotterdam/">FI-Schalter</a> löst immer wieder aus,</strong> zum Beispiel nachts, bei Regen oder bei einem bestimmten Gerät.</span></li>
+  <li>{check}<span><strong>Eine Steckdose, ein Schalter oder eine Lampe</strong> geht plötzlich nicht mehr, knistert oder wird warm.</span></li>
+  <li>{check}<span><strong>Der Sicherungskasten brummt oder wird warm.</strong> Schalten Sie den Hauptschalter aus, wenn das gefahrlos geht, und rufen Sie uns an.</span></li>
+</ul>
+<p>Möchten Sie zuerst selbst nachsehen? <a href="#zelf-kijken">Beginnen Sie mit Schritt 1</a>.</p>
+
+<h2>So <em>läuft es ab.</em></h2>
+<ol class="steps-list">
+  <li><strong>Rufen Sie an oder schreiben Sie uns.</strong> Sagen Sie, welcher Schalter unten steht, wann es passiert (immer, bei Regen, nachts oder bei einem bestimmten Gerät) und was Sie schon versucht haben. Ein Foto Ihres offenen Zählerschranks hilft.</li>
+  <li><strong>Wir denken sofort mit.</strong> Manchmal reicht schon ein Rat; sonst vereinbaren wir, wann wir kommen.</li>
+  <li><strong>Wir messen Stromkreis für Stromkreis durch</strong> und finden heraus, wo der Fehler sitzt: ein defektes Gerät, eine lose Verbindung in einer Abzweigdose, eine beschädigte Leitung, Feuchtigkeit in einem Außenpunkt oder ein verschlissener Schalter im Sicherungskasten.</li>
+  <li><strong>Sie hören den Preis vorab,</strong> bevor wir mit der Reparatur beginnen.</li>
+  <li><strong>Wir beheben die Störung und erklären die Ursache,</strong> mit Tipps, damit es nicht wieder passiert. Ist der Kasten alt oder voll, sagen wir ehrlich, ob <a href="/groep-bijplaatsen-rotterdam/">Erweitern</a> oder <a href="/groepenkast-vervangen-rotterdam/">Erneuern</a> sinnvoll ist.</li>
+</ol>
+<p>Alles nach NEN 1010, von versicherten Fachleuten.</p>
+<p>Zur Miete? Eine Störung in der festen Installation melden Sie zuerst Ihrem Vermieter oder Ihrer Wohnungsbaugesellschaft. Vermietern und Eigentümergemeinschaften (VvE) helfen wir auch direkt, siehe <a href="/elektricien-verhuurders-vve-rotterdam/">Elektriker für Vermieter und VvEs</a>.</p>
+
+<h2 id="kosten">Was kostet es, <em>eine Störung zu beheben?</em></h2>
+<p>Das hängt von der Ursache ab. Das macht den Unterschied:</p>
+<ul class="checks">
+  <li>{check}<span><strong>Wie viel Sucharbeit nötig ist.</strong> Wissen Sie schon, welcher Stromkreis auslöst und bei welchem Gerät, ist der Fehler schneller gefunden. Die Schritte unten helfen dabei.</span></li>
+  <li>{check}<span><strong>Was defekt ist.</strong> Einen verschlissenen Schalter oder eine Steckdose zu ersetzen ist weniger Arbeit, als eine beschädigte Leitung in der Wand zu reparieren.</span></li>
+  <li>{check}<span><strong>Der Zustand des Sicherungskastens.</strong> Bei einem alten oder vollen Kasten ist eine Reparatur nicht immer die beste Wahl. Dann bekommen Sie auch einen Preis für das Erweitern oder Erneuern.</span></li>
+</ul>
+<p>Sie bekommen immer zuerst einen klaren Preis. Erst wenn Sie einverstanden sind, beginnen wir mit der Reparatur.</p>
+
+<h2 id="zelf-kijken">Schritt 1: <em>bei Ihnen oder in der Nachbarschaft?</em></h2>
 <p>Schauen Sie zuerst, ob auch die Nachbarn, das Treppenhaus oder die Straßenbeleuchtung keinen Strom haben. Ist der ganze Block oder die Straße dunkel, ist es eine Störung im Netz. Dagegen kann kein Elektriker etwas tun; das behebt der Netzbetreiber. In Rotterdam und Umgebung ist das Stedin.</p>
 <ul class="checks">
   <li>{check}<span><strong>Melden:</strong> Rufen Sie die landesweite Störungsnummer <strong>0800-9009</strong> an. Sie ist kostenlos und Tag und Nacht erreichbar, für Strom und Gas. Halten Sie Postleitzahl und Hausnummer bereit. Bekannte Störungen stehen auch auf der Website von Stedin.</span></li>
@@ -57,21 +88,15 @@ PAGE = {
   <li>{check}<span><strong>Lieber eine Taschenlampe als Kerzen.</strong> Wenn Sie doch Kerzen benutzen, lassen Sie sie nie unbeaufsichtigt brennen.</span></li>
 </ul>
 
-<h2>Was wir <em>tun.</em></h2>
-<p>Liegt die Störung in Ihrer eigenen Installation, kommt unser Elektriker mit Messgeräten. Wir messen die Installation Stromkreis für Stromkreis durch und finden heraus, wo der Fehler sitzt: ein defektes Gerät, eine lose Verbindung in einer Abzweigdose, eine beschädigte Leitung, Feuchtigkeit in einem Außenpunkt oder ein verschlissener Schalter im Sicherungskasten. Dann beheben wir ihn. Ist die Reparatur größer, besprechen wir vorher mit Ihnen, was nötig ist und was es kostet.</p>
-<p>Sie bekommen eine Erklärung der Ursache und Tipps, damit es nicht wieder passiert, zum Beispiel durch eine bessere Aufteilung der Stromkreise. Ist der Kasten alt oder voll, sagen wir ehrlich, ob <a href="/groep-bijplaatsen-rotterdam/">Erweitern</a> oder <a href="/groepenkast-vervangen-rotterdam/">Erneuern</a> sinnvoll ist. Alles nach NEN 1010, von versicherten Fachleuten.</p>
-
-<h2>So <em>läuft es ab.</em></h2>
-<ol class="steps-list">
-  <li><strong>Schicken Sie eine WhatsApp</strong> mit einem Foto Ihres offenen Zählerschranks. Sagen Sie, welcher Schalter unten steht, wann es passiert (immer, bei Regen, nachts oder bei einem bestimmten Gerät) und was Sie schon versucht haben.</li>
-  <li><strong>Wir antworten so schnell wie möglich.</strong> Bei Störungen sind wir rund um die Uhr erreichbar. Manchmal ist es mit diesem Rat schon gelöst; sonst vereinbaren wir einen Termin.</li>
-  <li><strong>Sie hören den Preis vorab,</strong> bevor wir mit der Reparatur beginnen.</li>
-</ol>
-<p>Zur Miete? Eine Störung in der festen Installation melden Sie zuerst Ihrem Vermieter oder Ihrer Wohnungsbaugesellschaft. Vermietern und Eigentümergemeinschaften (VvE) helfen wir auch direkt, siehe <a href="/elektricien-verhuurders-vve-rotterdam/">Elektriker für Vermieter und VvEs</a>.</p>
-
 <div class="note-box"><p><strong>Quellen (auf Niederländisch):</strong> Selectra dazu, <a href="https://selectra.nl/energie/netbeheerder/stedin/storing" target="_blank" rel="noopener noreferrer">was bei einer Stedin-Störung zu tun ist</a> (Störungsnummer und Entschädigung), Energievergelijk über <a href="https://www.energievergelijk.nl/onderwerpen/stroomstoring" target="_blank" rel="noopener noreferrer">Stromausfall: zu Hause oder im Netz</a>, Beko über <a href="https://www.beko.com/be-nl/Ondersteuning/vriezer--gebruiken--veelgestelde-vragen/de-stroom-naar-mijn-vriezer-is-uitgevallen-door-een-stroomstoring-hoe-zorg-ik-ervoor-dat-mijn-etenswaren-tijdens-een-stroomstoring-goed-blijven" target="_blank" rel="noopener noreferrer">den Gefrierschrank bei Stromausfall</a>.</p></div>
 """,
     "faq": [
+        ("Was kostet die Behebung einer Störung?",
+         "Das hängt von der Ursache ab: wie viel Sucharbeit nötig ist, was defekt ist und in welchem Zustand der Sicherungskasten ist. Sie hören den Preis, bevor wir mit der Reparatur beginnen."),
+        ("Sind Sie auch abends und am Wochenende erreichbar?",
+         "Ja, wir sind rund um die Uhr erreichbar. Rufen Sie 06 8548 4000 an oder schicken Sie uns eine WhatsApp mit einem Foto des Zählerschranks, dann schauen wir, wie schnell wir bei Ihnen sein können."),
+        ("Was tun bei einem Kurzschluss?",
+         "Ziehen Sie die Stecker aller Geräte an diesem Stromkreis und schalten Sie den Schalter einmal hoch. Löst er sofort wieder aus, lassen Sie ihn aus und rufen Sie uns an: Der Fehler liegt dann meistens in der festen Installation. Riecht es verbrannt oder sehen Sie Funken, schalten Sie den Hauptschalter aus, wenn das gefahrlos geht, und rufen Sie bei Gefahr die 112."),
         ("Die ganze Straße hat keinen Strom. Muss ich Sie rufen?",
          "Nein, dann ist es eine Störung im Netz. Die melden Sie bei der landesweiten Störungsnummer 0800-9009 (kostenlos, Tag und Nacht). In Rotterdam behebt der Netzbetreiber Stedin die Störung."),
         ("Nur bei mir ist der Strom weg, aber nichts steht unten. Was nun?",
@@ -86,9 +111,5 @@ PAGE = {
          "Halten Sie den Gefrierschrank geschlossen. Ein geschlossener Gefrierschrank hält Lebensmittel oft 10 bis 18 Stunden gefroren; die Bedienungsanleitung Ihres Modells nennt die genaue Zeit. Aufgetaute Lebensmittel frieren Sie nicht wieder ein."),
         ("Bekomme ich eine Entschädigung, wenn der Strom lange ausfällt?",
          "Bei einer Netzstörung von vier Stunden oder länger am Stück haben Sie möglicherweise Anspruch auf eine Entschädigung vom Netzbetreiber. Liegt die Ursache in Ihrer eigenen Installation oder geht es um geplante Wartung, dann nicht."),
-        ("Sind Sie auch abends und am Wochenende erreichbar?",
-         "Ja, wir sind rund um die Uhr erreichbar. Schicken Sie uns eine WhatsApp mit einem Foto des Zählerschranks, dann schauen wir, wie schnell wir bei Ihnen sein können."),
-        ("Was kostet die Behebung einer Störung?",
-         "Das hängt von der Ursache ab. Wir besprechen die Kosten mit Ihnen, bevor wir mit der Reparatur beginnen."),
     ],
 }

@@ -12,6 +12,11 @@
   <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
   <link rel="stylesheet" href="/assets/site.css?v=002a6c5154" />
+  <script>
+    // Same test as offerLanguage() in assets/site.js: keep room for its bar, so the page does not jump.
+    (function(d){var w=null;try{w=localStorage.getItem('ak_lang');if(sessionStorage.getItem('ak_offer')==='1')return}catch(e){}
+    w=w||(navigator.language||'').slice(0,2).toLowerCase();if(w!==d.lang&&/^(nl|en|tr|ar|pl|de)$/.test(w))d.classList.add('heeft-taalbalk')})(document.documentElement);
+  </script>
 </head>
 <body>
 
@@ -180,7 +185,7 @@
       <h2 data-i18n="nav.contact">Contact</h2>
       <ul>
         <li><a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a></li>
-        <li><a href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20" data-i18n-attr="href:wa.href" data-cta="footer" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">WhatsApp 06&nbsp;8548&nbsp;4000</bdi></a></li>
+        <li><a href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20" data-i18n-attr="href:wa.href" data-cta="footer" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">WhatsApp</bdi> <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></li>
         <li><a href="tel:+31685484000" data-cta="footer"><span data-i18n="foot.spoed">Spoed, bel:</span> <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></li>
         <li>2e Pioenstraat 5<br />3073 EM Rotterdam</li>
       </ul>

@@ -62,7 +62,7 @@ PAGE = {
         ("Können Sie Einbauspots in eine Betondecke setzen?",
          "Nicht direkt in den Beton. Dafür ist eine abgehängte Decke nötig. In einer Holz- oder Gipskartondecke geht es meistens."),
         ("Muss ich die Lampen selbst kaufen?",
-         "Meistens ja, dann wählen Sie genau, was Ihnen gefällt. Kleinmaterial wie Schrauben, Dübel und Klemmen bringen wir mit. Unsicher bei einer dimmbaren Lampe oder einem Dimmer? Fragen Sie uns vorher."),
+         "Das müssen Sie nicht. Sie können die Lampe selbst aussuchen und kaufen, aber wir können sie auch für Sie kaufen und mitbringen. Sie bekommen vorab einen klaren Preis. Kleinmaterial wie Schrauben, Dübel und Klemmen bringen wir mit. Unsicher bei einer dimmbaren Lampe oder einem Dimmer? Fragen Sie uns vorher."),
         ("Können Sie einen neuen Lichtauslass setzen, wo noch kein Anschluss ist?",
          "Ja, dann ziehen wir ein neues Kabel an die gewünschte Stelle. Der Preis hängt vom Weg ab; das besprechen wir vorher."),
     ],

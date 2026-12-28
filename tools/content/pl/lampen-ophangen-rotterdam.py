@@ -62,7 +62,7 @@ PAGE = {
         ("Możecie zamontować oczka w betonowym suficie?",
          "Nie bezpośrednio w betonie. Potrzebny jest do tego sufit podwieszany. W drewnianym albo gipsowym suficie zwykle się da."),
         ("Czy lampy muszę kupić sam?",
-         "Zwykle tak, wtedy wybierasz dokładnie to, co ci się podoba. Drobne materiały, jak śruby, kołki i złączki, przywozimy my. Nie wiesz, jaka lampa ściemnialna albo jaki ściemniacz? Zapytaj nas wcześniej."),
+         "Nie musisz. Możesz sam wybrać i kupić lampę, ale możemy też kupić ją dla ciebie i przywieźć. Jasną cenę dostajesz z góry. Drobne materiały, jak śruby, kołki i złączki, przywozimy my. Nie wiesz, jaka lampa ściemnialna albo jaki ściemniacz? Zapytaj nas wcześniej."),
         ("Możecie zrobić nowy punkt świetlny tam, gdzie nie ma podłączenia?",
          "Tak, wtedy prowadzimy nowy kabel w wybrane miejsce. Cena zależy od trasy; omawiamy to wcześniej."),
     ],

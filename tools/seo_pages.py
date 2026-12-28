@@ -70,6 +70,7 @@ TILE_ICON = {"vonk": "storing", "kastje": "kast", "lampje": "licht", "dosie": "s
 
 
 from seo_content import AREAS_REGION, AREAS_ROTTERDAM, CITY_PAGES, INFO_PAGES, PAGES, WA_TEXT  # noqa: E402
+import doen  # noqa: E402
 
 ALL_PAGES = PAGES + CITY_PAGES + INFO_PAGES
 CITY_LINKS = {p["city"]: p["slug"] for p in CITY_PAGES}
@@ -176,6 +177,30 @@ class Site:
         return re.sub(r'href="(/[a-z0-9-]*/?)(#[^"]*)?"', fix, s)
 
 
+# Photo beside the title (decorative, alt=""): real project photos where they fit the subject
+HERO_FOTO = {"kast": ("hero-v2-m", 960, 720), "werk": ("werk-v2-800", 800, 600), "man": ("overons-v2-800", 800, 600),
+             "bad": ("projects/badkamer-1-800", 800, 600), "lamp": ("projects/eettafel-1-800", 800, 600)}
+FOTO_PER_PAGINA = {
+    "elektra-badkamer-rotterdam": "bad", "lampen-ophangen-rotterdam": "lamp", "elektricien-verhuurders-vve-rotterdam": "man",
+    **{s: "werk" for s in ("stopcontact-plaatsen-rotterdam", "perilex-aansluiten-rotterdam", "inductiekookplaat-aansluiten-rotterdam",
+                           "vrije-groep-stekkerbatterij-rotterdam", "bedrading-vervangen-rotterdam", "infraroodpanelen-aansluiten-rotterdam",
+                           "warmtepomp-aansluiten-rotterdam", "laadpaal-installeren-rotterdam", "buitenverlichting-tuinstopcontact-rotterdam")},
+}
+
+
+def hero_foto(p):
+    if p.get("notfound") or p.get("nl_slug") == "privacy":
+        return ""
+    naam, b, h = HERO_FOTO[FOTO_PER_PAGINA.get(p["nl_slug"], "man" if p.get("city") else "kast")]
+    return (f'\n      <div class="kopfoto"><img src="/img/{naam}.webp" width="{b}" height="{h}" alt="" fetchpriority="high" /></div>')
+
+
+def titel_klasse(h1):
+    """One word of 16 letters or more (Aardlekschakelaar) does not fit a phone at full title size."""
+    woorden = re.split(r"[\s-]+", html.unescape(strip_tags(h1)))
+    return "h-page h-page--lang" if max(map(len, woorden)) >= 16 else "h-page"
+
+
 def tiles(site, exclude=None):
     items = []
     for p in site.pages:
@@ -203,6 +228,8 @@ MAPS_URL = "https://maps.google.com/?cid=4191167344034971887"
 SAME_AS = [
     MAPS_URL,
     "https://www.facebook.com/alleklussers",
+    "https://www.instagram.com/alleklussers/",
+    "https://www.tiktok.com/@alleklussersnl",
     "https://nl.nextdoor.com/page/alleklussers-rotterdam-zh/",
     "https://www.goudengids.nl/nl/bedrijf/Rotterdam/L530859875/AlleKlussers/",
     "https://www.cylex.nl/bedrijf/alleklussers-14017348.html",
@@ -223,7 +250,7 @@ def jsonld(p, site):
         "email": EMAIL,
         "address": {"@type": "PostalAddress", "streetAddress": "2e Pioenstraat 5", "postalCode": "3073 EM",
                     "addressLocality": "Rotterdam", "addressRegion": "Zuid-Holland", "addressCountry": "NL"},
-        "areaServed": [{"@type": "City", "name": n} for n in ["Rotterdam"] + AREAS_REGION],
+        "areaServed": [{"@type": "City", "name": n} for n in ["Rotterdam"] + AREAS_REGION + LLMS_AREAS_EXTRA],
         # Same profiles as the homepage JSON-LD; hours match the Google Business Profile (open 24 hours, 7 days).
         "hasMap": MAPS_URL,
         "sameAs": SAME_AS,
@@ -296,8 +323,6 @@ def quote_section(p, site):
         msg = urllib.parse.unquote(link.split("text=")[1]).strip()
     if msg.endswith(":"):  # the visitor finishes this one
         msg += " …"
-    spoed = (f'<p class="seo-spoed">{icon("i-phone", 18)}<span>{t("lp.formSpoed")} '
-             f'<a href="tel:{PHONE_TEL}" data-cta="contact">{t("lp.call")} {PHONE_HTML}</a></span></p>')
     return f"""
   <section class="section section--dark on-dark" id="offerte" aria-labelledby="offerte-title">
     <div class="wrap contact">
@@ -305,16 +330,77 @@ def quote_section(p, site):
         <p class="eyebrow">{t("cta.quote")}</p>
         <h2 class="h-section" id="offerte-title">{t("contact.title")}</h2>
         <p class="lede">{t("lp.formLede")}</p>
-        {spoed}
       </div>
       <div class="qform">
         <p class="qform__bericht">{html.escape(msg)}</p>
         <a class="btn btn--wa" href="{link}" data-cta="contact" target="_blank" rel="noopener noreferrer">{icon("i-wa", 22)}<span>{t("h.wa")}</span></a>
         <p class="qform__uitleg">{t("h.waUitleg")}</p>
+        <div class="qform__bel">
+          <p>{t("lp.liever")}</p>
+          <a class="btn btn--line" href="tel:{PHONE_TEL}" data-cta="contact">{icon("i-bel", 20)}{PHONE_HTML}</a>
+        </div>
         <p class="qform__zeker"><span>{t("h.sure1")}</span> <span>{t("h.sure2")}</span></p>
       </div>
     </div>
   </section>"""
+
+
+# Sources stay on the page, but folded: a customer wants to know what we do, not where a figure comes from.
+BRON = re.compile(r'<div class="note-box"><p><strong>((?:Bron|Bronnen|Sources?|Quellen?|Kaynak(?:lar)?|Źródł[oa]|المصدر|المصادر)(?![\w])[^<]*)</strong>(.*?)</p></div>', re.S)
+
+
+def bronnen_dicht(body):
+    return BRON.sub(lambda m: f'<details class="bronnen"><summary>{m[1].strip().rstrip(":")}</summary><p>{m[2].strip()}</p></details>', body)
+
+
+WAARSCHUWING = re.compile(r'\s*(<div class="note-box">.*?</div>)\s*', re.S)
+
+
+def intro(p, site, body):
+    """(block, body): straight under the title what we do, then what you can count on, with one real review.
+
+    Owner, 28 Dec 2026: people must see at once that we repair, replace and install; trust comes first;
+    simple enough for older visitors. A page about faults keeps its danger note (112) as the very first thing."""
+    rijen = doen.rijen(p)
+    if not rijen:
+        return "", body
+    t, lang = site.t, site.lang
+    let_op = ""
+    if p.get("spoed"):
+        m = WAARSCHUWING.match(body)
+        if m:
+            let_op, body = f"\n    {m[1]}", "\n" + body[m.end():]
+    wat = "".join(f'<li><span class="doen__ic">{doen.ICOON[ic]}</span><div><strong>{x[lang][0]}</strong> <span>{x[lang][1]}</span></div></li>' for ic, x in rijen)
+    k = doen.koop(p, lang)
+    koop = f"""
+      <p class="doen__koop">{doen.ICOON["tas"]}<span><strong>{k[0]}</strong> {k[1]}</span></p>""" if k else ""
+    zeker = "".join(f'<li>{icon(ic, 24)}<div><strong>{kop}</strong> <span>{zin}</span></div></li>' for ic, kop, zin in (
+        ("i-tag", t("lp.b1"), t("h.sure1")),
+        ("i-clock", t("lp.z2"), t("lp.z2s")),
+        ("i-shield", t("top.insured"), t("lp.z3s")),
+        ("i-pin", t("lp.z4"), '<bdi dir="ltr">2e Pioenstraat 5, KvK 99149680</bdi>')))
+    n = doen.REVIEW.get(p["nl_slug"], 1)
+    ster = icon("i-star", 20) * 5
+    return f"""
+  <div class="intro">
+    <div class="wrap">{let_op}
+    <section class="doen" aria-labelledby="doen-title">
+      <h2 id="doen-title">{t("lp.doen")}</h2>
+      <ul>{wat}</ul>{koop}
+    </section>
+    <section class="zeker" aria-labelledby="zeker-title">
+      <h2 id="zeker-title">{t("lp.zeker")}</h2>
+      <ul>{zeker}</ul>
+      <figure class="klant">
+        <p class="klant__cijfer"><span class="klant__ster" aria-hidden="true">{ster}</span> <span><bdi dir="ltr"><b>{t("rev.num")} / 5</b></bdi> {t("h.google")}</span></p>
+        <blockquote>{t(f"rev.{n}")}</blockquote>
+        <figcaption>{REVIEW_NAMES[n - 1]} · {t("rev.src")}</figcaption>
+        <a href="{MAPS_URL}" target="_blank" rel="noopener noreferrer">{t("rev.google")}</a>
+      </figure>
+    </section>
+    </div>
+  </div>
+""", body
 
 
 REVIEW_PAGES = {"elektra-keuring-rotterdam", "groepenkast-vervangen-rotterdam", "groep-bijplaatsen-rotterdam"}
@@ -335,7 +421,7 @@ def reviews_section(p, site):
     <div class="wrap">
       <div class="section-head">
         <h2 class="h-section" id="rev-title">{t("rev.title")}</h2>
-        <div class="rating"><strong>{t("rev.num")} / 5</strong> <a class="rating__link" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer">{t("rev.google")}</a></div>
+        <div class="rating"><strong><bdi dir="ltr">{t("rev.num")} / 5</bdi></strong> <a class="rating__link" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer">{t("rev.google")}</a></div>
       </div>
       <div class="reviews">{figs}</div>
     </div>
@@ -355,6 +441,24 @@ def lang_menu(p, site):
             f'<div class="lang__menu">' + "".join(rows) + "</div></details>")
 
 
+# Beeld op de dienstpagina: (bestand, breedte, hoogte, aantal koppen van onderen, teksten per taal: plaatsregel, kop, zin, alt).
+# Leeg sinds 28 december 2026: de eigenaar wil geen foto's uit het huis van een klant op de site.
+# Komt hier een gemaakt beeld (geen eigen klus), dan zegt de tekst dat ook; nooit "Uit ons werk" erbij.
+WERKFOTO = {}
+
+
+def werkfoto(p, lang, body):
+    """Zet het blok vóór een vaste kop, van onderen geteld: in alle talen dezelfde plek."""
+    if p["nl_slug"] not in WERKFOTO:
+        return body
+    naam, b, h, plek, tekst = WERKFOTO[p["nl_slug"]]
+    waar, kop, zin, alt = (html.escape(x) for x in tekst[lang])
+    fig = (f'<figure class="werkfoto{" werkfoto--staand" if h > b else ""}"><img src="/img/{naam}.webp" width="{b}" height="{h}" loading="lazy" alt="{alt}" />'
+           f'<figcaption><span class="werkfoto__waar">{waar}</span><strong class="werkfoto__kop">{kop}</strong><span class="werkfoto__zin">{zin}</span></figcaption></figure>\n\n')
+    delen = re.split(r"(?=<h2)", body)
+    return "".join(delen[:-plek]) + fig + "".join(delen[-plek:])
+
+
 def page(p, sprite_svg, site=None):
     site = site or SITES["nl"]
     p = dict(p)
@@ -364,6 +468,8 @@ def page(p, sprite_svg, site=None):
     url = f"{BASE}{site.page_url(p)}"
     wa = html.escape(wa_link(p))
     body = site.resolve(p["body"].format(check=CHECK, tiles=tiles(site), areas=areas(site)))
+    body = bronnen_dicht(werkfoto(p, lang, body))
+    begin, body = intro(p, site, body)
     faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in p["faq"])
 
     home = site.core("home")
@@ -400,9 +506,18 @@ def page(p, sprite_svg, site=None):
   </section>"""
 
     hint = "" if p.get("plain") else f'      <p class="seo-hint">{t("lp.hint")}</p>\n'
+    foto = hero_foto(p)
+    kaart_kop, kaart_tekst = ("lp.formSpoed", "lp.spoedText") if p.get("spoed") else ("lp.cardTitle", "lp.cardText")
+    # Pages without the introduction (privacy, not found) keep the three promises in the side card
+    plus_kaart = "" if begin else f"""        <ul>
+          <li>{icon("i-tag", 24)}{t("lp.b1")}</li>
+          <li>{icon("i-clock", 24)}{t("trust.reply24")}</li>
+          <li>{icon("i-shield", 24)}{t("lp.b3")}</li>
+        </ul>
+"""
     faq_section = "" if not p["faq"] else f"""
   <section class="section section--sand">
-    <div class="wrap prose">
+    <div class="wrap prose vragenblok">
       <h2>{t("lp.faq")}</h2>
       <div class="faq">{faq}</div>
     </div>
@@ -529,35 +644,32 @@ def page(p, sprite_svg, site=None):
 
 <main id="main" tabindex="-1">
 
-  <div class="page-head on-dark">
+  <div class="page-head on-dark{" page-head--foto" if foto else ""}">
     <div class="wrap">
-      <nav class="crumbs" aria-label="{t("lp.crumbs")}">{crumbs}</nav>
-      <p class="eyebrow eyebrow--dash" style="margin-top: 28px">{p["eyebrow"]}</p>
-      <h1 class="h-page">{p["h1"]}</h1>
+      <nav class="crumbs" aria-label="{t("lp.crumbs")}">{crumbs}</nav>{foto}
+      <div class="page-head__tekst">
+      <p class="eyebrow eyebrow--dash">{p["eyebrow"]}</p>
+      <h1 class="{titel_klasse(p["h1"])}">{p["h1"]}</h1>
       <p class="lede">{p["lede"]}</p>
       <div class="seo-actions">
         {hero_actions}
       </div>
-{hint}    </div>
+{hint}      </div>
+    </div>
   </div>
-
+{begin}
   <section class="section">
     <div class="wrap seo-body">
       <div class="prose">
 {body}
       </div>
       <aside class="seo-card" aria-label="{t("nav.contact")}">
-        <h2>{t("lp.cardTitle")}</h2>
-        <p>{t("lp.cardText")}</p>
+        <h2>{t(kaart_kop)}</h2>
+        <p>{t(kaart_tekst)}</p>
         <a class="btn btn--amber btn--block" href="tel:{PHONE_TEL}" data-cta="card">{icon("i-bel")}{bel}</a>
         <a class="btn btn--ghost btn--block" href="{wa}" data-cta="card" target="_blank" rel="noopener noreferrer">{icon("i-wa")}{t("lp.waUs")}</a>
         <a class="btn btn--ghost btn--block" href="mailto:{EMAIL}" data-cta="card">{icon("i-mail")}{EMAIL}</a>
-        <ul>
-          <li>{icon("i-tag")}{t("lp.b1")}</li>
-          <li>{icon("i-clock")}{t("trust.reply24")}</li>
-          <li>{icon("i-shield")}{t("lp.b3")}</li>
-        </ul>
-      </aside>
+{plus_kaart}      </aside>
     </div>
   </section>
 {reviews_section(p, site)}{form_section}
@@ -799,7 +911,7 @@ NOT_FOUND_TR = {
 
 
 # Only for llms.txt (owner confirmed on 2026-12-24 that the team works there).
-# Not in AREAS_REGION: that list also feeds the schema and the text of every page.
+# Not in AREAS_REGION: that list also feeds the text of every page. Used in the schema and in llms.txt.
 LLMS_AREAS_EXTRA = ["Delft", "Dordrecht", "Spijkenisse", "Maassluis", "Lansingerland", "Nieuwerkerk aan den IJssel"]
 # Dutch slugs of the pages that llms.txt also lists per language, besides the homepage.
 LLMS_LANG_PAGES = [
@@ -817,6 +929,7 @@ def llms_txt():
         "",
         "> Elektricien in Rotterdam en omgeving (Boss Tech VOF, 2e Pioenstraat 5, 3073 EM Rotterdam). "
         "Alleen elektra: storingen, groepenkasten, verlichting, stopcontacten, bedrading, keuringen en laadpalen. "
+        "Een lamp of kookplaat kunnen wij ook voor de klant kopen en meenemen. "
         "Werken volgens NEN 1010, verzekerde vakmensen, spoed 24/7 bereikbaar (bellen of WhatsApp), offerte binnen 24 uur en een duidelijke prijs vooraf.",
         "",
         f"Contact: WhatsApp {PHONE_DISPLAY}, {EMAIL}. Werkgebied: Rotterdam, " + ", ".join(AREAS_REGION + LLMS_AREAS_EXTRA) + ".",

@@ -52,7 +52,7 @@ PAGE = {
 <ol class="steps-list">
   <li><strong>WhatsApp'tan fotoğraf gönderin:</strong> dışarıdaki yerin ve sayaç dolabınızın; ne istediğinizi anlatın: kaç lamba, hangi priz ve deponun evden ne kadar uzakta olduğu.</li>
   <li><strong>Önceden net bir fiyat alırsınız;</strong> kablo güzergâhıyla birlikte: cephe boyunca, yerin altından ya da tabandaki sürünme boşluğundan.</li>
-  <li><strong>Her şeyi kurar</strong> ve sayaç dolabına bağlarız. Lambaları kendiniz aldıysanız yere uygun olup olmadıklarına önceden bakarız. Yer altı kablosunun kanalını kendiniz kazmayı tercih ederseniz ne kadar derin ve nereden olacağını kararlaştırırız.</li>
+  <li><strong>Her şeyi kurar</strong> ve sayaç dolabına bağlarız. Lambaları kendiniz aldıysanız yere uygun olup olmadıklarına önceden bakarız. Henüz lambanız yoksa sizin için biz alabiliriz. Yer altı kablosunun kanalını kendiniz kazmayı tercih ederseniz ne kadar derin ve nereden olacağını kararlaştırırız.</li>
   <li><strong>Kaçak akım korumasını test eder,</strong> alacakaranlık ya da hareket sensörünü sizinle birlikte ayarlar ve dış mekânın hangi hatta olduğunu sigorta panosuna yazarız.</li>
 </ol>
 <p>Her şey NEN 1010'a uygun, sigortalı ustalar tarafından. İçeride de daha fazla ışık ya da ek prizler mi istiyorsunuz? O zaman <a href="/lampen-ophangen-rotterdam/">lamba montajı</a> ve <a href="/stopcontact-plaatsen-rotterdam/">priz montajı</a> sayfalarına bakın. Bunları memnuniyetle aynı randevuda birleştiririz.</p>

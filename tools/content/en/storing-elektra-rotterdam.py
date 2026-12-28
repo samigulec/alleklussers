@@ -14,7 +14,38 @@ PAGE = {
     "body": """
 <div class="note-box"><p><strong>Do you smell burning, see smoke or sparks, or does the meter cupboard feel warm?</strong> Switch off the main switch in the meter cupboard if it is safe to do so, and call 112 straight away if there is danger. If water gets into or near the meter cupboard, do not touch anything.</p></div>
 
-<h2>Step 1: <em>your home or the area?</em></h2>
+<h2>Need an emergency electrician? <em>This is how we help.</em></h2>
+<p>Do the neighbours have power and you do not? Then the fault is almost always in your own installation. Call <a href="tel:+31685484000" data-cta="body"><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a>, we are available 24/7. Our electrician comes with measuring equipment, finds the cause and fixes the fault, in Rotterdam and the surrounding towns.</p>
+<ul class="checks">
+  <li>{check}<span><strong>The power is out,</strong> in the whole house or in part of it.</span></li>
+  <li>{check}<span><strong>A short circuit:</strong> a breaker trips again the moment you switch it on.</span></li>
+  <li>{check}<span><strong>The <a href="/aardlekschakelaar-rotterdam/">RCD</a> keeps tripping,</strong> for example at night, in rain or with one appliance.</span></li>
+  <li>{check}<span><strong>A socket, switch or light</strong> suddenly stops working, crackles or gets warm.</span></li>
+  <li>{check}<span><strong>The fuse box hums or gets warm.</strong> Switch off the main switch if it is safe to do so and call us.</span></li>
+</ul>
+<p>Want to have a look yourself first? <a href="#zelf-kijken">Start with step 1</a>.</p>
+
+<h2>How it <em>works.</em></h2>
+<ol class="steps-list">
+  <li><strong>Call or message us.</strong> Tell us which switch is down, when it happens (always, in rain, at night or with one appliance) and what you have already tried. A photo of your open meter cupboard helps.</li>
+  <li><strong>We look into it with you straight away.</strong> Sometimes advice is enough to solve it; otherwise we agree when we will come.</li>
+  <li><strong>We test circuit by circuit</strong> and find where the fault is: a faulty appliance, a loose connection in a junction box, a damaged cable, moisture in an outdoor point or a worn switch in the fuse box.</li>
+  <li><strong>You hear the price up front,</strong> before we start the repair.</li>
+  <li><strong>We fix it and explain what it was,</strong> with advice to stop it happening again. If the box is old or full, we tell you honestly whether <a href="/groep-bijplaatsen-rotterdam/">extending</a> or <a href="/groepenkast-vervangen-rotterdam/">replacing</a> it makes sense.</li>
+</ol>
+<p>Everything to the NEN 1010 standard, by insured professionals.</p>
+<p>Renting? Report a fault in the fixed installation to your landlord or housing association first. We also help landlords and owners' associations (VvE) directly, see <a href="/elektricien-verhuurders-vve-rotterdam/">electrician for landlords and VvEs</a>.</p>
+
+<h2 id="kosten">What does fixing <em>a fault cost?</em></h2>
+<p>That depends on the cause. This is what makes the difference:</p>
+<ul class="checks">
+  <li>{check}<span><strong>How much searching is needed.</strong> If you already know which circuit trips and with which appliance, the fault is found sooner. The steps below help with that.</span></li>
+  <li>{check}<span><strong>What is broken.</strong> Replacing a worn switch or a socket is less work than repairing a damaged cable in the wall.</span></li>
+  <li>{check}<span><strong>The condition of the fuse box.</strong> With an old or full box, repairing is not always the best choice. Then you also get a price for extending or replacing it.</span></li>
+</ul>
+<p>You always get a clear price first. We only start the repair once you agree.</p>
+
+<h2 id="zelf-kijken">Step 1: <em>your home or the area?</em></h2>
 <p>First check whether the neighbours, the stairwell or the street lights have no power either. If the whole block or street is dark, it is a fault in the grid. An electrician cannot do anything about that; the grid operator fixes it. In and around Rotterdam that is Stedin.</p>
 <ul class="checks">
   <li>{check}<span><strong>Report it:</strong> call the national outage number <strong>0800-9009</strong>. It is free and available day and night, for electricity and gas. Have your postcode and house number ready. Known outages are also listed on the Stedin website.</span></li>
@@ -57,21 +88,15 @@ PAGE = {
   <li>{check}<span><strong>A torch rather than candles.</strong> If you do use candles, never leave them burning unattended.</span></li>
 </ul>
 
-<h2>What we <em>do.</em></h2>
-<p>If the fault is in your own installation, our electrician comes with measuring equipment. We test the installation circuit by circuit and find where the fault is: a faulty appliance, a loose connection in a junction box, a damaged cable, moisture in an outdoor point or a worn switch in the fuse box. Then we fix it. If the repair is bigger, we first discuss with you what is needed and what it costs.</p>
-<p>You get an explanation of the cause and advice to stop it happening again, for example by spreading the load better over the circuits. If the box is old or full, we tell you honestly whether <a href="/groep-bijplaatsen-rotterdam/">extending</a> or <a href="/groepenkast-vervangen-rotterdam/">replacing</a> it makes sense. Everything to the NEN 1010 standard, by insured professionals.</p>
-
-<h2>How it <em>works.</em></h2>
-<ol class="steps-list">
-  <li><strong>Send a WhatsApp</strong> with a photo of your open meter cupboard. Tell us which switch is down, when it happens (always, in rain, at night or with one appliance) and what you have already tried.</li>
-  <li><strong>We reply as soon as possible.</strong> For faults we are available 24/7. Sometimes this advice already solves it; otherwise we book an appointment.</li>
-  <li><strong>You hear the price up front,</strong> before we start the repair.</li>
-</ol>
-<p>Renting? Report a fault in the fixed installation to your landlord or housing association first. We also help landlords and owners' associations (VvE) directly, see <a href="/elektricien-verhuurders-vve-rotterdam/">electrician for landlords and VvEs</a>.</p>
-
 <div class="note-box"><p><strong>Sources (in Dutch):</strong> Selectra on <a href="https://selectra.nl/energie/netbeheerder/stedin/storing" target="_blank" rel="noopener noreferrer">what to do during a Stedin outage</a> (outage number and compensation), Energievergelijk on <a href="https://www.energievergelijk.nl/onderwerpen/stroomstoring" target="_blank" rel="noopener noreferrer">power cuts: at home or in the grid</a>, Beko on <a href="https://www.beko.com/be-nl/Ondersteuning/vriezer--gebruiken--veelgestelde-vragen/de-stroom-naar-mijn-vriezer-is-uitgevallen-door-een-stroomstoring-hoe-zorg-ik-ervoor-dat-mijn-etenswaren-tijdens-een-stroomstoring-goed-blijven" target="_blank" rel="noopener noreferrer">the freezer during a power cut</a>.</p></div>
 """,
     "faq": [
+        ("What does fixing a fault cost?",
+         "That depends on the cause: how much searching is needed, what is broken and what condition the fuse box is in. You hear the price before we start the repair."),
+        ("Are you also available in the evening and at weekends?",
+         "Yes, we are available 24/7. Call 06 8548 4000 or send us a WhatsApp with a photo of the meter cupboard and we will see how quickly we can get to you."),
+        ("What should I do if there is a short circuit?",
+         "Unplug all appliances on that circuit and switch the breaker up once. If it trips again straight away, leave it off and call us: the fault is then usually in the fixed installation. If you smell burning or see sparks, switch off the main switch if it is safe to do so and call 112 if there is danger."),
         ("The whole street has no power. Should I call you?",
          "No, then it is a fault in the grid. Report it to the national outage number 0800-9009 (free, day and night). In Rotterdam the grid operator Stedin fixes the outage."),
         ("Only my power is off, but nothing is switched down. What now?",
@@ -86,9 +111,5 @@ PAGE = {
          "Keep the freezer closed. A closed freezer often keeps food frozen for 10 to 18 hours; the manual for your model gives the exact time. Do not refreeze food that has thawed."),
         ("Do I get compensation if the power is off for a long time?",
          "For a grid outage of four hours or more in a row you may be entitled to compensation from the grid operator. Not if the cause is in your own installation or if it is planned maintenance."),
-        ("Are you also available in the evening and at weekends?",
-         "Yes, we are available 24/7. Send us a WhatsApp with a photo of the meter cupboard and we will see how quickly we can get to you."),
-        ("What does fixing a fault cost?",
-         "That depends on the cause. We discuss the costs with you before we start the repair."),
     ],
 }

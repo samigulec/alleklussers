@@ -59,7 +59,7 @@ PAGE = {
   <li>{check}<span><strong>Paneli asarız;</strong> üreticinin braketleriyle ve bağlarız; termostatınız varsa alıcısıyla birlikte.</span></li>
   <li>{check}<span><strong>Test eder ve açıklarız:</strong> hattı ve kaçak akım korumasını test eder, hattın ne için olduğunu sigorta panosuna yazarız.</span></li>
 </ul>
-<p>Panelin kendisini dilediğiniz mağazadan ya da tedarikçiden alırsınız. Yere hangi gücün uyduğundan emin değil misiniz? Panelin tip plakasını ya da linkini gönderin, elektriğin kaldırıp kaldırmadığına bakalım.</p>
+<p>Paneli kendiniz alırsınız ya da sizin için biz alırız. Yere hangi gücün uyduğundan emin değil misiniz? Panelin tip plakasını ya da linkini gönderin, elektriğin kaldırıp kaldırmadığına bakalım.</p>
 
 <h2>İşi <em>nasıl yapıyoruz?</em></h2>
 <ol class="steps-list">

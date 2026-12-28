@@ -155,10 +155,10 @@ PAGES = [
     # ------------------------------------------------------------- STORING
     {
         "slug": "storing-elektra-rotterdam",
-        "spoed": True,  # hero + mobile bar get a "Bel direct" button
+        "spoed": True,  # promises and side card: available 24/7 first
         "short": "Storing verhelpen",
         "sub": "Stroomuitval en een aardlekschakelaar die steeds doorslaat.",
-        "title": "Storing elektra Rotterdam | Stroom uitgevallen? AlleKlussers",
+        "title": "Spoed elektricien Rotterdam | Storing elektra | AlleKlussers",
         "desc": "Stroom uitgevallen of storing in Rotterdam? Bel 06 8548 4000, 24/7 bereikbaar. Wij zoeken de oorzaak in uw meterkast en lossen het veilig op.",
         "service": "Storing elektra verhelpen",
         "char": "vonk",
@@ -169,7 +169,38 @@ PAGES = [
         "body": """
 <div class="note-box"><p><strong>Ruikt u een brandlucht, ziet u rook of vonken, of voelt de meterkast warm aan?</strong> Zet de hoofdschakelaar in de meterkast uit als dat veilig kan en bel bij gevaar direct 112. Komt er water in of bij de meterkast, raak dan niets aan.</p></div>
 
-<h2>Stap 1: <em>bij u of in de buurt?</em></h2>
+<h2>Spoed elektricien nodig? <em>Zo helpen wij.</em></h2>
+<p>Hebben de buren wel stroom en u niet? Dan zit de storing bijna altijd in uw eigen installatie. Bel <a href="tel:+31685484000" data-cta="body"><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a>, wij zijn 24/7 bereikbaar. Onze elektricien komt met meetapparatuur, zoekt de oorzaak en lost de storing op, in Rotterdam en de gemeenten eromheen.</p>
+<ul class="checks">
+  <li>{check}<span><strong>De stroom is uitgevallen,</strong> in het hele huis of in een deel ervan.</span></li>
+  <li>{check}<span><strong>Kortsluiting:</strong> een groep valt direct weer uit als u hem aanzet.</span></li>
+  <li>{check}<span><strong>De <a href="/aardlekschakelaar-rotterdam/">aardlekschakelaar</a> slaat steeds door,</strong> bijvoorbeeld 's nachts, bij regen of bij één apparaat.</span></li>
+  <li>{check}<span><strong>Een stopcontact, schakelaar of lamp</strong> doet het ineens niet meer, knettert of wordt warm.</span></li>
+  <li>{check}<span><strong>De groepenkast bromt of wordt warm.</strong> Zet de hoofdschakelaar uit als dat veilig kan en bel ons.</span></li>
+</ul>
+<p>Wilt u eerst zelf kijken? <a href="#zelf-kijken">Begin bij stap 1</a>.</p>
+
+<h2>Zo <em>werkt het.</em></h2>
+<ol class="steps-list">
+  <li><strong>Bel of app ons.</strong> Vertel welke schakelaar omlaag staat, wanneer het gebeurt (altijd, bij regen, 's nachts of bij één apparaat) en wat u al geprobeerd heeft. Een foto van uw open meterkast helpt.</li>
+  <li><strong>We denken meteen mee.</strong> Soms is het met een advies al opgelost; anders spreken we af wanneer we komen.</li>
+  <li><strong>We meten groep voor groep door</strong> en zoeken uit waar de fout zit: een defect apparaat, een losse verbinding in een lasdoos, een beschadigde leiding, vocht in een buitenpunt of een versleten schakelaar in de groepenkast.</li>
+  <li><strong>U hoort de prijs vooraf,</strong> voordat we aan de reparatie beginnen.</li>
+  <li><strong>We lossen het op en leggen uit wat het was,</strong> met advies om herhaling te voorkomen. Is de kast oud of vol, dan zeggen we eerlijk of <a href="/groep-bijplaatsen-rotterdam/">uitbreiden</a> of <a href="/groepenkast-vervangen-rotterdam/">vervangen</a> verstandig is.</li>
+</ol>
+<p>Alles volgens NEN 1010, door verzekerde vakmensen.</p>
+<p>Huurt u? Een storing in de vaste installatie meldt u eerst bij uw verhuurder of woningcorporatie. Verhuurders en VvE's helpen we ook rechtstreeks, zie <a href="/elektricien-verhuurders-vve-rotterdam/">elektricien voor verhuurders en VvE's</a>.</p>
+
+<h2 id="kosten">Wat kost het verhelpen <em>van een storing?</em></h2>
+<p>Dat hangt af van de oorzaak. Dit maakt het verschil:</p>
+<ul class="checks">
+  <li>{check}<span><strong>Hoeveel zoekwerk er nodig is.</strong> Weet u al welke groep uitvalt en bij welk apparaat, dan is de fout sneller gevonden. De stappen hieronder helpen daarbij.</span></li>
+  <li>{check}<span><strong>Wat er stuk is.</strong> Een versleten schakelaar of een stopcontact vervangen is minder werk dan een beschadigde leiding in de muur herstellen.</span></li>
+  <li>{check}<span><strong>De staat van de groepenkast.</strong> Bij een oude of volle kast is repareren niet altijd de beste keuze. Dan krijgt u ook een prijs voor uitbreiden of vervangen.</span></li>
+</ul>
+<p>U krijgt altijd eerst een duidelijke prijs. Pas als u akkoord bent, beginnen we met de reparatie.</p>
+
+<h2 id="zelf-kijken">Stap 1: <em>bij u of in de buurt?</em></h2>
 <p>Kijk eerst of de buren, het trappenhuis of de straatverlichting ook geen stroom hebben. Is het hele blok of de straat donker, dan is het een storing in het net. Daar kan geen elektricien iets aan doen; dat lost de netbeheerder op. In Rotterdam en omgeving is dat Stedin.</p>
 <ul class="checks">
   <li>{check}<span><strong>Melden:</strong> bel het landelijke storingsnummer <strong>0800-9009</strong>. Dat is gratis en dag en nacht bereikbaar, voor stroom en gas. Houd uw postcode en huisnummer bij de hand. Bekende storingen staan ook op de website van Stedin.</span></li>
@@ -212,21 +243,15 @@ PAGES = [
   <li>{check}<span><strong>Liever een zaklamp dan kaarsen.</strong> Gebruikt u toch kaarsen, laat ze dan niet alleen branden.</span></li>
 </ul>
 
-<h2>Wat wij <em>doen.</em></h2>
-<p>Zit de storing in uw eigen installatie, dan komt onze elektricien met meetapparatuur. We meten de installatie groep voor groep door en zoeken uit waar de fout zit: een defect apparaat, een losse verbinding in een lasdoos, een beschadigde leiding, vocht in een buitenpunt of een versleten schakelaar in de groepenkast. Daarna lossen we het op. Is de reparatie groter, dan bespreken we eerst met u wat er nodig is en wat het kost.</p>
-<p>U krijgt uitleg over de oorzaak en advies om herhaling te voorkomen, bijvoorbeeld door groepen beter te verdelen. Is de kast oud of vol, dan zeggen we eerlijk of <a href="/groep-bijplaatsen-rotterdam/">uitbreiden</a> of <a href="/groepenkast-vervangen-rotterdam/">vervangen</a> verstandig is. Alles volgens NEN 1010, door verzekerde vakmensen.</p>
-
-<h2>Zo <em>werkt het.</em></h2>
-<ol class="steps-list">
-  <li><strong>Stuur een WhatsApp</strong> met een foto van uw open meterkast. Vertel welke schakelaar omlaag staat, wanneer het gebeurt (altijd, bij regen, 's nachts of bij één apparaat) en wat u al geprobeerd heeft.</li>
-  <li><strong>We reageren zo snel mogelijk.</strong> Bij een storing zijn we 24/7 bereikbaar. Soms is het met dit advies al opgelost; anders plannen we een afspraak.</li>
-  <li><strong>U hoort de prijs vooraf,</strong> voordat we aan de reparatie beginnen.</li>
-</ol>
-<p>Huurt u? Een storing in de vaste installatie meldt u eerst bij uw verhuurder of woningcorporatie. Verhuurders en VvE's helpen we ook rechtstreeks, zie <a href="/elektricien-verhuurders-vve-rotterdam/">elektricien voor verhuurders en VvE's</a>.</p>
-
 <div class="note-box"><p><strong>Bronnen:</strong> Selectra over <a href="https://selectra.nl/energie/netbeheerder/stedin/storing" target="_blank" rel="noopener noreferrer">wat te doen bij een Stedin-storing</a> (storingsnummer en vergoeding), Energievergelijk over <a href="https://www.energievergelijk.nl/onderwerpen/stroomstoring" target="_blank" rel="noopener noreferrer">stroomstoring: thuis of in het net</a>, Beko over <a href="https://www.beko.com/be-nl/Ondersteuning/vriezer--gebruiken--veelgestelde-vragen/de-stroom-naar-mijn-vriezer-is-uitgevallen-door-een-stroomstoring-hoe-zorg-ik-ervoor-dat-mijn-etenswaren-tijdens-een-stroomstoring-goed-blijven" target="_blank" rel="noopener noreferrer">de vriezer bij een stroomstoring</a>.</p></div>
 """,
         "faq": [
+            ("Wat kost het verhelpen van een storing?",
+             "Dat hangt af van de oorzaak: hoeveel zoekwerk er nodig is, wat er stuk is en in welke staat de groepenkast is. U hoort de prijs voordat we aan de reparatie beginnen."),
+            ("Zijn jullie ook 's avonds en in het weekend bereikbaar?",
+             "Ja, we zijn 24/7 bereikbaar. Bel 06 8548 4000 of stuur een WhatsApp met een foto van de meterkast, dan kijken we hoe snel we bij u kunnen zijn."),
+            ("Wat moet ik doen bij kortsluiting?",
+             "Haal de stekkers van alle apparaten op die groep eruit en zet de schakelaar één keer omhoog. Valt hij direct weer uit, laat hem dan uit en bel ons: de fout zit dan meestal in de vaste installatie. Ruikt u een brandlucht of ziet u vonken, zet dan de hoofdschakelaar uit als dat veilig kan en bel bij gevaar 112."),
             ("De hele straat heeft geen stroom. Moet ik jullie inschakelen?",
              "Nee, dan is het een storing in het net. Die meldt u bij het landelijke storingsnummer 0800-9009 (gratis, dag en nacht). In Rotterdam lost netbeheerder Stedin de storing op."),
             ("Alleen bij mij is de stroom uit, maar er staat niets omlaag. Wat nu?",
@@ -241,15 +266,12 @@ PAGES = [
              "Houd de vriezer dicht. Een dichte vriezer houdt eten vaak 10 tot 18 uur bevroren; de handleiding van uw model geeft de precieze tijd. Eten dat ontdooid is, vriest u niet opnieuw in."),
             ("Krijg ik een vergoeding als de stroom lang uitvalt?",
              "Bij een storing in het net van vier uur of langer achter elkaar kunt u recht hebben op een vergoeding van de netbeheerder. Ligt de oorzaak in uw eigen installatie of gaat het om gepland onderhoud, dan niet."),
-            ("Zijn jullie ook 's avonds en in het weekend bereikbaar?",
-             "Ja, we zijn 24/7 bereikbaar. Stuur ons een WhatsApp met een foto van de meterkast, dan kijken we hoe snel we bij u kunnen zijn."),
-            ("Wat kost het verhelpen van een storing?",
-             "Dat hangt af van de oorzaak. We bespreken de kosten met u voordat we aan de reparatie beginnen."),
         ],
     },
     # ------------------------------------------------------------ AARDLEK
     {
         "slug": "aardlekschakelaar-rotterdam",
+        "spoed": True,
         "short": "Aardlekschakelaar",
         "sub": "Slaat hij steeds door, of is hij aan vervanging toe?",
         "title": "Aardlekschakelaar slaat door in Rotterdam? | AlleKlussers",
@@ -358,7 +380,7 @@ PAGES = [
   <li>{check}<span><strong>Weinig groepen:</strong> twee tot vier groepen voor de hele woning, vaak met een stekkerdoos als oplossing in de keuken.</span></li>
   <li>{check}<span><strong>Geen aarde:</strong> stopcontacten zonder randaarde of draden zonder groen-gele aardedraad wijzen op oude <a href="/bedrading-vervangen-rotterdam/">bedrading</a>. Die nemen we dan mee in het advies.</span></li>
 </ul>
-<p>Op of in veel kasten zit een sticker of groepenverklaring met een datum. Stuur ons een foto van de open meterkast, dan zien we meestal meteen wat er in zit.</p>
+<p>Op of in veel kasten zit een sticker of groepenverklaring met een datum. Stuur ons een foto van de open meterkast, dan zien we meestal meteen wat er in zit. Wilt u de hele installatie laten nakijken, bijvoorbeeld bij de koop van een ouder huis? Dat doen we met een <a href="/elektra-keuring-rotterdam/">keuring van de elektrische installatie</a>.</p>
 
 <h2 id="nieuwe-kast">Wat er in een <em>nieuwe kast</em> komt.</h2>
 <ul class="checks">
@@ -611,6 +633,8 @@ PAGES = [
              "Nee, wij doen alleen elektra. Het afkoppelen en afdoppen van de gasleiding laat u doen door een gasinstallateur. Wij zorgen dat de elektrische aansluiting klaar is voor uw nieuwe kookplaat."),
             ("Moet de keuken open voor een nieuwe kabel?",
              "Niet altijd. Vaak kan de kabel via bestaande leidingen of langs een verborgen route. Kan dat niet, dan bespreken we vooraf met u hoe en waar de kabel komt."),
+            ("Kunnen jullie de kookplaat ook voor mij kopen?",
+             "Ja. Vertel ons wat voor kookplaat u zoekt en hoe groot de uitsparing in uw keukenblad is. Wij kunnen hem voor u kopen, meenemen en aansluiten. U krijgt vooraf een duidelijke prijs. Heeft u al een kookplaat, dan sluiten wij die aan."),
             ("Wat kost het aansluiten van een inductiekookplaat?",
              "Dat hangt af van wat er al is. Met een bestaande kookgroep en perilex is het een kleine klus. Moet er een kookgroep en een nieuwe kabel bij, dan is het meer werk, en moet de groepenkast eerst worden uitgebreid of vervangen, dan nog meer. Ook de kabelroute en 2-fase of 3-fase maken uit. Stuur een foto van uw meterkast, dan krijgt u vooraf een duidelijke prijs."),
         ],
@@ -936,7 +960,7 @@ PAGES = [
   <li>{check}<span><strong>Het paneel ophangen</strong> met de beugels van de fabrikant en aansluiten, met de ontvanger van de thermostaat als u die heeft.</span></li>
   <li>{check}<span><strong>Testen en uitleggen:</strong> we testen de groep en de aardlekbeveiliging, en zetten op de groepenkast waar de groep voor is.</span></li>
 </ul>
-<p>Het paneel zelf koopt u bij een winkel of leverancier naar keuze. Twijfelt u welk vermogen past bij de plek? Stuur het typeplaatje of de link van het paneel mee, dan kijken we of de elektra het aankan.</p>
+<p>Het paneel koopt u zelf, of wij kopen het voor u. Twijfelt u welk vermogen past bij de plek? Stuur het typeplaatje of de link van het paneel mee, dan kijken we of de elektra het aankan.</p>
 
 <h2>Zo <em>pakken we het aan.</em></h2>
 <ol class="steps-list">
@@ -1228,7 +1252,7 @@ PAGES = [
             ("Kunnen jullie inbouwspots in een betonnen plafond plaatsen?",
              "Niet direct in het beton. Daarvoor is een verlaagd plafond nodig. In een houten of gipsplaten plafond kan het meestal wel."),
             ("Moet ik de lampen zelf kopen?",
-             "Meestal wel, dan kiest u precies wat u mooi vindt. Klein materiaal zoals schroeven, pluggen en lasklemmen nemen wij mee. Twijfelt u over een dimbare lamp of een dimmer? Vraag het ons vooraf."),
+             "Dat hoeft niet. U kunt de lamp zelf uitkiezen en kopen, maar wij kunnen hem ook voor u kopen en meenemen. U krijgt vooraf een duidelijke prijs. Klein materiaal zoals schroeven, pluggen en lasklemmen nemen wij mee. Twijfelt u over een dimbare lamp of een dimmer? Vraag het ons vooraf."),
             ("Kunnen jullie een nieuw lichtpunt maken waar nog geen aansluiting zit?",
              "Ja, dan trekken we een nieuwe kabel naar de gewenste plek. De prijs hangt af van de route; dat bespreken we vooraf."),
         ],
@@ -1318,7 +1342,7 @@ PAGES = [
   <li><strong>Voor het tegelen</strong> leggen we de leidingen en inbouwdozen, en eventueel de vloerverwarming.</li>
   <li><strong>Na het tegelen</strong> monteren en testen we alles, inclusief de aardlekbeveiliging, en zetten op de groepenkast welke groep waarvoor is.</li>
 </ol>
-<p>Alles volgens NEN 1010, door verzekerde vakmensen. Lampen, spiegel en ventilator kiest u zelf; wij kijken graag vooraf mee of ze geschikt zijn voor de plek.</p>
+<p>Alles volgens NEN 1010, door verzekerde vakmensen. Lampen, spiegel en ventilator kiest u zelf; wij kijken graag vooraf mee of ze geschikt zijn voor de plek. Wij kunnen ze ook voor u kopen en meenemen.</p>
 
 <div class="note-box"><p><strong>Bronnen:</strong> GAMMA klusadvies, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">elektra in de badkamer</a>; Elektramat, <a href="https://www.elektramat.nl/kennisbank/badkamer-afzuiging/" target="_blank" rel="noopener noreferrer">afzuiging in de badkamer</a> en <a href="https://www.elektramat.nl/kennisbank/elektrische-verwarming-badkamer/" target="_blank" rel="noopener noreferrer">elektrische verwarming in de badkamer</a>; Selectra, <a href="https://selectra.nl/energie/verwarming/elektrische-vloerverwarming-badkamer" target="_blank" rel="noopener noreferrer">elektrische vloerverwarming in de badkamer</a>.</p></div>
 """,
@@ -1389,7 +1413,7 @@ PAGES = [
 <p>Het oude stopcontact halen we weg of we dekken het netjes af. Verbindingen verdwijnen nooit achter het stucwerk: een las komt altijd in een doos die bereikbaar blijft.</p>
 
 <h2>Geaard <em>of niet?</em></h2>
-<p>Apparaten met een aardesymbool, zoals een wasmachine, koelkast of waterkoker, moeten op een geaard stopcontact. In oudere woningen in Rotterdam komen we nog kamers tegen waar geen aardedraad naar het stopcontact loopt. Een geaard stopcontact op een leiding zonder aarde geeft schijnveiligheid: het lijkt geaard, maar is het niet. We kijken daarom eerst of er een aardedraad is. Is die er niet, dan bespreken we of een nieuwe leiding of nieuwe <a href="/bedrading-vervangen-rotterdam/">bedrading</a> nodig is.</p>
+<p>Apparaten met een aardesymbool, zoals een wasmachine, koelkast of waterkoker, moeten op een geaard stopcontact. In oudere woningen in Rotterdam komen we nog kamers tegen waar geen aardedraad naar het stopcontact loopt. Een geaard stopcontact op een leiding zonder aarde geeft schijnveiligheid: het lijkt geaard, maar is het niet. We kijken daarom eerst of er een aardedraad is. Is die er niet, dan bespreken we of een nieuwe leiding of nieuwe <a href="/bedrading-vervangen-rotterdam/">bedrading</a> nodig is. Weet u niet hoe het in de rest van de woning zit? Een <a href="/elektra-keuring-rotterdam/">NEN 1010-inspectie</a> geeft duidelijkheid.</p>
 
 <h2>Badkamer <em>en keuken.</em></h2>
 <p>In de badkamer gelden strenge regels. Rond het bad en de douche zijn zones; tot 60 centimeter naast het bad of de douchecabine mag geen stopcontact. Daarbuiten mag het wel, maar alleen geaard en achter een aardlekschakelaar. Verbouwt u de badkamer, lees dan <a href="/elektra-badkamer-rotterdam/">elektra in de badkamer</a>. In de keuken zitten stopcontacten boven het aanrecht meestal op ongeveer 105 centimeter hoogte. Zware keukenapparaten, zoals een oven, vaatwasser of <a href="/inductiekookplaat-aansluiten-rotterdam/">inductiekookplaat</a>, horen op een eigen groep.</p>
@@ -1473,7 +1497,7 @@ PAGES = [
 <ol class="steps-list">
   <li><strong>Stuur ons via WhatsApp foto's</strong> van de plek buiten en van uw meterkast, en vertel wat u wilt: hoeveel lampen, welk stopcontact, en hoe ver de schuur van het huis is.</li>
   <li><strong>U krijgt een duidelijke prijs vooraf,</strong> met de kabelroute erbij: langs de gevel, door de grond of via de kruipruimte.</li>
-  <li><strong>Wij leggen alles aan</strong> en sluiten het aan in de meterkast. Heeft u de lampen zelf gekocht, dan kijken we vooraf of ze geschikt zijn voor de plek. Graaft u liever zelf de sleuf voor de grondkabel, dan spreken we af hoe diep en waar.</li>
+  <li><strong>Wij leggen alles aan</strong> en sluiten het aan in de meterkast. Heeft u de lampen zelf gekocht, dan kijken we vooraf of ze geschikt zijn voor de plek. Heeft u nog geen lampen, dan kunnen wij ze voor u kopen. Graaft u liever zelf de sleuf voor de grondkabel, dan spreken we af hoe diep en waar.</li>
   <li><strong>We testen de aardlekbeveiliging,</strong> stellen de schemerschakelaar of bewegingsmelder met u in en zetten op de groepenkast welke groep voor buiten is.</li>
 </ol>
 <p>Alles volgens NEN 1010, door verzekerde vakmensen. Wilt u binnen ook meer licht of extra stopcontacten? Kijk dan bij <a href="/lampen-ophangen-rotterdam/">lampen ophangen</a> en <a href="/stopcontact-plaatsen-rotterdam/">stopcontact plaatsen</a>. Dat combineren we graag in dezelfde afspraak.</p>
@@ -1768,7 +1792,7 @@ PAGES = [
   <li>{check}<span><strong>Loadbalancing en slim laden.</strong> Een meetklem of koppeling met de slimme meter is extra werk, maar voorkomt vaak dat u moet verzwaren. Na het einde van het salderen in 2027 maakt slim laden op zonnestroom het ook interessanter.</span></li>
   <li>{check}<span><strong>VvE of parkeergarage.</strong> Loopt de kabel door gemeenschappelijke ruimte, dan zijn er afspraken met de VvE nodig en is de route vaak langer.</span></li>
 </ul>
-<p>Koopt u de laadpaal zelf, dan installeren wij hem; heeft u er nog geen, dan adviseren we wat bij uw auto en meterkast past. In de prijs vooraf ziet u apart wat de groep in de meterkast, de kabel en het monteren en instellen zijn.</p>
+<p>Koopt u de laadpaal zelf, dan installeren wij hem; heeft u er nog geen, dan adviseren we wat bij uw auto en meterkast past en kunnen wij hem voor u kopen. In de prijs vooraf ziet u apart wat de groep in de meterkast, de kabel en het monteren en instellen zijn.</p>
 <div class="note-box"><p><strong>Snel een prijs?</strong> Stuur via WhatsApp een foto van de open meterkast, een foto van de plek van de laadpaal, ongeveer hoeveel meter dat van de meterkast is en welk merk en type laadpaal u heeft of wilt. Dan krijgt u binnen 24 uur reactie.</p></div>
 
 <h2>Slim laden <em>en zonnepanelen na 2027.</em></h2>

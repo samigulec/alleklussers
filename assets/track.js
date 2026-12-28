@@ -88,11 +88,12 @@
     pl: ['Używamy plików cookie Google Analytics i Google Ads, aby ulepszać stronę i mierzyć, które reklamy działają, wyłącznie za Twoją zgodą.', 'Polityka prywatności', 'Odrzuć', 'Akceptuję'],
     de: ['Wir verwenden Cookies von Google Analytics und Google Ads, um die Website zu verbessern und zu messen, welche Anzeigen wirken, nur mit Ihrer Zustimmung.', 'Datenschutzerklärung', 'Ablehnen', 'Akzeptieren']
   };
+  var PRIVACY = { en: '/en/privacy/', tr: '/tr/gizlilik/', ar: '/ar/privacy/', pl: '/pl/prywatnosc/', de: '/de/datenschutz/' };
   function render() {
     if (!banner) return;
     var tx = TEXT[(document.documentElement.lang || 'nl').slice(0, 2)] || TEXT.nl;
     banner.innerHTML =
-      '<p>' + tx[0] + ' <a href="/privacy/">' + tx[1] + '</a></p>' +
+      '<p>' + tx[0] + ' <a href="' + (PRIVACY[document.documentElement.lang] || '/privacy/') + '">' + tx[1] + '</a></p>' +
       '<div class="consent__btns">' +
       '<button type="button" class="btn btn--ghost btn--sm" data-consent="denied">' + tx[2] + '</button>' +
       '<button type="button" class="btn btn--amber btn--sm" data-consent="granted">' + tx[3] + '</button>' +

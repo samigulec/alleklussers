@@ -96,20 +96,20 @@
     "de": "Unsere Bewertungen auf Google ansehen"
   },
   "contact.spoed": {
-    "nl": "Spoed? Bel direct, 24/7",
-    "en": "Urgent? Call us, 24/7",
-    "tr": "Acil mi? Hemen arayın, 7/24",
-    "ar": "طارئ؟ اتصلوا بنا، 24/7",
-    "pl": "Pilne? Zadzwoń, 24/7",
-    "de": "Notfall? Rufen Sie an, 24/7"
+    "nl": "Bel gerust, bij spoed 24/7",
+    "en": "Feel free to call, 24/7 for emergencies",
+    "tr": "Çekinmeden arayın, acilde 7/24",
+    "ar": "اتصلوا بكل سرور، 24/7 للطوارئ",
+    "pl": "Dzwoń śmiało, w awariach 24/7",
+    "de": "Rufen Sie gern an, im Notfall 24/7"
   },
   "foot.spoed": {
-    "nl": "Spoed, bel:",
-    "en": "Urgent, call:",
-    "tr": "Acil, arayın:",
-    "ar": "للطوارئ، اتصلوا:",
-    "pl": "Pilne, zadzwoń:",
-    "de": "Notfall, anrufen:"
+    "nl": "Bel ons:",
+    "en": "Call us:",
+    "tr": "Bizi arayın:",
+    "ar": "اتصلوا بنا:",
+    "pl": "Zadzwoń:",
+    "de": "Telefon:"
   },
   "nav.cookies": {
     "nl": "Cookie-instellingen",
@@ -1887,6 +1887,70 @@
     "pl": "Napisz krótko, co trzeba zrobić, najlepiej ze zdjęciem. Cenę dostaniesz w ciągu 24 godzin.",
     "de": "Schreiben Sie kurz, was zu tun ist, gern mit Foto. Sie bekommen innerhalb von 24 Stunden einen Preis."
   },
+  "lp.spoedText": {
+    "nl": "Bel ons, wij zijn 24/7 bereikbaar. Appen kan ook, liefst met een foto van uw meterkast.",
+    "en": "Call us, we are available 24/7. You can also message us, ideally with a photo of your meter cupboard.",
+    "tr": "Bizi arayın, 7/24 ulaşılabiliriz. WhatsApp'tan da yazabilirsiniz, mümkünse sayaç dolabınızın fotoğrafıyla.",
+    "ar": "اتصلوا بنا، نحن متاحون 24/7. ويمكنكم أيضاً مراسلتنا، ويُفضَّل مع صورة لعلبة الكهرباء.",
+    "pl": "Zadzwoń, jesteśmy dostępni 24/7. Możesz też napisać, najlepiej ze zdjęciem skrzynki elektrycznej.",
+    "de": "Rufen Sie uns an, wir sind rund um die Uhr erreichbar. Sie können uns auch schreiben, am besten mit einem Foto Ihres Zählerschranks."
+  },
+  "lp.doen": {
+    "nl": "Dit doen wij <em>voor u.</em>",
+    "en": "What we do <em>for you.</em>",
+    "tr": "Sizin için <em>ne yapıyoruz?</em>",
+    "ar": "ماذا نفعل <em>من أجلكم؟</em>",
+    "pl": "Co robimy <em>dla ciebie.</em>",
+    "de": "Das machen wir <em>für Sie.</em>"
+  },
+  "lp.zeker": {
+    "nl": "Hier kunt u op <em>rekenen.</em>",
+    "en": "What you can <em>count on.</em>",
+    "tr": "Bize <em>güvenebilirsiniz.</em>",
+    "ar": "ما يمكنكم <em>الاعتماد عليه.</em>",
+    "pl": "Na to możesz <em>liczyć.</em>",
+    "de": "Darauf können Sie <em>zählen.</em>"
+  },
+  "lp.z2": {
+    "nl": "Snel antwoord",
+    "en": "A quick answer",
+    "tr": "Hızlı yanıt",
+    "ar": "رد سريع",
+    "pl": "Szybka odpowiedź",
+    "de": "Schnelle Antwort"
+  },
+  "lp.z2s": {
+    "nl": "Binnen 24 uur een reactie. Bij spoed 24/7 bereikbaar.",
+    "en": "A reply within 24 hours. Available 24/7 for emergencies.",
+    "tr": "24 saat içinde dönüş. Acil durumlarda 7/24 ulaşılabiliriz.",
+    "ar": "نرد خلال 24 ساعة. وفي الطوارئ نحن متاحون 24/7.",
+    "pl": "Odpowiedź w ciągu 24 godzin. W awarii dostępni 24/7.",
+    "de": "Antwort innerhalb von 24 Stunden. Im Notfall rund um die Uhr erreichbar."
+  },
+  "lp.z3s": {
+    "nl": "Wij werken volgens NEN 1010, de Nederlandse norm voor veilige elektra.",
+    "en": "We work to NEN 1010, the Dutch standard for safe electrics.",
+    "tr": "Güvenli elektrik için Hollanda standardı olan NEN 1010'a göre çalışırız.",
+    "ar": "نعمل وفق NEN 1010، المعيار الهولندي للكهرباء الآمنة.",
+    "pl": "Pracujemy zgodnie z NEN 1010, holenderską normą bezpiecznej elektryki.",
+    "de": "Wir arbeiten nach NEN 1010, der niederländischen Norm für sichere Elektrik."
+  },
+  "lp.z4": {
+    "nl": "Een bedrijf uit Rotterdam",
+    "en": "A Rotterdam company",
+    "tr": "Rotterdam'dan bir şirket",
+    "ar": "شركة من روتردام",
+    "pl": "Firma z Rotterdamu",
+    "de": "Ein Betrieb aus Rotterdam"
+  },
+  "lp.liever": {
+    "nl": "Liever bellen? Bel gerust, bij spoed 24/7.",
+    "en": "Prefer to call? Feel free, 24/7 for emergencies.",
+    "tr": "Aramayı mı tercih edersiniz? Çekinmeden arayın, acilde 7/24.",
+    "ar": "تفضّلون الاتصال؟ اتصلوا بكل سرور، 24/7 للطوارئ.",
+    "pl": "Wolisz zadzwonić? Dzwoń śmiało, w awariach 24/7.",
+    "de": "Lieber anrufen? Gern, im Notfall 24/7."
+  },
   "lp.spoedQ": {
     "nl": "Spoed?",
     "en": "Urgent?",
@@ -2264,12 +2328,12 @@
     "de": "WhatsApp zu Ihrem Auftrag"
   },
   "h.other": {
-    "nl": "Vertel ons wat er moet gebeuren en wij denken mee.",
-    "en": "Tell us what needs to be done and we will help you find the right solution.",
-    "tr": "Ne yapılması gerektiğini anlatın, birlikte en doğru çözümü planlayalım.",
-    "ar": "أخبرونا بما يلزم وسنساعدكم في إيجاد الحل المناسب.",
-    "pl": "Powiedz nam, co trzeba zrobić, a pomożemy dobrać najlepsze rozwiązanie.",
-    "de": "Sagen Sie uns, was zu tun ist, und wir denken mit."
+    "nl": "Vertel ons wat er moet gebeuren en wij denken mee. Een lamp of kookplaat kunnen wij ook voor u kopen.",
+    "en": "Tell us what needs to be done and we will help you find the right solution. We can also buy a light or a hob for you.",
+    "tr": "Ne yapılması gerektiğini anlatın, birlikte en doğru çözümü planlayalım. Lambayı ya da ocağı sizin için biz de alabiliriz.",
+    "ar": "أخبرونا بما يلزم وسنساعدكم في إيجاد الحل المناسب. ويمكننا أيضاً أن نشتري لكم المصباح أو الموقد.",
+    "pl": "Powiedz nam, co trzeba zrobić, a pomożemy dobrać najlepsze rozwiązanie. Lampę albo płytę też możemy kupić dla ciebie.",
+    "de": "Sagen Sie uns, was zu tun ist, und wir denken mit. Eine Lampe oder ein Kochfeld können wir auch für Sie kaufen."
   },
   "h.k1": {
     "nl": "Bereikbaar bij spoed",
@@ -2872,12 +2936,12 @@
     "de": "Welche Arbeiten führt AlleKlussers aus?"
   },
   "h.faq.a1": {
-    "nl": "AlleKlussers is een elektricien in Rotterdam en omgeving. Wij doen alleen elektrawerk: storingen verhelpen, groepenkasten vervangen of uitbreiden, inductie en perilex aansluiten, laadpalen installeren, verlichting, stopcontacten en elektrakeuringen. Voor particulieren, verhuurders, VvE's en bedrijven.",
-    "en": "AlleKlussers is an electrician in Rotterdam and the surrounding area. We do electrical work only: fault finding, replacing or expanding fuse boxes, induction and Perilex connections, EV chargers, lighting, sockets and electrical inspections for homes, landlords, VvEs and businesses.",
-    "tr": "AlleKlussers, Rotterdam ve çevresinde yalnızca elektrik işleri yapan uzman bir ekiptir: arıza giderme, sigorta panosu yenileme veya genişletme, indüksiyon ocak ve Perilex bağlantısı, araç şarj istasyonu, aydınlatma, priz ve tesisat kontrolleri. Evler, ev sahipleri, VvE’ler ve iş yerleri için.",
-    "ar": "AlleKlussers شركة كهرباء متخصصة في روتردام وما حولها. ننفذ أعمال الكهرباء فقط: إصلاح الأعطال، استبدال أو توسيع لوحات التوزيع، توصيل مواقد الحث وPerilex، شواحن السيارات الكهربائية، الإضاءة، المقابس وفحوصات السلامة الكهربائية للمنازل والمؤجرين والشركات.",
-    "pl": "AlleKlussers to elektryk w Rotterdamie i okolicach. Wykonujemy wyłącznie prace elektryczne: usuwanie awarii, wymianę i rozbudowę rozdzielnic, podłączanie indukcji i Perilex, ładowarki EV, oświetlenie, gniazdka oraz przeglądy instalacji — dla domów, wynajmujących, wspólnot VvE i firm.",
-    "de": "AlleKlussers ist Ihr Elektriker in Rotterdam und Umgebung. Wir machen ausschließlich Elektroarbeiten: Störungsdienst, Sicherungskasten erneuern oder erweitern, Induktionsherd und Perilex anschließen, Wallboxen, Beleuchtung, Steckdosen und Elektroprüfungen für Privatkunden, Vermieter, VvEs und Betriebe."
+    "nl": "AlleKlussers is een elektricien in Rotterdam en omgeving. Wij doen alleen elektrawerk: storingen verhelpen, groepenkasten vervangen of uitbreiden, inductie en perilex aansluiten, laadpalen installeren, verlichting, stopcontacten en elektrakeuringen. Voor particulieren, verhuurders, VvE's en bedrijven. Een lamp of kookplaat kunnen wij ook voor u kopen.",
+    "en": "AlleKlussers is an electrician in Rotterdam and the surrounding area. We do electrical work only: fault finding, replacing or expanding fuse boxes, induction and Perilex connections, EV chargers, lighting, sockets and electrical inspections for homes, landlords, VvEs and businesses. We can also buy a light or a hob for you.",
+    "tr": "AlleKlussers, Rotterdam ve çevresinde yalnızca elektrik işleri yapan uzman bir ekiptir: arıza giderme, sigorta panosu yenileme veya genişletme, indüksiyon ocak ve Perilex bağlantısı, araç şarj istasyonu, aydınlatma, priz ve tesisat kontrolleri. Evler, ev sahipleri, VvE’ler ve iş yerleri için. Lambayı ya da ocağı sizin için biz de alabiliriz.",
+    "ar": "AlleKlussers شركة كهرباء متخصصة في روتردام وما حولها. ننفذ أعمال الكهرباء فقط: إصلاح الأعطال، استبدال أو توسيع لوحات التوزيع، توصيل مواقد الحث وPerilex، شواحن السيارات الكهربائية، الإضاءة، المقابس وفحوصات السلامة الكهربائية للمنازل والمؤجرين والشركات. ويمكننا أيضاً أن نشتري لكم المصباح أو الموقد.",
+    "pl": "AlleKlussers to elektryk w Rotterdamie i okolicach. Wykonujemy wyłącznie prace elektryczne: usuwanie awarii, wymianę i rozbudowę rozdzielnic, podłączanie indukcji i Perilex, ładowarki EV, oświetlenie, gniazdka oraz przeglądy instalacji — dla domów, wynajmujących, wspólnot VvE i firm. Lampę albo płytę też możemy kupić dla ciebie.",
+    "de": "AlleKlussers ist Ihr Elektriker in Rotterdam und Umgebung. Wir machen ausschließlich Elektroarbeiten: Störungsdienst, Sicherungskasten erneuern oder erweitern, Induktionsherd und Perilex anschließen, Wallboxen, Beleuchtung, Steckdosen und Elektroprüfungen für Privatkunden, Vermieter, VvEs und Betriebe. Eine Lampe oder ein Kochfeld können wir auch für Sie kaufen."
   },
   "h.faq.q2": {
     "nl": "In welke plaatsen werken jullie?",

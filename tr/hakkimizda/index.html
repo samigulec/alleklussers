@@ -48,6 +48,8 @@
       "sameAs": [
         "https://maps.google.com/?cid=4191167344034971887",
         "https://www.facebook.com/alleklussers",
+        "https://www.instagram.com/alleklussers/",
+        "https://www.tiktok.com/@alleklussersnl",
         "https://nl.nextdoor.com/page/alleklussers-rotterdam-zh/",
         "https://www.goudengids.nl/nl/bedrijf/Rotterdam/L530859875/AlleKlussers/",
         "https://www.cylex.nl/bedrijf/alleklussers-14017348.html",
@@ -87,7 +89,13 @@
         "Barendrecht",
         "Ridderkerk",
         "Krimpen aan den IJssel",
-        "Albrandswaard"
+        "Albrandswaard",
+        "Delft",
+        "Dordrecht",
+        "Spijkenisse",
+        "Maassluis",
+        "Lansingerland",
+        "Nieuwerkerk aan den IJssel"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -141,7 +149,12 @@
   <link rel="preload" as="image" href="/img/hero.webp" type="image/webp" media="(min-width: 801px)" fetchpriority="high" />
   <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
-  <link rel="stylesheet" href="/assets/site.css?v=ce60ef59de" />
+  <link rel="stylesheet" href="/assets/site.css?v=45432d5819" />
+  <script>
+    // Same test as offerLanguage() in assets/site.js: keep room for its bar, so the page does not jump.
+    (function(d){var w=null;try{w=localStorage.getItem('ak_lang');if(sessionStorage.getItem('ak_offer')==='1')return}catch(e){}
+    w=w||(navigator.language||'').slice(0,2).toLowerCase();if(w!==d.lang&&/^(nl|en|tr|ar|pl|de)$/.test(w))d.classList.add('heeft-taalbalk')})(document.documentElement);
+  </script>
 </head>
 <body>
 
@@ -268,10 +281,11 @@
 
   <section class="section" aria-label="AlleKlussers">
     <div class="wrap">
-      <dl class="facts" style="margin-top: 0">
+      <dl class="facts facts--4" style="margin-top: 0">
         <div class="fact"><dt data-i18n="about.approach">Yaklaşım</dt> <dd>1</dd> <dd class="fact__sub" data-i18n="about.approachSub">Elektrik işleriniz için tek muhatap.</dd></div>
         <div class="fact"><dt data-i18n="stat.projects">Projeler</dt> <dd>120+</dd> <dd class="fact__sub" data-i18n="about.projectsSub">Birlikte çalıştığımız elektrikçinin yaptığı işler.</dd></div>
         <div class="fact"><dt data-i18n="about.langs">Diller</dt> <dd class="fact__small">NL · EN · TR · AR · PL · DE</dd> <dd class="fact__sub" data-i18n="about.langsSub">Her müşteri için net iletişim.</dd></div>
+        <div class="fact"><dt data-i18n="foot.company">Şirket</dt> <dd class="fact__small" data-i18n="lp.z4">Rotterdam'dan bir şirket</dd> <dd class="fact__sub"><bdi dir="ltr">2e Pioenstraat 5, KvK 99149680</bdi></dd></div>
       </dl>
     </div>
   </section>
@@ -361,8 +375,8 @@
       <h2 data-i18n="nav.contact">İletişim</h2>
       <ul>
         <li><a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a></li>
-        <li><a href="https://wa.me/31685484000?text=Merhaba%20AlleKlussers%2C%20elektrikle%20ilgili%20bir%20sorum%20var.%20Konu%3A%20" data-i18n-attr="href:wa.href" data-cta="footer" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">WhatsApp 06&nbsp;8548&nbsp;4000</bdi></a></li>
-        <li><a href="tel:+31685484000" data-cta="footer"><span data-i18n="foot.spoed">Acil, arayın:</span> <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></li>
+        <li><a href="https://wa.me/31685484000?text=Merhaba%20AlleKlussers%2C%20elektrikle%20ilgili%20bir%20sorum%20var.%20Konu%3A%20" data-i18n-attr="href:wa.href" data-cta="footer" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">WhatsApp</bdi> <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></li>
+        <li><a href="tel:+31685484000" data-cta="footer"><span data-i18n="foot.spoed">Bizi arayın:</span> <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></li>
         <li>2e Pioenstraat 5<br />3073 EM Rotterdam</li>
       </ul>
     </div>
@@ -394,7 +408,7 @@
   <div class="contact__links">
     <a class="contact__link" href="tel:+31685484000" data-cta="contact">
       <svg width="22" height="22" aria-hidden="true" style="color: var(--amber)"><use href="#i-phone"/></svg>
-      <span><small data-i18n="contact.spoed">Acil mi? Hemen arayın, 7/24</small> <strong><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></strong></span>
+      <span><small data-i18n="contact.spoed">Çekinmeden arayın, acilde 7/24</small> <strong><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></strong></span>
     </a>
     <a class="contact__link" href="https://wa.me/31685484000?text=Merhaba%20AlleKlussers%2C%20elektrikle%20ilgili%20bir%20sorum%20var.%20Konu%3A%20" data-i18n-attr="href:wa.href" data-cta="contact" target="_blank" rel="noopener noreferrer">
       <svg width="22" height="22" aria-hidden="true" style="color: var(--green)"><use href="#i-wa"/></svg>
@@ -445,7 +459,7 @@
 
 <script>window.AK={"lang": "tr", "t": {"svc.1": "Arıza ve acil destek", "svc.2": "Sigorta panoları", "svc.3": "Aydınlatma", "svc.4": "Prizler ve anahtarlar", "svc.5": "Kablolama ve bağlantılar", "svc.6": "Kontrol ve güvenlik", "svc.7": "Şarj istasyonu ve akıllı elektrik", "form.other": "Diğer"}, "alt": {"nl": {"url": "/over-ons/", "text": "Deze website is ook in het Nederlands beschikbaar.", "btn": "Naar Nederlands"}, "en": {"url": "/en/about/", "text": "This website is also available in English.", "btn": "Switch to English"}, "tr": {"url": "/tr/hakkimizda/", "text": "Bu web sitesi Türkçe olarak da mevcut.", "btn": "Türkçe'ye geç"}, "ar": {"url": "/ar/about/", "text": "هذا الموقع متاح أيضاً باللغة العربية.", "btn": "الانتقال إلى العربية"}, "pl": {"url": "/pl/o-nas/", "text": "Ta strona jest dostępna również po polsku.", "btn": "Przejdź na polski"}, "de": {"url": "/de/ueber-uns/", "text": "Diese Website gibt es auch auf Deutsch.", "btn": "Auf Deutsch wechseln"}}};</script>
 <script src="/assets/site.js?v=9904d36a1a"></script>
-<script src="/assets/track.js?v=0fe9bc08cc"></script>
-<script src="/assets/dok.js?v=8864a73474"></script>
+<script src="/assets/track.js?v=a56069c3f1"></script>
+<script src="/assets/dok.js?v=ba596e133d"></script>
 </body>
 </html>

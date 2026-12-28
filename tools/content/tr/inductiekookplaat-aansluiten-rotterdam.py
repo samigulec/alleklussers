@@ -84,6 +84,8 @@ PAGE = {
          "Hayır, biz yalnızca elektrik işi yapıyoruz. Gaz hattının sökülmesini ve kapatılmasını bir gaz tesisatçısına yaptırın. Biz elektrik bağlantısının yeni ocağınız için hazır olmasını sağlarız."),
         ("Yeni bir kablo için mutfağın açılması gerekir mi?",
          "Her zaman değil. Kablo çoğu zaman mevcut borulardan ya da gizli bir güzergâhtan geçebilir. Bu mümkün değilse kablonun nasıl ve nereden geçeceğini önceden sizinle konuşuruz."),
+        ("Ocağı benim için siz de alabilir misiniz?",
+         "Evet. Nasıl bir ocak istediğinizi ve tezgâhınızdaki boşluğun ölçüsünü söyleyin. Ocağı sizin için alıp getirebilir ve bağlarız. Net fiyatı önceden öğrenirsiniz. Ocağınız zaten varsa onu bağlarız."),
         ("Bir indüksiyon ocağın bağlanması ne kadar tutar?",
          "Mevcut duruma bağlıdır. Var olan bir ocak hattı ve perilexle küçük bir iştir. Bir ocak hattı ve yeni bir kablo eklenmesi gerekiyorsa daha fazla iş çıkar; sigorta panosunun önce genişletilmesi ya da değiştirilmesi gerekiyorsa daha da fazla. Kablo güzergâhı ve iki faz mı üç faz mı olacağı da fark yaratır. Sayaç dolabınızın fotoğrafını gönderin, önceden net bir fiyat alırsınız."),
     ],
