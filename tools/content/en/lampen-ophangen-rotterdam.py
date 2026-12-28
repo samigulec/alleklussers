@@ -62,7 +62,7 @@ PAGE = {
         ("Can you fit recessed spotlights in a concrete ceiling?",
          "Not directly in the concrete. That needs a suspended ceiling. In a wooden or plasterboard ceiling it is usually possible."),
         ("Do I need to buy the lights myself?",
-         "Usually yes, so you choose exactly what you like. We bring small materials such as screws, plugs and connectors. Not sure about a dimmable lamp or a dimmer? Ask us beforehand."),
+         "You do not have to. You can choose and buy the light yourself, but we can also buy it for you and bring it along. You get a clear price up front. We bring small materials such as screws, plugs and connectors. Not sure about a dimmable lamp or a dimmer? Ask us beforehand."),
         ("Can you make a new light point where there is no connection yet?",
          "Yes, then we run a new cable to the spot you want. The price depends on the route; we discuss that beforehand."),
     ],

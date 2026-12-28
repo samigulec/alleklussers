@@ -84,6 +84,8 @@ PAGE = {
          "No, we only do electrics. Have a gas fitter disconnect and cap the gas pipe. We make sure the electrical connection is ready for your new hob."),
         ("Does the kitchen need to be opened up for a new cable?",
          "Not always. The cable can often go through existing conduits or along a hidden route. If that is not possible, we discuss with you beforehand how and where the cable will run."),
+        ("Can you also buy the hob for me?",
+         "Yes. Tell us what kind of hob you are looking for and how big the cut-out in your worktop is. We can buy it for you, bring it along and connect it. You get a clear price up front. If you already have a hob, we connect that one."),
         ("What does connecting an induction hob cost?",
          "That depends on what is already there. With an existing cooking circuit and perilex it is a small job. If a cooking circuit and a new cable are needed, it is more work, and if the fuse box first needs extending or replacing, more still. The cable route and two-phase or three-phase also matter. Send a photo of your meter cupboard and you will get a clear price up front."),
     ],

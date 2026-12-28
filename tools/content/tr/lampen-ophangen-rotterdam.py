@@ -62,7 +62,7 @@ PAGE = {
         ("Beton bir tavana gömme spot takabilir misiniz?",
          "Doğrudan betona değil. Bunun için bir asma tavan gerekir. Ahşap ya da alçıpan bir tavanda genellikle mümkündür."),
         ("Lambaları kendim mi almalıyım?",
-         "Genellikle evet; böylece tam beğendiğinizi seçersiniz. Vida, dübel ve klemens gibi küçük malzemeleri biz getiririz. Kısılabilir bir lamba ya da dimmer konusunda emin değil misiniz? Önceden bize sorun."),
+         "Şart değil. Lambayı kendiniz seçip alabilirsiniz, ama sizin için biz de alıp getirebiliriz. Net fiyatı önceden öğrenirsiniz. Vida, dübel ve klemens gibi küçük malzemeleri biz getiririz. Kısılabilir bir lamba ya da dimmer konusunda emin değil misiniz? Önceden bize sorun."),
         ("Henüz bağlantı olmayan bir yere yeni bir lamba noktası yapabilir misiniz?",
          "Evet, o zaman istenen yere yeni bir kablo çekeriz. Fiyat güzergâha bağlıdır; bunu önceden konuşuruz."),
     ],

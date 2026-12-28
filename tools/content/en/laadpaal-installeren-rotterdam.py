@@ -60,7 +60,7 @@ PAGE = {
   <li>{check}<span><strong>Load balancing and smart charging.</strong> A current clamp or link to the smart meter is extra work, but often saves you from upgrading. After net metering ends in 2027, smart charging on solar power also makes it more attractive.</span></li>
   <li>{check}<span><strong>VvE or car park.</strong> If the cable runs through shared space, arrangements with the VvE are needed and the route is often longer.</span></li>
 </ul>
-<p>If you buy the charger yourself, we install it; if you do not have one yet, we advise what suits your car and meter cupboard. In the price up front you see separately what the circuit in the meter cupboard, the cable and the mounting and set-up cost.</p>
+<p>If you buy the charger yourself, we install it; if you do not have one yet, we advise what suits your car and meter cupboard and can buy it for you. In the price up front you see separately what the circuit in the meter cupboard, the cable and the mounting and set-up cost.</p>
 <div class="note-box"><p><strong>A quick price?</strong> Send on WhatsApp a photo of the open meter cupboard, a photo of where the charger goes, roughly how many metres that is from the meter cupboard and which make and model of charger you have or want. You get a reply within 24 hours.</p></div>
 
 <h2>Smart charging <em>and solar panels after 2027.</em></h2>

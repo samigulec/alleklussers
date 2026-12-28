@@ -84,6 +84,8 @@ PAGE = {
          "Nie, zajmujemy się tylko elektryką. Odłączenie i zaślepienie rury gazowej zleć instalatorowi gazowemu. My dbamy o to, żeby podłączenie elektryczne było gotowe na nową płytę."),
         ("Czy kuchnię trzeba rozkuć pod nowy kabel?",
          "Nie zawsze. Często kabel da się poprowadzić istniejącymi rurkami albo ukrytą trasą. Jeśli się nie da, wcześniej omawiamy z tobą, jak i gdzie pójdzie kabel."),
+        ("Czy możecie też kupić płytę dla mnie?",
+         "Tak. Powiedz nam, jakiej płyty szukasz i jaki wymiar ma otwór w blacie. Możemy kupić ją dla ciebie, przywieźć i podłączyć. Jasną cenę dostajesz z góry. Jeśli masz już płytę, podłączymy ją."),
         ("Ile kosztuje podłączenie płyty indukcyjnej?",
          "To zależy od tego, co już jest. Przy istniejącym obwodzie kuchennym i perilex to małe zlecenie. Jeśli trzeba dołożyć obwód kuchenny i nowy kabel, pracy jest więcej, a jeśli rozdzielnicę trzeba najpierw rozbudować albo wymienić, jeszcze więcej. Liczy się też trasa kabla i dwie czy trzy fazy. Wyślij zdjęcie skrzynki elektrycznej, a dostaniesz jasną cenę z góry."),
     ],

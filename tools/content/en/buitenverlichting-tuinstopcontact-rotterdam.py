@@ -52,7 +52,7 @@ PAGE = {
 <ol class="steps-list">
   <li><strong>Send us photos on WhatsApp</strong> of the spot outside and of your meter cupboard, and tell us what you want: how many lights, which socket, and how far the shed is from the house.</li>
   <li><strong>You get a clear price up front,</strong> including the cable route: along the façade, underground or via the crawl space.</li>
-  <li><strong>We install everything</strong> and connect it in the meter cupboard. If you have bought the lights yourself, we check beforehand whether they suit the spot. If you prefer to dig the trench for the underground cable yourself, we agree how deep and where.</li>
+  <li><strong>We install everything</strong> and connect it in the meter cupboard. If you have bought the lights yourself, we check beforehand whether they suit the spot. If you have none yet, we can buy them for you. If you prefer to dig the trench for the underground cable yourself, we agree how deep and where.</li>
   <li><strong>We test the RCD protection,</strong> set up the dusk sensor or motion sensor with you and label on the fuse box which circuit is for outdoors.</li>
 </ol>
 <p>Everything to the NEN 1010 standard, by insured professionals. Want more light or extra sockets indoors too? Then see <a href="/lampen-ophangen-rotterdam/">hanging lights</a> and <a href="/stopcontact-plaatsen-rotterdam/">fitting sockets</a>. We are happy to combine that in the same appointment.</p>

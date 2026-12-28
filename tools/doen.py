@@ -1,8 +1,7 @@
 """What we do on each service page, in three plain lines (owner, 28 Dec 2026).
 
 A visitor, also an older one, must see at once that we repair, replace and install, without reading the whole page.
-Rules: short everyday words; nothing that the page itself does not say; no prices, guarantees or certificates;
-nothing about selling materials until the owner has said what they sell.
+Rules: short everyday words; nothing that the page itself does not say; no prices, guarantees or certificates.
 
 DOEN[nl_slug] = three rows of (icon, {lang: (what, one short sentence)}).
 "_stad" is used for the page Elektricien Rotterdam and all city pages.
@@ -24,6 +23,7 @@ ICOON = {
     "plaats": _S + '<rect x="6" y="6" width="36" height="36" rx="9" fill="#F5A524"/><path d="M24 15v18M15 24h18"/>' + _E,
     "praat": _S + '<path fill="#F5A524" d="M9 7h30a4 4 0 0 1 4 4v19a4 4 0 0 1-4 4H24l-10 8v-8H9a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4z"/><path d="M14 16.500h20M14 24.500h12"/>' + _E,
     "warm": _S + '<rect x="5" y="34" width="38" height="9" rx="3" fill="#F5A524"/><path d="M14 28c-4-4.500 4-7.500 0-12M24 28c-4-4.500 4-7.500 0-12M34 28c-4-4.500 4-7.500 0-12"/>' + _E,
+    "tas": _S + '<path fill="#F5A524" d="M9 16h30l-3 27H12z"/><path d="M16.500 21v-7.500a7.500 7.500 0 0 1 15 0V21"/>' + _E,
     "sluit": _k("bedrading"), "test": _k("keuring"), "kast": _k("kast"), "licht": _k("licht"), "stopcontact": _k("stopcontact"), "laadpaal": _k("laadpaal"),
 }
 
@@ -542,6 +542,57 @@ DOEN = {
     ),
 }
 
+# "If a lamp has to be put up we can buy it, if a hob is needed we can buy it, and so on" (owner, 28 Dec 2026).
+# One line under the three rows, only on pages where a product is needed. Not for heat pumps and batteries: another supplier delivers those.
+_HEM = dict(en="We can buy it for you and bring it along.", tr="Sizin için biz alıp getirebiliriz.", ar="يمكننا أن نشتريه لكم ونحضره معنا.")
+_ZE = dict(nl="Wij kunnen ze voor u kopen en meenemen.", en="We can buy them for you and bring them along.", tr="Sizin için biz alıp getirebiliriz.",
+           ar="يمكننا أن نشتريهما لكم ونحضرهما معنا.", pl="Możemy kupić je dla ciebie i przywieźć.", de="Wir können beides für Sie kaufen und mitbringen.")
+_ZELF = dict(nl="U hoeft zelf niets te kopen.", en="You do not need to buy anything yourself.", tr="Sizin bir şey almanız gerekmez.",
+             ar="لا حاجة لأن تشتروا شيئاً بأنفسكم.", pl="Nie musisz nic kupować.", de="Sie müssen selbst nichts kaufen.")
+_LAMP = dict(nl="Een lamp of kookplaat bijvoorbeeld kunnen wij ook voor u kopen en meenemen.", en="We can also buy a light or a hob for you, for example, and bring it along.",
+             tr="Örneğin lambayı ya da ocağı sizin için biz de alıp getirebiliriz.", ar="يمكننا مثلاً أن نشتري لكم المصباح أو الموقد ونحضره معنا.",
+             pl="Na przykład lampę albo płytę możemy kupić dla ciebie i przywieźć.", de="Eine Lampe oder ein Kochfeld zum Beispiel können wir auch für Sie kaufen und mitbringen.")
+
+
+def _nog(zin, nl_zin=None, pl_zin=None, de_zin=None, **vraag):
+    z = dict(zin)
+    for taal, tekst in (("nl", nl_zin), ("pl", pl_zin), ("de", de_zin)):
+        if tekst:
+            z[taal] = tekst
+    assert set(z) == set(vraag) == {"nl", "en", "tr", "ar", "pl", "de"}, vraag
+    return {taal: (vraag[taal], z[taal]) for taal in vraag}
+
+
+KOOP = {
+    "_stad": _nog(_LAMP, nl="Moet er iets gekocht worden?", en="Does something need to be bought?", tr="Alınması gereken bir şey mi var?",
+                  ar="هل يلزم شراء شيء؟", pl="Trzeba coś kupić?", de="Muss etwas gekauft werden?"),
+    "elektricien-verhuurders-vve-rotterdam": _nog(_LAMP, nl="Iets nodig voor de woning?", en="Need something for the property?", tr="Daire için bir şey mi gerekiyor?",
+                                                  ar="هل يحتاج المسكن إلى شيء؟", pl="Potrzebujesz czegoś do mieszkania?", de="Fehlt etwas in der Wohnung?"),
+    "lampen-ophangen-rotterdam": _nog(_HEM, "Wij kunnen hem voor u kopen en meenemen.", "Możemy kupić ją dla ciebie i przywieźć.", "Wir können sie für Sie kaufen und mitbringen.",
+                                      nl="Nog geen lamp?", en="No light yet?", tr="Henüz lambanız yok mu?", ar="ليس لديكم مصباح بعد؟", pl="Nie masz jeszcze lampy?", de="Noch keine Lampe?"),
+    "buitenverlichting-tuinstopcontact-rotterdam": _nog(_HEM, "Wij kunnen hem voor u kopen en meenemen.", "Możemy kupić ją dla ciebie i przywieźć.", "Wir können sie für Sie kaufen und mitbringen.",
+                                                        nl="Nog geen buitenlamp?", en="No outdoor light yet?", tr="Henüz dış lambanız yok mu?", ar="ليس لديكم مصباح خارجي بعد؟", pl="Nie masz jeszcze lampy zewnętrznej?", de="Noch keine Außenlampe?"),
+    "inductiekookplaat-aansluiten-rotterdam": _nog(_HEM, "Wij kunnen hem voor u kopen en meenemen.", "Możemy kupić ją dla ciebie i przywieźć.", "Wir können es für Sie kaufen und mitbringen.",
+                                                   nl="Nog geen kookplaat?", en="No hob yet?", tr="Henüz ocağınız yok mu?", ar="ليس لديكم موقد بعد؟", pl="Nie masz jeszcze płyty?", de="Noch kein Kochfeld?"),
+    "infraroodpanelen-aansluiten-rotterdam": _nog(_HEM, "Wij kunnen het voor u kopen en meenemen.", "Możemy kupić go dla ciebie i przywieźć.", "Wir können sie für Sie kaufen und mitbringen.",
+                                                  nl="Nog geen paneel?", en="No panel yet?", tr="Henüz paneliniz yok mu?", ar="ليس لديكم لوح بعد؟", pl="Nie masz jeszcze panelu?", de="Noch keine Infrarotheizung?"),
+    "laadpaal-installeren-rotterdam": _nog(_HEM, "Wij kunnen hem voor u kopen en meenemen.", "Możemy kupić ją dla ciebie i przywieźć.", "Wir können sie für Sie kaufen und mitbringen.",
+                                           nl="Nog geen laadpaal?", en="No charger yet?", tr="Henüz şarj istasyonunuz yok mu?", ar="ليس لديكم شاحن بعد؟", pl="Nie masz jeszcze ładowarki?", de="Noch keine Wallbox?"),
+    "perilex-aansluiten-rotterdam": _nog(_ZE, nl="Nog geen kookplaat of stekker?", en="No hob or plug yet?", tr="Henüz ocağınız ya da fişiniz yok mu?", ar="ليس لديكم موقد أو قابس بعد؟",
+                                         pl="Nie masz jeszcze płyty albo wtyczki?", de="Noch kein Kochfeld oder kein Stecker?"),
+    "elektra-badkamer-rotterdam": _nog(_ZE, nl="Nog geen lamp of ventilator?", en="No light or fan yet?", tr="Henüz lambanız ya da aspiratörünüz yok mu?", ar="ليس لديكم مصباح أو مروحة بعد؟",
+                                       pl="Nie masz jeszcze lampy albo wentylatora?", de="Noch keine Lampe oder kein Lüfter?"),
+    "stopcontact-plaatsen-rotterdam": {t: (_ZELF[t], z) for t, z in dict(
+        nl="Stopcontacten en schakelaars nemen wij mee.", en="We bring the sockets and switches.", tr="Priz ve anahtarları biz getiririz.",
+        ar="نحضر المقابس والمفاتيح معنا.", pl="Gniazdka i włączniki przywozimy my.", de="Steckdosen und Schalter bringen wir mit.").items()},
+    "groepenkast-vervangen-rotterdam": {t: (_ZELF[t], z) for t, z in dict(
+        nl="De nieuwe kast nemen wij mee.", en="We bring the new fuse box.", tr="Yeni panoyu biz getiririz.",
+        ar="نحضر اللوحة الجديدة معنا.", pl="Nową skrzynkę przywozimy my.", de="Den neuen Kasten bringen wir mit.").items()},
+    "groep-bijplaatsen-rotterdam": {t: (_ZELF[t], z) for t, z in dict(
+        nl="Het materiaal nemen wij mee.", en="We bring the materials.", tr="Malzemeyi biz getiririz.",
+        ar="نحضر المواد معنا.", pl="Materiały przywozimy my.", de="Das Material bringen wir mit.").items()},
+}
+
 # One real Google review next to the promises: the one that fits the page (texts rev.1 to rev.3 in i18n.json)
 REVIEW = {"storing-elektra-rotterdam": 3, "aardlekschakelaar-rotterdam": 3,
           "lampen-ophangen-rotterdam": 2, "elektra-badkamer-rotterdam": 2, "stopcontact-plaatsen-rotterdam": 2}
@@ -550,3 +601,9 @@ REVIEW = {"storing-elektra-rotterdam": 3, "aardlekschakelaar-rotterdam": 3,
 def rijen(p):
     """The three rows for this page; None for pages without this block (privacy, not found)."""
     return DOEN.get(p["nl_slug"]) or (DOEN["_stad"] if p.get("city") or p.get("hub") else None)
+
+
+def koop(p, lang):
+    """(question, answer) about buying the product for the customer; None where no product is needed."""
+    k = KOOP.get(p["nl_slug"]) or (KOOP["_stad"] if p.get("city") or p.get("hub") else None)
+    return k and k[lang]

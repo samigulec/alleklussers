@@ -60,7 +60,7 @@ PAGE = {
   <li>{check}<span><strong>Yük dengeleme ve akıllı şarj.</strong> Bir ölçüm kıskacı ya da akıllı sayaçla bağlantı ek iştir, ama çoğu zaman güçlendirme gereğini önler. 2027'de net mahsuplaşma sona erdikten sonra güneş enerjisiyle akıllı şarj da daha cazip hâle gelir.</span></li>
   <li>{check}<span><strong>Site yönetimi ya da otopark.</strong> Kablo ortak alanlardan geçiyorsa site yönetimiyle anlaşmalar gerekir ve güzergâh çoğu zaman daha uzundur.</span></li>
 </ul>
-<p>Şarj istasyonunu kendiniz alırsanız biz kurarız; henüz yoksa aracınıza ve sayaç dolabınıza neyin uyduğu konusunda tavsiye veririz. Önceden aldığınız fiyatta sayaç dolabındaki hattı, kabloyu ve montaj ile ayarı ayrı ayrı görürsünüz.</p>
+<p>Şarj istasyonunu kendiniz alırsanız biz kurarız; henüz yoksa aracınıza ve sayaç dolabınıza neyin uyduğunu söyler, isterseniz sizin için biz alabiliriz. Önceden aldığınız fiyatta sayaç dolabındaki hattı, kabloyu ve montaj ile ayarı ayrı ayrı görürsünüz.</p>
 <div class="note-box"><p><strong>Hızlıca fiyat mı istiyorsunuz?</strong> WhatsApp'tan açık sayaç dolabının bir fotoğrafını, şarj istasyonunun yerinin bir fotoğrafını, oranın sayaç dolabından yaklaşık kaç metre uzakta olduğunu ve sahip olduğunuz ya da istediğiniz şarj istasyonunun marka ve modelini gönderin. 24 saat içinde yanıt alırsınız.</p></div>
 
 <h2>2027'den sonra akıllı şarj <em>ve güneş panelleri.</em></h2>

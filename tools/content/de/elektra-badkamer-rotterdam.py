@@ -83,7 +83,7 @@ PAGE = {
   <li><strong>Vor dem Fliesen</strong> legen wir Leitungen und Unterputzdosen und bei Bedarf die Fußbodenheizung.</li>
   <li><strong>Nach dem Fliesen</strong> montieren und testen wir alles, einschließlich des FI-Schutzes, und beschriften am Sicherungskasten, welcher Stromkreis wofür ist.</li>
 </ol>
-<p>Alles nach NEN 1010, von versicherten Fachleuten. Lampen, Spiegel und Lüfter wählen Sie selbst; wir prüfen gern vorher, ob sie für die Stelle geeignet sind.</p>
+<p>Alles nach NEN 1010, von versicherten Fachleuten. Lampen, Spiegel und Lüfter wählen Sie selbst; wir prüfen gern vorher, ob sie für die Stelle geeignet sind. Wir können sie auch für Sie kaufen und mitbringen.</p>
 
 <div class="note-box"><p><strong>Quellen (auf Niederländisch):</strong> GAMMA, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">Elektrik im Bad</a>; Elektramat, <a href="https://www.elektramat.nl/kennisbank/badkamer-afzuiging/" target="_blank" rel="noopener noreferrer">Absaugung im Bad</a> und <a href="https://www.elektramat.nl/kennisbank/elektrische-verwarming-badkamer/" target="_blank" rel="noopener noreferrer">elektrische Heizung im Bad</a>; Selectra, <a href="https://selectra.nl/energie/verwarming/elektrische-vloerverwarming-badkamer" target="_blank" rel="noopener noreferrer">elektrische Fußbodenheizung im Bad</a>.</p></div>
 """,

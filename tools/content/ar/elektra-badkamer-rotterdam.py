@@ -83,7 +83,7 @@ PAGE = {
   <li><strong>قبل البلاط</strong> نمد الكابلات والعلب المدفونة، والتدفئة الأرضية عند الحاجة.</li>
   <li><strong>بعد البلاط</strong> نركّب كل شيء ونختبره، بما في ذلك الحماية من التسرّب، ونكتب على لوحة التوزيع غرض كل دائرة.</li>
 </ol>
-<p>كل ذلك وفق معيار NEN 1010، على يد فنيين مؤمَّنين. تختارون المصابيح والمرآة والمروحة بأنفسكم؛ ويسعدنا أن نتحقق مسبقاً إن كانت تناسب المكان.</p>
+<p>كل ذلك وفق معيار NEN 1010، على يد فنيين مؤمَّنين. تختارون المصابيح والمرآة والمروحة بأنفسكم؛ ويسعدنا أن نتحقق مسبقاً إن كانت تناسب المكان. ويمكننا أيضاً أن نشتريها لكم ونحضرها معنا.</p>
 
 <div class="note-box"><p><strong>المصادر (بالهولندية):</strong> نصائح GAMMA، <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">الكهرباء في الحمّام</a>؛ Elektramat، <a href="https://www.elektramat.nl/kennisbank/badkamer-afzuiging/" target="_blank" rel="noopener noreferrer">شفط الحمّام</a> و<a href="https://www.elektramat.nl/kennisbank/elektrische-verwarming-badkamer/" target="_blank" rel="noopener noreferrer">التدفئة الكهربائية في الحمّام</a>؛ Selectra، <a href="https://selectra.nl/energie/verwarming/elektrische-vloerverwarming-badkamer" target="_blank" rel="noopener noreferrer">التدفئة الأرضية الكهربائية في الحمّام</a>.</p></div>
 """,

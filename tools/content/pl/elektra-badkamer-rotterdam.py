@@ -83,7 +83,7 @@ PAGE = {
   <li><strong>Przed kafelkami</strong> kładziemy przewody i puszki, a w razie potrzeby ogrzewanie podłogowe.</li>
   <li><strong>Po kafelkach</strong> montujemy i testujemy wszystko, łącznie z ochroną różnicowoprądową, i opisujemy na rozdzielnicy, który obwód jest do czego.</li>
 </ol>
-<p>Wszystko zgodnie z NEN 1010, przez ubezpieczonych fachowców. Lampy, lustro i wentylator wybierasz sam; chętnie sprawdzimy wcześniej, czy pasują do miejsca.</p>
+<p>Wszystko zgodnie z NEN 1010, przez ubezpieczonych fachowców. Lampy, lustro i wentylator wybierasz sam; chętnie sprawdzimy wcześniej, czy pasują do miejsca. Możemy też kupić je dla ciebie i przywieźć.</p>
 
 <div class="note-box"><p><strong>Źródła (po niderlandzku):</strong> poradnik GAMMA, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">elektryka w łazience</a>; Elektramat, <a href="https://www.elektramat.nl/kennisbank/badkamer-afzuiging/" target="_blank" rel="noopener noreferrer">wyciąg w łazience</a> i <a href="https://www.elektramat.nl/kennisbank/elektrische-verwarming-badkamer/" target="_blank" rel="noopener noreferrer">ogrzewanie elektryczne w łazience</a>; Selectra, <a href="https://selectra.nl/energie/verwarming/elektrische-vloerverwarming-badkamer" target="_blank" rel="noopener noreferrer">elektryczne ogrzewanie podłogowe w łazience</a>.</p></div>
 """,
