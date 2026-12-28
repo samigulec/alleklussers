@@ -60,7 +60,7 @@ PAGE = {
   <li>{check}<span><strong>Równoważenie obciążenia i inteligentne ładowanie.</strong> Cęgi pomiarowe albo połączenie z licznikiem inteligentnym to dodatkowa praca, ale często oszczędza zwiększenia mocy. Odkąd skończyło się salderowanie, inteligentne ładowanie energią słoneczną jest też bardziej opłacalne.</span></li>
   <li>{check}<span><strong>VvE albo garaż podziemny.</strong> Jeśli kabel biegnie przez części wspólne, potrzebne są ustalenia z VvE, a trasa jest często dłuższa.</span></li>
 </ul>
-<p>Jeśli kupisz ładowarkę sam, zamontujemy ją; jeśli jeszcze jej nie masz, doradzimy, co pasuje do twojego auta i skrzynki. W cenie z góry widzisz osobno obwód w skrzynce, kabel oraz montaż i konfigurację.</p>
+<p>Jeśli kupisz ładowarkę sam, zamontujemy ją; jeśli jeszcze jej nie masz, doradzimy, co pasuje do twojego auta i skrzynki, i możemy kupić ją dla ciebie. W cenie z góry widzisz osobno obwód w skrzynce, kabel oraz montaż i konfigurację.</p>
 <div class="note-box"><p><strong>Szybka wycena?</strong> Wyślij na WhatsAppie zdjęcie otwartej skrzynki elektrycznej, zdjęcie miejsca na ładowarkę, mniej więcej ile metrów to od skrzynki i jaką markę i model ładowarki masz albo chcesz. Odpowiedź dostaniesz w ciągu 24 godzin.</p></div>
 
 <h2>Inteligentne ładowanie <em>i panele bez salderowania.</em></h2>

@@ -84,6 +84,8 @@ PAGE = {
          "Nein, wir machen nur Elektrik. Das Abklemmen und Verschließen der Gasleitung lassen Sie von einem Gasinstallateur machen. Wir sorgen dafür, dass der Elektroanschluss für Ihr neues Kochfeld bereit ist."),
         ("Muss die Küche für ein neues Kabel geöffnet werden?",
          "Nicht immer. Oft kann das Kabel durch vorhandene Leitungen oder auf einem verdeckten Weg laufen. Geht das nicht, besprechen wir vorher mit Ihnen, wie und wo das Kabel verläuft."),
+        ("Können Sie das Kochfeld auch für mich kaufen?",
+         "Ja. Sagen Sie uns, welches Kochfeld Sie suchen und wie groß der Ausschnitt in Ihrer Arbeitsplatte ist. Wir können es für Sie kaufen, mitbringen und anschließen. Sie bekommen vorab einen klaren Preis. Haben Sie schon ein Kochfeld, schließen wir dieses an."),
         ("Was kostet das Anschließen eines Induktionskochfelds?",
          "Das hängt davon ab, was schon da ist. Mit vorhandenem Kochstromkreis und Perilex ist es ein kleiner Auftrag. Müssen ein Kochstromkreis und ein neues Kabel dazu, ist es mehr Arbeit, und muss der Sicherungskasten erst erweitert oder erneuert werden, noch mehr. Auch der Kabelweg und zwei- oder dreiphasig spielen eine Rolle. Schicken Sie ein Foto Ihres Zählerschranks, dann bekommen Sie vorab einen klaren Preis."),
     ],

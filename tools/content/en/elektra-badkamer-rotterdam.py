@@ -83,7 +83,7 @@ PAGE = {
   <li><strong>Before the tiling</strong> we lay the cables and flush boxes, and the underfloor heating if needed.</li>
   <li><strong>After the tiling</strong> we mount and test everything, including the RCD protection, and label on the fuse box which circuit is for what.</li>
 </ol>
-<p>Everything to the NEN 1010 standard, by insured professionals. You choose the lights, mirror and fan yourself; we are happy to check beforehand whether they suit the spot.</p>
+<p>Everything to the NEN 1010 standard, by insured professionals. You choose the lights, mirror and fan yourself; we are happy to check beforehand whether they suit the spot. We can also buy them for you and bring them along.</p>
 
 <div class="note-box"><p><strong>Sources (in Dutch):</strong> GAMMA DIY advice, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">electrics in the bathroom</a>; Elektramat, <a href="https://www.elektramat.nl/kennisbank/badkamer-afzuiging/" target="_blank" rel="noopener noreferrer">bathroom extraction</a> and <a href="https://www.elektramat.nl/kennisbank/elektrische-verwarming-badkamer/" target="_blank" rel="noopener noreferrer">electric heating in the bathroom</a>; Selectra, <a href="https://selectra.nl/energie/verwarming/elektrische-vloerverwarming-badkamer" target="_blank" rel="noopener noreferrer">electric underfloor heating in the bathroom</a>.</p></div>
 """,

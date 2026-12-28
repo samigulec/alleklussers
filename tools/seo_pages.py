@@ -371,6 +371,9 @@ def intro(p, site, body):
         if m:
             let_op, body = f"\n    {m[1]}", "\n" + body[m.end():]
     wat = "".join(f'<li><span class="doen__ic">{doen.ICOON[ic]}</span><div><strong>{x[lang][0]}</strong> <span>{x[lang][1]}</span></div></li>' for ic, x in rijen)
+    k = doen.koop(p, lang)
+    koop = f"""
+      <p class="doen__koop">{doen.ICOON["tas"]}<span><strong>{k[0]}</strong> {k[1]}</span></p>""" if k else ""
     zeker = "".join(f'<li>{icon(ic, 24)}<div><strong>{kop}</strong> <span>{zin}</span></div></li>' for ic, kop, zin in (
         ("i-tag", t("lp.b1"), t("h.sure1")),
         ("i-clock", t("lp.z2"), t("lp.z2s")),
@@ -383,7 +386,7 @@ def intro(p, site, body):
     <div class="wrap">{let_op}
     <section class="doen" aria-labelledby="doen-title">
       <h2 id="doen-title">{t("lp.doen")}</h2>
-      <ul>{wat}</ul>
+      <ul>{wat}</ul>{koop}
     </section>
     <section class="zeker" aria-labelledby="zeker-title">
       <h2 id="zeker-title">{t("lp.zeker")}</h2>
@@ -965,6 +968,7 @@ def llms_txt():
         "",
         "> Elektricien in Rotterdam en omgeving (Boss Tech VOF, 2e Pioenstraat 5, 3073 EM Rotterdam). "
         "Alleen elektra: storingen, groepenkasten, verlichting, stopcontacten, bedrading, keuringen en laadpalen. "
+        "Een lamp of kookplaat kunnen wij ook voor de klant kopen en meenemen. "
         "Werken volgens NEN 1010, verzekerde vakmensen, spoed 24/7 bereikbaar (bellen of WhatsApp), offerte binnen 24 uur en een duidelijke prijs vooraf.",
         "",
         f"Contact: WhatsApp {PHONE_DISPLAY}, {EMAIL}. Werkgebied: Rotterdam, " + ", ".join(AREAS_REGION + LLMS_AREAS_EXTRA) + ".",

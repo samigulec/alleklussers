@@ -52,7 +52,7 @@ PAGE = {
 <ol class="steps-list">
   <li><strong>Schicken Sie uns per WhatsApp Fotos</strong> von der Stelle draußen und von Ihrem Zählerschrank, und sagen Sie, was Sie möchten: wie viele Lampen, welche Steckdose und wie weit der Schuppen vom Haus entfernt ist.</li>
   <li><strong>Sie bekommen vorab einen klaren Preis,</strong> mit dem Kabelweg: an der Fassade entlang, durch den Boden oder über den Kriechkeller.</li>
-  <li><strong>Wir legen alles</strong> und schließen es im Zählerschrank an. Haben Sie die Lampen selbst gekauft, prüfen wir vorher, ob sie für die Stelle geeignet sind. Graben Sie den Graben für das Erdkabel lieber selbst, vereinbaren wir, wie tief und wo.</li>
+  <li><strong>Wir legen alles</strong> und schließen es im Zählerschrank an. Haben Sie die Lampen selbst gekauft, prüfen wir vorher, ob sie für die Stelle geeignet sind. Haben Sie noch keine, können wir sie für Sie kaufen. Graben Sie den Graben für das Erdkabel lieber selbst, vereinbaren wir, wie tief und wo.</li>
   <li><strong>Wir testen den FI-Schutz,</strong> stellen Dämmerungsschalter oder Bewegungsmelder mit Ihnen ein und beschriften am Sicherungskasten, welcher Stromkreis für draußen ist.</li>
 </ol>
 <p>Alles nach NEN 1010, von versicherten Fachleuten. Möchten Sie drinnen auch mehr Licht oder zusätzliche Steckdosen? Dann schauen Sie unter <a href="/lampen-ophangen-rotterdam/">Lampen aufhängen</a> und <a href="/stopcontact-plaatsen-rotterdam/">Steckdose setzen</a>. Das kombinieren wir gern im selben Termin.</p>

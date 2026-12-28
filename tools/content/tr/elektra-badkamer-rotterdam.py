@@ -83,7 +83,7 @@ PAGE = {
   <li><strong>Fayanstan önce</strong> hatları ve gömme kutuları, gerekirse yerden ısıtmayı döşeriz.</li>
   <li><strong>Fayanstan sonra</strong> kaçak akım koruması dahil her şeyi monte eder ve test eder, hangi hattın ne için olduğunu sigorta panosuna yazarız.</li>
 </ol>
-<p>Her şey NEN 1010'a uygun, sigortalı ustalar tarafından. Lambaları, aynayı ve aspiratörü kendiniz seçersiniz; yere uygun olup olmadıklarına önceden memnuniyetle bakarız.</p>
+<p>Her şey NEN 1010'a uygun, sigortalı ustalar tarafından. Lambaları, aynayı ve aspiratörü kendiniz seçersiniz; yere uygun olup olmadıklarına önceden memnuniyetle bakarız. İsterseniz sizin için biz alıp getirebiliriz.</p>
 
 <div class="note-box"><p><strong>Kaynaklar (Felemenkçe):</strong> GAMMA klusadvies, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">banyoda elektrik</a>; Elektramat, <a href="https://www.elektramat.nl/kennisbank/badkamer-afzuiging/" target="_blank" rel="noopener noreferrer">banyoda emiş</a> ve <a href="https://www.elektramat.nl/kennisbank/elektrische-verwarming-badkamer/" target="_blank" rel="noopener noreferrer">banyoda elektrikli ısıtma</a>; Selectra, <a href="https://selectra.nl/energie/verwarming/elektrische-vloerverwarming-badkamer" target="_blank" rel="noopener noreferrer">banyoda elektrikli yerden ısıtma</a>.</p></div>
 """,

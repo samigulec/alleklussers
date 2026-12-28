@@ -803,6 +803,10 @@ html[lang='ar'] .doen h2 em, html[lang='ar'] .zeker h2 em { font-style: normal; 
 .doen strong, .zeker strong { display: block; font-size: 18px; font-weight: 800; line-height: 1.3; color: var(--ink); }
 .doen li div > span, .zeker li div > span { display: block; margin-top: 4px; font-size: 17px; line-height: 1.5; color: var(--text-2); }
 .doen li div, .zeker li div { min-width: 0; }
+/* We can also buy the lamp or the hob for you */
+.doen__koop { display: flex; align-items: center; gap: 16px; margin: 26px 0 0; padding: 15px 20px; border-radius: 15px; background: var(--amber-soft); font-size: 17px; line-height: 1.5; color: var(--text-2); }
+.doen__koop svg { flex: none; color: var(--ink); }
+.doen .doen__koop strong { display: inline; }
 /* Pages about faults: the danger note first, over the edge of the title block */
 .intro > .wrap > .note-box { position: relative; z-index: 2; margin-top: -48px; padding: 22px 26px; background: #fff; border: 2px solid #d9480f; box-shadow: 0 16px 40px rgba(12,12,13,.12); }
 .intro .note-box p { font-size: 17px; }
@@ -911,6 +915,7 @@ html[lang='ar'] .doen h2 em, html[lang='ar'] .zeker h2 em { font-style: normal; 
   .doen li { flex-direction: row; gap: 14px; padding: 16px 0; }
   .doen li + li { border-inline-start: 0; border-top: 1px solid var(--lijn); }
   .doen__ic { width: 54px; height: 54px; }
+  .doen__koop { margin: 4px -4px 12px; padding: 14px 16px; gap: 14px; }
   .zeker ul { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 20px; }
   .klant { padding: 22px 20px 12px; }
   .qform .chip { padding: 6px 10px; }

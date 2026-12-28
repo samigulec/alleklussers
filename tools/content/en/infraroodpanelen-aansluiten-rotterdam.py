@@ -59,7 +59,7 @@ PAGE = {
   <li>{check}<span><strong>Hanging the panel</strong> with the manufacturer's brackets and connecting it, with the thermostat receiver if you have one.</span></li>
   <li>{check}<span><strong>Testing and explaining:</strong> we test the circuit and the RCD protection, and label on the fuse box what the circuit is for.</span></li>
 </ul>
-<p>You buy the panel itself from any shop or supplier you like. Not sure which wattage suits the spot? Send the rating plate or the link to the panel and we will check whether the electrics can handle it.</p>
+<p>You buy the panel yourself, or we buy it for you. Not sure which wattage suits the spot? Send the rating plate or the link to the panel and we will check whether the electrics can handle it.</p>
 
 <h2>How we <em>go about it.</em></h2>
 <ol class="steps-list">

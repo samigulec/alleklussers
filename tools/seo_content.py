@@ -633,6 +633,8 @@ PAGES = [
              "Nee, wij doen alleen elektra. Het afkoppelen en afdoppen van de gasleiding laat u doen door een gasinstallateur. Wij zorgen dat de elektrische aansluiting klaar is voor uw nieuwe kookplaat."),
             ("Moet de keuken open voor een nieuwe kabel?",
              "Niet altijd. Vaak kan de kabel via bestaande leidingen of langs een verborgen route. Kan dat niet, dan bespreken we vooraf met u hoe en waar de kabel komt."),
+            ("Kunnen jullie de kookplaat ook voor mij kopen?",
+             "Ja. Vertel ons wat voor kookplaat u zoekt en hoe groot de uitsparing in uw keukenblad is. Wij kunnen hem voor u kopen, meenemen en aansluiten. U krijgt vooraf een duidelijke prijs. Heeft u al een kookplaat, dan sluiten wij die aan."),
             ("Wat kost het aansluiten van een inductiekookplaat?",
              "Dat hangt af van wat er al is. Met een bestaande kookgroep en perilex is het een kleine klus. Moet er een kookgroep en een nieuwe kabel bij, dan is het meer werk, en moet de groepenkast eerst worden uitgebreid of vervangen, dan nog meer. Ook de kabelroute en 2-fase of 3-fase maken uit. Stuur een foto van uw meterkast, dan krijgt u vooraf een duidelijke prijs."),
         ],
@@ -958,7 +960,7 @@ PAGES = [
   <li>{check}<span><strong>Het paneel ophangen</strong> met de beugels van de fabrikant en aansluiten, met de ontvanger van de thermostaat als u die heeft.</span></li>
   <li>{check}<span><strong>Testen en uitleggen:</strong> we testen de groep en de aardlekbeveiliging, en zetten op de groepenkast waar de groep voor is.</span></li>
 </ul>
-<p>Het paneel zelf koopt u bij een winkel of leverancier naar keuze. Twijfelt u welk vermogen past bij de plek? Stuur het typeplaatje of de link van het paneel mee, dan kijken we of de elektra het aankan.</p>
+<p>Het paneel koopt u zelf, of wij kopen het voor u. Twijfelt u welk vermogen past bij de plek? Stuur het typeplaatje of de link van het paneel mee, dan kijken we of de elektra het aankan.</p>
 
 <h2>Zo <em>pakken we het aan.</em></h2>
 <ol class="steps-list">
@@ -1250,7 +1252,7 @@ PAGES = [
             ("Kunnen jullie inbouwspots in een betonnen plafond plaatsen?",
              "Niet direct in het beton. Daarvoor is een verlaagd plafond nodig. In een houten of gipsplaten plafond kan het meestal wel."),
             ("Moet ik de lampen zelf kopen?",
-             "Meestal wel, dan kiest u precies wat u mooi vindt. Klein materiaal zoals schroeven, pluggen en lasklemmen nemen wij mee. Twijfelt u over een dimbare lamp of een dimmer? Vraag het ons vooraf."),
+             "Dat hoeft niet. U kunt de lamp zelf uitkiezen en kopen, maar wij kunnen hem ook voor u kopen en meenemen. U krijgt vooraf een duidelijke prijs. Klein materiaal zoals schroeven, pluggen en lasklemmen nemen wij mee. Twijfelt u over een dimbare lamp of een dimmer? Vraag het ons vooraf."),
             ("Kunnen jullie een nieuw lichtpunt maken waar nog geen aansluiting zit?",
              "Ja, dan trekken we een nieuwe kabel naar de gewenste plek. De prijs hangt af van de route; dat bespreken we vooraf."),
         ],
@@ -1340,7 +1342,7 @@ PAGES = [
   <li><strong>Voor het tegelen</strong> leggen we de leidingen en inbouwdozen, en eventueel de vloerverwarming.</li>
   <li><strong>Na het tegelen</strong> monteren en testen we alles, inclusief de aardlekbeveiliging, en zetten op de groepenkast welke groep waarvoor is.</li>
 </ol>
-<p>Alles volgens NEN 1010, door verzekerde vakmensen. Lampen, spiegel en ventilator kiest u zelf; wij kijken graag vooraf mee of ze geschikt zijn voor de plek.</p>
+<p>Alles volgens NEN 1010, door verzekerde vakmensen. Lampen, spiegel en ventilator kiest u zelf; wij kijken graag vooraf mee of ze geschikt zijn voor de plek. Wij kunnen ze ook voor u kopen en meenemen.</p>
 
 <div class="note-box"><p><strong>Bronnen:</strong> GAMMA klusadvies, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">elektra in de badkamer</a>; Elektramat, <a href="https://www.elektramat.nl/kennisbank/badkamer-afzuiging/" target="_blank" rel="noopener noreferrer">afzuiging in de badkamer</a> en <a href="https://www.elektramat.nl/kennisbank/elektrische-verwarming-badkamer/" target="_blank" rel="noopener noreferrer">elektrische verwarming in de badkamer</a>; Selectra, <a href="https://selectra.nl/energie/verwarming/elektrische-vloerverwarming-badkamer" target="_blank" rel="noopener noreferrer">elektrische vloerverwarming in de badkamer</a>.</p></div>
 """,
@@ -1495,7 +1497,7 @@ PAGES = [
 <ol class="steps-list">
   <li><strong>Stuur ons via WhatsApp foto's</strong> van de plek buiten en van uw meterkast, en vertel wat u wilt: hoeveel lampen, welk stopcontact, en hoe ver de schuur van het huis is.</li>
   <li><strong>U krijgt een duidelijke prijs vooraf,</strong> met de kabelroute erbij: langs de gevel, door de grond of via de kruipruimte.</li>
-  <li><strong>Wij leggen alles aan</strong> en sluiten het aan in de meterkast. Heeft u de lampen zelf gekocht, dan kijken we vooraf of ze geschikt zijn voor de plek. Graaft u liever zelf de sleuf voor de grondkabel, dan spreken we af hoe diep en waar.</li>
+  <li><strong>Wij leggen alles aan</strong> en sluiten het aan in de meterkast. Heeft u de lampen zelf gekocht, dan kijken we vooraf of ze geschikt zijn voor de plek. Heeft u nog geen lampen, dan kunnen wij ze voor u kopen. Graaft u liever zelf de sleuf voor de grondkabel, dan spreken we af hoe diep en waar.</li>
   <li><strong>We testen de aardlekbeveiliging,</strong> stellen de schemerschakelaar of bewegingsmelder met u in en zetten op de groepenkast welke groep voor buiten is.</li>
 </ol>
 <p>Alles volgens NEN 1010, door verzekerde vakmensen. Wilt u binnen ook meer licht of extra stopcontacten? Kijk dan bij <a href="/lampen-ophangen-rotterdam/">lampen ophangen</a> en <a href="/stopcontact-plaatsen-rotterdam/">stopcontact plaatsen</a>. Dat combineren we graag in dezelfde afspraak.</p>
@@ -1790,7 +1792,7 @@ PAGES = [
   <li>{check}<span><strong>Loadbalancing en slim laden.</strong> Een meetklem of koppeling met de slimme meter is extra werk, maar voorkomt vaak dat u moet verzwaren. Nu het salderen is gestopt, maakt slim laden op zonnestroom het ook interessanter.</span></li>
   <li>{check}<span><strong>VvE of parkeergarage.</strong> Loopt de kabel door gemeenschappelijke ruimte, dan zijn er afspraken met de VvE nodig en is de route vaak langer.</span></li>
 </ul>
-<p>Koopt u de laadpaal zelf, dan installeren wij hem; heeft u er nog geen, dan adviseren we wat bij uw auto en meterkast past. In de prijs vooraf ziet u apart wat de groep in de meterkast, de kabel en het monteren en instellen zijn.</p>
+<p>Koopt u de laadpaal zelf, dan installeren wij hem; heeft u er nog geen, dan adviseren we wat bij uw auto en meterkast past en kunnen wij hem voor u kopen. In de prijs vooraf ziet u apart wat de groep in de meterkast, de kabel en het monteren en instellen zijn.</p>
 <div class="note-box"><p><strong>Snel een prijs?</strong> Stuur via WhatsApp een foto van de open meterkast, een foto van de plek van de laadpaal, ongeveer hoeveel meter dat van de meterkast is en welk merk en type laadpaal u heeft of wilt. Dan krijgt u binnen 24 uur reactie.</p></div>
 
 <h2>Slim laden <em>en zonnepanelen zonder salderen.</em></h2>

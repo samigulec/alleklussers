@@ -52,7 +52,7 @@ PAGE = {
 <ol class="steps-list">
   <li><strong>Wyślij nam zdjęcia na WhatsAppie</strong> miejsca na zewnątrz i skrzynki elektrycznej i napisz, co chcesz: ile lamp, jakie gniazdko i jak daleko szopa jest od domu.</li>
   <li><strong>Dostajesz jasną cenę z góry,</strong> razem z trasą kabla: po elewacji, w ziemi albo przez przestrzeń podpodłogową.</li>
-  <li><strong>Wszystko kładziemy</strong> i podłączamy w skrzynce. Jeśli lampy kupiłeś sam, sprawdzamy wcześniej, czy pasują do miejsca. Wolisz sam wykopać rów na kabel ziemny? Ustalimy, jak głęboko i gdzie.</li>
+  <li><strong>Wszystko kładziemy</strong> i podłączamy w skrzynce. Jeśli lampy kupiłeś sam, sprawdzamy wcześniej, czy pasują do miejsca. Nie masz jeszcze lamp? Możemy kupić je dla ciebie. Wolisz sam wykopać rów na kabel ziemny? Ustalimy, jak głęboko i gdzie.</li>
   <li><strong>Testujemy ochronę różnicowoprądową,</strong> ustawiamy z tobą czujnik zmierzchu albo ruchu i opisujemy na rozdzielnicy, który obwód jest na zewnątrz.</li>
 </ol>
 <p>Wszystko zgodnie z NEN 1010, przez ubezpieczonych fachowców. Chcesz też więcej światła albo dodatkowe gniazdka w środku? Zobacz <a href="/lampen-ophangen-rotterdam/">wieszanie lamp</a> i <a href="/stopcontact-plaatsen-rotterdam/">montaż gniazdek</a>. Chętnie połączymy to podczas jednej wizyty.</p>

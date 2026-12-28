@@ -59,7 +59,7 @@ PAGE = {
   <li>{check}<span><strong>Wieszamy panel</strong> na uchwytach producenta i podłączamy go, z odbiornikiem termostatu, jeśli go masz.</span></li>
   <li>{check}<span><strong>Testujemy i tłumaczymy:</strong> testujemy obwód i ochronę różnicowoprądową i opisujemy na rozdzielnicy, do czego jest obwód.</span></li>
 </ul>
-<p>Sam panel kupujesz w dowolnym sklepie albo u dostawcy. Nie wiesz, jaka moc pasuje do miejsca? Wyślij tabliczkę znamionową albo link do panelu, a sprawdzimy, czy elektryka da radę.</p>
+<p>Panel kupujesz sam albo kupujemy go dla ciebie. Nie wiesz, jaka moc pasuje do miejsca? Wyślij tabliczkę znamionową albo link do panelu, a sprawdzimy, czy elektryka da radę.</p>
 
 <h2>Jak <em>to robimy.</em></h2>
 <ol class="steps-list">

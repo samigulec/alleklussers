@@ -60,7 +60,7 @@ PAGE = {
   <li>{check}<span><strong>Lastmanagement und intelligentes Laden.</strong> Eine Messzange oder Kopplung mit dem Smart Meter ist zusätzliche Arbeit, erspart aber oft die Verstärkung. Seit die Saldierung beendet ist, macht intelligentes Laden mit Solarstrom es auch interessanter.</span></li>
   <li>{check}<span><strong>VvE oder Tiefgarage.</strong> Läuft das Kabel durch Gemeinschaftsflächen, sind Absprachen mit der VvE nötig und der Weg ist oft länger.</span></li>
 </ul>
-<p>Kaufen Sie die Wallbox selbst, installieren wir sie; haben Sie noch keine, empfehlen wir, was zu Ihrem Auto und Zählerschrank passt. Im Preis, den Sie vorab bekommen, sehen Sie getrennt, was Stromkreis im Zählerschrank, Kabel sowie Montage und Einrichtung kosten.</p>
+<p>Kaufen Sie die Wallbox selbst, installieren wir sie; haben Sie noch keine, empfehlen wir, was zu Ihrem Auto und Zählerschrank passt, und können sie für Sie kaufen. Im Preis, den Sie vorab bekommen, sehen Sie getrennt, was Stromkreis im Zählerschrank, Kabel sowie Montage und Einrichtung kosten.</p>
 <div class="note-box"><p><strong>Schnell einen Preis?</strong> Schicken Sie per WhatsApp ein Foto des offenen Zählerschranks, ein Foto der Stelle für die Wallbox, ungefähr wie viele Meter das vom Zählerschrank entfernt ist und welche Marke und welchen Typ Wallbox Sie haben oder wollen. Dann bekommen Sie innerhalb von 24 Stunden eine Antwort.</p></div>
 
 <h2>Intelligent laden <em>und Solaranlage ohne Saldierung.</em></h2>

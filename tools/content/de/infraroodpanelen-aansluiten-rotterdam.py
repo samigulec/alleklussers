@@ -59,7 +59,7 @@ PAGE = {
   <li>{check}<span><strong>Die Platte aufhängen</strong> mit den Halterungen des Herstellers und anschließen, mit dem Empfänger des Thermostats, wenn Sie einen haben.</span></li>
   <li>{check}<span><strong>Testen und erklären:</strong> Wir testen Stromkreis und FI-Schutz und beschriften am Sicherungskasten, wofür der Stromkreis ist.</span></li>
 </ul>
-<p>Die Platte selbst kaufen Sie bei einem Geschäft oder Anbieter Ihrer Wahl. Unsicher, welche Leistung zur Stelle passt? Schicken Sie das Typenschild oder den Link zur Platte mit, dann prüfen wir, ob die Elektrik es schafft.</p>
+<p>Die Platte kaufen Sie selbst, oder wir kaufen sie für Sie. Unsicher, welche Leistung zur Stelle passt? Schicken Sie das Typenschild oder den Link zur Platte mit, dann prüfen wir, ob die Elektrik es schafft.</p>
 
 <h2>So <em>gehen wir vor.</em></h2>
 <ol class="steps-list">
