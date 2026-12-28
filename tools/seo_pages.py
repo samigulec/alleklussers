@@ -441,21 +441,54 @@ def lang_menu(p, site):
             f'<div class="lang__menu">' + "".join(rows) + "</div></details>")
 
 
-# Beeld op de dienstpagina: (bestand, breedte, hoogte, aantal koppen van onderen, teksten per taal: plaatsregel, kop, zin, alt).
-# Leeg sinds 28 december 2026: de eigenaar wil geen foto's uit het huis van een klant op de site.
-# Komt hier een gemaakt beeld (geen eigen klus), dan zegt de tekst dat ook; nooit "Uit ons werk" erbij.
-WERKFOTO = {}
+# Beeld op de dienstpagina. Zelf gemaakt (3D), dus geen eigen klus: het bijschrift zegt "Voorbeeld" en noemt nooit een plaats of klant.
+# Geen foto's uit het huis van een klant (eigenaar, 28 december 2026).
+# (bestand zonder maat, breedte van de grote versie, kop van onderen geteld, na de eerste alinea van dat stuk of vóór de kop, {taal: (kop, zin, alt)})
+VOORBEELD = {"nl": "Voorbeeld", "en": "Example", "de": "Beispiel", "tr": "Örnek", "pl": "Przykład", "ar": "مثال"}
+BEELD = {
+    "storing-elektra-rotterdam": ("voorbeeld-groepenkast", 980, 4, True, {
+        "nl": ("Eén schakelaar staat omlaag", "Hier is groep 2 uitgevallen. De rest van het huis heeft nog stroom.",
+               "Voorbeeld van een groepenkast: de schakelaar van groep 2 staat omlaag, de andere staan omhoog"),
+        "en": ("One switch is down", "Here circuit 2 has tripped. The rest of the house still has power.",
+               "Example of a fuse box: the switch of circuit 2 is down, the others are up"),
+        "de": ("Ein Schalter steht unten", "Hier ist Stromkreis 2 ausgefallen. Der Rest des Hauses hat noch Strom.",
+               "Beispiel für einen Sicherungskasten: Der Schalter von Stromkreis 2 steht unten, die anderen stehen oben"),
+        "tr": ("Bir şalter aşağıda", "Burada 2 numaralı hat atmış. Evin geri kalanında elektrik var.",
+               "Örnek sigorta panosu: 2 numaralı hattın şalteri aşağıda, diğerleri yukarıda"),
+        "pl": ("Jeden wyłącznik jest w dole", "Tutaj wyłączył się obwód 2. Reszta domu nadal ma prąd.",
+               "Przykładowa rozdzielnica: wyłącznik obwodu 2 jest w dole, pozostałe są w górze"),
+        "ar": ("مفتاح واحد إلى الأسفل", "هنا انقطعت الدائرة 2، وما زالت الكهرباء تعمل في بقية المنزل.",
+               "مثال على لوحة توزيع: مفتاح الدائرة 2 إلى الأسفل وبقية المفاتيح إلى الأعلى")}),
+    "lampen-ophangen-rotterdam": ("voorbeeld-plafondlamp", 1320, 4, False, {
+        "nl": ("Strak tegen het plafond", "De kap sluit netjes aan en u ziet geen losse draden.",
+               "Voorbeeld van een messing plafondlamp met drie matglazen bollen in een woonkamer"),
+        "en": ("Flush against the ceiling", "The cover fits neatly and you see no loose wires.",
+               "Example of a brass ceiling light with three frosted glass globes in a living room"),
+        "de": ("Bündig an der Decke", "Die Abdeckung sitzt sauber an und Sie sehen keine losen Kabel.",
+               "Beispiel für eine Deckenleuchte aus Messing mit drei Milchglaskugeln in einem Wohnzimmer"),
+        "tr": ("Tavana tam oturmuş", "Kapak düzgün oturur, ortada kablo görünmez.",
+               "Oturma odasında, üç buzlu cam küresi olan pirinç tavan lambası örneği"),
+        "pl": ("Równo przy suficie", "Osłona dobrze przylega i nie widać luźnych przewodów.",
+               "Przykładowa mosiężna lampa sufitowa z trzema kulami z mlecznego szkła w salonie"),
+        "ar": ("ملاصق للسقف تماماً", "الغطاء مثبّت بإحكام ولا تظهر أي أسلاك.",
+               "مثال على مصباح سقف نحاسي بثلاث كرات من الزجاج غير الشفاف في غرفة جلوس")}),
+}
 
 
-def werkfoto(p, lang, body):
-    """Zet het blok vóór een vaste kop, van onderen geteld: in alle talen dezelfde plek."""
-    if p["nl_slug"] not in WERKFOTO:
+def beeld(p, lang, body):
+    """Zet het beeld in alle talen op dezelfde plek: koppen worden van onderen geteld."""
+    if p["nl_slug"] not in BEELD:
         return body
-    naam, b, h, plek, tekst = WERKFOTO[p["nl_slug"]]
-    waar, kop, zin, alt = (html.escape(x) for x in tekst[lang])
-    fig = (f'<figure class="werkfoto{" werkfoto--staand" if h > b else ""}"><img src="/img/{naam}.webp" width="{b}" height="{h}" loading="lazy" alt="{alt}" />'
-           f'<figcaption><span class="werkfoto__waar">{waar}</span><strong class="werkfoto__kop">{kop}</strong><span class="werkfoto__zin">{zin}</span></figcaption></figure>\n\n')
+    naam, groot, plek, na_alinea, tekst = BEELD[p["nl_slug"]]
+    kop, zin, alt = (html.escape(x) for x in tekst[lang])
+    fig = (f'<figure class="werkfoto"><img src="/img/{naam}-660.webp" srcset="/img/{naam}-660.webp 660w, /img/{naam}-{groot}.webp {groot}w" '
+           f'sizes="(max-width: 640px) 92vw, 440px" width="660" height="495" loading="lazy" alt="{alt}" />'
+           f'<figcaption><span class="werkfoto__waar">{VOORBEELD[lang]}</span><strong class="werkfoto__kop">{kop}</strong><span class="werkfoto__zin">{zin}</span></figcaption></figure>\n\n')
     delen = re.split(r"(?=<h2)", body)
+    if na_alinea:
+        stuk = delen[-plek]; i = stuk.index("</p>") + 4
+        delen[-plek] = stuk[:i] + "\n\n" + fig + stuk[i:].lstrip()
+        return "".join(delen)
     return "".join(delen[:-plek]) + fig + "".join(delen[-plek:])
 
 
@@ -468,7 +501,7 @@ def page(p, sprite_svg, site=None):
     url = f"{BASE}{site.page_url(p)}"
     wa = html.escape(wa_link(p))
     body = site.resolve(p["body"].format(check=CHECK, tiles=tiles(site), areas=areas(site)))
-    body = bronnen_dicht(werkfoto(p, lang, body))
+    body = bronnen_dicht(beeld(p, lang, body))
     begin, body = intro(p, site, body)
     faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in p["faq"])
 
