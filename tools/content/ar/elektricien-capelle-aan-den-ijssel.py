@@ -35,7 +35,7 @@ PAGE = {
 <h2>شواحن السيارات في كابيله: <em>ما المسموح؟</em></h2>
 <p>بلدية كابيله آن دن آيسل واضحة: اشحنوا سيارتكم على أرضكم. مد كابل شحن عبر الرصيف أو المساحة العامة غير مسموح، لأن الناس قد يتعثرون به. ولا يمكنكم أيضاً اعتبار موقف عام مكان شحن خاصاً بكم.</p>
 <p>إن كان لديكم ممر أو مظلة سيارات أو مرآب، نركّب هناك <a href="/laadpaal-installeren-rotterdam/">شاحن سيارة</a> على دائرة خاصة، ونتحقق أولاً إن كان توصيلكم يتحمله. وإن لم تكن لديكم أرض خاصة، يمكنكم طلب شاحن عام قريب منكم عبر laadpaalnodig.nl.</p>
-<div class="note-box"><p><strong>المصدر (بالهولندية):</strong> <a href="https://www.duurzaamcapelle.nl/laadpalenbeleid-capelle-aan-den-ijssel/" target="_blank" rel="noopener noreferrer">سياسة شواحن السيارات في كابيله آن دن آيسل 2025-2026</a> (Duurzaam Capelle، بلدية كابيله آن دن آيسل).</p></div>
+<div class="note-box"><p><strong>المصدر (بالهولندية):</strong> <a href="https://www.duurzaamcapelle.nl/laadpalenbeleid-capelle-aan-den-ijssel/" target="_blank" rel="noopener noreferrer">سياسة شواحن السيارات في كابيله آن دن آيسل <bdi dir="ltr">2025-2026</bdi></a> (Duurzaam Capelle، بلدية كابيله آن دن آيسل).</p></div>
 
 <h2>شقة أو إيجار <em>أو اتحاد ملاك؟</em></h2>
 <p>في كابيله يسكن كثيرون في شقق أو عمارات سكنية. الأعمال داخل منزلكم، مثل مقبس إضافي أو دائرة جديدة، يمكنكم عادة طلبها بأنفسكم. أما الأجزاء المشتركة مثل إضاءة بيت الدرج أو شاحن سيارة في المرآب فيقرر بشأنها اتحاد الملاك (VvE). وإن كنتم تستأجرون، تحدثوا أولاً مع المالك. ولاتحادات الملاك والمالكين لدينا <a href="/elektricien-verhuurders-vve-rotterdam/">صفحة مستقلة</a>.</p>
