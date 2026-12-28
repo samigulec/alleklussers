@@ -118,4 +118,5 @@
 .lang--details .lang__btn span { font-weight: 800; font-size: 13px; }
 
 /* Long words in a heading (Aardlekschakelaar, Sicherungskasten) get a hyphen on the smallest phones instead of running off the screen */
+@media (max-width: 340px) { .seo-body > * { min-width: 0; } }
 @media (max-width: 374px) { .h-page { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 15 6 5; } }
