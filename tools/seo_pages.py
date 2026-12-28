@@ -70,6 +70,7 @@ TILE_ICON = {"vonk": "storing", "kastje": "kast", "lampje": "licht", "dosie": "s
 
 
 from seo_content import AREAS_REGION, AREAS_ROTTERDAM, CITY_PAGES, INFO_PAGES, PAGES, WA_TEXT  # noqa: E402
+import doen  # noqa: E402
 
 ALL_PAGES = PAGES + CITY_PAGES + INFO_PAGES
 CITY_LINKS = {p["city"]: p["slug"] for p in CITY_PAGES}
@@ -322,8 +323,6 @@ def quote_section(p, site):
         msg = urllib.parse.unquote(link.split("text=")[1]).strip()
     if msg.endswith(":"):  # the visitor finishes this one
         msg += " …"
-    spoed = (f'<p class="seo-spoed">{icon("i-phone", 18)}<span>{t("lp.formSpoed")} '
-             f'<a href="tel:{PHONE_TEL}" data-cta="contact">{t("lp.call")} {PHONE_HTML}</a></span></p>')
     return f"""
   <section class="section section--dark on-dark" id="offerte" aria-labelledby="offerte-title">
     <div class="wrap contact">
@@ -331,16 +330,74 @@ def quote_section(p, site):
         <p class="eyebrow">{t("cta.quote")}</p>
         <h2 class="h-section" id="offerte-title">{t("contact.title")}</h2>
         <p class="lede">{t("lp.formLede")}</p>
-        {spoed}
       </div>
       <div class="qform">
         <p class="qform__bericht">{html.escape(msg)}</p>
         <a class="btn btn--wa" href="{link}" data-cta="contact" target="_blank" rel="noopener noreferrer">{icon("i-wa", 22)}<span>{t("h.wa")}</span></a>
         <p class="qform__uitleg">{t("h.waUitleg")}</p>
+        <div class="qform__bel">
+          <p>{t("lp.liever")}</p>
+          <a class="btn btn--line" href="tel:{PHONE_TEL}" data-cta="contact">{icon("i-bel", 20)}{PHONE_HTML}</a>
+        </div>
         <p class="qform__zeker"><span>{t("h.sure1")}</span> <span>{t("h.sure2")}</span></p>
       </div>
     </div>
   </section>"""
+
+
+# Sources stay on the page, but folded: a customer wants to know what we do, not where a figure comes from.
+BRON = re.compile(r'<div class="note-box"><p><strong>((?:Bron|Bronnen|Sources?|Quellen?|Kaynak(?:lar)?|Źródł[oa]|المصدر|المصادر)(?![\w])[^<]*)</strong>(.*?)</p></div>', re.S)
+
+
+def bronnen_dicht(body):
+    return BRON.sub(lambda m: f'<details class="bronnen"><summary>{m[1].strip().rstrip(":")}</summary><p>{m[2].strip()}</p></details>', body)
+
+
+WAARSCHUWING = re.compile(r'\s*(<div class="note-box">.*?</div>)\s*', re.S)
+
+
+def intro(p, site, body):
+    """(block, body): straight under the title what we do, then what you can count on, with one real review.
+
+    Owner, 28 Dec 2026: people must see at once that we repair, replace and install; trust comes first;
+    simple enough for older visitors. A page about faults keeps its danger note (112) as the very first thing."""
+    rijen = doen.rijen(p)
+    if not rijen:
+        return "", body
+    t, lang = site.t, site.lang
+    let_op = ""
+    if p.get("spoed"):
+        m = WAARSCHUWING.match(body)
+        if m:
+            let_op, body = f"\n    {m[1]}", "\n" + body[m.end():]
+    wat = "".join(f'<li><span class="doen__ic">{doen.ICOON[ic]}</span><div><strong>{x[lang][0]}</strong> <span>{x[lang][1]}</span></div></li>' for ic, x in rijen)
+    zeker = "".join(f'<li>{icon(ic, 24)}<div><strong>{kop}</strong> <span>{zin}</span></div></li>' for ic, kop, zin in (
+        ("i-tag", t("lp.b1"), t("h.sure1")),
+        ("i-clock", t("lp.z2"), t("lp.z2s")),
+        ("i-shield", t("top.insured"), t("lp.z3s")),
+        ("i-pin", t("lp.z4"), '<bdi dir="ltr">2e Pioenstraat 5, KvK 99149680</bdi>')))
+    n = doen.REVIEW.get(p["nl_slug"], 1)
+    ster = icon("i-star", 20) * 5
+    return f"""
+  <div class="intro">
+    <div class="wrap">{let_op}
+    <section class="doen" aria-labelledby="doen-title">
+      <h2 id="doen-title">{t("lp.doen")}</h2>
+      <ul>{wat}</ul>
+    </section>
+    <section class="zeker" aria-labelledby="zeker-title">
+      <h2 id="zeker-title">{t("lp.zeker")}</h2>
+      <ul>{zeker}</ul>
+      <figure class="klant">
+        <p class="klant__cijfer"><span class="klant__ster" aria-hidden="true">{ster}</span> <span><bdi dir="ltr"><b>{t("rev.num")} / 5</b></bdi> {t("h.google")}</span></p>
+        <blockquote>{t(f"rev.{n}")}</blockquote>
+        <figcaption>{REVIEW_NAMES[n - 1]} · {t("rev.src")}</figcaption>
+        <a href="{MAPS_URL}" target="_blank" rel="noopener noreferrer">{t("rev.google")}</a>
+      </figure>
+    </section>
+    </div>
+  </div>
+""", body
 
 
 REVIEW_PAGES = {"elektra-keuring-rotterdam", "groepenkast-vervangen-rotterdam", "groep-bijplaatsen-rotterdam"}
@@ -361,7 +418,7 @@ def reviews_section(p, site):
     <div class="wrap">
       <div class="section-head">
         <h2 class="h-section" id="rev-title">{t("rev.title")}</h2>
-        <div class="rating"><strong>{t("rev.num")} / 5</strong> <a class="rating__link" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer">{t("rev.google")}</a></div>
+        <div class="rating"><strong><bdi dir="ltr">{t("rev.num")} / 5</bdi></strong> <a class="rating__link" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer">{t("rev.google")}</a></div>
       </div>
       <div class="reviews">{figs}</div>
     </div>
@@ -447,7 +504,8 @@ def page(p, sprite_svg, site=None):
     url = f"{BASE}{site.page_url(p)}"
     wa = html.escape(wa_link(p))
     body = site.resolve(p["body"].format(check=CHECK, tiles=tiles(site), areas=areas(site)))
-    body = werkfoto(p, lang, body)
+    body = bronnen_dicht(werkfoto(p, lang, body))
+    begin, body = intro(p, site, body)
     faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in p["faq"])
 
     home = site.core("home")
@@ -485,22 +543,12 @@ def page(p, sprite_svg, site=None):
 
     hint = "" if p.get("plain") else f'      <p class="seo-hint">{t("lp.hint")}</p>\n'
     foto = hero_foto(p)
-    # Pages about faults: available day and night comes first, instead of a quote within 24 hours
-    snel = "top.247" if p.get("spoed") else "trust.reply24"
-    punten = f"""<li>{icon("i-tag", 24)}{t("lp.b1")}</li>
-          <li>{icon("i-clock", 24)}{t(snel)}</li>
-          <li>{icon("i-shield", 24)}{t("lp.b3")}</li>"""
     kaart_kop, kaart_tekst = ("lp.formSpoed", "lp.spoedText") if p.get("spoed") else ("lp.cardTitle", "lp.cardText")
-    # The three promises: on a white card over the dark title block, as on the homepage; pages without a photo keep them in the side card
-    plus = f"""
-  <div class="wrap pluspunten">
-    <ul>
-          {punten}
-    </ul>
-  </div>
-""" if foto else ""
-    plus_kaart = "" if foto else f"""        <ul>
-          {punten}
+    # Pages without the introduction (privacy, not found) keep the three promises in the side card
+    plus_kaart = "" if begin else f"""        <ul>
+          <li>{icon("i-tag", 24)}{t("lp.b1")}</li>
+          <li>{icon("i-clock", 24)}{t("trust.reply24")}</li>
+          <li>{icon("i-shield", 24)}{t("lp.b3")}</li>
         </ul>
 """
     faq_section = "" if not p["faq"] else f"""
@@ -645,7 +693,7 @@ def page(p, sprite_svg, site=None):
 {hint}      </div>
     </div>
   </div>
-{plus}
+{begin}
   <section class="section">
     <div class="wrap seo-body">
       <div class="prose">
