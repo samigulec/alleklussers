@@ -285,20 +285,19 @@ def wa_link(p):
 
 
 def quote_section(p, site):
-    """Quote form on the page itself, with this page's service preselected.
+    """Quote request via WhatsApp on the page itself (owner, 28 Dec 2026).
 
-    Option values stay Dutch (the owner reads the request); the visible text is translated."""
+    Shows the message that is ready in WhatsApp: the same one the other WhatsApp buttons of this page use."""
     t = site.t
-    own = p["nl_slug"] if not p.get("hub") and not p.get("city") and not p.get("plain") else ""
-    opts = '<option value=""' + ("" if own else " selected") + f'>{t("lp.formPick")}</option>'
-    for nl, q in zip(PAGES, site.pages):
-        if nl.get("hub"):
-            continue
-        sel = " selected" if nl["slug"] == own else ""
-        opts += f'<option value="{html.escape(nl["short"])}"{sel}>{html.escape(q["short"])}</option>'
-    opts += f'<option value="Iets anders">{html.escape(t("lp.formOther"))}</option>'
+    msg = (p.get("wa") or WA_TEXT.get(p["slug"]) or "").strip()
+    link = wa_link(p)
+    if not msg:  # a page without its own text gets the general one
+        link = t("wa.href")
+        msg = urllib.parse.unquote(link.split("text=")[1]).strip()
+    if msg.endswith(":"):  # the visitor finishes this one
+        msg += " …"
     spoed = (f'<p class="seo-spoed">{icon("i-phone", 18)}<span>{t("lp.formSpoed")} '
-             f'<a href="tel:{PHONE_TEL}" data-cta="form">{t("lp.call")} {PHONE_HTML}</a></span></p>')
+             f'<a href="tel:{PHONE_TEL}" data-cta="contact">{t("lp.call")} {PHONE_HTML}</a></span></p>')
     return f"""
   <section class="section section--dark on-dark" id="offerte" aria-labelledby="offerte-title">
     <div class="wrap contact">
@@ -308,30 +307,12 @@ def quote_section(p, site):
         <p class="lede">{t("lp.formLede")}</p>
         {spoed}
       </div>
-      <form class="qform" data-lform novalidate>
-        <div class="qform__row">
-          <div><label for="lf-name">{t("form.name")}</label><input type="text" class="field" id="lf-name" name="name" autocomplete="name" required /></div>
-          <div><label for="lf-contact">{t("form.contact")}</label><input type="text" class="field" id="lf-contact" name="contact" autocomplete="tel" required /></div>
-        </div>
-        <div class="qform__row">
-          <div><label for="lf-postcode">{t("form.postcode")}</label><input type="text" class="field" id="lf-postcode" name="postcode" autocomplete="postal-code" placeholder="3011 AD" /></div>
-          <div><label for="lf-city">{t("form.city")}</label><input type="text" class="field" id="lf-city" name="city" autocomplete="address-level2" /></div>
-        </div>
-        <div class="qform__hp" aria-hidden="true"><label for="lf-hp">{t("lp.hp")}</label><input type="text" id="lf-hp" name="_honey" tabindex="-1" autocomplete="off" /></div>
-        <div><label for="lf-service">{t("form.type")}</label><select class="field" id="lf-service" name="service">{opts}</select></div>
-        <div><label for="lf-desc">{t("form.desc")}</label><textarea class="field" id="lf-desc" name="desc" required placeholder="{t("form.descPh")}"></textarea></div>
-        <p class="qform__error" role="alert" data-error>{t("form.error")}</p>
-        <div class="qform__send">
-          <button type="submit" class="btn btn--amber" data-send="form"><span data-label>{t("form.send")}</span>{icon("i-arrow", 18)}</button>
-          <button type="submit" class="btn btn--ghost" data-send="wa">{icon("i-wa", 18)}<span>{t("form.sendWa")}</span></button>
-        </div>
-        <p class="qform__fail" role="alert" data-fail hidden>{t("form.fail")}</p>
-        <p class="qform__note">{t("lp.formNote")}</p>
-        <div class="qform__done" role="status" data-done hidden>
-          <p class="qform__done-title">{t("form.doneTitle")}</p>
-          <p>{t("lp.formDone").replace("{phone}", PHONE_HTML)}</p>
-        </div>
-      </form>
+      <div class="qform">
+        <p class="qform__bericht">{html.escape(msg)}</p>
+        <a class="btn btn--wa" href="{link}" data-cta="contact" target="_blank" rel="noopener noreferrer">{icon("i-wa", 22)}<span>{t("h.wa")}</span></a>
+        <p class="qform__uitleg">{t("h.waUitleg")}</p>
+        <p class="qform__zeker"><span>{t("h.sure1")}</span> <span>{t("h.sure2")}</span></p>
+      </div>
     </div>
   </section>"""
 
@@ -461,12 +442,6 @@ def page(p, sprite_svg, site=None):
            f'</nav>')
     scripts = (f'<script src="/assets/track.js?v={av("track.js")}" defer></script>\n'
                f'<script src="/assets/dok.js?v={av("dok.js")}" defer></script>')
-    if has_form:
-        if lang != "nl":
-            strings = {k: t(k) for k in ("form.sending", "form.send", "msg.intro", "form.name", "form.contact",
-                                         "form.postcode", "form.city", "form.type")}
-            scripts += "\n<script>window.AKF=" + json.dumps(strings, ensure_ascii=False) + ";</script>"
-        scripts += f'\n<script src="/assets/qform.js?v={av("qform.js")}" defer></script>'
     langmenu = "" if notfound else "\n      " + lang_menu(p, site)
     ar_font = (f'\n  <link rel="preload" as="style" href="/assets/fonts-ar.css?v={av("fonts-ar.css")}" '
                f'onload="this.onload=null;this.rel=\'stylesheet\'" />') if lang in RTL else ""

@@ -221,7 +221,7 @@
   <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/"}},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
   <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
-  <link rel="stylesheet" href="/assets/site.css?v=f1c4c959a3" />
+  <link rel="stylesheet" href="/assets/site.css?v=ce60ef59de" />
   <link rel="stylesheet" href="/assets/seo.css?v=4cef6e2eff" />
 </head>
 <body class="seo">
@@ -390,32 +390,14 @@
         <p class="eyebrow">Poproś o wycenę</p>
         <h2 class="h-section" id="offerte-title">Poproś o <em>wycenę.</em></h2>
         <p class="lede">Napisz krótko, co trzeba zrobić, możesz dołączyć zdjęcie przez WhatsApp. Jasną cenę dostaniesz w ciągu 24 godzin.</p>
-        <p class="seo-spoed"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg><span>Awaria albo brak prądu? <a href="tel:+31685484000" data-cta="form">Zadzwoń teraz <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></span></p>
+        <p class="seo-spoed"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg><span>Awaria albo brak prądu? <a href="tel:+31685484000" data-cta="contact">Zadzwoń teraz <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></span></p>
       </div>
-      <form class="qform" data-lform novalidate>
-        <div class="qform__row">
-          <div><label for="lf-name">Imię i nazwisko</label><input type="text" class="field" id="lf-name" name="name" autocomplete="name" required /></div>
-          <div><label for="lf-contact">Telefon lub e-mail</label><input type="text" class="field" id="lf-contact" name="contact" autocomplete="tel" required /></div>
-        </div>
-        <div class="qform__row">
-          <div><label for="lf-postcode">Kod pocztowy</label><input type="text" class="field" id="lf-postcode" name="postcode" autocomplete="postal-code" placeholder="3011 AD" /></div>
-          <div><label for="lf-city">Miejscowość</label><input type="text" class="field" id="lf-city" name="city" autocomplete="address-level2" /></div>
-        </div>
-        <div class="qform__hp" aria-hidden="true"><label for="lf-hp">Zostaw to pole puste</label><input type="text" id="lf-hp" name="_honey" tabindex="-1" autocomplete="off" /></div>
-        <div><label for="lf-service">Rodzaj pracy</label><select class="field" id="lf-service" name="service"><option value="" selected>Wybierz rodzaj prac</option><option value="Storing verhelpen">Usuwanie awarii</option><option value="Aardlekschakelaar">Różnicówka</option><option value="Groepenkast vervangen">Wymiana rozdzielnicy</option><option value="Groepenkast uitbreiden">Rozbudowa rozdzielnicy</option><option value="Inductiekookplaat aansluiten">Podłączenie płyty indukcyjnej</option><option value="Perilex aansluiten">Podłączenie perilex</option><option value="Meterkast verzwaren">Zwiększenie mocy przyłącza</option><option value="Warmtepomp aansluiten">Podłączenie pompy ciepła</option><option value="Infraroodpanelen aansluiten">Panele na podczerwień</option><option value="Krachtstroom aansluiten">Podłączenie siły (400 V)</option><option value="Meterkast voor thuisbatterij">Skrzynka pod magazyn energii</option><option value="Vrije groep stekkerbatterij">Obwód dla magazynu na wtyczkę</option><option value="Lampen ophangen">Wieszanie lamp</option><option value="Elektra badkamer">Elektryka w łazience</option><option value="Stopcontact plaatsen">Montaż gniazdek</option><option value="Buitenverlichting en tuinstopcontact">Oświetlenie zewnętrzne i gniazdko ogrodowe</option><option value="Bedrading en aansluitingen">Okablowanie i podłączenia</option><option value="Keuring elektrische installatie">Przegląd instalacji</option><option value="Laadpaal installeren">Montaż ładowarki EV</option><option value="Voor verhuurders en VvE&#x27;s">Dla wynajmujących i VvE</option><option value="Iets anders">Coś innego</option></select></div>
-        <div><label for="lf-desc">Opis</label><textarea class="field" id="lf-desc" name="desc" required placeholder="Opisz krótko, co trzeba zrobić"></textarea></div>
-        <p class="qform__error" role="alert" data-error>Podaj swoje imię, telefon lub e-mail oraz krótki opis.</p>
-        <div class="qform__send">
-          <button type="submit" class="btn btn--amber" data-send="form"><span data-label>Wyślij zapytanie</span><svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          <button type="submit" class="btn btn--ghost" data-send="wa"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span>Wyślij przez WhatsApp</span></button>
-        </div>
-        <p class="qform__fail" role="alert" data-fail hidden>Nie udało się wysłać. Napisz przez WhatsApp lub na alleklussers@gmail.com.</p>
-        <p class="qform__note">Twoje zapytanie trafia prosto do nas. Wycenę dostaniesz w ciągu 24 godzin.</p>
-        <div class="qform__done" role="status" data-done hidden>
-          <p class="qform__done-title">Dziękujemy, zapytanie zostało wysłane.</p>
-          <p>Odezwiemy się w ciągu 24 godzin. Pilne? Zadzwoń: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi>.</p>
-        </div>
-      </form>
+      <div class="qform">
+        <p class="qform__bericht">Cześć AlleKlussers, szukam elektryka w Schiedam. Chodzi o: …</p>
+        <a class="btn btn--wa" href="https://wa.me/31685484000?text=Cze%C5%9B%C4%87%20AlleKlussers%2C%20szukam%20elektryka%20w%20Schiedam.%20Chodzi%20o%3A%20" data-cta="contact" target="_blank" rel="noopener noreferrer"><svg width="22" height="22" aria-hidden="true"><use href="#i-wa"/></svg><span>Wyślij wiadomość WhatsApp</span></a>
+        <p class="qform__uitleg">Wiadomość w WhatsApp jest już przygotowana. Możesz dołączyć zdjęcie rozdzielnicy lub miejsca pracy.</p>
+        <p class="qform__zeker"><span>Bez zobowiązań — do niczego się nie zobowiązujesz.</span> <span>Skontaktujemy się w ciągu 24 godzin.</span></p>
+      </div>
     </div>
   </section>
 
@@ -491,8 +473,6 @@
 
 <script src="/assets/track.js?v=0fe9bc08cc" defer></script>
 <script src="/assets/dok.js?v=8864a73474" defer></script>
-<script>window.AKF={"form.sending": "Wysyłanie…", "form.send": "Wyślij zapytanie", "msg.intro": "Dzień dobry AlleKlussers, proszę o wycenę.", "form.name": "Imię i nazwisko", "form.contact": "Telefon lub e-mail", "form.postcode": "Kod pocztowy", "form.city": "Miejscowość", "form.type": "Rodzaj pracy"};</script>
-<script src="/assets/qform.js?v=7be0dca30f" defer></script>
 
 </body>
 </html>

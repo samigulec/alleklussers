@@ -481,18 +481,6 @@ html[lang='ar'] .fact dt { letter-spacing: 0; }
 @media (max-width: 960px) { .contact { grid-template-columns: 1fr; } }
 
 .qform { background: var(--ink-2); border: 1.5px solid #232327; border-radius: var(--r-xl); padding: clamp(22px, 3vw, 40px); display: flex; flex-direction: column; gap: 18px; color: var(--on-dark); }
-.qform__row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-@media (max-width: 520px) { .qform__row { grid-template-columns: 1fr; } }
-.qform label, .qform legend { display: block; font-size: 14px; font-weight: 700; margin-bottom: 8px; padding: 0; }
-.qform fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
-.field {
-  width: 100%; height: 52px; border-radius: var(--r-sm); border: 1.5px solid var(--ink-line); background: var(--ink); color: var(--on-dark);
-  font: 500 16px var(--sans); padding: 0 16px; transition: border-color .2s ease;
-}
-.field::placeholder { color: #8a877f; }
-.field:focus { outline: none; border-color: var(--amber); box-shadow: 0 0 0 3px rgba(245,165,36,.2); }
-textarea.field { height: 120px; padding: 14px 16px; resize: vertical; line-height: 1.5; }
-.field[aria-invalid='true'] { border-color: #f87171; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip {
   display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px;
@@ -501,17 +489,16 @@ textarea.field { height: 120px; padding: 14px 16px; resize: vertical; line-heigh
 }
 .chip:hover { border-color: #5c5a55; }
 .chip[aria-pressed='true'] { background: var(--amber); border-color: var(--amber); color: var(--ink); }
-.qform__send { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 10px; }
-.qform__note { font-size: 13px; color: var(--on-dark-3); text-align: center; }
-.qform__error { display: none; order: -1; padding: 12px 14px; border-radius: 12px; background: #3A1518; font-size: 14px; font-weight: 700; color: #FFD0CC; }
-.qform__error.is-shown { display: block; }
-.qform__fail { font-size: 14px; font-weight: 700; color: #fca5a5; }
-.qform__hp { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.qform .btn[disabled] { opacity: .65; cursor: progress; }
-.qform.is-done > :not(.qform__done) { display: none; }
-.qform__done { text-align: center; padding-block: 18px; outline: none; }
-.qform__done p { margin: 0 0 8px; color: var(--on-dark-2, var(--on-dark)); }
-.qform__done-title { font-size: 20px; font-weight: 800; color: var(--on-dark) !important; }
+.btn--wa { background: var(--green); color: var(--ink); }
+.btn--wa:hover { background: #6ee7b7; color: var(--ink); }
+.qform .btn--wa { width: 100%; min-height: 58px; font-size: 17px; }
+.qform__kies { display: none; }
+.js .qform__kies { display: block; }
+.qform__kop { margin: 0 0 14px; font-size: 20px; font-weight: 800; line-height: 1.25; color: var(--on-dark); }
+.qform__bericht { margin: 0; padding: 16px 18px; border-radius: 18px; border-end-end-radius: 5px; background: #0f3d30; color: #f2fbf7; font-size: 16px; line-height: 1.5; overflow-wrap: anywhere; }
+.qform__uitleg { margin: 0; font-size: 15px; line-height: 1.55; color: var(--on-dark-2); }
+.qform__zeker { margin: 0; font-size: 15px; font-weight: 700; line-height: 1.6; color: var(--on-dark); }
+.qform__zeker span { display: block; }
 
 /* ---------- Footer ---------- */
 .footer { background: var(--ink); color: var(--on-dark-3); border-top: 1px solid var(--ink-3); }
@@ -528,6 +515,7 @@ textarea.field { height: 120px; padding: 14px 16px; resize: vertical; line-heigh
 .footer a { flex-wrap: wrap; align-content: center; min-width: 44px; column-gap: .3em; line-height: 1.35; overflow-wrap: anywhere; }
 .footer a bdi { white-space: nowrap; }
 @media (max-width: 860px) { .footer__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px 24px; } .footer__brand, .footer nav:first-of-type { grid-column: 1 / -1; } }
+@media (max-width: 340px) { .footer__grid { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------- Call and WhatsApp buttons: same as the homepage, always visible, always in the same place ---------- */
 .hulp { position: fixed; inset-inline-end: 16px; bottom: 18px; z-index: 50; display: flex; flex-direction: column; gap: 10px; pointer-events: none; }
@@ -750,13 +738,6 @@ html[dir='rtl'] .lightbox__prev svg, html[dir='rtl'] .lightbox__next svg { trans
 .rating__link, a.proof__sub { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .rating__link { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-size: 14px; }
 .rating__link:hover, a.proof__sub:hover { color: var(--amber-ink); }
-
-/* ---------- Service select in the landing-page form ---------- */
-select.field {
-  appearance: none; -webkit-appearance: none; cursor: pointer; padding-inline-end: 44px;
-  background-image: linear-gradient(45deg, transparent 50%, #bdb9af 50%), linear-gradient(135deg, #bdb9af 50%, transparent 50%);
-  background-position: calc(100% - 22px) 50%, calc(100% - 16px) 50%; background-size: 6px 6px; background-repeat: no-repeat;
-}
 
 /* ---------- Speed ---------- */
 /* A blurred translucent header repaints on every scroll frame; on phones a

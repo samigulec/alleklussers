@@ -144,19 +144,6 @@
     wijs('rotterdam', links[0]);
   })();
 
-  /* ---------- Quote via WhatsApp: the chosen subject is put in the message ----------
-     site.js makes the choices and also picks one for buttons with data-service. */
-  var offerteWa = $('.js-wa-offerte');
-  if (offerteWa) {
-    var basis = offerteWa.href;
-    var onderwerp = function () {
-      var c = $('.qform .chip[aria-pressed="true"]');
-      offerteWa.href = basis + (c ? encodeURIComponent(c.textContent.trim() + '. ') : '');
-    };
-    document.addEventListener('click', onderwerp);
-    document.addEventListener('DOMContentLoaded', onderwerp);
-  }
-
   /* ---------- Language bar of site.js closed: give its room back ---------- */
   document.addEventListener('click', function (e) {
     if (e.target.closest && e.target.closest('.lang-offer__x')) root.classList.remove('heeft-taalbalk');

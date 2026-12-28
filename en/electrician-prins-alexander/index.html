@@ -213,7 +213,7 @@
   <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/"}},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
   <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
-  <link rel="stylesheet" href="/assets/site.css?v=f1c4c959a3" />
+  <link rel="stylesheet" href="/assets/site.css?v=ce60ef59de" />
   <link rel="stylesheet" href="/assets/seo.css?v=4cef6e2eff" />
 </head>
 <body class="seo">
@@ -376,32 +376,14 @@
         <p class="eyebrow">Request a quote</p>
         <h2 class="h-section" id="offerte-title">Request a <em>quote.</em></h2>
         <p class="lede">Tell us briefly what needs doing, with a photo via WhatsApp if you like. You get a clear price within 24 hours.</p>
-        <p class="seo-spoed"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg><span>Emergency or power cut? <a href="tel:+31685484000" data-cta="form">Call now <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></span></p>
+        <p class="seo-spoed"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg><span>Emergency or power cut? <a href="tel:+31685484000" data-cta="contact">Call now <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></span></p>
       </div>
-      <form class="qform" data-lform novalidate>
-        <div class="qform__row">
-          <div><label for="lf-name">Name</label><input type="text" class="field" id="lf-name" name="name" autocomplete="name" required /></div>
-          <div><label for="lf-contact">Phone or e-mail</label><input type="text" class="field" id="lf-contact" name="contact" autocomplete="tel" required /></div>
-        </div>
-        <div class="qform__row">
-          <div><label for="lf-postcode">Postcode</label><input type="text" class="field" id="lf-postcode" name="postcode" autocomplete="postal-code" placeholder="3011 AD" /></div>
-          <div><label for="lf-city">City</label><input type="text" class="field" id="lf-city" name="city" autocomplete="address-level2" /></div>
-        </div>
-        <div class="qform__hp" aria-hidden="true"><label for="lf-hp">Leave this field empty</label><input type="text" id="lf-hp" name="_honey" tabindex="-1" autocomplete="off" /></div>
-        <div><label for="lf-service">Type of work</label><select class="field" id="lf-service" name="service"><option value="" selected>Choose the type of work</option><option value="Storing verhelpen">Fixing faults</option><option value="Aardlekschakelaar">RCD (earth leakage switch)</option><option value="Groepenkast vervangen">Replacing the fuse box</option><option value="Groepenkast uitbreiden">Extending the fuse box</option><option value="Inductiekookplaat aansluiten">Connecting an induction hob</option><option value="Perilex aansluiten">Connecting a perilex socket</option><option value="Meterkast verzwaren">Upgrading your connection</option><option value="Warmtepomp aansluiten">Connecting a heat pump</option><option value="Infraroodpanelen aansluiten">Connecting infrared panels</option><option value="Krachtstroom aansluiten">Connecting three-phase power</option><option value="Meterkast voor thuisbatterij">Meter cupboard for a home battery</option><option value="Vrije groep stekkerbatterij">Circuit for a plug-in battery</option><option value="Lampen ophangen">Hanging lights</option><option value="Elektra badkamer">Bathroom electrics</option><option value="Stopcontact plaatsen">Fitting sockets</option><option value="Buitenverlichting en tuinstopcontact">Outdoor lighting and garden socket</option><option value="Bedrading en aansluitingen">Wiring and connections</option><option value="Keuring elektrische installatie">Electrical inspection</option><option value="Laadpaal installeren">Installing an EV charger</option><option value="Voor verhuurders en VvE&#x27;s">For landlords and VvEs</option><option value="Iets anders">Something else</option></select></div>
-        <div><label for="lf-desc">Description</label><textarea class="field" id="lf-desc" name="desc" required placeholder="Briefly describe what needs doing"></textarea></div>
-        <p class="qform__error" role="alert" data-error>Please fill in your name, phone or e-mail and a short description.</p>
-        <div class="qform__send">
-          <button type="submit" class="btn btn--amber" data-send="form"><span data-label>Send request</span><svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          <button type="submit" class="btn btn--ghost" data-send="wa"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span>Send via WhatsApp</span></button>
-        </div>
-        <p class="qform__fail" role="alert" data-fail hidden>Sending failed. Please send your message via WhatsApp or e-mail alleklussers@gmail.com.</p>
-        <p class="qform__note">Your request reaches us straight away. You get a quote within 24 hours.</p>
-        <div class="qform__done" role="status" data-done hidden>
-          <p class="qform__done-title">Thank you, your request has been sent.</p>
-          <p>We'll get back to you within 24 hours. Urgent? Call <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi>.</p>
-        </div>
-      </form>
+      <div class="qform">
+        <p class="qform__bericht">Hello AlleKlussers, I&#x27;m looking for an electrician in Prins Alexander. It&#x27;s about: …</p>
+        <a class="btn btn--wa" href="https://wa.me/31685484000?text=Hello%20AlleKlussers%2C%20I%27m%20looking%20for%20an%20electrician%20in%20Prins%20Alexander.%20It%27s%20about%3A%20" data-cta="contact" target="_blank" rel="noopener noreferrer"><svg width="22" height="22" aria-hidden="true"><use href="#i-wa"/></svg><span>Send a WhatsApp</span></a>
+        <p class="qform__uitleg">Your message is ready in WhatsApp. Feel free to add a photo of your fuse box or the job.</p>
+        <p class="qform__zeker"><span>No obligation — you are not committed to anything.</span> <span>We will get back to you within 24 hours.</span></p>
+      </div>
     </div>
   </section>
 
@@ -477,8 +459,6 @@
 
 <script src="/assets/track.js?v=0fe9bc08cc" defer></script>
 <script src="/assets/dok.js?v=8864a73474" defer></script>
-<script>window.AKF={"form.sending": "Sending…", "form.send": "Send request", "msg.intro": "Hello AlleKlussers, I would like to request a quote.", "form.name": "Name", "form.contact": "Phone or e-mail", "form.postcode": "Postcode", "form.city": "City", "form.type": "Type of work"};</script>
-<script src="/assets/qform.js?v=7be0dca30f" defer></script>
 
 </body>
 </html>

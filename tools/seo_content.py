@@ -2253,7 +2253,7 @@ INFO_PAGES = [
         "h1": "Privacy<em>verklaring.</em>",
         "lede": "Welke gegevens we van u krijgen, waarvoor we ze gebruiken en wat uw rechten zijn. Kort en in gewone taal.",
         "body": """
-<p><em>Laatst bijgewerkt: 10 december 2026.</em></p>
+<p><em>Laatst bijgewerkt: 28 december 2026.</em></p>
 
 <h2>Wie <em>wij zijn.</em></h2>
 <p>AlleKlussers is een handelsnaam van Boss Tech VOF, 2e Pioenstraat 5, 3073 EM Rotterdam (KvK 99149680). Wij zijn verantwoordelijk voor de gegevens die u ons geeft. Vragen over privacy kunt u sturen naar <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a>.</p>
@@ -2267,9 +2267,9 @@ INFO_PAGES = [
   <li>{check}<span>als u klant wordt: de afspraken, de offerte en de factuur.</span></li>
 </ul>
 
-<h2>Het formulier <em>op de website.</em></h2>
-<p>Drukt u in het offerteformulier op 'Verstuur aanvraag', dan gaat uw aanvraag (naam, telefoon of e-mail, postcode, plaats, soort werk en omschrijving) naar ons e-mailadres. De website verstuurt het bericht daarvoor via de e-maildienst van Cloudflare naar ons Gmail-account. De website zelf slaat niets op.</p>
-<p>Kiest u in het formulier voor WhatsApp, dan zet het formulier uw bericht klaar in WhatsApp en verstuurt u het daar zelf. Berichten via WhatsApp lopen via WhatsApp (Meta), e-mails komen binnen in ons Gmail-account (Google). Voor Cloudflare, WhatsApp en Google gelden ook hun eigen privacyregels.</p>
+<h2>Een offerte vragen <em>via WhatsApp.</em></h2>
+<p>De WhatsApp-knoppen op de website zetten een bericht voor u klaar in WhatsApp. U kunt het daar aanpassen en verstuurt het zelf. De website zelf slaat niets op.</p>
+<p>Berichten via WhatsApp lopen via WhatsApp (Meta), e-mails komen binnen in ons Gmail-account (Google). Voor WhatsApp en Google gelden ook hun eigen privacyregels.</p>
 
 <h2>Waarvoor <em>we ze gebruiken.</em></h2>
 <ul class="checks">

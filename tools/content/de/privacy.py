@@ -9,7 +9,7 @@ PAGE = {
     "lede": "Welche Daten wir von Ihnen bekommen, wofür wir sie nutzen und welche Rechte Sie haben. Kurz und in verständlicher Sprache.",
     "wa": "Hallo AlleKlussers, ich habe eine Frage zum Datenschutz: ",
     "body": """
-<p><em>Zuletzt aktualisiert: 10. Dezember 2026. Dies ist eine Übersetzung der niederländischen Datenschutzerklärung; bei Abweichungen gilt der niederländische Text.</em></p>
+<p><em>Zuletzt aktualisiert: 28. Dezember 2026. Dies ist eine Übersetzung der niederländischen Datenschutzerklärung; bei Abweichungen gilt der niederländische Text.</em></p>
 
 <h2>Wer <em>wir sind.</em></h2>
 <p>AlleKlussers ist ein Handelsname der Boss Tech VOF, 2e Pioenstraat 5, 3073 EM Rotterdam (Handelskammer/KvK 99149680). Wir sind für die Daten verantwortlich, die Sie uns geben. Fragen zum Datenschutz können Sie an <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a> schicken.</p>
@@ -23,9 +23,9 @@ PAGE = {
   <li>{check}<span>wenn Sie Kunde werden: die Termine, das Angebot und die Rechnung.</span></li>
 </ul>
 
-<h2>Das Formular <em>auf der Website.</em></h2>
-<p>Drücken Sie im Angebotsformular auf „Anfrage senden“, geht Ihre Anfrage (Name, Telefon oder E-Mail, Postleitzahl, Ort, Art der Arbeit und Beschreibung) an unsere E-Mail-Adresse. Die Website sendet die Nachricht dafür über den E-Mail-Dienst von Cloudflare an unser Gmail-Konto. Die Website selbst speichert nichts.</p>
-<p>Wählen Sie im Formular WhatsApp, bereitet das Formular Ihre Nachricht in WhatsApp vor und Sie senden sie dort selbst. WhatsApp-Nachrichten laufen über WhatsApp (Meta), E-Mails kommen in unserem Gmail-Konto (Google) an. Für Cloudflare, WhatsApp und Google gelten auch deren eigene Datenschutzregeln.</p>
+<h2>Ein Angebot anfragen <em>per WhatsApp.</em></h2>
+<p>Die WhatsApp-Schaltflächen auf der Website bereiten eine Nachricht für Sie in WhatsApp vor. Sie können sie dort ändern und senden sie selbst ab. Die Website selbst speichert nichts.</p>
+<p>WhatsApp-Nachrichten laufen über WhatsApp (Meta), E-Mails kommen in unserem Gmail-Konto (Google) an. Für WhatsApp und Google gelten auch deren eigene Datenschutzregeln.</p>
 
 <h2>Wofür <em>wir sie nutzen.</em></h2>
 <ul class="checks">

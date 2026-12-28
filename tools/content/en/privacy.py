@@ -9,7 +9,7 @@ PAGE = {
     "lede": "What data we receive from you, what we use it for and what your rights are. Short and in plain language.",
     "wa": "Hello AlleKlussers, I have a question about privacy: ",
     "body": """
-<p><em>Last updated: 10 December 2026. This is a translation of the Dutch privacy statement; if there is any difference, the Dutch text applies.</em></p>
+<p><em>Last updated: 28 December 2026. This is a translation of the Dutch privacy statement; if there is any difference, the Dutch text applies.</em></p>
 
 <h2>Who <em>we are.</em></h2>
 <p>AlleKlussers is a trade name of Boss Tech VOF, 2e Pioenstraat 5, 3073 EM Rotterdam (Chamber of Commerce/KvK 99149680). We are responsible for the data you give us. You can send questions about privacy to <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a>.</p>
@@ -23,9 +23,9 @@ PAGE = {
   <li>{check}<span>if you become a customer: the appointments, the quote and the invoice.</span></li>
 </ul>
 
-<h2>The form <em>on the website.</em></h2>
-<p>If you press 'Send request' in the quote form, your request (name, phone or email, postcode, town, type of work and description) goes to our email address. The website sends the message to our Gmail account through Cloudflare's email service. The website itself stores nothing.</p>
-<p>If you choose WhatsApp in the form, the form prepares your message in WhatsApp and you send it there yourself. WhatsApp messages go via WhatsApp (Meta); emails arrive in our Gmail account (Google). Cloudflare, WhatsApp and Google also have their own privacy rules.</p>
+<h2>Asking for a quote <em>via WhatsApp.</em></h2>
+<p>The WhatsApp buttons on the website prepare a message for you in WhatsApp. You can change it there and you send it yourself. The website itself stores nothing.</p>
+<p>WhatsApp messages go via WhatsApp (Meta); emails arrive in our Gmail account (Google). WhatsApp and Google also have their own privacy rules.</p>
 
 <h2>What <em>we use it for.</em></h2>
 <ul class="checks">

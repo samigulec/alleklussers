@@ -45,9 +45,8 @@ META = {"home": "meta.home", "projecten": "meta.proj", "over-ons": "meta.about",
 SCHEMA_TYPE = {"projecten": "CollectionPage", "over-ons": "AboutPage", "contact": "ContactPage"}
 CRUMB = {"projecten": "nav.projects", "over-ons": "nav.about", "contact": "nav.contact"}
 
-# Keys site.js needs at run time (form chips and messages)
-JS_KEYS = ["svc.1", "svc.2", "svc.3", "svc.4", "svc.5", "svc.6", "svc.7", "form.other", "form.name",
-           "form.contact", "form.postcode", "form.city", "form.type", "form.sending", "form.send", "msg.intro"]
+# Keys site.js needs at run time (subject chips of the WhatsApp card)
+JS_KEYS = ["svc.1", "svc.2", "svc.3", "svc.4", "svc.5", "svc.6", "svc.7", "form.other"]
 
 
 def load_i18n():

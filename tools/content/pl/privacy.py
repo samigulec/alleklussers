@@ -9,7 +9,7 @@ PAGE = {
     "lede": "Jakie dane od ciebie dostajemy, do czego ich używamy i jakie masz prawa. Krótko i prostym językiem.",
     "wa": "Cześć AlleKlussers, mam pytanie o prywatność: ",
     "body": """
-<p><em>Ostatnia aktualizacja: 10 grudnia 2026. To tłumaczenie niderlandzkiej polityki prywatności; w razie różnic obowiązuje tekst niderlandzki.</em></p>
+<p><em>Ostatnia aktualizacja: 28 grudnia 2026. To tłumaczenie niderlandzkiej polityki prywatności; w razie różnic obowiązuje tekst niderlandzki.</em></p>
 
 <h2>Kim <em>jesteśmy.</em></h2>
 <p>AlleKlussers to nazwa handlowa Boss Tech VOF, 2e Pioenstraat 5, 3073 EM Rotterdam (Izba Handlowa/KvK 99149680). Odpowiadamy za dane, które nam przekazujesz. Pytania o prywatność możesz wysyłać na <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a>.</p>
@@ -23,9 +23,9 @@ PAGE = {
   <li>{check}<span>jeśli zostaniesz klientem: terminy, ofertę i fakturę.</span></li>
 </ul>
 
-<h2>Formularz <em>na stronie.</em></h2>
-<p>Gdy w formularzu wyceny naciśniesz „Wyślij zapytanie”, twoje zapytanie (imię, telefon albo e-mail, kod pocztowy, miejscowość, rodzaj pracy i opis) trafia na nasz adres e-mail. Strona wysyła wiadomość na nasze konto Gmail przez usługę e-mail Cloudflare. Sama strona niczego nie zapisuje.</p>
-<p>Jeśli w formularzu wybierzesz WhatsApp, formularz przygotowuje twoją wiadomość w WhatsAppie, a ty sam ją tam wysyłasz. Wiadomości WhatsApp idą przez WhatsApp (Meta), e-maile trafiają na nasze konto Gmail (Google). Cloudflare, WhatsApp i Google mają też własne zasady prywatności.</p>
+<h2>Zapytanie o wycenę <em>przez WhatsApp.</em></h2>
+<p>Przyciski WhatsApp na stronie przygotowują dla ciebie wiadomość w WhatsAppie. Możesz ją tam zmienić i sam ją wysyłasz. Sama strona niczego nie zapisuje.</p>
+<p>Wiadomości WhatsApp idą przez WhatsApp (Meta), e-maile trafiają na nasze konto Gmail (Google). WhatsApp i Google mają też własne zasady prywatności.</p>
 
 <h2>Do czego <em>ich używamy.</em></h2>
 <ul class="checks">

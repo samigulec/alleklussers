@@ -212,7 +212,7 @@
   <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/"}},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
   <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
-  <link rel="stylesheet" href="/assets/site.css?v=f1c4c959a3" />
+  <link rel="stylesheet" href="/assets/site.css?v=ce60ef59de" />
   <link rel="stylesheet" href="/assets/seo.css?v=4cef6e2eff" />
 </head>
 <body class="seo">
@@ -375,32 +375,14 @@
         <p class="eyebrow">Offerte aanvragen</p>
         <h2 class="h-section" id="offerte-title">Vraag een <em>offerte</em> aan.</h2>
         <p class="lede">Vertel kort wat er moet gebeuren, eventueel met een foto via WhatsApp. U krijgt binnen 24 uur een duidelijke prijs.</p>
-        <p class="seo-spoed"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg><span>Spoed of stroom uitgevallen? <a href="tel:+31685484000" data-cta="form">Bel direct <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></span></p>
+        <p class="seo-spoed"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg><span>Spoed of stroom uitgevallen? <a href="tel:+31685484000" data-cta="contact">Bel direct <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></a></span></p>
       </div>
-      <form class="qform" data-lform novalidate>
-        <div class="qform__row">
-          <div><label for="lf-name">Naam</label><input type="text" class="field" id="lf-name" name="name" autocomplete="name" required /></div>
-          <div><label for="lf-contact">Telefoon of e-mail</label><input type="text" class="field" id="lf-contact" name="contact" autocomplete="tel" required /></div>
-        </div>
-        <div class="qform__row">
-          <div><label for="lf-postcode">Postcode</label><input type="text" class="field" id="lf-postcode" name="postcode" autocomplete="postal-code" placeholder="3011 AD" /></div>
-          <div><label for="lf-city">Plaats</label><input type="text" class="field" id="lf-city" name="city" autocomplete="address-level2" /></div>
-        </div>
-        <div class="qform__hp" aria-hidden="true"><label for="lf-hp">Laat dit veld leeg</label><input type="text" id="lf-hp" name="_honey" tabindex="-1" autocomplete="off" /></div>
-        <div><label for="lf-service">Soort werk</label><select class="field" id="lf-service" name="service"><option value="" selected>Kies het soort werk</option><option value="Storing verhelpen">Storing verhelpen</option><option value="Aardlekschakelaar">Aardlekschakelaar</option><option value="Groepenkast vervangen">Groepenkast vervangen</option><option value="Groepenkast uitbreiden">Groepenkast uitbreiden</option><option value="Inductiekookplaat aansluiten">Inductiekookplaat aansluiten</option><option value="Perilex aansluiten">Perilex aansluiten</option><option value="Meterkast verzwaren">Meterkast verzwaren</option><option value="Warmtepomp aansluiten">Warmtepomp aansluiten</option><option value="Infraroodpanelen aansluiten">Infraroodpanelen aansluiten</option><option value="Krachtstroom aansluiten">Krachtstroom aansluiten</option><option value="Meterkast voor thuisbatterij">Meterkast voor thuisbatterij</option><option value="Vrije groep stekkerbatterij">Vrije groep stekkerbatterij</option><option value="Lampen ophangen">Lampen ophangen</option><option value="Elektra badkamer">Elektra badkamer</option><option value="Stopcontact plaatsen">Stopcontact plaatsen</option><option value="Buitenverlichting en tuinstopcontact">Buitenverlichting en tuinstopcontact</option><option value="Bedrading en aansluitingen">Bedrading en aansluitingen</option><option value="Keuring elektrische installatie">Keuring elektrische installatie</option><option value="Laadpaal installeren">Laadpaal installeren</option><option value="Voor verhuurders en VvE&#x27;s">Voor verhuurders en VvE&#x27;s</option><option value="Iets anders">Iets anders</option></select></div>
-        <div><label for="lf-desc">Omschrijving</label><textarea class="field" id="lf-desc" name="desc" required placeholder="Beschrijf kort wat er moet gebeuren"></textarea></div>
-        <p class="qform__error" role="alert" data-error>Vul uw naam, telefoon of e-mail en een korte omschrijving in.</p>
-        <div class="qform__send">
-          <button type="submit" class="btn btn--amber" data-send="form"><span data-label>Verstuur aanvraag</span><svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          <button type="submit" class="btn btn--ghost" data-send="wa"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span>Verstuur via WhatsApp</span></button>
-        </div>
-        <p class="qform__fail" role="alert" data-fail hidden>Versturen is niet gelukt. Stuur uw bericht via WhatsApp of mail naar alleklussers@gmail.com.</p>
-        <p class="qform__note">Uw aanvraag komt direct bij ons binnen. U krijgt binnen 24 uur een offerte.</p>
-        <div class="qform__done" role="status" data-done hidden>
-          <p class="qform__done-title">Bedankt, uw aanvraag is verstuurd.</p>
-          <p>Wij nemen binnen 24 uur contact met u op. Spoed? Bel <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi>.</p>
-        </div>
-      </form>
+      <div class="qform">
+        <p class="qform__bericht">Hallo AlleKlussers, ik zoek een elektricien in Prins Alexander. Het gaat om: …</p>
+        <a class="btn btn--wa" href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20zoek%20een%20elektricien%20in%20Prins%20Alexander.%20Het%20gaat%20om%3A%20" data-cta="contact" target="_blank" rel="noopener noreferrer"><svg width="22" height="22" aria-hidden="true"><use href="#i-wa"/></svg><span>Stuur een WhatsApp</span></a>
+        <p class="qform__uitleg">Uw bericht staat al klaar in WhatsApp. Stuur gerust een foto mee van uw meterkast of de klus.</p>
+        <p class="qform__zeker"><span>Vrijblijvend — u zit nergens aan vast.</span> <span>Wij nemen binnen 24 uur contact op.</span></p>
+      </div>
     </div>
   </section>
 
@@ -476,7 +458,6 @@
 
 <script src="/assets/track.js?v=0fe9bc08cc" defer></script>
 <script src="/assets/dok.js?v=8864a73474" defer></script>
-<script src="/assets/qform.js?v=7be0dca30f" defer></script>
 
 </body>
 </html>

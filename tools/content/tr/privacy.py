@@ -9,7 +9,7 @@ PAGE = {
     "lede": "Sizden hangi verileri aldığımız, bunları ne için kullandığımız ve haklarınızın neler olduğu. Kısa ve sade bir dille.",
     "wa": "Merhaba AlleKlussers, gizlilik hakkında bir sorum var: ",
     "body": """
-<p><em>Son güncelleme: 10 Aralık 2026. Bu, Felemenkçe gizlilik bildiriminin çevirisidir; bir fark olursa Felemenkçe metin geçerlidir.</em></p>
+<p><em>Son güncelleme: 28 Aralık 2026. Bu, Felemenkçe gizlilik bildiriminin çevirisidir; bir fark olursa Felemenkçe metin geçerlidir.</em></p>
 
 <h2>Biz <em>kimiz?</em></h2>
 <p>AlleKlussers, Boss Tech VOF'un ticari adıdır: 2e Pioenstraat 5, 3073 EM Rotterdam (Ticaret Odası/KvK 99149680). Bize verdiğiniz verilerden biz sorumluyuz. Gizlilikle ilgili sorularınızı <a href="mailto:alleklussers@gmail.com">alleklussers@gmail.com</a> adresine gönderebilirsiniz.</p>
@@ -23,9 +23,9 @@ PAGE = {
   <li>{check}<span>müşterimiz olursanız: randevular, teklif ve fatura.</span></li>
 </ul>
 
-<h2>Web sitesindeki <em>form.</em></h2>
-<p>Teklif formunda 'Talebi gönder' düğmesine basarsanız talebiniz (ad, telefon ya da e-posta, posta kodu, yer, iş türü ve açıklama) e-posta adresimize gider. Web sitesi mesajı Cloudflare'in e-posta hizmeti üzerinden Gmail hesabımıza gönderir. Web sitesinin kendisi hiçbir şey saklamaz.</p>
-<p>Formda WhatsApp'ı seçerseniz form mesajınızı WhatsApp'ta hazırlar ve onu orada kendiniz gönderirsiniz. WhatsApp mesajları WhatsApp (Meta) üzerinden gider, e-postalar Gmail hesabımıza (Google) gelir. Cloudflare, WhatsApp ve Google için kendi gizlilik kuralları da geçerlidir.</p>
+<h2>WhatsApp üzerinden <em>teklif istemek.</em></h2>
+<p>Web sitesindeki WhatsApp düğmeleri sizin için WhatsApp'ta bir mesaj hazırlar. Mesajı orada değiştirebilir ve kendiniz gönderirsiniz. Web sitesinin kendisi hiçbir şey saklamaz.</p>
+<p>WhatsApp mesajları WhatsApp (Meta) üzerinden gider, e-postalar Gmail hesabımıza (Google) gelir. WhatsApp ve Google için kendi gizlilik kuralları da geçerlidir.</p>
 
 <h2>Bunları <em>ne için kullanıyoruz?</em></h2>
 <ul class="checks">

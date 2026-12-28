@@ -141,7 +141,7 @@
   <link rel="preload" as="image" href="/img/hero.webp" type="image/webp" media="(min-width: 801px)" fetchpriority="high" />
   <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
-  <link rel="stylesheet" href="/assets/site.css?v=f1c4c959a3" />
+  <link rel="stylesheet" href="/assets/site.css?v=ce60ef59de" />
 </head>
 <body>
 
@@ -377,33 +377,12 @@
 </template>
 
 <template id="tpl-qform">
-  <form class="qform" novalidate>
-    <div class="qform__row">
-      <div><label for="{p}-name" data-i18n="form.name">Adınız</label><input type="text" class="field" id="{p}-name" name="name" autocomplete="name" required /></div>
-      <div><label for="{p}-contact" data-i18n="form.contact">Telefon veya e-posta</label><input type="text" class="field" id="{p}-contact" name="contact" autocomplete="tel" required /></div>
-    </div>
-    <div class="qform__row">
-      <div><label for="{p}-postcode" data-i18n="form.postcode">Posta kodu</label><input type="text" class="field" id="{p}-postcode" name="postcode" autocomplete="postal-code" placeholder="3011 AD" /></div>
-      <div><label for="{p}-city" data-i18n="form.city">Şehir</label><input type="text" class="field" id="{p}-city" name="city" autocomplete="address-level2" /></div>
-    </div>
-    <div class="qform__hp" aria-hidden="true"><label for="{p}-hp">Laat dit veld leeg</label><input type="text" id="{p}-hp" name="_honey" tabindex="-1" autocomplete="off" /></div>
-    <fieldset>
-      <legend data-i18n="form.type">İş türü</legend>
-      <div class="chips" data-chips></div>
-    </fieldset>
-    <div><label for="{p}-desc" data-i18n="form.desc">Açıklama</label><textarea class="field" id="{p}-desc" name="desc" required placeholder="Ne yapılması gerektiğini kısaca yazın" data-i18n-attr="placeholder:form.descPh"></textarea></div>
-    <p class="qform__error" role="alert" data-error data-i18n="form.error">Lütfen adınızı, telefon veya e-postanızı ve kısa bir açıklama yazın.</p>
-    <div class="qform__send">
-      <button type="submit" class="btn btn--amber" data-send="form"><span data-i18n="form.send" data-label>Talebi gönder</span><svg class="arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-      <button type="submit" class="btn btn--ghost" data-send="wa"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="form.sendWa">WhatsApp ile gönder</span></button>
-    </div>
-    <p class="qform__fail" role="alert" data-fail hidden data-i18n="form.fail">Gönderilemedi. Mesajınızı WhatsApp ile gönderin veya alleklussers@gmail.com adresine yazın.</p>
-    <p class="qform__note" data-i18n="form.note">Talebiniz doğrudan bize ulaşır. 24 saat içinde yanıt veririz.</p>
-    <div class="qform__done" role="status" data-done hidden>
-      <p class="qform__done-title" data-i18n="form.doneTitle">Teşekkürler, talebiniz gönderildi.</p>
-      <p data-i18n="form.doneText">24 saat içinde sizinle iletişime geçeceğiz. Acil mi? Bize WhatsApp’tan yazın.</p>
-    </div>
-  </form>
+  <div class="qform">
+    <div class="qform__kies"><p class="qform__kop" id="{p}-kop" data-i18n="h.q1">Konu nedir?</p><div class="chips" role="group" aria-labelledby="{p}-kop" data-chips></div></div>
+    <a class="btn btn--wa js-wa-offerte" href="https://wa.me/31685484000?text=Merhaba%20AlleKlussers%2C%20elektrikle%20ilgili%20bir%20sorum%20var.%20Konu%3A%20" data-i18n-attr="href:wa.href" data-cta="contact" target="_blank" rel="noopener noreferrer"><svg width="22" height="22" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="h.wa">WhatsApp’tan yazın</span></a>
+    <p class="qform__uitleg" data-i18n="h.waUitleg">Mesajınız WhatsApp’ta hazır açılır. Sigorta panonuzun veya yapılacak işin fotoğrafını da ekleyebilirsiniz.</p>
+    <p class="qform__zeker"><span data-i18n="h.sure1">Bağlayıcı değildir — hiçbir yükümlülüğünüz olmaz.</span> <span data-i18n="h.sure2">24 saat içinde sizinle iletişime geçeriz.</span></p>
+  </div>
 </template>
 
 <template id="tpl-strip">
@@ -428,8 +407,8 @@
   </div>
 </template>
 
-<script>window.AK={"lang": "tr", "t": {"svc.1": "Arıza ve acil destek", "svc.2": "Sigorta panoları", "svc.3": "Aydınlatma", "svc.4": "Prizler ve anahtarlar", "svc.5": "Kablolama ve bağlantılar", "svc.6": "Kontrol ve güvenlik", "svc.7": "Şarj istasyonu ve akıllı elektrik", "form.other": "Diğer", "form.name": "Adınız", "form.contact": "Telefon veya e-posta", "form.postcode": "Posta kodu", "form.city": "Şehir", "form.type": "İş türü", "form.sending": "Gönderiliyor…", "form.send": "Talebi gönder", "msg.intro": "Merhaba AlleKlussers, teklif almak istiyorum."}, "alt": {"nl": {"url": "/contact/", "text": "Deze website is ook in het Nederlands beschikbaar.", "btn": "Naar Nederlands"}, "en": {"url": "/en/contact/", "text": "This website is also available in English.", "btn": "Switch to English"}, "tr": {"url": "/tr/iletisim/", "text": "Bu web sitesi Türkçe olarak da mevcut.", "btn": "Türkçe'ye geç"}, "ar": {"url": "/ar/contact/", "text": "هذا الموقع متاح أيضاً باللغة العربية.", "btn": "الانتقال إلى العربية"}, "pl": {"url": "/pl/kontakt/", "text": "Ta strona jest dostępna również po polsku.", "btn": "Przejdź na polski"}, "de": {"url": "/de/kontakt/", "text": "Diese Website gibt es auch auf Deutsch.", "btn": "Auf Deutsch wechseln"}}};</script>
-<script src="/assets/site.js?v=6febd39cc2"></script>
+<script>window.AK={"lang": "tr", "t": {"svc.1": "Arıza ve acil destek", "svc.2": "Sigorta panoları", "svc.3": "Aydınlatma", "svc.4": "Prizler ve anahtarlar", "svc.5": "Kablolama ve bağlantılar", "svc.6": "Kontrol ve güvenlik", "svc.7": "Şarj istasyonu ve akıllı elektrik", "form.other": "Diğer"}, "alt": {"nl": {"url": "/contact/", "text": "Deze website is ook in het Nederlands beschikbaar.", "btn": "Naar Nederlands"}, "en": {"url": "/en/contact/", "text": "This website is also available in English.", "btn": "Switch to English"}, "tr": {"url": "/tr/iletisim/", "text": "Bu web sitesi Türkçe olarak da mevcut.", "btn": "Türkçe'ye geç"}, "ar": {"url": "/ar/contact/", "text": "هذا الموقع متاح أيضاً باللغة العربية.", "btn": "الانتقال إلى العربية"}, "pl": {"url": "/pl/kontakt/", "text": "Ta strona jest dostępna również po polsku.", "btn": "Przejdź na polski"}, "de": {"url": "/de/kontakt/", "text": "Diese Website gibt es auch auf Deutsch.", "btn": "Auf Deutsch wechseln"}}};</script>
+<script src="/assets/site.js?v=9904d36a1a"></script>
 <script src="/assets/track.js?v=0fe9bc08cc"></script>
 <script src="/assets/dok.js?v=8864a73474"></script>
 </body>

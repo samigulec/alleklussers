@@ -142,7 +142,7 @@
   <link rel="preload" as="image" href="/img/hero.webp" type="image/webp" media="(min-width: 801px)" fetchpriority="high" />
   <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
-  <link rel="stylesheet" href="/assets/site.css?v=f1c4c959a3" />
+  <link rel="stylesheet" href="/assets/site.css?v=ce60ef59de" />
 </head>
 <body>
 
@@ -378,33 +378,12 @@
 </template>
 
 <template id="tpl-qform">
-  <form class="qform" novalidate>
-    <div class="qform__row">
-      <div><label for="{p}-name" data-i18n="form.name">الاسم</label><input type="text" class="field" id="{p}-name" name="name" autocomplete="name" required /></div>
-      <div><label for="{p}-contact" data-i18n="form.contact">الهاتف أو البريد الإلكتروني</label><input type="text" class="field" id="{p}-contact" name="contact" autocomplete="tel" required /></div>
-    </div>
-    <div class="qform__row">
-      <div><label for="{p}-postcode" data-i18n="form.postcode">الرمز البريدي</label><input type="text" class="field" id="{p}-postcode" name="postcode" autocomplete="postal-code" placeholder="3011 AD" /></div>
-      <div><label for="{p}-city" data-i18n="form.city">المدينة</label><input type="text" class="field" id="{p}-city" name="city" autocomplete="address-level2" /></div>
-    </div>
-    <div class="qform__hp" aria-hidden="true"><label for="{p}-hp">Laat dit veld leeg</label><input type="text" id="{p}-hp" name="_honey" tabindex="-1" autocomplete="off" /></div>
-    <fieldset>
-      <legend data-i18n="form.type">نوع العمل</legend>
-      <div class="chips" data-chips></div>
-    </fieldset>
-    <div><label for="{p}-desc" data-i18n="form.desc">الوصف</label><textarea class="field" id="{p}-desc" name="desc" required placeholder="صفوا باختصار ما يلزم" data-i18n-attr="placeholder:form.descPh"></textarea></div>
-    <p class="qform__error" role="alert" data-error data-i18n="form.error">يرجى إدخال الاسم والهاتف أو البريد الإلكتروني ووصف قصير.</p>
-    <div class="qform__send">
-      <button type="submit" class="btn btn--amber" data-send="form"><span data-i18n="form.send" data-label>إرسال الطلب</span><svg class="arrow" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-      <button type="submit" class="btn btn--ghost" data-send="wa"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="form.sendWa">إرسال عبر واتساب</span></button>
-    </div>
-    <p class="qform__fail" role="alert" data-fail hidden data-i18n="form.fail">تعذّر الإرسال. أرسلوا رسالتكم عبر واتساب أو إلى alleklussers@gmail.com.</p>
-    <p class="qform__note" data-i18n="form.note">يصلنا طلبكم مباشرة. نرد خلال 24 ساعة.</p>
-    <div class="qform__done" role="status" data-done hidden>
-      <p class="qform__done-title" data-i18n="form.doneTitle">شكراً، تم إرسال طلبكم.</p>
-      <p data-i18n="form.doneText">سنتواصل معكم خلال 24 ساعة. مستعجلون؟ أرسلوا لنا رسالة واتساب.</p>
-    </div>
-  </form>
+  <div class="qform">
+    <div class="qform__kies"><p class="qform__kop" id="{p}-kop" data-i18n="h.q1">ما نوع العمل المطلوب؟</p><div class="chips" role="group" aria-labelledby="{p}-kop" data-chips></div></div>
+    <a class="btn btn--wa js-wa-offerte" href="https://wa.me/31685484000?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20AlleKlussers%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1.%20%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9%3A%20" data-i18n-attr="href:wa.href" data-cta="contact" target="_blank" rel="noopener noreferrer"><svg width="22" height="22" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="h.wa">أرسلوا رسالة واتساب</span></a>
+    <p class="qform__uitleg" data-i18n="h.waUitleg">تُفتح رسالتكم جاهزة في واتساب. يمكنكم إرفاق صورة للوحة الكهرباء أو للعمل المطلوب.</p>
+    <p class="qform__zeker"><span data-i18n="h.sure1">دون أي التزام — لا يترتب عليكم أي تعهد.</span> <span data-i18n="h.sure2">سنتواصل معكم خلال 24 ساعة.</span></p>
+  </div>
 </template>
 
 <template id="tpl-strip">
@@ -429,8 +408,8 @@
   </div>
 </template>
 
-<script>window.AK={"lang": "ar", "t": {"svc.1": "الأعطال والطوارئ", "svc.2": "لوحات التوزيع", "svc.3": "الإضاءة", "svc.4": "المقابس والمفاتيح", "svc.5": "التمديدات والتوصيلات", "svc.6": "الفحص والسلامة", "svc.7": "شواحن السيارات والكهرباء الذكية", "form.other": "أخرى", "form.name": "الاسم", "form.contact": "الهاتف أو البريد الإلكتروني", "form.postcode": "الرمز البريدي", "form.city": "المدينة", "form.type": "نوع العمل", "form.sending": "جارٍ الإرسال…", "form.send": "إرسال الطلب", "msg.intro": "مرحباً AlleKlussers، أود طلب عرض سعر."}, "alt": {"nl": {"url": "/contact/", "text": "Deze website is ook in het Nederlands beschikbaar.", "btn": "Naar Nederlands"}, "en": {"url": "/en/contact/", "text": "This website is also available in English.", "btn": "Switch to English"}, "tr": {"url": "/tr/iletisim/", "text": "Bu web sitesi Türkçe olarak da mevcut.", "btn": "Türkçe'ye geç"}, "ar": {"url": "/ar/contact/", "text": "هذا الموقع متاح أيضاً باللغة العربية.", "btn": "الانتقال إلى العربية"}, "pl": {"url": "/pl/kontakt/", "text": "Ta strona jest dostępna również po polsku.", "btn": "Przejdź na polski"}, "de": {"url": "/de/kontakt/", "text": "Diese Website gibt es auch auf Deutsch.", "btn": "Auf Deutsch wechseln"}}};</script>
-<script src="/assets/site.js?v=6febd39cc2"></script>
+<script>window.AK={"lang": "ar", "t": {"svc.1": "الأعطال والطوارئ", "svc.2": "لوحات التوزيع", "svc.3": "الإضاءة", "svc.4": "المقابس والمفاتيح", "svc.5": "التمديدات والتوصيلات", "svc.6": "الفحص والسلامة", "svc.7": "شواحن السيارات والكهرباء الذكية", "form.other": "أخرى"}, "alt": {"nl": {"url": "/contact/", "text": "Deze website is ook in het Nederlands beschikbaar.", "btn": "Naar Nederlands"}, "en": {"url": "/en/contact/", "text": "This website is also available in English.", "btn": "Switch to English"}, "tr": {"url": "/tr/iletisim/", "text": "Bu web sitesi Türkçe olarak da mevcut.", "btn": "Türkçe'ye geç"}, "ar": {"url": "/ar/contact/", "text": "هذا الموقع متاح أيضاً باللغة العربية.", "btn": "الانتقال إلى العربية"}, "pl": {"url": "/pl/kontakt/", "text": "Ta strona jest dostępna również po polsku.", "btn": "Przejdź na polski"}, "de": {"url": "/de/kontakt/", "text": "Diese Website gibt es auch auf Deutsch.", "btn": "Auf Deutsch wechseln"}}};</script>
+<script src="/assets/site.js?v=9904d36a1a"></script>
 <script src="/assets/track.js?v=0fe9bc08cc"></script>
 <script src="/assets/dok.js?v=8864a73474"></script>
 </body>
