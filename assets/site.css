@@ -805,6 +805,7 @@ main .btn { min-height: 52px; }
 .qform .chip { min-height: 54px; padding: 6px 14px; border: 2px solid var(--rand); border-radius: 12px; background: #fff; color: var(--ink); text-align: start; line-height: 1.25; }
 .qform .chip:hover { border-color: #8d887b; }
 .qform .chip[aria-pressed='true'] { border-color: var(--ink); background: var(--amber-soft); box-shadow: 0 4px 14px rgba(14,14,16,.08); }
+@media (max-width: 350px) { .qform .chips { grid-template-columns: minmax(0, 1fr); gap: 8px; } .qform .chip { min-height: 48px; } }
 .qform .btn--wa { background: #12633b; color: #fff; }
 .qform .btn--wa:hover { background: #0e502f; color: #fff; box-shadow: 0 8px 22px rgba(18,99,59,.28); }
 .qform__bericht { background: #e2f4e8; color: #14321f; }
