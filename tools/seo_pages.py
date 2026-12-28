@@ -176,6 +176,30 @@ class Site:
         return re.sub(r'href="(/[a-z0-9-]*/?)(#[^"]*)?"', fix, s)
 
 
+# Photo beside the title (decorative, alt=""): real project photos where they fit the subject
+HERO_FOTO = {"kast": ("hero-v2-m", 960, 720), "werk": ("werk-v2-800", 800, 600), "man": ("overons-v2-800", 800, 600),
+             "bad": ("projects/badkamer-1-800", 800, 600), "lamp": ("projects/eettafel-1-800", 800, 600)}
+FOTO_PER_PAGINA = {
+    "elektra-badkamer-rotterdam": "bad", "lampen-ophangen-rotterdam": "lamp", "elektricien-verhuurders-vve-rotterdam": "man",
+    **{s: "werk" for s in ("stopcontact-plaatsen-rotterdam", "perilex-aansluiten-rotterdam", "inductiekookplaat-aansluiten-rotterdam",
+                           "vrije-groep-stekkerbatterij-rotterdam", "bedrading-vervangen-rotterdam", "infraroodpanelen-aansluiten-rotterdam",
+                           "warmtepomp-aansluiten-rotterdam", "laadpaal-installeren-rotterdam", "buitenverlichting-tuinstopcontact-rotterdam")},
+}
+
+
+def hero_foto(p):
+    if p.get("notfound") or p.get("nl_slug") == "privacy":
+        return ""
+    naam, b, h = HERO_FOTO[FOTO_PER_PAGINA.get(p["nl_slug"], "man" if p.get("city") else "kast")]
+    return (f'\n      <div class="kopfoto"><img src="/img/{naam}.webp" width="{b}" height="{h}" alt="" fetchpriority="high" /></div>')
+
+
+def titel_klasse(h1):
+    """One word of 16 letters or more (Aardlekschakelaar) does not fit a phone at full title size."""
+    woorden = re.split(r"[\s-]+", html.unescape(strip_tags(h1)))
+    return "h-page h-page--lang" if max(map(len, woorden)) >= 16 else "h-page"
+
+
 def tiles(site, exclude=None):
     items = []
     for p in site.pages:
@@ -355,6 +379,63 @@ def lang_menu(p, site):
             f'<div class="lang__menu">' + "".join(rows) + "</div></details>")
 
 
+# Eigen werk op de dienstpagina: foto, plaats, wat er gedaan is. Alleen echte klussen, op de pagina waar de klus bij hoort,
+# en niet meer beweren dan de eigenaar heeft gezegd. (bestand, breedte, hoogte, aantal koppen van onderen, teksten)
+# teksten per taal: (plaatsregel, kop, zin, alt)
+WERKFOTO = {
+    "storing-elektra-rotterdam": ("projects/storing-groepenkast-660", 660, 495, 4, {
+        "nl": ("Uit ons werk · Rotterdam Centrum", "Storing in de groepenkast verholpen",
+               "Onze elektricien heeft de oorzaak gevonden en het probleem opgelost.",
+               "Open kast met ABB-groepenkast en genummerde groepen"),
+        "en": ("From our work · Rotterdam city centre", "Fault in the fuse box fixed",
+               "Our electrician found the cause and solved the problem.",
+               "Open cabinet with ABB fuse box and numbered circuits"),
+        "de": ("Aus unserer Arbeit · Rotterdam Zentrum", "Störung im Sicherungskasten behoben",
+               "Unser Elektriker hat die Ursache gefunden und das Problem gelöst.",
+               "Offener Schrank mit ABB-Sicherungskasten und nummerierten Stromkreisen"),
+        "tr": ("Yaptığımız işlerden · Rotterdam merkez", "Sigorta panosundaki arıza giderildi",
+               "Elektrikçimiz nedenini buldu ve sorunu çözdü.",
+               "Açık dolapta numaralı hatları olan ABB sigorta panosu"),
+        "pl": ("Z naszych prac · centrum Rotterdamu", "Usunięta awaria w rozdzielnicy",
+               "Nasz elektryk znalazł przyczynę i rozwiązał problem.",
+               "Otwarta szafka z rozdzielnicą ABB i ponumerowanymi obwodami"),
+        "ar": ("من أعمالنا · وسط روتردام", "إصلاح عطل في لوحة التوزيع",
+               "وجد الكهربائي لدينا السبب وحلّ المشكلة.",
+               "خزانة مفتوحة فيها لوحة توزيع ABB بدوائر مرقّمة")}),
+    "lampen-ophangen-rotterdam": ("projects/plafondlamp-kamer-660", 660, 495, 4, {
+        "nl": ("Uit ons werk · Rotterdam Centrum", "Plafondlamp opgehangen",
+               "Deze plafondlamp met drie glazen kappen hebben wij opgehangen en aangesloten.",
+               "Brandende plafondlamp met drie glazen kappen in een kamer"),
+        "en": ("From our work · Rotterdam city centre", "Ceiling light hung",
+               "We hung and connected this ceiling light with three glass shades.",
+               "Lit ceiling light with three glass shades in a room"),
+        "de": ("Aus unserer Arbeit · Rotterdam Zentrum", "Deckenleuchte montiert",
+               "Diese Deckenleuchte mit drei Glasschirmen haben wir montiert und angeschlossen.",
+               "Leuchtende Deckenlampe mit drei Glasschirmen in einem Zimmer"),
+        "tr": ("Yaptığımız işlerden · Rotterdam merkez", "Tavan lambası takıldı",
+               "Üç cam başlıklı bu tavan lambasını taktık ve bağladık.",
+               "Odada yanan, üç cam başlıklı tavan lambası"),
+        "pl": ("Z naszych prac · centrum Rotterdamu", "Zawieszona lampa sufitowa",
+               "Tę lampę sufitową z trzema szklanymi kloszami zawiesiliśmy i podłączyliśmy.",
+               "Świecąca lampa sufitowa z trzema szklanymi kloszami w pokoju"),
+        "ar": ("من أعمالنا · وسط روتردام", "تعليق مصباح سقف",
+               "علّقنا هذا المصباح السقفي بأغطيته الزجاجية الثلاثة ووصلناه.",
+               "مصباح سقف مضاء بثلاثة أغطية زجاجية في غرفة")}),
+}
+
+
+def werkfoto(p, lang, body):
+    """Zet het blok vóór een vaste kop, van onderen geteld: in alle talen dezelfde plek."""
+    if p["nl_slug"] not in WERKFOTO:
+        return body
+    naam, b, h, plek, tekst = WERKFOTO[p["nl_slug"]]
+    waar, kop, zin, alt = (html.escape(x) for x in tekst[lang])
+    fig = (f'<figure class="werkfoto{" werkfoto--staand" if h > b else ""}"><img src="/img/{naam}.webp" width="{b}" height="{h}" loading="lazy" alt="{alt}" />'
+           f'<figcaption><span class="werkfoto__waar">{waar}</span><strong class="werkfoto__kop">{kop}</strong><span class="werkfoto__zin">{zin}</span></figcaption></figure>\n\n')
+    delen = re.split(r"(?=<h2)", body)
+    return "".join(delen[:-plek]) + fig + "".join(delen[-plek:])
+
+
 def page(p, sprite_svg, site=None):
     site = site or SITES["nl"]
     p = dict(p)
@@ -364,6 +445,7 @@ def page(p, sprite_svg, site=None):
     url = f"{BASE}{site.page_url(p)}"
     wa = html.escape(wa_link(p))
     body = site.resolve(p["body"].format(check=CHECK, tiles=tiles(site), areas=areas(site)))
+    body = werkfoto(p, lang, body)
     faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in p["faq"])
 
     home = site.core("home")
@@ -400,9 +482,25 @@ def page(p, sprite_svg, site=None):
   </section>"""
 
     hint = "" if p.get("plain") else f'      <p class="seo-hint">{t("lp.hint")}</p>\n'
+    foto = hero_foto(p)
+    punten = f"""<li>{icon("i-tag", 24)}{t("lp.b1")}</li>
+          <li>{icon("i-clock", 24)}{t("trust.reply24")}</li>
+          <li>{icon("i-shield", 24)}{t("lp.b3")}</li>"""
+    # The three promises: on a white card over the dark title block, as on the homepage; pages without a photo keep them in the side card
+    plus = f"""
+  <div class="wrap pluspunten">
+    <ul>
+          {punten}
+    </ul>
+  </div>
+""" if foto else ""
+    plus_kaart = "" if foto else f"""        <ul>
+          {punten}
+        </ul>
+"""
     faq_section = "" if not p["faq"] else f"""
   <section class="section section--sand">
-    <div class="wrap prose">
+    <div class="wrap prose vragenblok">
       <h2>{t("lp.faq")}</h2>
       <div class="faq">{faq}</div>
     </div>
@@ -529,18 +627,20 @@ def page(p, sprite_svg, site=None):
 
 <main id="main" tabindex="-1">
 
-  <div class="page-head on-dark">
+  <div class="page-head on-dark{" page-head--foto" if foto else ""}">
     <div class="wrap">
-      <nav class="crumbs" aria-label="{t("lp.crumbs")}">{crumbs}</nav>
-      <p class="eyebrow eyebrow--dash" style="margin-top: 28px">{p["eyebrow"]}</p>
-      <h1 class="h-page">{p["h1"]}</h1>
+      <nav class="crumbs" aria-label="{t("lp.crumbs")}">{crumbs}</nav>{foto}
+      <div class="page-head__tekst">
+      <p class="eyebrow eyebrow--dash">{p["eyebrow"]}</p>
+      <h1 class="{titel_klasse(p["h1"])}">{p["h1"]}</h1>
       <p class="lede">{p["lede"]}</p>
       <div class="seo-actions">
         {hero_actions}
       </div>
-{hint}    </div>
+{hint}      </div>
+    </div>
   </div>
-
+{plus}
   <section class="section">
     <div class="wrap seo-body">
       <div class="prose">
@@ -552,12 +652,7 @@ def page(p, sprite_svg, site=None):
         <a class="btn btn--amber btn--block" href="tel:{PHONE_TEL}" data-cta="card">{icon("i-bel")}{bel}</a>
         <a class="btn btn--ghost btn--block" href="{wa}" data-cta="card" target="_blank" rel="noopener noreferrer">{icon("i-wa")}{t("lp.waUs")}</a>
         <a class="btn btn--ghost btn--block" href="mailto:{EMAIL}" data-cta="card">{icon("i-mail")}{EMAIL}</a>
-        <ul>
-          <li>{icon("i-tag")}{t("lp.b1")}</li>
-          <li>{icon("i-clock")}{t("trust.reply24")}</li>
-          <li>{icon("i-shield")}{t("lp.b3")}</li>
-        </ul>
-      </aside>
+{plus_kaart}      </aside>
     </div>
   </section>
 {reviews_section(p, site)}{form_section}

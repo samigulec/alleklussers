@@ -12,6 +12,11 @@
   <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
   <link rel="stylesheet" href="/assets/site.css?v=002a6c5154" />
+  <script>
+    // Same test as offerLanguage() in assets/site.js: keep room for its bar, so the page does not jump.
+    (function(d){var w=null;try{w=localStorage.getItem('ak_lang');if(sessionStorage.getItem('ak_offer')==='1')return}catch(e){}
+    w=w||(navigator.language||'').slice(0,2).toLowerCase();if(w!==d.lang&&/^(nl|en|tr|ar|pl|de)$/.test(w))d.classList.add('heeft-taalbalk')})(document.documentElement);
+  </script>
 </head>
 <body>
 
