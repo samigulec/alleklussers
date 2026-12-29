@@ -441,12 +441,13 @@ def lang_menu(p, site):
             f'<div class="lang__menu">' + "".join(rows) + "</div></details>")
 
 
-# Beeld op de dienstpagina. Zelf gemaakt (3D), dus geen eigen klus: het bijschrift zegt "Voorbeeld" en noemt nooit een plaats of klant.
+# Beeld op de dienstpagina. Gemaakt met AI, dus geen eigen klus: het bijschrift zegt dat erbij en noemt nooit een plaats of klant.
+# Het woord AI moet zichtbaar bij het beeld blijven staan (AI-verordening art. 50 lid 4, geldt sinds 2 augustus 2026).
 # Geen foto's uit het huis van een klant (eigenaar, 28 december 2026).
 # (bestand zonder maat, breedte van de grote versie, kop van onderen geteld, na de eerste alinea van dat stuk of vóór de kop, {taal: (kop, zin, alt)})
-VOORBEELD = {"nl": "Voorbeeld", "en": "Example", "de": "Beispiel", "tr": "Örnek", "pl": "Przykład", "ar": "مثال"}
+VOORBEELD = {"nl": "Voorbeeld, gemaakt met AI", "en": "Example, made with AI", "de": "Beispiel, mit KI erstellt", "tr": "Örnek, yapay zekâ ile yapıldı", "pl": "Przykład, wykonany z pomocą AI", "ar": "مثال، صُنع بالذكاء الاصطناعي"}
 BEELD = {
-    "storing-elektra-rotterdam": ("voorbeeld-groepenkast", 980, 4, True, {
+    "storing-elektra-rotterdam": ("voorbeeld-meterkast", 1320, 4, True, {
         "nl": ("Eén schakelaar staat omlaag", "Hier is groep 2 uitgevallen. De rest van het huis heeft nog stroom.",
                "Voorbeeld van een groepenkast: de schakelaar van groep 2 staat omlaag, de andere staan omhoog"),
         "en": ("One switch is down", "Here circuit 2 has tripped. The rest of the house still has power.",
