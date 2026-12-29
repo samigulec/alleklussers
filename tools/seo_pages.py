@@ -460,7 +460,7 @@ BEELD = {
                "Przykładowa rozdzielnica: wyłącznik obwodu 2 jest w dole, pozostałe są w górze"),
         "ar": ("مفتاح واحد إلى الأسفل", "هنا انقطعت الدائرة 2، وما زالت الكهرباء تعمل في بقية المنزل.",
                "مثال على لوحة توزيع: مفتاح الدائرة 2 إلى الأسفل وبقية المفاتيح إلى الأعلى")}),
-    "lampen-ophangen-rotterdam": ("voorbeeld-plafondlamp", 1320, 4, False, {
+    "lampen-ophangen-rotterdam": ("voorbeeld-lamp", 1320, 4, False, {
         "nl": ("Strak tegen het plafond", "De kap sluit netjes aan en u ziet geen losse draden.",
                "Voorbeeld van een messing plafondlamp met drie matglazen bollen in een woonkamer"),
         "en": ("Flush against the ceiling", "The cover fits neatly and you see no loose wires.",
