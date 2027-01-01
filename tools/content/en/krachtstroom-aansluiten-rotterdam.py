@@ -66,7 +66,7 @@ PAGE = {
 </ol>
 <p>Everything to the NEN 1010 standard, by insured professionals. We advise against installing three-phase power yourself: with 400 volts between the phases, a mistake is much more dangerous than with an ordinary socket.</p>
 
-<div class="note-box"><p><strong>Sources (in Dutch):</strong> Selectra on <a href="https://selectra.nl/energie/energiemeter/krachtstroom" target="_blank" rel="noopener noreferrer">three-phase power: what it is and when you need it</a> (with information from grid operator Enexis), Elektramat knowledge base on <a href="https://www.elektramat.nl/kennisbank/aanpassen-groepenkast" target="_blank" rel="noopener noreferrer">adapting the fuse box</a>.</p></div>
+<div class="note-box"><p><strong>Sources (in Dutch):</strong> Selectra on <a href="https://selectra.nl/energie/energiemeter/krachtstroom" target="_blank" rel="noopener noreferrer">three-phase power: what it is and when you need it</a> (with information from grid operator Enexis), Elektramat knowledge base on <a href="https://www.elektramat.nl/kennisbank/aanpassen-groepenkast/" target="_blank" rel="noopener noreferrer">adapting the fuse box</a>.</p></div>
 """,
     "faq": [
         ("What is the difference between three-phase power and a three-phase connection?",

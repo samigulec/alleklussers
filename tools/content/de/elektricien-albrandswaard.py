@@ -35,7 +35,7 @@ PAGE = {
 <ul class="checks">
   <li>{check}<span><strong>Eigener Grund.</strong> Mit Einfahrt, Carport oder Garage können Sie eine eigene Wallbox setzen und an Ihren Zählerschrank anschließen lassen. Wir machen das an einem eigenen Stromkreis und prüfen zuerst, ob Ihr Anschluss das schafft.</span></li>
   <li>{check}<span><strong>Kein Kabelkanal über den Gehweg.</strong> Laden mit einem Kabel durch einen Kabelkanal über den Gehweg erlaubt die Gemeinde nicht.</span></li>
-  <li>{check}<span><strong>Öffentliche Ladesäulen.</strong> Selbst beantragen geht nicht mehr. Die Gemeinde stellt neue Säulen nach Prognosen und der Nutzung der vorhandenen auf; laut Planung der Gemeinde beginnt die Umsetzung der neuen regionalen Konzession ab Oktober 2026.</span></li>
+  <li>{check}<span><strong>Öffentliche Ladesäulen.</strong> Selbst beantragen geht nicht mehr. Die Gemeinde stellt neue Säulen nach Prognosen und der Nutzung der vorhandenen auf; laut Planung der Gemeinde läuft die Umsetzung der neuen regionalen Konzession seit Oktober 2026.</span></li>
   <li>{check}<span><strong>Tiefgarage einer VvE?</strong> Dann regelt die Eigentümergemeinschaft (VvE) die Ladelösung. Für unabhängige Beratung kann eine VvE bei RVO eine Förderung beantragen.</span></li>
 </ul>
 <div class="note-box"><p><strong>Quelle (auf Niederländisch):</strong> <a href="https://www.albrandswaard.nl/direct-regelen/wonen-leefomgeving-verbouwen/parkeren/laadpalen-elektrische-autos/" target="_blank" rel="noopener noreferrer">Ladesäulen für Elektroautos</a>, Gemeinde Albrandswaard.</p></div>

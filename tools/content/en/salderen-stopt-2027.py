@@ -18,7 +18,7 @@ PAGE = {
   <li>{check}<span><strong>Feed-in charges remain possible.</strong> Suppliers may only charge costs they actually incur to process the power fed back. The Dutch regulator ACM supervises this.</span></li>
   <li>{check}<span><strong>Solar panels still pay off.</strong> According to the Dutch government, solar panels last 25 years on average and pay for themselves well within that time, even after the end of net metering.</span></li>
 </ul>
-<div class="note-box"><p><strong>Source (in Dutch):</strong> Dutch government (Rijksoverheid), <a href="https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Net metering scheme ends in 2027</a>.</p></div>
+<div class="note-box"><p><strong>Source (in Dutch):</strong> Dutch government (Rijksoverheid), <a href="https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/energie-thuis/wat-levert-de-stroom-van-mijn-zonnepanelen-op" target="_blank" rel="noopener noreferrer">What does the electricity from my solar panels earn?</a>.</p></div>
 
 <h2>Using it yourself <em>matters more.</em></h2>
 <p>According to Milieu Centraal, power from your own panels is about four times cheaper than power you buy. Households with solar panels use on average about 30 percent of their solar power themselves, mainly through appliances that are always on. The more you use yourself, the less you buy.</p>

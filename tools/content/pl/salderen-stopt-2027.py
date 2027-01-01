@@ -18,7 +18,7 @@ PAGE = {
   <li>{check}<span><strong>Opłaty za oddawanie są nadal możliwe.</strong> Dostawcy mogą naliczać tylko koszty, które naprawdę ponoszą na obsługę oddanego prądu. Nadzoruje to holenderski regulator ACM.</span></li>
   <li>{check}<span><strong>Panele nadal się opłacają.</strong> Według holenderskiego rządu panele działają średnio 25 lat i zwracają się na długo przed tym czasem, także po końcu salderowania.</span></li>
 </ul>
-<div class="note-box"><p><strong>Źródło (po niderlandzku):</strong> rząd Holandii (Rijksoverheid), <a href="https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Salderowanie kończy się w 2027</a>.</p></div>
+<div class="note-box"><p><strong>Źródło (po niderlandzku):</strong> rząd Holandii (Rijksoverheid), <a href="https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/energie-thuis/wat-levert-de-stroom-van-mijn-zonnepanelen-op" target="_blank" rel="noopener noreferrer">Ile daje prąd z moich paneli słonecznych?</a>.</p></div>
 
 <h2>Własne zużycie <em>staje się ważniejsze.</em></h2>
 <p>Według Milieu Centraal prąd z własnych paneli jest około cztery razy tańszy niż kupowany. Gospodarstwa z panelami zużywają średnio około 30 procent swojej energii słonecznej same, głównie przez urządzenia, które działają cały czas. Im więcej zużywasz sam, tym mniej kupujesz.</p>

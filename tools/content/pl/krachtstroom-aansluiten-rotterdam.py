@@ -66,7 +66,7 @@ PAGE = {
 </ol>
 <p>Wszystko zgodnie z NEN 1010, przez ubezpieczonych fachowców. Odradzamy samodzielne kładzenie siły: przy 400 V między fazami błąd jest dużo groźniejszy niż przy zwykłym gniazdku.</p>
 
-<div class="note-box"><p><strong>Źródła (po niderlandzku):</strong> Selectra o <a href="https://selectra.nl/energie/energiemeter/krachtstroom" target="_blank" rel="noopener noreferrer">sile: czym jest i kiedy jej potrzebujesz</a> (z informacjami operatora sieci Enexis), baza wiedzy Elektramat o <a href="https://www.elektramat.nl/kennisbank/aanpassen-groepenkast" target="_blank" rel="noopener noreferrer">przeróbce rozdzielnicy</a>.</p></div>
+<div class="note-box"><p><strong>Źródła (po niderlandzku):</strong> Selectra o <a href="https://selectra.nl/energie/energiemeter/krachtstroom" target="_blank" rel="noopener noreferrer">sile: czym jest i kiedy jej potrzebujesz</a> (z informacjami operatora sieci Enexis), baza wiedzy Elektramat o <a href="https://www.elektramat.nl/kennisbank/aanpassen-groepenkast/" target="_blank" rel="noopener noreferrer">przeróbce rozdzielnicy</a>.</p></div>
 """,
     "faq": [
         ("Czym różni się siła od przyłącza trójfazowego?",

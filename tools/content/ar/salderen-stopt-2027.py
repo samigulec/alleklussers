@@ -18,7 +18,7 @@ PAGE = {
   <li>{check}<span><strong>رسوم الإعادة تبقى ممكنة.</strong> لا يجوز للمورّدين أن يحتسبوا إلا التكاليف التي يتحملونها فعلاً لمعالجة الكهرباء المعادة. وتشرف على ذلك الهيئة الرقابية الهولندية ACM.</span></li>
   <li>{check}<span><strong>الألواح الشمسية تبقى مجدية.</strong> حسب الحكومة الهولندية تعيش الألواح الشمسية 25 سنة في المتوسط وتسترد تكلفتها قبل ذلك بكثير، حتى بعد انتهاء المقاصّة.</span></li>
 </ul>
-<div class="note-box"><p><strong>المصدر (بالهولندية):</strong> الحكومة الهولندية (Rijksoverheid)، <a href="https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">نظام المقاصّة ينتهي في 2027</a>.</p></div>
+<div class="note-box"><p><strong>المصدر (بالهولندية):</strong> الحكومة الهولندية (Rijksoverheid)، <a href="https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/energie-thuis/wat-levert-de-stroom-van-mijn-zonnepanelen-op" target="_blank" rel="noopener noreferrer">ما عائد كهرباء ألواحي الشمسية؟</a>.</p></div>
 
 <h2>الاستهلاك الذاتي <em>أصبح أهم.</em></h2>
 <p>حسب Milieu Centraal، الكهرباء من ألواحكم أرخص بنحو أربع مرات من الكهرباء التي تشترونها. والأسر التي لديها ألواح شمسية تستهلك في المتوسط نحو 30 في المئة من طاقتها الشمسية بنفسها، أساساً عبر الأجهزة التي تعمل دائماً. وكلما استهلكتم أكثر بأنفسكم، اشتريتم أقل.</p>

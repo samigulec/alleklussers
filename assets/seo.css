@@ -36,6 +36,7 @@
 .prose h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; letter-spacing: -0.01em; margin-top: 56px; }
 .prose h2:first-child { margin-top: 0; }
 .prose h2 em { font-style: italic; color: var(--amber-ink); }
+html[lang='ar'] .prose h2 em { font-style: normal; }
 .prose h3 { font-size: 18px; font-weight: 800; margin-top: 28px; }
 .prose p { font-size: 17px; line-height: 1.75; color: var(--text-2); }
 .prose a { color: var(--amber-ink); font-weight: 700; }

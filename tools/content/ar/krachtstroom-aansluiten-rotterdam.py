@@ -66,7 +66,7 @@ PAGE = {
 </ol>
 <p>كل ذلك وفق معيار NEN 1010، على يد فنيين مؤمَّنين. لا ننصح بتمديد التيار ثلاثي الطور بأنفسكم: مع 400 فولت بين الأطوار يكون الخطأ أخطر بكثير من المقبس العادي.</p>
 
-<div class="note-box"><p><strong>المصادر (بالهولندية):</strong> Selectra حول <a href="https://selectra.nl/energie/energiemeter/krachtstroom" target="_blank" rel="noopener noreferrer">التيار ثلاثي الطور: ما هو ومتى تحتاجونه</a> (بمعلومات من مشغّل الشبكة Enexis)، وقاعدة معرفة Elektramat حول <a href="https://www.elektramat.nl/kennisbank/aanpassen-groepenkast" target="_blank" rel="noopener noreferrer">تعديل لوحة التوزيع</a>.</p></div>
+<div class="note-box"><p><strong>المصادر (بالهولندية):</strong> Selectra حول <a href="https://selectra.nl/energie/energiemeter/krachtstroom" target="_blank" rel="noopener noreferrer">التيار ثلاثي الطور: ما هو ومتى تحتاجونه</a> (بمعلومات من مشغّل الشبكة Enexis)، وقاعدة معرفة Elektramat حول <a href="https://www.elektramat.nl/kennisbank/aanpassen-groepenkast/" target="_blank" rel="noopener noreferrer">تعديل لوحة التوزيع</a>.</p></div>
 """,
     "faq": [
         ("ما الفرق بين التيار ثلاثي الطور والتوصيل ثلاثي الطور؟",

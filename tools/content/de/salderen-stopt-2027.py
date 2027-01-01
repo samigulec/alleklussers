@@ -18,7 +18,7 @@ PAGE = {
   <li>{check}<span><strong>Einspeisekosten bleiben möglich.</strong> Versorger dürfen nur Kosten berechnen, die ihnen für die Verarbeitung des eingespeisten Stroms wirklich entstehen. Die niederländische Aufsichtsbehörde ACM wacht darüber.</span></li>
   <li>{check}<span><strong>Solaranlagen lohnen sich weiter.</strong> Laut der niederländischen Regierung halten Solarmodule im Schnitt 25 Jahre und amortisieren sich deutlich innerhalb dieser Zeit, auch nach dem Ende der Saldierung.</span></li>
 </ul>
-<div class="note-box"><p><strong>Quelle (auf Niederländisch):</strong> Niederländische Regierung (Rijksoverheid), <a href="https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Saldierungsregelung endet 2027</a>.</p></div>
+<div class="note-box"><p><strong>Quelle (auf Niederländisch):</strong> Niederländische Regierung (Rijksoverheid), <a href="https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/energie-thuis/wat-levert-de-stroom-van-mijn-zonnepanelen-op" target="_blank" rel="noopener noreferrer">Was bringt der Strom meiner Solarmodule ein?</a>.</p></div>
 
 <h2>Selbst nutzen <em>wird wichtiger.</em></h2>
 <p>Laut Milieu Centraal ist Strom aus den eigenen Modulen etwa viermal günstiger als zugekaufter Strom. Haushalte mit Solaranlage nutzen im Schnitt etwa 30 Prozent ihres Solarstroms selbst, vor allem über Geräte, die immer laufen. Wer mehr selbst nutzt, kauft weniger zu.</p>

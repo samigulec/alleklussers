@@ -35,7 +35,7 @@ PAGE = {
 <ul class="checks">
   <li>{check}<span><strong>Własny teren.</strong> Z podjazdem, wiatą albo garażem możesz zamontować własną ładowarkę i podłączyć ją do skrzynki. Robimy to na własnym obwodzie i najpierw sprawdzamy, czy przyłącze da radę.</span></li>
   <li>{check}<span><strong>Żadnego korytka przez chodnik.</strong> Gmina nie pozwala ładować kablem przez korytko na chodniku.</span></li>
-  <li>{check}<span><strong>Publiczne ładowarki.</strong> Samemu wnioskować już się nie da. Gmina stawia nowe ładowarki na podstawie prognoz i wykorzystania istniejących; według planu gminy nowa regionalna koncesja ma być wdrażana od października 2026.</span></li>
+  <li>{check}<span><strong>Publiczne ładowarki.</strong> Samemu wnioskować już się nie da. Gmina stawia nowe ładowarki na podstawie prognoz i wykorzystania istniejących; według planu gminy nowa regionalna koncesja jest wdrażana od października 2026.</span></li>
   <li>{check}<span><strong>Garaż VvE?</strong> Wtedy rozwiązanie ładowania organizuje wspólnota (VvE). Na niezależne doradztwo VvE może wnioskować o dotację w RVO.</span></li>
 </ul>
 <div class="note-box"><p><strong>Źródło (po niderlandzku):</strong> <a href="https://www.albrandswaard.nl/direct-regelen/wonen-leefomgeving-verbouwen/parkeren/laadpalen-elektrische-autos/" target="_blank" rel="noopener noreferrer">Ładowarki dla aut elektrycznych</a>, gmina Albrandswaard.</p></div>

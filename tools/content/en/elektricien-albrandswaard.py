@@ -35,7 +35,7 @@ PAGE = {
 <ul class="checks">
   <li>{check}<span><strong>Your own property.</strong> With a driveway, carport or garage you can have your own charger installed and connected to your meter cupboard. We do that on its own circuit and first check whether your connection can handle it.</span></li>
   <li>{check}<span><strong>No cable channel across the pavement.</strong> The municipality does not allow charging with a cable through a cable channel across the pavement.</span></li>
-  <li>{check}<span><strong>Public chargers.</strong> You can no longer apply yourself. The municipality places new chargers based on forecasts and the use of the existing ones; according to the municipality's planning, the new regional concession will be implemented from October 2026.</span></li>
+  <li>{check}<span><strong>Public chargers.</strong> You can no longer apply yourself. The municipality places new chargers based on forecasts and the use of the existing ones; according to the municipality's planning, work under the new regional concession started in October 2026.</span></li>
   <li>{check}<span><strong>A VvE car park?</strong> Then the owners' association (VvE) arranges the charging solution. For independent advice a VvE can apply for a subsidy from RVO.</span></li>
 </ul>
 <div class="note-box"><p><strong>Source (in Dutch):</strong> <a href="https://www.albrandswaard.nl/direct-regelen/wonen-leefomgeving-verbouwen/parkeren/laadpalen-elektrische-autos/" target="_blank" rel="noopener noreferrer">Chargers for electric cars</a>, municipality of Albrandswaard.</p></div>

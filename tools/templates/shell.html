@@ -7,8 +7,6 @@
 
   <meta name="theme-color" content="#0c0c0d" />
   <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/"}},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
-  <link rel="preload" as="image" href="/img/hero-800.webp" type="image/webp" media="(max-width: 800px)" fetchpriority="high" />
-  <link rel="preload" as="image" href="/img/hero.webp" type="image/webp" media="(min-width: 801px)" fetchpriority="high" />
   <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
   <link rel="stylesheet" href="/assets/site.css?v=002a6c5154" />
@@ -85,7 +83,7 @@
 <!-- ===================== HEADER ===================== -->
 <header class="header" id="header">
   <div class="wrap">
-    <a class="brand" href="{{url:home}}" aria-label="AlleKlussers — Home">
+    <a class="brand" href="{{url:home}}" aria-label="AlleKlussers — Home" data-i18n-attr="aria-label:nav.brand">
       <img src="/img/logo-dark.png" alt="AlleKlussers" width="360" height="90" />
     </a>
 
@@ -203,7 +201,7 @@
 </nav>
 
 <!-- Lightbox -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto's" hidden>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto's" data-i18n-attr="aria-label:nav.photos" hidden>
   <button type="button" class="lightbox__btn lightbox__close" data-lb="close" data-i18n-attr="aria-label:nav.close" aria-label="Sluiten"><svg width="22" height="22" aria-hidden="true"><use href="#i-x"/></svg></button>
   <button type="button" class="lightbox__btn lightbox__prev" data-lb="prev" data-i18n-attr="aria-label:nav.prev" aria-label="Vorige"><svg width="22" height="22" aria-hidden="true"><use href="#i-left"/></svg></button>
   <figure>

@@ -2952,12 +2952,12 @@
     "de": "In welchen Orten arbeiten Sie?"
   },
   "h.faq.a2": {
-    "nl": "In heel Rotterdam, ook Rotterdam-Zuid, Prins Alexander en Hoogvliet, en in Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel en Albrandswaard.",
-    "en": "Across all of Rotterdam, including Rotterdam-Zuid, Prins Alexander and Hoogvliet, as well as Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel and Albrandswaard.",
-    "tr": "Rotterdam-Zuid, Prins Alexander ve Hoogvliet dahil tüm Rotterdam genelinde; ayrıca Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel ve Albrandswaard’da hizmet veriyoruz.",
-    "ar": "في جميع أنحاء روتردام، بما في ذلك Rotterdam-Zuid وPrins Alexander وHoogvliet، وكذلك Schiedam وVlaardingen وCapelle aan den IJssel وBarendrecht وRidderkerk وKrimpen aan den IJssel وAlbrandswaard.",
-    "pl": "W całym Rotterdamie, w tym Rotterdam-Zuid, Prins Alexander i Hoogvliet, a także w Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel i Albrandswaard.",
-    "de": "In ganz Rotterdam, einschließlich Rotterdam-Zuid, Prins Alexander und Hoogvliet, sowie in Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel und Albrandswaard."
+    "nl": "In heel Rotterdam, ook Rotterdam-Zuid, Prins Alexander en Hoogvliet, en in Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel en Albrandswaard. Ook in Delft, Dordrecht, Spijkenisse, Maassluis, Lansingerland en Nieuwerkerk aan den IJssel.",
+    "en": "Across all of Rotterdam, including Rotterdam-Zuid, Prins Alexander and Hoogvliet, as well as Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel and Albrandswaard. Also in Delft, Dordrecht, Spijkenisse, Maassluis, Lansingerland and Nieuwerkerk aan den IJssel.",
+    "tr": "Rotterdam-Zuid, Prins Alexander ve Hoogvliet dahil tüm Rotterdam genelinde; ayrıca Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel ve Albrandswaard’da hizmet veriyoruz. Delft, Dordrecht, Spijkenisse, Maassluis, Lansingerland ve Nieuwerkerk aan den IJssel’e de geliyoruz.",
+    "ar": "في جميع أنحاء روتردام، بما في ذلك Rotterdam-Zuid وPrins Alexander وHoogvliet، وكذلك Schiedam وVlaardingen وCapelle aan den IJssel وBarendrecht وRidderkerk وKrimpen aan den IJssel وAlbrandswaard. ونعمل أيضاً في Delft وDordrecht وSpijkenisse وMaassluis وLansingerland وNieuwerkerk aan den IJssel.",
+    "pl": "W całym Rotterdamie, w tym Rotterdam-Zuid, Prins Alexander i Hoogvliet, a także w Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel i Albrandswaard. Także w Delft, Dordrecht, Spijkenisse, Maassluis, Lansingerland i Nieuwerkerk aan den IJssel.",
+    "de": "In ganz Rotterdam, einschließlich Rotterdam-Zuid, Prins Alexander und Hoogvliet, sowie in Schiedam, Vlaardingen, Capelle aan den IJssel, Barendrecht, Ridderkerk, Krimpen aan den IJssel und Albrandswaard. Auch in Delft, Dordrecht, Spijkenisse, Maassluis, Lansingerland und Nieuwerkerk aan den IJssel."
   },
   "h.faq.q3": {
     "nl": "Zijn jullie 24/7 bereikbaar bij een storing?",
@@ -3078,5 +3078,21 @@
     "ar": "نصائح مفيدة حول الكهرباء؟ تابعونا.",
     "pl": "Praktyczne porady o elektryce? Obserwuj nas.",
     "de": "Praktische Tipps rund um Elektrik? Folgen Sie uns."
+  },
+  "nav.brand": {
+    "nl": "AlleKlussers — Home",
+    "en": "AlleKlussers — Home",
+    "tr": "AlleKlussers — Ana sayfa",
+    "ar": "AlleKlussers — الرئيسية",
+    "pl": "AlleKlussers — Strona główna",
+    "de": "AlleKlussers — Startseite"
+  },
+  "nav.photos": {
+    "nl": "Foto's",
+    "en": "Photos",
+    "tr": "Fotoğraflar",
+    "ar": "الصور",
+    "pl": "Zdjęcia",
+    "de": "Fotos"
   }
 }

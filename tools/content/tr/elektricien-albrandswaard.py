@@ -35,7 +35,7 @@ PAGE = {
 <ul class="checks">
   <li>{check}<span><strong>Kendi araziniz.</strong> Garaj yolunuz, araba sundurmanız ya da garajınız varsa kendi şarj istasyonunuzu kurdurup sayaç dolabınıza bağlatabilirsiniz. Bunu kendi hattında yapar ve önce bağlantınızın bunu kaldırıp kaldırmadığına bakarız.</span></li>
   <li>{check}<span><strong>Kaldırımda kablo kanalı olmaz.</strong> Belediye, kaldırımdaki bir kablo kanalından geçen kabloyla şarja izin vermiyor.</span></li>
-  <li>{check}<span><strong>Kamuya açık şarj istasyonları.</strong> Artık kendiniz başvuramazsınız. Belediye yeni istasyonları tahminlere ve mevcut istasyonların kullanımına göre yerleştiriyor; belediyenin planına göre yeni bölgesel imtiyazın uygulanması Ekim 2026'dan itibaren başlıyor.</span></li>
+  <li>{check}<span><strong>Kamuya açık şarj istasyonları.</strong> Artık kendiniz başvuramazsınız. Belediye yeni istasyonları tahminlere ve mevcut istasyonların kullanımına göre yerleştiriyor; belediyenin planına göre yeni bölgesel imtiyaz Ekim 2026'dan beri uygulanıyor.</span></li>
   <li>{check}<span><strong>Site yönetiminin otoparkı mı?</strong> O zaman şarj çözümünü site yönetimi (VvE) ayarlar. Bağımsız danışmanlık için site yönetimi RVO'dan sübvansiyon isteyebilir.</span></li>
 </ul>
 <div class="note-box"><p><strong>Kaynak (Felemenkçe):</strong> Albrandswaard Belediyesi, <a href="https://www.albrandswaard.nl/direct-regelen/wonen-leefomgeving-verbouwen/parkeren/laadpalen-elektrische-autos/" target="_blank" rel="noopener noreferrer">elektrikli araçlar için şarj istasyonları</a>.</p></div>

@@ -66,7 +66,7 @@ PAGE = {
 </ol>
 <p>Alles nach NEN 1010, von versicherten Fachleuten. Starkstrom selbst zu legen, raten wir ab: Mit 400 Volt zwischen den Phasen ist ein Fehler viel gefährlicher als bei einer normalen Steckdose.</p>
 
-<div class="note-box"><p><strong>Quellen (auf Niederländisch):</strong> Selectra über <a href="https://selectra.nl/energie/energiemeter/krachtstroom" target="_blank" rel="noopener noreferrer">Starkstrom: was es ist und wann Sie ihn brauchen</a> (mit Informationen des Netzbetreibers Enexis), Elektramat-Wissensdatenbank über <a href="https://www.elektramat.nl/kennisbank/aanpassen-groepenkast" target="_blank" rel="noopener noreferrer">das Anpassen des Sicherungskastens</a>.</p></div>
+<div class="note-box"><p><strong>Quellen (auf Niederländisch):</strong> Selectra über <a href="https://selectra.nl/energie/energiemeter/krachtstroom" target="_blank" rel="noopener noreferrer">Starkstrom: was es ist und wann Sie ihn brauchen</a> (mit Informationen des Netzbetreibers Enexis), Elektramat-Wissensdatenbank über <a href="https://www.elektramat.nl/kennisbank/aanpassen-groepenkast/" target="_blank" rel="noopener noreferrer">das Anpassen des Sicherungskastens</a>.</p></div>
 """,
     "faq": [
         ("Was ist der Unterschied zwischen Starkstrom und dreiphasig?",

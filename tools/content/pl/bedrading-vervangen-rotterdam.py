@@ -30,7 +30,7 @@ PAGE = {
 <h2>Jak <em>to robimy.</em></h2>
 <p>W większości mieszkań przewody biegną w rurkach w ścianach i sufitach. Każdy pokój ma puszkę rozgałęźną, zwykle w suficie, z której prąd idzie do lamp, włączników i gniazdek. Gdzie się da, przeciągamy nowe przewody istniejącymi rurkami; wtedy ścian nie trzeba otwierać. Gdzie się nie da, frezujemy nową bruzdę albo używamy estetycznego kanału na ścianie. Omawiamy to wcześniej.</p>
 <p>Do gniazdek w mieszkaniu używamy przewodu 2,5 mm². Odgałęzienia i połączenia trafiają do puszki, która zostaje dostępna.</p>
-<div class="note-box"><p><strong>Źródło (po niderlandzku):</strong> baza wiedzy Elektramat, <a href="https://www.elektramat.nl/kennisbank/elektriciteit-aanleggen" target="_blank" rel="noopener noreferrer">kładzenie przewodów elektrycznych</a>.</p></div>
+<div class="note-box"><p><strong>Źródło (po niderlandzku):</strong> baza wiedzy Elektramat, <a href="https://www.elektramat.nl/kennisbank/elektriciteit-aanleggen/" target="_blank" rel="noopener noreferrer">kładzenie przewodów elektrycznych</a>.</p></div>
 
 <h2>Nowa kuchnia <em>albo nowe urządzenia?</em></h2>
 <p>Montujesz albo remontujesz kuchnię? Kładziemy podłączenia do piekarnika, płyty, zmywarki, lodówki i okapu, każde na właściwym obwodzie. <a href="/inductiekookplaat-aansluiten-rotterdam/">Płyta indukcyjna</a>, suszarka, pompa ciepła albo <a href="/laadpaal-installeren-rotterdam/">ładowarka EV</a> potrzebują własnego obwodu; stare okablowanie nie jest do tego zrobione. Zobacz też <a href="/groep-bijplaatsen-rotterdam/">dodatkowy obwód</a>.</p>

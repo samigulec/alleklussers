@@ -66,7 +66,7 @@ PAGE = {
 </ol>
 <p>Her şey NEN 1010'a uygun, sigortalı ustalar tarafından. Kuvvet akımını kendiniz çekmenizi önermiyoruz: fazlar arasında 400 volt olduğu için bir hata, normal bir prizdekinden çok daha tehlikelidir.</p>
 
-<div class="note-box"><p><strong>Kaynaklar (Felemenkçe):</strong> Selectra, <a href="https://selectra.nl/energie/energiemeter/krachtstroom" target="_blank" rel="noopener noreferrer">kuvvet akımı: nedir ve ne zaman gerekir</a> (şebeke işletmecisi Enexis'in bilgileriyle), Elektramat bilgi bankası, <a href="https://www.elektramat.nl/kennisbank/aanpassen-groepenkast" target="_blank" rel="noopener noreferrer">sigorta panosunun değiştirilmesi</a>.</p></div>
+<div class="note-box"><p><strong>Kaynaklar (Felemenkçe):</strong> Selectra, <a href="https://selectra.nl/energie/energiemeter/krachtstroom" target="_blank" rel="noopener noreferrer">kuvvet akımı: nedir ve ne zaman gerekir</a> (şebeke işletmecisi Enexis'in bilgileriyle), Elektramat bilgi bankası, <a href="https://www.elektramat.nl/kennisbank/aanpassen-groepenkast/" target="_blank" rel="noopener noreferrer">sigorta panosunun değiştirilmesi</a>.</p></div>
 """,
     "faq": [
         ("Kuvvet akımı ile üç faz arasındaki fark nedir?",

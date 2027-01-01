@@ -19,6 +19,7 @@ Each language has its own URL (/, /en/, /tr/, ...) with hreflang links, so
 Google indexes every language separately. There is no language switching in
 the browser any more: the language menu links to the other language's page.
 """
+import datetime
 import html
 import json
 import os
@@ -304,6 +305,7 @@ def render(pid, lang, T, landing, av):
     s = s.replace("{{LANG}}", lang).replace("{{DIR}}", "rtl" if lang in RTL else "ltr")
     s = s.replace("{{LANGCODE}}", lang.upper()).replace("{{LANGMENU}}", lang_menu(pid, lang))
     s = s.replace("{{I18N}}", runtime(pid, lang, T, landing))
+    s = re.sub(r"(<span data-year>)\d{4}", lambda m: m.group(1) + str(datetime.date.today().year), s)
     s = resolve_links(s, lang, landing)
     # mark the current page in the main menu and the mobile menu
     here = page_url(pid, lang)

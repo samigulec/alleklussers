@@ -30,7 +30,7 @@ PAGE = {
 <h2>كيف <em>نعمل.</em></h2>
 <p>في معظم المنازل تمتد الأسلاك عبر أنابيب في الجدران والأسقف. في كل غرفة علبة توزيع مركزية، غالباً في السقف، ومنها يذهب التيار إلى المصابيح والمفاتيح والمقابس. حيث أمكن نسحب الأسلاك الجديدة عبر الأنابيب الموجودة؛ فلا داعي لفتح الجدران. وحيث لا ينجح ذلك، نحفر مجرى جديداً أو نستخدم مجرى أنيقاً على الجدار. نناقش ذلك مسبقاً.</p>
 <p>لمقابس المنزل نستخدم سلكاً بمقطع 2.5 مم². والتفرعات والوصلات توضع في علبة توزيع أو وصل تبقى قابلة للوصول.</p>
-<div class="note-box"><p><strong>المصدر (بالهولندية):</strong> قاعدة معرفة Elektramat، <a href="https://www.elektramat.nl/kennisbank/elektriciteit-aanleggen" target="_blank" rel="noopener noreferrer">تمديد الكابلات الكهربائية</a>.</p></div>
+<div class="note-box"><p><strong>المصدر (بالهولندية):</strong> قاعدة معرفة Elektramat، <a href="https://www.elektramat.nl/kennisbank/elektriciteit-aanleggen/" target="_blank" rel="noopener noreferrer">تمديد الكابلات الكهربائية</a>.</p></div>
 
 <h2>مطبخ جديد <em>أم أجهزة جديدة؟</em></h2>
 <p>تركّبون مطبخاً أو تجدّدونه؟ عندها نمد توصيلات الفرن والموقد وغسالة الصحون والثلاجة وشفّاط المطبخ، كلٌّ على الدائرة الصحيحة. و<a href="/inductiekookplaat-aansluiten-rotterdam/">موقد الحث</a> والمجفف والمضخة الحرارية و<a href="/laadpaal-installeren-rotterdam/">شاحن السيارة</a> يحتاج كلٌّ منها دائرة خاصة؛ فالأسلاك القديمة لم تُصنع لذلك. انظروا أيضاً <a href="/groep-bijplaatsen-rotterdam/">إضافة دائرة</a>.</p>

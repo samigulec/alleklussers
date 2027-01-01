@@ -30,7 +30,7 @@ PAGE = {
 <h2>İşe <em>nasıl yaklaşıyoruz?</em></h2>
 <p>Çoğu evde teller duvarlardaki ve tavanlardaki borulardan geçer. Her odada, genellikle tavanda, elektriğin lambalara, anahtarlara ve prizlere dağıldığı bir buat kutusu vardır. Mümkün olduğunda yeni telleri mevcut borulardan çekeriz; o zaman duvarların açılması gerekmez. Bu olmazsa yeni bir kanal açarız ya da duvarın üstünde düzgün bir kanal kullanırız. Bunu önceden konuşuruz.</p>
 <p>Bir evdeki prizler için 2,5 mm² tel kullanırız. Ayrılmalar ve bağlantılar ulaşılabilir kalan bir buat ya da ek kutusuna gelir.</p>
-<div class="note-box"><p><strong>Kaynak (Felemenkçe):</strong> Elektramat bilgi bankası, <a href="https://www.elektramat.nl/kennisbank/elektriciteit-aanleggen" target="_blank" rel="noopener noreferrer">elektrik hattı çekme</a>.</p></div>
+<div class="note-box"><p><strong>Kaynak (Felemenkçe):</strong> Elektramat bilgi bankası, <a href="https://www.elektramat.nl/kennisbank/elektriciteit-aanleggen/" target="_blank" rel="noopener noreferrer">elektrik hattı çekme</a>.</p></div>
 
 <h2>Yeni mutfak <em>ya da yeni cihazlar mı?</em></h2>
 <p>Mutfak mı yaptırıyorsunuz ya da yeniliyorsunuz? O zaman fırın, ocak, bulaşık makinesi, buzdolabı ve davlumbaz için bağlantıları, her birini doğru hatta olacak şekilde yaparız. Bir <a href="/inductiekookplaat-aansluiten-rotterdam/">indüksiyon ocak</a>, kurutma makinesi, ısı pompası ya da <a href="/laadpaal-installeren-rotterdam/">şarj istasyonu</a> kendi hattını ister; eski tesisat buna göre yapılmamıştır. <a href="/groep-bijplaatsen-rotterdam/">Ek hat çekme</a> sayfasına da bakın.</p>

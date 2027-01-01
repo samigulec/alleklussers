@@ -22,12 +22,12 @@ PAGE = {
 <p>Bir banyo firmasıyla ya da kendi fayansçınızla mı çalışıyorsunuz? O zaman planlamayı onlarla koordine ederiz. Fayanslar döşenmeden önce hatların göründüğü açık duvarların fotoğraflarını kendiniz için çekin. Böylece ileride nereye delik açmamanız gerektiğini bilirsiniz.</p>
 
 <h2>Önce sayaç dolabı: <em>kaçak akım ve hatlar.</em></h2>
-<p>GAMMA klusadvies'e göre sigorta panosunun 1975'ten beri 30 miliamperlik bir kaçak akım rölesiyle korunması gerekir. Bu röle en küçük kaçakta elektriği keser ve ıslak bir mekânda en önemli korumadır. Eski Rotterdam evlerinde banyo bazen hâlâ kaçak akım korumasız bir hattadır. O zaman önce o gelir; <a href="/aardlekschakelaar-rotterdam/">kaçak akım rölesi</a> ya da <a href="/groepenkast-vervangen-rotterdam/">sigorta panosu değişimi</a> sayfalarında daha fazlasını okuyun.</p>
+<p>GAMMA'e göre sigorta panosunun 1975'ten beri 30 miliamperlik bir kaçak akım rölesiyle korunması gerekir. Bu röle en küçük kaçakta elektriği keser ve ıslak bir mekânda en önemli korumadır. Eski Rotterdam evlerinde banyo bazen hâlâ kaçak akım korumasız bir hattadır. O zaman önce o gelir; <a href="/aardlekschakelaar-rotterdam/">kaçak akım rölesi</a> ya da <a href="/groepenkast-vervangen-rotterdam/">sigorta panosu değişimi</a> sayfalarında daha fazlasını okuyun.</p>
 <p>Ardından yeni banyoya nelerin ekleneceğine bakarız. Aydınlatma ve aspiratör az güç ister. Yerden ısıtma, elektrikli havlu radyatörü ya da banyodaki bir çamaşır makinesi daha fazlasını ister. Ağır cihazlar için tercihen <a href="/groep-bijplaatsen-rotterdam/">ayrı bir hat</a> çekeriz; böylece saç kurutma makinesi de açılınca hat atmaz.</p>
 <p>Eski evlerde bazen su borusuna, küvete ya da metal zemin parçalarına giden çıplak ya da sarı-yeşil bir topraklama kablosu görürsünüz. Bu, banyonun güvenliğinin bir parçasıdır. Söküm sırasında çıkarmayın; tadilatta boruların ve tesisatın topraklamasının yerinde olup olmadığını kontrol ederiz.</p>
 
 <h2>Bölgeler: <em>nereye ne konabilir?</em></h2>
-<p>NEN 1010, banyoyu küvet ve duş çevresinde bölgelere ayırır. Suya ne kadar yakınsa gereksinimler o kadar sıkıdır. Kısaca (GAMMA klusadvies açıklaması; biz normun kendisine göre çalışırız):</p>
+<p>NEN 1010, banyoyu küvet ve duş çevresinde bölgelere ayırır. Suya ne kadar yakınsa gereksinimler o kadar sıkıdır. Kısaca (GAMMA açıklaması; biz normun kendisine göre çalışırız):</p>
 <ul class="checks">
   <li>{check}<span><strong>Bölge 0</strong> küvetin ya da duş teknesinin içidir. Buraya normal elektrikli ekipman konmaz; yalnızca tamamen su geçirmez (IPX8) 12 voltluk özel küçük lambalar.</span></li>
   <li>{check}<span><strong>Bölge 1</strong> küvetin ya da duş teknesinin üstündeki alandır. Kabinsiz ya da teknesiz bir yürüyerek girilen duşta duş başlığı çevresinde 1,2 metrelik bir yarıçaptır. Burada yalnızca güvenli düşük gerilimde (12 volt) ve en az IPX5 aydınlatma ve ekipman; 230 voltluk lamba olmaz.</span></li>
@@ -85,7 +85,7 @@ PAGE = {
 </ol>
 <p>Her şey NEN 1010'a uygun, sigortalı ustalar tarafından. Lambaları, aynayı ve aspiratörü kendiniz seçersiniz; yere uygun olup olmadıklarına önceden memnuniyetle bakarız. İsterseniz sizin için biz alıp getirebiliriz.</p>
 
-<div class="note-box"><p><strong>Kaynaklar (Felemenkçe):</strong> GAMMA klusadvies, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">banyoda elektrik</a>; Elektramat, <a href="https://www.elektramat.nl/kennisbank/badkamer-afzuiging/" target="_blank" rel="noopener noreferrer">banyoda emiş</a> ve <a href="https://www.elektramat.nl/kennisbank/elektrische-verwarming-badkamer/" target="_blank" rel="noopener noreferrer">banyoda elektrikli ısıtma</a>; Selectra, <a href="https://selectra.nl/energie/verwarming/elektrische-vloerverwarming-badkamer" target="_blank" rel="noopener noreferrer">banyoda elektrikli yerden ısıtma</a>.</p></div>
+<div class="note-box"><p><strong>Kaynaklar (Felemenkçe):</strong> GAMMA, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">banyoda elektrik</a>; Elektramat, <a href="https://www.elektramat.nl/kennisbank/badkamer-afzuiging/" target="_blank" rel="noopener noreferrer">banyoda emiş</a> ve <a href="https://www.elektramat.nl/kennisbank/elektrische-verwarming-badkamer/" target="_blank" rel="noopener noreferrer">banyoda elektrikli ısıtma</a>; Selectra, <a href="https://selectra.nl/energie/verwarming/elektrische-vloerverwarming-badkamer" target="_blank" rel="noopener noreferrer">banyoda elektrikli yerden ısıtma</a>.</p></div>
 """,
     "faq": [
         ("Duşun üstüne spot takılabilir mi?",

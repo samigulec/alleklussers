@@ -146,11 +146,9 @@
 
   <meta name="theme-color" content="#0c0c0d" />
   <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/"}},{"not":{"selector_matches":"[target=_blank]"}}]},"eagerness":"moderate"}]}</script>
-  <link rel="preload" as="image" href="/img/hero-800.webp" type="image/webp" media="(max-width: 800px)" fetchpriority="high" />
-  <link rel="preload" as="image" href="/img/hero.webp" type="image/webp" media="(min-width: 801px)" fetchpriority="high" />
   <link rel="preload" as="style" href="/assets/fonts.css?v=5187aa57f9" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="/assets/fonts.css?v=5187aa57f9" /></noscript>
-  <link rel="stylesheet" href="/assets/site.css?v=45432d5819" />
+  <link rel="stylesheet" href="/assets/site.css?v=b7370fceb2" />
   <script>
     // Same test as offerLanguage() in assets/site.js: keep room for its bar, so the page does not jump.
     (function(d){var w=null;try{w=localStorage.getItem('ak_lang');if(sessionStorage.getItem('ak_offer')==='1')return}catch(e){}
@@ -214,7 +212,7 @@
 <!-- ===================== HEADER ===================== -->
 <header class="header" id="header">
   <div class="wrap">
-    <a class="brand" href="/ar/" aria-label="AlleKlussers — Home">
+    <a class="brand" href="/ar/" aria-label="AlleKlussers — الرئيسية" data-i18n-attr="aria-label:nav.brand">
       <img src="/img/logo-dark.png" alt="AlleKlussers" width="360" height="90" />
     </a>
 
@@ -275,7 +273,7 @@
         <p class="lede" data-i18n="about.lede">نحن خبراؤكم الموثوقون في أعمال الكهرباء للمنازل والشركات. بتركيبات آمنة وتواصل سريع وعمل متقن، نمنحكم الاطمئنان في كل موقف.</p>
       </div>
       <div class="page-head__photo">
-        <img src="/img/overons-v2-800.webp" srcset="/img/overons-v2-800.webp 800w, /img/overons-v2.webp 1152w" sizes="(max-width: 900px) 100vw, 45vw" width="800" height="600" loading="lazy" alt="كهربائي AlleKlussers عند لوحة التوزيع" data-i18n-attr="alt:about.photoAlt" />
+        <img src="/img/overons-v2-800.webp" srcset="/img/overons-v2-800.webp 800w, /img/overons-v2.webp 1152w" sizes="(max-width: 900px) 100vw, 45vw" width="800" height="600" fetchpriority="high" alt="كهربائي AlleKlussers عند لوحة التوزيع" data-i18n-attr="alt:about.photoAlt" />
       </div>
     </div>
   </div>
@@ -383,7 +381,7 @@
     </div>
   </div>
   <div class="wrap footer__bottom">
-    <span>© <span data-year>2026</span> AlleKlussers · <span data-i18n="foot.part">جزء من Boss Tech VOF</span></span>
+    <span>© <span data-year>2027</span> AlleKlussers · <span data-i18n="foot.part">جزء من Boss Tech VOF</span></span>
     <span>KvK 99149680 · BTW NL868827885B01</span>
   </div>
 </footer>
@@ -394,7 +392,7 @@
 </nav>
 
 <!-- Lightbox -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto's" hidden>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="الصور" data-i18n-attr="aria-label:nav.photos" hidden>
   <button type="button" class="lightbox__btn lightbox__close" data-lb="close" data-i18n-attr="aria-label:nav.close" aria-label="إغلاق"><svg width="22" height="22" aria-hidden="true"><use href="#i-x"/></svg></button>
   <button type="button" class="lightbox__btn lightbox__prev" data-lb="prev" data-i18n-attr="aria-label:nav.prev" aria-label="السابق"><svg width="22" height="22" aria-hidden="true"><use href="#i-left"/></svg></button>
   <figure>
@@ -461,6 +459,6 @@
 <script>window.AK={"lang": "ar", "t": {"svc.1": "الأعطال والطوارئ", "svc.2": "لوحات التوزيع", "svc.3": "الإضاءة", "svc.4": "المقابس والمفاتيح", "svc.5": "التمديدات والتوصيلات", "svc.6": "الفحص والسلامة", "svc.7": "شواحن السيارات والكهرباء الذكية", "form.other": "أخرى"}, "alt": {"nl": {"url": "/over-ons/", "text": "Deze website is ook in het Nederlands beschikbaar.", "btn": "Naar Nederlands"}, "en": {"url": "/en/about/", "text": "This website is also available in English.", "btn": "Switch to English"}, "tr": {"url": "/tr/hakkimizda/", "text": "Bu web sitesi Türkçe olarak da mevcut.", "btn": "Türkçe'ye geç"}, "ar": {"url": "/ar/about/", "text": "هذا الموقع متاح أيضاً باللغة العربية.", "btn": "الانتقال إلى العربية"}, "pl": {"url": "/pl/o-nas/", "text": "Ta strona jest dostępna również po polsku.", "btn": "Przejdź na polski"}, "de": {"url": "/de/ueber-uns/", "text": "Diese Website gibt es auch auf Deutsch.", "btn": "Auf Deutsch wechseln"}}};</script>
 <script src="/assets/site.js?v=9904d36a1a"></script>
 <script src="/assets/track.js?v=a56069c3f1"></script>
-<script src="/assets/dok.js?v=ba596e133d"></script>
+<script src="/assets/dok.js?v=75a3c53ad8"></script>
 </body>
 </html>

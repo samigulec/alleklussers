@@ -75,7 +75,7 @@ PAGE = {
 </ol>
 <p>Her şey NEN 1010'a uygun, sigortalı ustalar tarafından.</p>
 
-<div class="note-box"><p><strong>Kaynaklar (Felemenkçe):</strong> <a href="https://www.se.com/nl/nl/about-us/newsroom/news/press-releases/woning-renovatie%E2%80%A6-wel-of-geen-nieuwe-groepenkast-65f850cdb9f47a8ac107da47" target="_blank" rel="noopener noreferrer">Woning renovatie: wel of geen nieuwe groepenkast?</a> (Schneider Electric), <a href="https://www.stedin.net/zakelijk/techniek/zegelrecht" target="_blank" rel="noopener noreferrer">Zegelrecht</a> (Stedin), <a href="https://iplo.nl/thema/asbest/asbestwegwijzer/binnen-huis/" target="_blank" rel="noopener noreferrer">Asbest binnen in huis</a> (Informatiepunt Leefomgeving).</p></div>
+<div class="note-box"><p><strong>Kaynaklar (Felemenkçe):</strong> <a href="https://www.se.com/nl/nl/about-us/newsroom/news/press-releases/woning-renovatie%E2%80%A6-wel-of-geen-nieuwe-groepenkast-65f850cdb9f47a8ac107da47" target="_blank" rel="noopener noreferrer">Ev tadilatı: yeni sigorta panosu gerekli mi?</a> (Schneider Electric), <a href="https://www.stedin.net/zakelijk/techniek/zegelrecht" target="_blank" rel="noopener noreferrer">Mühür yetkisi</a> (Stedin), <a href="https://iplo.nl/thema/asbest/asbestwegwijzer/binnen-huis/" target="_blank" rel="noopener noreferrer">Evde asbest</a> (Informatiepunt Leefomgeving).</p></div>
 """,
     "faq": [
         ("Eski sigorta panom değiştirilmek yerine genişletilebilir mi?",

@@ -43,6 +43,8 @@ WA_TEXT = {
     "infraroodpanelen-aansluiten-rotterdam": "Hallo AlleKlussers, ik wil graag een infraroodpaneel laten ophangen en aansluiten." + FOTO + " Het paneel is (watt) en komt in: ",
     "krachtstroom-aansluiten-rotterdam": "Hallo AlleKlussers, ik wil graag krachtstroom laten aanleggen. Het is voor dit apparaat en deze plek: ",
     "elektricien-verhuurders-vve-rotterdam": "Hallo AlleKlussers, ik ben verhuurder of beheerder en zoek een vaste elektricien. Het gaat om: ",
+    "salderen-stopt-2027": "Hallo AlleKlussers, ik heb een vraag over het einde van salderen en mijn meterkast: ",
+    "privacy": "Hallo AlleKlussers, ik heb een vraag over privacy: ",
 }
 
 # Order here = order of tiles on the hub page and in the footer.
@@ -971,7 +973,7 @@ PAGES = [
 </ol>
 <p>Alles volgens NEN 1010, door verzekerde vakmensen.</p>
 
-<div class="note-box"><p><strong>Bronnen:</strong> Duurzaam Bouwloket, <a href="https://res.cloudinary.com/duurzaambouwloket/image/upload/v1619613396/Factsheets/Factsheet_Infrarood_panelen_2021.pdf" target="_blank" rel="noopener noreferrer">factsheet infraroodpanelen</a>; ANWB, <a href="https://www.anwb.nl/huis/energie/alles-over-infraroodverwarming" target="_blank" rel="noopener noreferrer">10 dingen over infraroodverwarming</a>; Zonneplan, <a href="https://www.zonneplan.nl/energie/besparen/hoeveel-stroom-verbruikt-een-infrarood-paneel/" target="_blank" rel="noopener noreferrer">hoeveel stroom verbruikt een infraroodpaneel</a>; GAMMA klusadvies, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">elektra in de badkamer</a>.</p></div>
+<div class="note-box"><p><strong>Bronnen:</strong> Duurzaam Bouwloket, <a href="https://res.cloudinary.com/duurzaambouwloket/image/upload/v1619613396/Factsheets/Factsheet_Infrarood_panelen_2021.pdf" target="_blank" rel="noopener noreferrer">factsheet infraroodpanelen</a>; ANWB, <a href="https://www.anwb.nl/energie/alles-over-infraroodverwarming" target="_blank" rel="noopener noreferrer">10 dingen over infraroodverwarming</a>; Zonneplan, <a href="https://www.zonneplan.nl/energie/besparen/hoeveel-stroom-verbruikt-een-infrarood-paneel" target="_blank" rel="noopener noreferrer">hoeveel stroom verbruikt een infraroodpaneel</a>; GAMMA klusadvies, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">elektra in de badkamer</a>.</p></div>
 """,
         "faq": [
             ("Kan ik een infraroodpaneel gewoon in het stopcontact steken?",
@@ -1060,7 +1062,7 @@ PAGES = [
 </ol>
 <p>Alles volgens NEN 1010, door verzekerde vakmensen. Zelf krachtstroom aanleggen raden we af: met 400 volt tussen de fasen is een fout veel gevaarlijker dan bij een gewoon stopcontact.</p>
 
-<div class="note-box"><p><strong>Bronnen:</strong> Selectra over <a href="https://selectra.nl/energie/energiemeter/krachtstroom" target="_blank" rel="noopener noreferrer">krachtstroom: wat het is en wanneer u het nodig heeft</a> (met informatie van netbeheerder Enexis), Elektramat kennisbank over <a href="https://www.elektramat.nl/kennisbank/aanpassen-groepenkast" target="_blank" rel="noopener noreferrer">het aanpassen van de groepenkast</a>.</p></div>
+<div class="note-box"><p><strong>Bronnen:</strong> Selectra over <a href="https://selectra.nl/energie/energiemeter/krachtstroom" target="_blank" rel="noopener noreferrer">krachtstroom: wat het is en wanneer u het nodig heeft</a> (met informatie van netbeheerder Enexis), Elektramat kennisbank over <a href="https://www.elektramat.nl/kennisbank/aanpassen-groepenkast/" target="_blank" rel="noopener noreferrer">het aanpassen van de groepenkast</a>.</p></div>
 """,
         "faq": [
             ("Wat is het verschil tussen krachtstroom en 3-fase?",
@@ -1145,7 +1147,7 @@ PAGES = [
         "lede": "Levert uw stekkerbatterij meer dan 800 watt? Dan vragen verschillende verzekeraars een eigen groep die voldoet aan NEN 1010. Wij leggen die vrije groep en het stopcontact voor u aan, in Rotterdam en omgeving.",
         "body": """
 <h2 id="verzekering">Wat vraagt <em>uw verzekeraar?</em></h2>
-<p>Een stekkerbatterij valt meestal onder uw inboedelverzekering. FBTO, Interpolis, Centraal Beheer en InShared (vanaf 26 december 2026) stellen daarbij deze eisen:</p>
+<p>Een stekkerbatterij valt meestal onder uw inboedelverzekering. FBTO, Interpolis, Centraal Beheer en InShared (sinds 26 december 2026) stellen daarbij deze eisen:</p>
 <ul class="checks">
   <li>{check}<span><strong>Tot en met 800 watt:</strong> de batterij heeft een IEC 62619-certificering. Die staat meestal op de sticker van de batterij.</span></li>
   <li>{check}<span><strong>Meer dan 800 watt:</strong> de batterij heeft die certificering én zit op een aparte elektrische groep die voldoet aan NEN 1010. Die groep leggen wij voor u aan.</span></li>
@@ -1553,7 +1555,7 @@ PAGES = [
 <h2>Hoe we <em>het aanpakken.</em></h2>
 <p>In de meeste woningen lopen de draden door buizen in de muren en plafonds. Elke kamer heeft een centraaldoos, meestal in het plafond, van waaruit de stroom naar de lampen, schakelaars en stopcontacten gaat. Waar het kan, trekken we de nieuwe draden door de bestaande buizen; dan hoeven de muren niet open. Waar dat niet lukt, frezen we een nieuwe sleuf of gebruiken we een nette goot op de muur. Dat bespreken we vooraf.</p>
 <p>Voor stopcontacten in een woning gebruiken we draad van 2,5 mm². Aftakkingen en verbindingen komen in een centraaldoos of lasdoos die bereikbaar blijft.</p>
-<div class="note-box"><p><strong>Bron:</strong> Elektramat kennisbank, <a href="https://www.elektramat.nl/kennisbank/elektriciteit-aanleggen" target="_blank" rel="noopener noreferrer">elektriciteitsleiding aanleggen</a>.</p></div>
+<div class="note-box"><p><strong>Bron:</strong> Elektramat kennisbank, <a href="https://www.elektramat.nl/kennisbank/elektriciteit-aanleggen/" target="_blank" rel="noopener noreferrer">elektriciteitsleiding aanleggen</a>.</p></div>
 
 <h2>Nieuwe keuken <em>of nieuwe apparaten?</em></h2>
 <p>Gaat u een keuken plaatsen of verbouwen? Dan leggen we de aansluitingen aan voor oven, kookplaat, vaatwasser, koelkast en afzuigkap, ieder op de juiste groep. Een <a href="/inductiekookplaat-aansluiten-rotterdam/">inductiekookplaat</a>, droger, warmtepomp of <a href="/laadpaal-installeren-rotterdam/">laadpaal</a> vraagt om een eigen groep; oude bedrading is daar niet op gemaakt. Zie ook <a href="/groep-bijplaatsen-rotterdam/">een groep bijplaatsen</a>.</p>
@@ -1796,7 +1798,7 @@ PAGES = [
 <div class="note-box"><p><strong>Snel een prijs?</strong> Stuur via WhatsApp een foto van de open meterkast, een foto van de plek van de laadpaal, ongeveer hoeveel meter dat van de meterkast is en welk merk en type laadpaal u heeft of wilt. Dan krijgt u binnen 24 uur reactie.</p></div>
 
 <h2>Slim laden <em>en zonnepanelen zonder salderen.</em></h2>
-<p>Op 1 januari 2027 is de salderingsregeling gestopt (<a href="https://www.rijksoverheid.nl/onderwerpen/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>). Zonnestroom die u teruglevert, kunt u niet meer wegstrepen tegen de stroom die u 's avonds gebruikt. Het is dus interessanter om uw eigen zonnestroom direct te gebruiken, bijvoorbeeld door overdag te laden als de panelen leveren. Met een slimme laadpaal kunt u dat instellen, of laden op de uren dat stroom goedkoop is als u een dynamisch contract heeft. We helpen ook met andere slimme schakelingen voor licht en apparaten. Meer uitleg staat in <a href="/salderen-stopt-2027/">salderen stopt in 2027: wat moet er in uw meterkast?</a></p>
+<p>Op 1 januari 2027 is de salderingsregeling gestopt (<a href="https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/energie-thuis/wat-levert-de-stroom-van-mijn-zonnepanelen-op" target="_blank" rel="noopener noreferrer">Rijksoverheid</a>). Zonnestroom die u teruglevert, kunt u niet meer wegstrepen tegen de stroom die u 's avonds gebruikt. Het is dus interessanter om uw eigen zonnestroom direct te gebruiken, bijvoorbeeld door overdag te laden als de panelen leveren. Met een slimme laadpaal kunt u dat instellen, of laden op de uren dat stroom goedkoop is als u een dynamisch contract heeft. We helpen ook met andere slimme schakelingen voor licht en apparaten. Meer uitleg staat in <a href="/salderen-stopt-2027/">salderen stopt in 2027: wat moet er in uw meterkast?</a></p>
 
 <h2>Zo <em>pakken we het aan.</em></h2>
 <ol class="steps-list">
@@ -2221,7 +2223,7 @@ INFO_PAGES = [
   <li>{check}<span><strong>Terugleverkosten blijven mogelijk.</strong> Leveranciers mogen alleen kosten rekenen die ze echt maken om de teruggeleverde stroom te verwerken. De ACM houdt toezicht.</span></li>
   <li>{check}<span><strong>Zonnepanelen blijven lonen.</strong> Volgens de Rijksoverheid gaan zonnepanelen gemiddeld 25 jaar mee en verdienen ze zich ruim binnen die tijd terug, ook na het einde van het salderen.</span></li>
 </ul>
-<div class="note-box"><p><strong>Bron:</strong> Rijksoverheid, <a href="https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Salderingsregeling stopt in 2027</a>.</p></div>
+<div class="note-box"><p><strong>Bron:</strong> Rijksoverheid, <a href="https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/energie-thuis/wat-levert-de-stroom-van-mijn-zonnepanelen-op" target="_blank" rel="noopener noreferrer">Wat levert de stroom van mijn zonnepanelen op?</a>.</p></div>
 
 <h2>Zelf gebruiken <em>wordt belangrijker.</em></h2>
 <p>Stroom uit uw eigen panelen is volgens Milieu Centraal ongeveer vier keer goedkoper dan stroom die u inkoopt. Huishoudens met zonnepanelen gebruiken gemiddeld zo'n 30 procent van hun zonnestroom zelf, vooral via apparaten die altijd aanstaan. Wie meer zelf gebruikt, koopt minder in.</p>
@@ -2454,7 +2456,7 @@ _alb = _city("elektricien-albrandswaard", "Albrandswaard", "lampje", "“Rhoon, 
 <ul class="checks">
   <li>{check}<span><strong>Eigen terrein.</strong> Met een oprit, carport of garage kunt u een eigen laadpaal laten plaatsen en aansluiten op uw meterkast. Wij doen dat op een eigen groep en kijken eerst of uw aansluiting het aankan.</span></li>
   <li>{check}<span><strong>Geen kabelgoot over de stoep.</strong> Laden met een kabel door een kabelgoot over de stoep staat de gemeente niet toe.</span></li>
-  <li>{check}<span><strong>Openbare laadpalen.</strong> Zelf aanvragen kan niet meer. De gemeente plaatst nieuwe palen op basis van verwachtingen en het gebruik van de bestaande palen; volgens de planning van de gemeente start de uitvoering van de nieuwe regionale concessie vanaf oktober 2026.</span></li>
+  <li>{check}<span><strong>Openbare laadpalen.</strong> Zelf aanvragen kan niet meer. De gemeente plaatst nieuwe palen op basis van verwachtingen en het gebruik van de bestaande palen; volgens de planning van de gemeente loopt de uitvoering van de nieuwe regionale concessie sinds oktober 2026.</span></li>
   <li>{check}<span><strong>Parkeergarage van een VvE?</strong> Dan regelt de VvE de laadoplossing. Voor onafhankelijk advies kan een VvE subsidie aanvragen bij RVO.</span></li>
 </ul>
 <div class="note-box"><p><strong>Bron:</strong> <a href="https://www.albrandswaard.nl/direct-regelen/wonen-leefomgeving-verbouwen/parkeren/laadpalen-elektrische-autos/" target="_blank" rel="noopener noreferrer">Laadpalen elektrische auto's</a>, gemeente Albrandswaard.</p></div>

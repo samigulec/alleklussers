@@ -98,6 +98,9 @@ def load_translations():
         for fn in sorted(os.listdir(d)):
             if not fn.endswith(".py") or fn.startswith("_"):
                 continue
+            # each language has its own _city.py: forget the one of the previous language first
+            # (otherwise the town pages of every language get the English blocks)
+            sys.modules.pop("_city", None)
             spec = importlib.util.spec_from_file_location(f"content_{lang}_{fn[:-3]}", os.path.join(d, fn))
             mod = importlib.util.module_from_spec(spec)
             spec.loader.exec_module(mod)
@@ -177,7 +180,7 @@ class Site:
         return re.sub(r'href="(/[a-z0-9-]*/?)(#[^"]*)?"', fix, s)
 
 
-# Photo beside the title (decorative, alt=""): real project photos where they fit the subject
+# Photo beside the title (decorative, alt="", except our own projects): real project photos where they fit the subject
 HERO_FOTO = {"kast": ("hero-v2-m", 960, 720), "werk": ("werk-v2-800", 800, 600), "man": ("overons-v2-800", 800, 600),
              "bad": ("projects/badkamer-1-800", 800, 600), "lamp": ("projects/eettafel-1-800", 800, 600)}
 FOTO_PER_PAGINA = {
@@ -188,11 +191,16 @@ FOTO_PER_PAGINA = {
 }
 
 
-def hero_foto(p):
+HERO_ALT = {"bad": "alt.bath", "lamp": "alt.dine"}  # own projects: these get a description, the other photos are decoration
+
+
+def hero_foto(p, t):
     if p.get("notfound") or p.get("nl_slug") == "privacy":
         return ""
-    naam, b, h = HERO_FOTO[FOTO_PER_PAGINA.get(p["nl_slug"], "man" if p.get("city") else "kast")]
-    return (f'\n      <div class="kopfoto"><img src="/img/{naam}.webp" width="{b}" height="{h}" alt="" fetchpriority="high" /></div>')
+    soort = FOTO_PER_PAGINA.get(p["nl_slug"], "man" if p.get("city") else "kast")
+    naam, b, h = HERO_FOTO[soort]
+    alt = html.escape(t(HERO_ALT[soort])) if soort in HERO_ALT else ""
+    return (f'\n      <div class="kopfoto"><img src="/img/{naam}.webp" width="{b}" height="{h}" alt="{alt}" fetchpriority="high" /></div>')
 
 
 def titel_klasse(h1):
@@ -540,7 +548,7 @@ def page(p, sprite_svg, site=None):
   </section>"""
 
     hint = "" if p.get("plain") else f'      <p class="seo-hint">{t("lp.hint")}</p>\n'
-    foto = hero_foto(p)
+    foto = hero_foto(p, site.t)
     kaart_kop, kaart_tekst = ("lp.formSpoed", "lp.spoedText") if p.get("spoed") else ("lp.cardTitle", "lp.cardText")
     # Pages without the introduction (privacy, not found) keep the three promises in the side card
     plus_kaart = "" if begin else f"""        <ul>
@@ -643,7 +651,7 @@ def page(p, sprite_svg, site=None):
 
 <header class="header" id="header">
   <div class="wrap">
-    <a class="brand" href="{home}" aria-label="AlleKlussers — Home">
+    <a class="brand" href="{home}" aria-label="{t("nav.brand")}">
       <img src="/img/logo-dark.png" alt="AlleKlussers" width="360" height="90" />
     </a>
     <nav class="nav" aria-label="{t("nav.main")}">

@@ -33,7 +33,7 @@ PAGE = {
   <li>{check}<span><strong>Kısılamayan bir lamba.</strong> Bir LED lambanın kısılabilir olup olmadığı ambalajında yazar. Kısılamayan bir lamba dimmerde yanıp söner ve çabuk yıpranır.</span></li>
 </ul>
 <p>Lambalarınıza ve toplam güce uyan bir dimmer seçer ve bağlantıyı kontrol ederiz. Dimmeri olmayan bir lamba mı yanıp sönüyor, yoksa birden fazla lamba aynı anda mı tuhaflaşıyor? O zaman hatta ya da kablolamada bir sorun olabilir; <a href="/storing-elektra-rotterdam/">arızalar</a> sayfamıza da bakın.</p>
-<div class="note-box"><p><strong>Kaynak (Felemenkçe):</strong> Volta, <a href="https://volta-org.be/media/pwvfq2vq/leds-zijn-gevoelig-herken-en-verhelp-flikkeren-en-nagloeien.pdf" target="_blank" rel="noopener noreferrer">Leds zijn gevoelig: herken en verhelp flikkeren en nagloeien</a>.</p></div>
+<div class="note-box"><p><strong>Kaynak (Felemenkçe):</strong> Volta, <a href="https://volta-org.be/media/pwvfq2vq/leds-zijn-gevoelig-herken-en-verhelp-flikkeren-en-nagloeien.pdf" target="_blank" rel="noopener noreferrer">LED'ler hassastır: titremeyi ve kapalıyken hafif yanmayı tanıma ve giderme</a>.</p></div>
 
 <h2>Sarkıt lamba ya da avize: <em>nelere dikkat ediyoruz?</em></h2>
 <ul class="checks">
@@ -45,7 +45,7 @@ PAGE = {
 <h2>Gömme spotlar: <em>neler mümkün?</em></h2>
 <p>Gömme spotların tavanın üstünde boşluğa ihtiyacı vardır. Asma tavanda ya da ahşap tavanda bu genellikle mümkündür; beton bir tavanda altına bir asma tavan yapılmadan mümkün değildir. Spotları ışık eşit dağılacak ve kablolar düzgün geçecek şekilde planlarız.</p>
 <p>Banyoda bölgeler geçerlidir. Küvetin ve duşun çevresine yalnızca buna uygun spotlar takılabilir: hemen üstüne yalnızca yüksek su geçirmezlikli (IPX5) 12 voltluk aydınlatma, 60 santimetreye kadar yanına en az IPX4. Bunun dışında IP44 yeterlidir. Bölgeler, ayna aydınlatması ve aspiratör hakkında daha fazlası <a href="/elektra-badkamer-rotterdam/">banyoda elektrik ve aydınlatma</a> sayfasında.</p>
-<div class="note-box"><p><strong>Kaynak (Felemenkçe):</strong> GAMMA klusadvies, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">banyoda elektrik</a>.</p></div>
+<div class="note-box"><p><strong>Kaynak (Felemenkçe):</strong> GAMMA, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">banyoda elektrik</a>.</p></div>
 
 <h2>Süreç <em>nasıl işliyor?</em></h2>
 <p>Bize lamba sayısıyla birlikte, mümkünse yerin ve lambanın bir fotoğrafını gönderin. 24 saat içinde yanıt ve önceden net bir fiyat alırsınız. Elektrikçimiz vida, dübel ve klemens gibi küçük malzemeleri yanında getirir, her şeyi asar ve çalıştığını test eder.</p>

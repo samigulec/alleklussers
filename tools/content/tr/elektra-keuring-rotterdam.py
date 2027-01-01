@@ -35,7 +35,7 @@ PAGE = {
   <li>{check}<span><strong>NEN 8025, yani 'Konut muayenesi',</strong> mevcut konutlardaki teknik tesisatların (gaz, su ve elektrik) kısa ve periyodik bir denetimidir. Devlet bu normu zorunlu kılmamıştır. Ev sahipleri, konut kooperatifleri ve site yönetimleri bunu sakinlerinin güvenliğini sağladıklarını göstermek için kullanır.</span></li>
 </ul>
 <p>Bu sayfadaki kontrolümüz yalnızca evinizdeki elektriğin pratik bir kontrolüdür; ölçümlerle ve neyin iyi neyin ilgi gerektirdiğine dair net bir özetle. Ardından yaptığımız işleri NEN 1010'a göre yaparız.</p>
-<div class="note-box"><p><strong>Kaynak (Felemenkçe):</strong> NEN, <a href="https://www.nen.nl/elektrotechniek/inspecteren/woning-apk" target="_blank" rel="noopener noreferrer">Woning-APK: inspecteren met NEN 8025</a>.</p></div>
+<div class="note-box"><p><strong>Kaynak (Felemenkçe):</strong> NEN, <a href="https://www.nen.nl/elektrotechniek/inspecteren/woning-apk" target="_blank" rel="noopener noreferrer">Ev muayenesi (Woning-APK): NEN 8025 ile kontrol</a>.</p></div>
 
 <h2>Alımda: yapı <em>kontrolünden fazlası.</em></h2>
 <p>Bir yapı kontrolü (bouwkundige keuring) genel ve görsel bir denetimdir. Elektriğe genellikle yalnızca bakılır, ölçülmez. Bu, Uyuşmazlık Komisyonu'nun (Geschillencommissie) bir kararında da görülüyor: bir alıcı elektrikle ilgili sorunları ancak devir teslimden sonra fark etti ve yapı kontrolörü bundan sorumlu tutulmadı (<a href="https://www.degeschillencommissie.nl/uitspraken/gebreken-pas-na-aankoop-ontdekt-maar-keurder-niet-verantwoordelijk/" target="_blank" rel="noopener noreferrer">degeschillencommissie.nl</a>).</p>

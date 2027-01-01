@@ -18,7 +18,7 @@ PAGE = {
   <li>{check}<span><strong>Geri verme maliyetleri hâlâ olabilir.</strong> Tedarikçiler yalnızca verilen elektriği işlemek için gerçekten yaptıkları masrafları alabilir. Denetimi ACM yapar.</span></li>
   <li>{check}<span><strong>Güneş panelleri yine kârlı.</strong> Hollanda hükümetine göre güneş panelleri ortalama 25 yıl dayanır ve mahsuplaşma bittikten sonra da bu sürenin çok öncesinde kendini amorti eder.</span></li>
 </ul>
-<div class="note-box"><p><strong>Kaynak (Felemenkçe):</strong> Hollanda hükümeti (Rijksoverheid), <a href="https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/energie-thuis/salderingsregeling" target="_blank" rel="noopener noreferrer">Mahsuplaşma düzenlemesi 2027'de bitiyor</a>.</p></div>
+<div class="note-box"><p><strong>Kaynak (Felemenkçe):</strong> Hollanda hükümeti (Rijksoverheid), <a href="https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/energie-thuis/wat-levert-de-stroom-van-mijn-zonnepanelen-op" target="_blank" rel="noopener noreferrer">Güneş panellerimin elektriği ne kazandırır?</a>.</p></div>
 
 <h2>Kendiniz kullanmak <em>daha önemli hâle geliyor.</em></h2>
 <p>Milieu Centraal'e göre kendi panellerinizden gelen elektrik, satın aldığınız elektrikten yaklaşık dört kat daha ucuzdur. Güneş paneli olan haneler güneş elektriğinin ortalama yüzde 30 kadarını kendisi kullanır; çoğunlukla sürekli açık olan cihazlarla. Kendiniz ne kadar çok kullanırsanız o kadar az satın alırsınız.</p>

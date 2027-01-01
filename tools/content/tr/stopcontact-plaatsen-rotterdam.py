@@ -48,7 +48,7 @@ PAGE = {
 
 <h2>Banyo <em>ve mutfak.</em></h2>
 <p>Banyoda sıkı kurallar geçerlidir. Küvet ve duş çevresinde bölgeler vardır; küvetin ya da duş kabininin yanında 60 santimetreye kadar priz konamaz. Bunun dışında konabilir, ama yalnızca topraklı ve bir kaçak akım rölesinin arkasında. Banyoyu yeniliyorsanız <a href="/elektra-badkamer-rotterdam/">banyo elektriği</a> sayfasını okuyun. Mutfakta tezgâhın üstündeki prizler genellikle yaklaşık 105 santimetre yüksekliktedir. Fırın, bulaşık makinesi ya da <a href="/inductiekookplaat-aansluiten-rotterdam/">indüksiyon ocak</a> gibi ağır mutfak cihazları kendi hattına bağlanmalıdır.</p>
-<div class="note-box"><p><strong>Kaynaklar (Felemenkçe):</strong> GAMMA klusadvies, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">banyoda elektrik</a> ve <a href="https://www.gamma.nl/klusadvies/a/regels-elektra-aanleggen" target="_blank" rel="noopener noreferrer">elektrik tesisatının temel kuralları</a>.</p></div>
+<div class="note-box"><p><strong>Kaynaklar (Felemenkçe):</strong> GAMMA, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">banyoda elektrik</a> ve <a href="https://www.gamma.nl/klusadvies/a/regels-elektra-aanleggen" target="_blank" rel="noopener noreferrer">elektrik tesisatının temel kuralları</a>.</p></div>
 
 <div class="note-box"><p><strong>Art arda bağlanmış çok sayıda çoklu priz mi?</strong> Bu bir hattı aşırı yükleyebilir ve bilinen bir yangın nedenidir. Birkaç ek priz daha güvenli ve daha düzgündür.</p></div>
 

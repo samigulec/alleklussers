@@ -40,7 +40,7 @@ PAGE = {
 <p>Enerji şirketi Zonneplan'a göre bir termostat, oda ısınınca paneli kapattığı için tüketimi yüzde 30 ila 40 azaltabilir. Duurzaam Bouwloket ise hareket sensörünü önermiyor: panel ancak siz içeri girince açılır ve oda geç ısınır. Banyoda bir zamanlayıcı çoğu zaman iyi çalışır; örneğin sabahları yarım saat.</p>
 
 <h2>Banyoda <em>kızılötesi.</em></h2>
-<p>Banyo, panel için popüler bir yerdir; çoğu zaman ayna ya da havlu paneli olarak. Su ve elektrik birbirine yakın olduğu için orada daha sıkı kurallar geçerlidir. Küvet ve duş çevresi bölgelere ayrılır (NEN 1010'a göre; GAMMA klusadvies açıklaması):</p>
+<p>Banyo, panel için popüler bir yerdir; çoğu zaman ayna ya da havlu paneli olarak. Su ve elektrik birbirine yakın olduğu için orada daha sıkı kurallar geçerlidir. Küvet ve duş çevresi bölgelere ayrılır (NEN 1010'a göre; GAMMA açıklaması):</p>
 <ul class="checks">
   <li>{check}<span><strong>Bölge 0 ve 1:</strong> küvetin ya da duş teknesinin içi ve hemen üstü; kabinsiz bir yürüyerek girilen duşta duş başlığı çevresinde 1,2 metrelik bir yarıçap. Buraya 230 voltluk bir panel takılmaz.</span></li>
   <li>{check}<span><strong>Bölge 2:</strong> küvetin ya da duş kabininin yanında 60 cm'ye kadar. Burada yalnızca en az IPX4 korumalı cihazlara izin verilir.</span></li>
@@ -70,7 +70,7 @@ PAGE = {
 </ol>
 <p>Her şey NEN 1010'a uygun, sigortalı ustalar tarafından.</p>
 
-<div class="note-box"><p><strong>Kaynaklar (Felemenkçe):</strong> Duurzaam Bouwloket, <a href="https://res.cloudinary.com/duurzaambouwloket/image/upload/v1619613396/Factsheets/Factsheet_Infrarood_panelen_2021.pdf" target="_blank" rel="noopener noreferrer">factsheet infraroodpanelen</a>; ANWB, <a href="https://www.anwb.nl/huis/energie/alles-over-infraroodverwarming" target="_blank" rel="noopener noreferrer">10 dingen over infraroodverwarming</a>; Zonneplan, <a href="https://www.zonneplan.nl/energie/besparen/hoeveel-stroom-verbruikt-een-infrarood-paneel/" target="_blank" rel="noopener noreferrer">hoeveel stroom verbruikt een infraroodpaneel</a>; GAMMA klusadvies, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">elektra in de badkamer</a>.</p></div>
+<div class="note-box"><p><strong>Kaynaklar (Felemenkçe):</strong> Duurzaam Bouwloket, <a href="https://res.cloudinary.com/duurzaambouwloket/image/upload/v1619613396/Factsheets/Factsheet_Infrarood_panelen_2021.pdf" target="_blank" rel="noopener noreferrer">kızılötesi paneller bilgi notu</a>; ANWB, <a href="https://www.anwb.nl/energie/alles-over-infraroodverwarming" target="_blank" rel="noopener noreferrer">kızılötesi ısıtma hakkında 10 bilgi</a>; Zonneplan, <a href="https://www.zonneplan.nl/energie/besparen/hoeveel-stroom-verbruikt-een-infrarood-paneel" target="_blank" rel="noopener noreferrer">kızılötesi panel ne kadar elektrik harcar</a>; GAMMA, <a href="https://www.gamma.nl/klusadvies/a/elektra-badkamer-aansluiten" target="_blank" rel="noopener noreferrer">banyoda elektrik</a>.</p></div>
 """,
     "faq": [
         ("Kızılötesi paneli doğrudan prize takabilir miyim?",

@@ -30,7 +30,7 @@ PAGE = {
 <h2>Wie wir <em>vorgehen.</em></h2>
 <p>In den meisten Wohnungen laufen die Drähte durch Rohre in Wänden und Decken. Jeder Raum hat eine Verteilerdose, meist in der Decke, von der aus der Strom zu Lampen, Schaltern und Steckdosen geht. Wo es geht, ziehen wir die neuen Drähte durch die vorhandenen Rohre; dann müssen die Wände nicht auf. Wo das nicht klappt, fräsen wir einen neuen Schlitz oder verwenden einen ordentlichen Kanal auf der Wand. Das besprechen wir vorher.</p>
 <p>Für Steckdosen in einer Wohnung verwenden wir Draht mit 2,5 mm². Abzweigungen und Verbindungen kommen in eine Verteiler- oder Abzweigdose, die zugänglich bleibt.</p>
-<div class="note-box"><p><strong>Quelle (auf Niederländisch):</strong> Elektramat-Wissensdatenbank, <a href="https://www.elektramat.nl/kennisbank/elektriciteit-aanleggen" target="_blank" rel="noopener noreferrer">Stromleitungen verlegen</a>.</p></div>
+<div class="note-box"><p><strong>Quelle (auf Niederländisch):</strong> Elektramat-Wissensdatenbank, <a href="https://www.elektramat.nl/kennisbank/elektriciteit-aanleggen/" target="_blank" rel="noopener noreferrer">Stromleitungen verlegen</a>.</p></div>
 
 <h2>Neue Küche <em>oder neue Geräte?</em></h2>
 <p>Bauen Sie eine Küche ein oder um? Dann legen wir die Anschlüsse für Backofen, Kochfeld, Geschirrspüler, Kühlschrank und Dunstabzug, jeweils am richtigen Stromkreis. Ein <a href="/inductiekookplaat-aansluiten-rotterdam/">Induktionskochfeld</a>, ein Trockner, eine Wärmepumpe oder eine <a href="/laadpaal-installeren-rotterdam/">Wallbox</a> braucht einen eigenen Stromkreis; alte Leitungen sind dafür nicht gemacht. Siehe auch <a href="/groep-bijplaatsen-rotterdam/">einen Stromkreis setzen</a>.</p>

@@ -30,7 +30,7 @@ PAGE = {
 <h2>How we <em>go about it.</em></h2>
 <p>In most homes the wires run through conduits in the walls and ceilings. Each room has a central junction box, usually in the ceiling, from which the power goes to the lights, switches and sockets. Where possible, we pull the new wires through the existing conduits; then the walls do not have to be opened. Where that does not work, we cut a new channel or use a neat trunking on the wall. We discuss that beforehand.</p>
 <p>For sockets in a home we use 2.5 mm² wire. Branches and connections go in a central or junction box that stays accessible.</p>
-<div class="note-box"><p><strong>Source (in Dutch):</strong> Elektramat knowledge base, <a href="https://www.elektramat.nl/kennisbank/elektriciteit-aanleggen" target="_blank" rel="noopener noreferrer">installing electrical cables</a>.</p></div>
+<div class="note-box"><p><strong>Source (in Dutch):</strong> Elektramat knowledge base, <a href="https://www.elektramat.nl/kennisbank/elektriciteit-aanleggen/" target="_blank" rel="noopener noreferrer">installing electrical cables</a>.</p></div>
 
 <h2>New kitchen <em>or new appliances?</em></h2>
 <p>Fitting or renovating a kitchen? Then we install the connections for the oven, hob, dishwasher, fridge and cooker hood, each on the right circuit. An <a href="/inductiekookplaat-aansluiten-rotterdam/">induction hob</a>, dryer, heat pump or <a href="/laadpaal-installeren-rotterdam/">EV charger</a> needs its own circuit; old wiring was not made for that. See also <a href="/groep-bijplaatsen-rotterdam/">adding a circuit</a>.</p>
