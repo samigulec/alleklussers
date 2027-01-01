@@ -104,6 +104,8 @@ def load_translations():
             spec = importlib.util.spec_from_file_location(f"content_{lang}_{fn[:-3]}", os.path.join(d, fn))
             mod = importlib.util.module_from_spec(spec)
             spec.loader.exec_module(mod)
+            blok = sys.modules.get("_city")
+            assert blok is None or os.path.dirname(os.path.abspath(blok.__file__)) == d, f"{lang}/{fn}: shared town texts of another language"
             p = mod.PAGE
             out[lang][p["nl_slug"]] = p
     return out
