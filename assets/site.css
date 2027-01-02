@@ -18,7 +18,7 @@
   .held--blad h1.lang-woord{font-size:min(clamp(33px,8.5vw,50px),calc((100vw - 40px)/(var(--letters)*.585)))}
   .crumbs{order:2;position:relative;z-index:1;flex-wrap:nowrap;margin:8px 0 -14px;white-space:nowrap}.crumbs>*{flex:none}.crumbs [aria-current]{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}.crumbs--kort{display:none}
 }
-@media (max-width:640px){.held__tip{order:5;margin-top:12px}.held__tip,.crumbs{padding-inline-end:52px}/* the two round buttons stand there */.crumbs [aria-current],.crumbs :nth-last-child(2){display:none}}
+@media (max-width:640px){.held__tip{order:5;margin-top:12px}.held__tip,.crumbs{padding-inline-end:52px}/* the two round buttons stand there */.crumbs [aria-current],.crumbs :nth-last-child(2),.crumbs:not(:has(a~a)){display:none}}
 @media (max-width:355px){.held--blad h1{font-size:9.3vw}.held--blad h1.lang-woord{font-size:min(9.3vw,calc((100vw - 32px)/(var(--letters)*.585)))}}
 
 /* ---------- white card under the title: what we do, in three plain lines ---------- */
