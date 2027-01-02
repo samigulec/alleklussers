@@ -1,33 +1,40 @@
-  <div class="page-head on-dark">
-    <div class="wrap">
-      <p class="eyebrow eyebrow--dash" data-i18n="proj.eyebrow">Projecten</p>
-      <h1 class="h-page" id="proj-page-title" data-i18n="proj.title">Projecten die <em>netjes zijn afgewerkt.</em></h1>
-      <p class="lede" data-i18n="proj.lede">Bij AlleKlussers leveren we strak afgewerkt elektrawerk, van een extra stopcontact tot een compleet verlichtingsplan. We denken mee, werken netjes en zorgen voor veilige, duurzame resultaten met oog voor detail.</p>
+  <!-- Title block: the same as on the homepage -->
+  <section class="held held--blad donker" aria-labelledby="proj-page-title">
+    <div class="w held__grid">
+      <nav class="crumbs crumbs--kort" aria-label="Kruimelpad" data-i18n-attr="aria-label:lp.crumbs"><a href="{{url:home}}" data-i18n="nav.home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page" data-i18n="nav.projects">Projecten</span></nav>
+      <div class="held__in">
+        <p class="held__oog" data-i18n="proj.eyebrow">Projecten</p>
+        <h1 class="regels" id="proj-page-title" data-i18n="proj.title">Projecten die <em>netjes zijn afgewerkt.</em></h1>
+        <p class="held__intro" data-i18n="proj.lede">Bij AlleKlussers leveren we strak afgewerkt elektrawerk, van een extra stopcontact tot een compleet verlichtingsplan. We denken mee, werken netjes en zorgen voor veilige, duurzame resultaten met oog voor detail.</p>
+        <div class="held__knoppen"><a class="knop knop--amber" href="tel:+31685484000" data-cta="hero"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Bel direct</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a><a class="knop knop--donker" href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20" data-i18n-attr="href:wa.href" data-cta="hero" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--donker" href="#offerte" data-i18n="cta.quote">Offerte aanvragen</a></div>
+        {{BLOK:feiten}}
+      </div>
+      <div class="held__kader"><img class="foto-lamp" src="/img/projects/eettafel-5-800.webp" srcset="/img/projects/eettafel-5-800.webp 800w, /img/projects/eettafel-5.webp 1400w" sizes="(max-width: 900px) 100vw, 420px" width="1400" height="1050" alt="De lampen van opzij" data-i18n-attr="alt:h.f.eettafel5" fetchpriority="high">{{BLOK:stempel}}</div>
     </div>
-  </div>
+  </section>
 
-  <div class="wrap" style="padding-top: clamp(24px, 4vw, 40px)">
+  <div class="w kiezer cases">
     <!-- Badkamer -->
     <article class="case" id="case-badkamer" aria-labelledby="case-badkamer-title">
       <div class="case__gallery" data-gallery="badkamer">
-        <button type="button" class="case__photo case__photo--lead" data-index="0"><img src="/img/projects/badkamer-1.webp" srcset="/img/projects/badkamer-1-800.webp 800w, /img/projects/badkamer-1.webp 1400w" sizes="(max-width: 900px) 100vw, 55vw" data-full="/img/projects/badkamer-1.jpg" width="1400" height="1050" fetchpriority="high" alt="Badkamer met LED-verlichting — overzicht" data-i18n-attr="alt:gal.bath.0" /></button>
+        <button type="button" class="case__photo case__photo--lead" data-index="0"><img src="/img/projects/badkamer-1.webp" srcset="/img/projects/badkamer-1-800.webp 800w, /img/projects/badkamer-1.webp 1400w" sizes="(max-width: 900px) 100vw, 55vw" data-full="/img/projects/badkamer-1.jpg" width="1400" height="1050" loading="lazy" alt="Badkamer met LED-verlichting — overzicht" data-i18n-attr="alt:gal.bath.0" /></button>
         <button type="button" class="case__photo" data-index="1"><img src="/img/projects/badkamer-2-800.webp" data-full="/img/projects/badkamer-2.jpg" width="800" height="600" loading="lazy" alt="Badkamer met LED-verlichting — detail 1" data-i18n-attr="alt:gal.bath.1" /></button>
         <button type="button" class="case__photo" data-index="2"><img src="/img/projects/badkamer-3-800.webp" data-full="/img/projects/badkamer-3.jpg" width="800" height="600" loading="lazy" alt="Badkamer met LED-verlichting — detail 2" data-i18n-attr="alt:gal.bath.2" /></button>
         <button type="button" class="case__photo" data-index="3"><img src="/img/projects/badkamer-4-800.webp" data-full="/img/projects/badkamer-4.jpg" width="800" height="600" loading="lazy" alt="Badkamer met LED-verlichting — detail 3" data-i18n-attr="alt:gal.bath.3" /></button>
         <button type="button" class="case__photo" data-index="4"><img src="/img/projects/badkamer-5-800.webp" data-full="/img/projects/badkamer-5.jpg" width="800" height="600" loading="lazy" alt="Badkamer met LED-verlichting — detail 4" data-i18n-attr="alt:gal.bath.4" /></button>
       </div>
       <div class="case__body">
-        <div class="meta"><span>Rotterdam</span><span aria-hidden="true">·</span><span data-i18n="proj.bath.tag">Badkamer</span></div>
+        <p class="case__plaats"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-pin"/></svg><span>Rotterdam · <span data-i18n="proj.bath.tag">Badkamer</span></span></p>
         <h2 id="case-badkamer-title" data-i18n="proj.bath.title">Elektra en LED-verlichting in een badkamer</h2>
         <p data-i18n="proj.bath.desc">Nieuwe elektra, LED-spiegelverlichting en een verlichtingsplan voor de hele badkamer, strak afgewerkt.</p>
-        <ul class="case__highlights">
-          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-bulb"/></svg><span data-i18n="proj.bath.h1">LED spiegelverlichting</span></li>
-          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-socket"/></svg><span data-i18n="proj.bath.h2">Nieuwe aansluitpunten</span></li>
-          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-pencil"/></svg><span data-i18n="proj.bath.h3">Strakke afwerking</span></li>
+        <ul class="vinken">
+          <li><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="proj.bath.h1">LED spiegelverlichting</span></li>
+          <li><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="proj.bath.h2">Nieuwe aansluitpunten</span></li>
+          <li><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="proj.bath.h3">Strakke afwerking</span></li>
         </ul>
         <div class="case__actions">
-          <button type="button" class="btn btn--ink" data-open-gallery="badkamer"><span data-i18n="cta.viewProject">Bekijk project</span> · 5</button>
-          <a class="btn btn--line" href="{{url:contact}}?dienst=svc.3" data-i18n="cta.quote">Offerte aanvragen</a>
+          <button type="button" class="knop knop--zwart" data-open-gallery="badkamer"><span data-i18n="cta.viewProject">Bekijk project</span> · 5</button>
+          <a class="knop knop--rand" href="#offerte" data-service="svc.3" data-i18n="cta.quote">Offerte aanvragen</a>
         </div>
       </div>
     </article>
@@ -42,17 +49,17 @@
         <button type="button" class="case__photo" data-index="4"><img src="/img/projects/eettafel-5-800.webp" data-full="/img/projects/eettafel-5.jpg" width="800" height="600" loading="lazy" alt="Eettafelverlichting — detail 4" data-i18n-attr="alt:gal.dine.4" /></button>
       </div>
       <div class="case__body">
-        <div class="meta"><span>Rotterdam</span><span aria-hidden="true">·</span><span data-i18n="svc.3">Verlichting</span></div>
+        <p class="case__plaats"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-pin"/></svg><span>Rotterdam · <span data-i18n="svc.3">Verlichting</span></span></p>
         <h2 id="case-eettafel-title" data-i18n="proj.dine.title">Eettafelverlichting en aansluitpunten</h2>
         <p data-i18n="proj.dine.desc">Hanglampen op maat geplaatst met nieuwe bedrading en dimbare schakeling.</p>
-        <ul class="case__highlights">
-          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-bulb"/></svg><span data-i18n="proj.dine.h1">Hanglampen op maat</span></li>
-          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-wire"/></svg><span data-i18n="proj.dine.h2">Nieuwe bedrading</span></li>
-          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-dimmer"/></svg><span data-i18n="proj.dine.h3">Dimbare schakeling</span></li>
+        <ul class="vinken">
+          <li><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="proj.dine.h1">Hanglampen op maat</span></li>
+          <li><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="proj.dine.h2">Nieuwe bedrading</span></li>
+          <li><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="proj.dine.h3">Dimbare schakeling</span></li>
         </ul>
         <div class="case__actions">
-          <button type="button" class="btn btn--ink" data-open-gallery="eettafel"><span data-i18n="cta.viewProject">Bekijk project</span> · 5</button>
-          <a class="btn btn--line" href="{{url:contact}}?dienst=svc.3" data-i18n="cta.quote">Offerte aanvragen</a>
+          <button type="button" class="knop knop--zwart" data-open-gallery="eettafel"><span data-i18n="cta.viewProject">Bekijk project</span> · 5</button>
+          <a class="knop knop--rand" href="#offerte" data-service="svc.3" data-i18n="cta.quote">Offerte aanvragen</a>
         </div>
       </div>
     </article>
@@ -64,36 +71,22 @@
         <button type="button" class="case__photo" data-index="1"><img src="/img/projects/fitness-2-800.webp" data-full="/img/projects/fitness-2.jpg" width="800" height="600" loading="lazy" alt="Fitnessruimte — detail" data-i18n-attr="alt:gal.gym.1" /></button>
       </div>
       <div class="case__body">
-        <div class="meta"><span>Rotterdam</span><span aria-hidden="true">·</span><span data-i18n="svc.3">Verlichting</span></div>
+        <p class="case__plaats"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-pin"/></svg><span>Rotterdam · <span data-i18n="svc.3">Verlichting</span></span></p>
         <h2 id="case-fitness-title" data-i18n="proj.gym.title">Verlichting voor fitnessruimte</h2>
         <p data-i18n="proj.gym.desc">Sfeervolle LED-verlichting en extra groepen voor apparatuur.</p>
-        <ul class="case__highlights">
-          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-bulb"/></svg><span data-i18n="proj.gym.h1">Sfeer-LED</span></li>
-          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-layers"/></svg><span data-i18n="proj.gym.h2">Extra groepen</span></li>
-          <li><svg width="22" height="22" aria-hidden="true"><use href="#i-shield"/></svg><span data-i18n="proj.gym.h3">Veilige montage</span></li>
+        <ul class="vinken">
+          <li><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="proj.gym.h1">Sfeer-LED</span></li>
+          <li><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="proj.gym.h2">Extra groepen</span></li>
+          <li><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-ok"/></svg><span data-i18n="proj.gym.h3">Veilige montage</span></li>
         </ul>
         <div class="case__actions">
-          <button type="button" class="btn btn--ink" data-open-gallery="fitness"><span data-i18n="cta.viewProject">Bekijk project</span> · 2</button>
-          <a class="btn btn--line" href="{{url:contact}}?dienst=svc.3" data-i18n="cta.quote">Offerte aanvragen</a>
+          <button type="button" class="knop knop--zwart" data-open-gallery="fitness"><span data-i18n="cta.viewProject">Bekijk project</span> · 2</button>
+          <a class="knop knop--rand" href="#offerte" data-service="svc.3" data-i18n="cta.quote">Offerte aanvragen</a>
         </div>
       </div>
     </article>
   </div>
 
-  <section class="section section--sand">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow" data-i18n="rev.eyebrow">Klanten</p>
-          <h2 class="h-section" id="proj-rev" data-i18n="rev.title">Wat zij <em>zeggen.</em></h2>
-        </div>
-        <div class="rating">
-          <div class="stars" aria-hidden="true"><svg width="20" height="20"><use href="#i-star"/></svg><svg width="20" height="20"><use href="#i-star"/></svg><svg width="20" height="20"><use href="#i-star"/></svg><svg width="20" height="20"><use href="#i-star"/></svg><svg width="20" height="20"><use href="#i-star"/></svg></div>
-          <strong><span data-i18n="rev.num">4,8</span> / 5</strong> <a class="rating__link" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer" data-i18n="rev.google">Bekijk onze reviews op Google</a>
-        </div>
-      </div>
-      <div data-reviews></div>
-    </div>
-  </section>
+  {{BLOK:reviews}}
 
-  <div class="wrap" style="padding-block: var(--section)" data-strip></div>
+  {{BLOK:offerte}}

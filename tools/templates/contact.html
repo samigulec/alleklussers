@@ -1,21 +1,54 @@
-  <div class="section section--dark on-dark">
-    <div class="wrap contact">
-      <div>
-        <p class="eyebrow eyebrow--dash" data-i18n="nav.contact">Contact</p>
-        <h1 class="h-section" id="contact-page-title" data-i18n="contact.pageTitle">Stuur een <em>bericht.</em></h1>
-        <p class="lede" data-i18n="contact.lede">Vertel kort wat er moet gebeuren. U krijgt binnen 24 uur reactie, inclusief offerte op maat.</p>
-        <div data-contact-links></div>
+  <!-- Title block: the same as on the homepage -->
+  <section class="held held--blad donker" aria-labelledby="contact-page-title">
+    <div class="w held__grid">
+      <nav class="crumbs crumbs--kort" aria-label="Kruimelpad" data-i18n-attr="aria-label:lp.crumbs"><a href="{{url:home}}" data-i18n="nav.home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page" data-i18n="nav.contact">Contact</span></nav>
+      <div class="held__in">
+        <p class="held__oog" data-i18n="nav.contact">Contact</p>
+        <h1 id="contact-page-title" data-i18n="contact.pageTitle">Stuur een <em>bericht.</em></h1>
+        <p class="held__intro" data-i18n="contact.lede">Vertel kort wat er moet gebeuren. U krijgt binnen 24 uur reactie, inclusief offerte op maat.</p>
+        <div class="held__knoppen"><a class="knop knop--amber" href="tel:+31685484000" data-cta="hero"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Bel direct</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a><a class="knop knop--donker" href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20" data-i18n-attr="href:wa.href" data-cta="hero" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--donker" href="mailto:alleklussers@gmail.com" data-cta="hero"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-mail"/></svg><span data-i18n="contact.email">E-mail</span></a></div>
+        {{BLOK:feiten}}
       </div>
-      <div data-qform="contact"></div>
+      <div class="held__kader"><picture><source media="(max-width: 640px)" srcset="/img/hero-v2-m.webp" width="960" height="720"><img src="/img/hero-v2.webp" width="1152" height="864" alt="Elektricien van AlleKlussers aan het werk" data-i18n-attr="alt:hero.photoAlt" fetchpriority="high"></picture>{{BLOK:stempel}}</div>
     </div>
-  </div>
-  <section class="section" aria-label="Waarom AlleKlussers" data-i18n-attr="aria-label:aria.why">
-    <div class="wrap">
-      <ul class="trust">
-        <li><span class="trust__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-tag"/></svg></span><div><strong data-i18n="trust.prices">Transparante prijzen</strong> <span data-i18n="trust.pricesSub">Geen verrassingen achteraf.</span></div></li>
-        <li><span class="trust__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-chat"/></svg></span><div><strong data-i18n="trust.advice">Advies via WhatsApp</strong> <span data-i18n="trust.adviceSub">Snel antwoord op al uw vragen.</span></div></li>
-        <li><span class="trust__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-shield"/></svg></span><div><strong data-i18n="trust.install">Vakkundige installatie</strong> <span data-i18n="trust.installSub">Veilig, netjes en volgens de norm.</span></div></li>
-        <li><span class="trust__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-clock"/></svg></span><div><strong data-i18n="top.247">Spoed 24/7 bereikbaar</strong> <span data-i18n="trust.247Sub">Hulp wanneer u het nodig hebt.</span></div></li>
+  </section>
+
+  <!-- Choose the subject (the message is ready in WhatsApp), or contact us directly; the choices are made by assets/site.js -->
+  <section class="w kiezer" id="offerte" aria-label="Contact" data-i18n-attr="aria-label:nav.contact"><div class="kiezer__kaart contactkaart">
+    <div class="qform">
+      <div class="qform__kies"><p class="qform__kop" id="q-contact-kop" data-i18n="h.q1">Waar gaat het om?</p><div class="chips" role="group" aria-labelledby="q-contact-kop" data-chips></div></div>
+      <a class="knop knop--wa js-wa-offerte" href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20" data-i18n-attr="href:wa.href" data-cta="contact" target="_blank" rel="noopener noreferrer"><svg class="ic" width="26" height="26" aria-hidden="true"><use href="#u-wa"/></svg><span data-i18n="h.wa">Stuur een WhatsApp</span></a>
+      <p class="qform__uitleg" data-i18n="h.waUitleg">Uw bericht staat al klaar in WhatsApp. Stuur gerust een foto mee van uw meterkast of de klus.</p>
+      <p class="qform__zeker"><span data-i18n="h.sure1">Vrijblijvend — u zit nergens aan vast.</span> <span data-i18n="h.sure2">Wij nemen binnen 24 uur contact op.</span></p>
+    </div>
+    <div class="bereik">
+      <h2 data-i18n="contact.direct">Of neem direct contact op</h2>
+      <ul>
+        <li><a href="tel:+31685484000" data-cta="contact"><svg class="ic" width="28" height="28" aria-hidden="true"><use href="#u-bel"/></svg><span><b><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></b><span data-i18n="contact.spoed">Bel gerust, bij spoed 24/7</span></span></a></li>
+        <li><a href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20" data-i18n-attr="href:wa.href" data-cta="contact" target="_blank" rel="noopener noreferrer"><svg class="ic" width="28" height="28" aria-hidden="true"><use href="#u-wa"/></svg><span><b><bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></b><span>WhatsApp</span></span></a></li>
+        <li><a href="mailto:alleklussers@gmail.com" data-cta="contact"><svg class="ic" width="28" height="28" aria-hidden="true"><use href="#u-mail"/></svg><span><b>alleklussers@gmail.com</b><span data-i18n="contact.email">E-mail</span></span></a></li>
+        <li><p><svg class="ic" width="28" height="28" aria-hidden="true"><use href="#u-pin"/></svg><span><b>2e Pioenstraat 5, 3073&nbsp;EM Rotterdam</b><span data-i18n="h.addr">Adres</span></span></p></li>
       </ul>
+    </div>
+  </div></section>
+
+  <!-- What people can count on, with one real review -->
+  <section class="zand" aria-labelledby="zeker-title">
+    <div class="w deel zeker">
+      <div class="zeker__punten">
+        <h2 class="kop2" id="zeker-title" data-i18n="lp.zeker">Hier kunt u op <em>rekenen.</em></h2>
+        <ul>
+          <li><span class="tegel"><svg width="32" height="32" aria-hidden="true"><use href="#k-prijs"/></svg></span><div><strong data-i18n="trust.prices">Transparante prijzen</strong> <span data-i18n="trust.pricesSub">Geen verrassingen achteraf.</span></div></li>
+          <li><span class="tegel"><svg width="32" height="32" aria-hidden="true"><use href="#k-praat"/></svg></span><div><strong data-i18n="trust.advice">Advies via WhatsApp</strong> <span data-i18n="trust.adviceSub">Snel antwoord op al uw vragen.</span></div></li>
+          <li><span class="tegel"><svg width="32" height="32" aria-hidden="true"><use href="#k-schild"/></svg></span><div><strong data-i18n="trust.install">Vakkundige installatie</strong> <span data-i18n="trust.installSub">Veilig, netjes en volgens de norm.</span></div></li>
+          <li><span class="tegel"><svg width="32" height="32" aria-hidden="true"><use href="#k-klok"/></svg></span><div><strong data-i18n="top.247">Spoed 24/7 bereikbaar</strong> <span data-i18n="trust.247Sub">Hulp wanneer u het nodig hebt.</span></div></li>
+        </ul>
+      </div>
+      <figure class="review klant">
+        <p class="klant__cijfer"><svg class="sterren" width="130" height="26" viewBox="0 0 130 26" aria-hidden="true"><use href="#sterren"/></svg><span><b><span data-i18n="rev.num">4,8</span> / 5</b> <span data-i18n="h.google">op Google</span></span></p>
+        <blockquote data-i18n="rev.1">“Erg prettige en vriendelijke electricien, goede service en niet duur.”</blockquote>
+        <figcaption><b>Ruben</b><span data-i18n="rev.1.tag">Service</span>, <span data-i18n="rev.src">Google-review</span></figcaption>
+        <a class="tekstlink" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer" data-i18n="rev.google">Bekijk onze reviews op Google</a>
+      </figure>
     </div>
   </section>

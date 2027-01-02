@@ -1,177 +1,82 @@
-/* =========================================================
-   SEO landing pages (/elektricien-rotterdam/ etc.)
-   Loaded after site.css; only adds what those pages need.
-   ========================================================= */
+/* AlleKlussers: service, town and information pages. Loaded after home.css (the look) and site.css.
+   Only what those pages need on top: the article with its card, the list of services, the towns. */
 
-/* Unified header on landing pages: same round burger & drawer as core pages */
-.seo-nav { display: none; }
-.seo-nav > summary { list-style: none; }
-.seo-nav > summary::-webkit-details-marker { display: none; }
-@media (max-width: 960px) {
-  .seo .header { background: #fafaf7; -webkit-backdrop-filter: none; backdrop-filter: none; }
-  .seo-nav { display: block; }
-  .seo-nav .burger { display: inline-flex; }
-  .seo-nav[open] .burger span { background: transparent; }
-  .seo-nav[open] .burger span::before { transform: translateY(6px) rotate(45deg); }
-  .seo-nav[open] .burger span::after { transform: translateY(-6px) rotate(-45deg); }
-  .seo-nav .mobile-menu { display: flex; z-index: 70; }
-  .seo-nav[open] .mobile-menu { transform: none; opacity: 1; visibility: visible; }
+/* ---------- language list and phone menu without script (<details>) ---------- */
+.seo-nav{display:none}.seo-nav>summary,.lang--details>summary{list-style:none;cursor:pointer}.seo-nav>summary::-webkit-details-marker,.lang--details>summary::-webkit-details-marker{display:none}
+.lang--details[open] .lang__menu{display:block}
+@media (max-width:960px){
+  .seo-nav{display:block}
+  .seo-nav[open] .burger span{background:transparent}.seo-nav[open] .burger span::before{transform:translateY(6px) rotate(45deg)}.seo-nav[open] .burger span::after{transform:translateY(-6px) rotate(-45deg)}
+  .seo-nav .mobile-menu{z-index:70}.seo-nav[open] .mobile-menu{transform:none;opacity:1;visibility:visible}
 }
 
-/* Breadcrumb */
-.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--on-dark-3); }
-.crumbs a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; padding-inline: 2px; color: var(--on-dark-2); text-decoration: none; }
-.crumbs a:hover { color: var(--amber); }
-.crumbs span[aria-hidden] { opacity: .5; }
+/* titles of these pages are longer */
+@media (min-width:901px){.held--blad h1{font-size:clamp(34px,3.7vw,50px)}}
 
-/* Hero actions */
-.seo-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
-@media (max-width: 640px) { .page-head .seo-actions { gap: 10px; } .page-head .seo-actions .btn { flex: 1 1 auto; padding-inline: 12px; } .page-head .seo-actions .btn--amber { flex: 1 1 100%; min-height: 56px; } }
+/* ---------- danger note, straight under the title ---------- */
+.kiezer .note-box{margin-bottom:18px;padding:20px 24px;border:2px solid #D9480F;border-radius:20px;background:#fff;box-shadow:0 16px 40px rgba(12,12,13,.12)}
 
-/* Two-column body: text + sticky contact card */
-.seo-body { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: clamp(32px, 5vw, 72px); align-items: start; }
-@media (max-width: 960px) { .seo-body { grid-template-columns: 1fr; } }
+@media (min-width:641px) and (max-width:820px){.kiezer .note-box{padding-inline-end:60px}}
 
-.prose > * + * { margin-top: 18px; }
-.prose h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; letter-spacing: -0.01em; margin-top: 56px; }
-.prose h2:first-child { margin-top: 0; }
-.prose h2 em { font-style: italic; color: var(--amber-ink); }
-html[lang='ar'] .prose h2 em { font-style: normal; }
-.prose h3 { font-size: 18px; font-weight: 800; margin-top: 28px; }
-.prose p { font-size: 17px; line-height: 1.75; color: var(--text-2); }
-.prose a { color: var(--amber-ink); font-weight: 700; }
-.prose a:hover { color: var(--amber-ink-hover); }
+/* ---------- article ---------- */
+.artikel{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:44px 56px;align-items:start}
+.prose{min-width:0;color:var(--inkt2)}.prose>*+*{margin-top:16px}
+.prose h2{margin-top:50px;font-size:clamp(25px,2.5vw,33px);line-height:1.16;color:var(--zwart);text-wrap:balance}.prose h2:first-child{margin-top:0}
+.prose h3{margin-top:30px;font-size:20px;line-height:1.28;color:var(--zwart)}
+.prose p{font-size:17px;line-height:1.66}
+.prose strong,.note-box strong{font-weight:800;color:var(--zwart)}
+.prose strong a{font-weight:inherit}.prose a,.note-box a{font-weight:700;color:var(--zwart);text-underline-offset:4px}.prose a:hover,.note-box a:hover{color:#8F3F04}
+.checks{border-bottom:1px solid #D3CEC2}.checks li{display:flex;align-items:flex-start;gap:12px;padding:12px 0;border-top:1px solid #D3CEC2;font-size:16.5px;line-height:1.56}.checks .ic{margin-top:1px;color:var(--roest)}
+.steps-list{counter-reset:stap}
+.steps-list li{counter-increment:stap;position:relative;min-height:44px;padding-block:9px 22px;padding-inline-start:60px;font-size:16.5px;line-height:1.56}
+.steps-list li::before{content:counter(stap);position:absolute;inset-inline-start:0;top:0;z-index:1;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--zwart);color:var(--creme);font:800 19px/1 var(--kop)}
+.steps-list li::after{content:"";position:absolute;inset-inline-start:20.5px;top:0;bottom:0;width:3px;background:#CDC6B6}
+.steps-list li:last-child{padding-bottom:0}.steps-list li:last-child::before{background:var(--amber);color:var(--zwart)}.steps-list li:last-child::after{display:none}
+.note-box{padding:18px 22px;border:1px solid #EBD6A8;border-radius:18px;background:var(--amber-licht);color:var(--inkt2)}.note-box p{font-size:16.5px;line-height:1.56}.note-box p+p{margin-top:10px}
+/* sources: still there, but folded */
+.bronnen summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:16px;font-weight:700;color:var(--inkt3);cursor:pointer;list-style:none}.bronnen summary::-webkit-details-marker{display:none}
+.bronnen summary::after{content:"+";font-size:22px;font-weight:500;line-height:1}.bronnen[open] summary::after{content:"–"}.bronnen summary:hover{color:var(--zwart)}
+.prose .bronnen p{margin-top:4px;font-size:16px;line-height:1.6}
+/* example picture; the words "made with AI" stay visible beside it */
+.werkfoto{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;overflow:hidden;margin:32px 0;border:1px solid var(--lijn);border-radius:20px;background:#fff}
+.werkfoto img{width:100%;height:100%;object-fit:cover}.werkfoto figcaption{display:grid;gap:8px;padding:24px}
+.werkfoto__waar{font-size:15px;font-weight:700;line-height:1.4;color:var(--inkt3)}.werkfoto__kop{font:800 22px/1.2 var(--kop);letter-spacing:-.02em;color:var(--zwart)}.werkfoto__zin{font-size:16.5px;line-height:1.55}
 
-.checks { display: grid; gap: 12px; margin-top: 22px; }
-.checks li { display: flex; gap: 12px; align-items: flex-start; font-size: 16.5px; line-height: 1.6; color: var(--text-2); }
-.checks li svg { flex: none; margin-top: 3px; color: var(--amber-ink); }
-.checks strong { color: var(--ink); }
+/* ---------- card beside the article ---------- */
+.seo-card{position:sticky;top:100px;display:grid;gap:10px;padding:26px;border:1px solid #26262C;border-radius:22px;background:linear-gradient(155deg,#17171B,#0E0E10);color:var(--creme);box-shadow:0 16px 40px rgba(12,12,13,.16)}
+.seo-card h2{font-size:25px;line-height:1.18}.seo-card h2 em{color:var(--amber)}.seo-card p{margin-bottom:6px;font-size:16px;line-height:1.55;color:var(--licht2)}
+.seo-card .knop{padding-inline:12px}.seo-card .knop--amber:hover{color:var(--zwart)}.seo-card .knop--donker:hover{border-color:#fff;background:#2A2A30;color:#fff}
+.seo-card ul{display:grid;gap:10px;margin-top:10px;padding-top:16px;border-top:1px solid #36363D}.seo-card li{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:600}.seo-card li .ic{color:var(--amber)}
+@media (max-width:960px){.artikel{grid-template-columns:minmax(0,1fr)}.seo-card{position:static}}
 
-.steps-list { counter-reset: step; display: grid; gap: 14px; margin-top: 22px; padding: 0; list-style: none; }
-.steps-list li { counter-increment: step; position: relative; padding-inline-start: 46px; font-size: 16.5px; line-height: 1.6; color: var(--text-2); }
-.steps-list li::before { content: counter(step); position: absolute; inset-inline-start: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--amber-soft); color: var(--amber-ink); font-weight: 800; font-size: 15px; }
-.steps-list strong { color: var(--ink); }
+/* ---------- list of services, as on the homepage ---------- */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:12px;margin-top:22px}
+.tile{display:flex;align-items:center;gap:14px;min-width:0;padding:14px 16px;border:1px solid var(--lijn);border-radius:18px;background:#fff;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.tile:hover{transform:translateY(-2px);border-color:#CAC4B5;box-shadow:0 14px 36px rgba(12,12,13,.07)}
+.tile__tekst{flex:1 1 auto;min-width:0}.tile strong{display:block;font-size:17.5px;font-weight:800;line-height:1.25;letter-spacing:-.005em}.tile__sub{display:block;margin-top:2px;font-size:15.5px;font-weight:500;line-height:1.4;color:var(--inkt2)}
+.tile>.ic{color:var(--roest)}[dir=rtl] .tile>.ic{transform:scaleX(-1)}
+.meer .kop2~.kop2{margin-top:48px}.meer p{margin-top:8px;font-size:16.5px;color:var(--inkt2)}
 
-.note-box { background: var(--amber-soft); border-radius: var(--r-md); padding: 20px 22px; border-inline-start: 4px solid var(--amber); }
-.note-box p { font-size: 16px; line-height: 1.65; color: var(--text-2); }
-.note-box strong { color: var(--ink); }
+/* ---------- towns ---------- */
+.areas{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.areas li{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;border:1.5px solid var(--lijn);border-radius:999px;font-size:15px;font-weight:700;color:var(--inkt2)}
+.areas li:has(a){padding:0;border-color:var(--rand);background:#fff}.areas li:has(a):hover{border-color:var(--zwart);background:var(--amber-licht)}
+.areas a{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;color:var(--zwart);text-decoration:none}
 
-/* Sticky contact card */
-.seo-card { position: sticky; top: 104px; background: var(--ink); color: var(--on-dark); border-radius: var(--r-lg); padding: 28px; }
-.seo-card h2 { font-family: var(--serif); font-weight: 400; font-size: 26px; line-height: 1.15; }
-.seo-card h2 em { color: var(--amber); }
-.seo-card p { margin-top: 10px; color: var(--on-dark-2); font-size: 15px; line-height: 1.6; }
-.seo-card .btn { margin-top: 12px; }
-.seo-card .btn:first-of-type { margin-top: 22px; }
-.seo-card ul { margin-top: 22px; display: grid; gap: 10px; border-top: 1px solid var(--ink-line); padding-top: 18px; }
-.seo-card li { display: flex; gap: 10px; align-items: center; font-size: 14px; font-weight: 600; color: var(--on-dark-2); }
-.seo-card li svg { color: var(--amber); flex: none; }
-@media (max-width: 960px) { .seo-card { position: static; } }
+/* ---------- quote block: the message that is ready in WhatsApp ---------- */
+.qform__bericht{padding:15px 17px;border-radius:16px;border-end-end-radius:5px;background:#E2F4E8;color:#14321F;font-size:16.5px;line-height:1.5;overflow-wrap:anywhere}
+@media (min-width:901px){.deel--vragen{padding-bottom:68px}}
 
-/* Service tiles (hub page + "other services") */
-.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 285px), 1fr)); gap: 16px; margin-top: 28px; }
-.tile { display: flex; gap: 16px; align-items: center; padding: 18px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); text-decoration: none; color: var(--ink); transition: border-color .2s ease, transform .2s ease; }
-.tile:hover { border-color: var(--ink); transform: translateY(-2px); color: var(--ink); }
-.tile strong { display: block; font-size: 16px; font-weight: 800; }
-.tile span.tile__sub { display: block; font-size: 14px; color: var(--muted); margin-top: 2px; line-height: 1.45; }
-.tile__icon { display: grid; place-items: center; flex: none; width: 56px; height: 56px; border-radius: 16px; background: var(--amber-soft); color: var(--ink); }
-.tile > span:last-child { min-width: 0; overflow-wrap: break-word; }
-
-/* Area chips */
-.areas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
-.areas li { padding: 8px 14px; border-radius: 999px; background: var(--sand); border: 1px solid var(--line); font-size: 14px; font-weight: 600; color: var(--text-2); }
-
-/* FAQ */
-.faq { margin-top: 24px; border-top: 1px solid var(--line); }
-.faq details { border-bottom: 1px solid var(--line); }
-.faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 20px; align-items: center; padding: 20px 0; font-size: 17px; font-weight: 800; }
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: '+'; flex: none; width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--line-2); display: grid; place-items: center; font-weight: 600; font-size: 20px; line-height: 1; transition: transform .2s ease; }
-.faq details[open] summary::after { transform: rotate(45deg); }
-.faq details p { padding: 0 0 22px; font-size: 16.5px; line-height: 1.7; color: var(--text-2); max-width: 720px; }
-
-/* Closing CTA band */
-.seo-cta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; }
-.seo-cta .h-section { max-width: 18ch; }
-.prose .tile, .prose .tile:hover { color: var(--ink); font-weight: 400; }
-.areas li a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; color: inherit; text-decoration: none; }
-.areas li:has(a) { padding: 0; border-color: var(--ink); background: var(--white); }
-.areas li:has(a):hover { border-color: var(--amber-ink); }
-.areas li a:hover { color: var(--amber-ink); }
-
-/* ---------- Photo hint under the hero buttons ---------- */
-.seo-hint { margin-top: 16px; font-size: 15px; line-height: 1.55; color: var(--on-dark-2); max-width: 560px; }
-
-/* ---------- Spoed: call button and note (storing page, form section) ---------- */
-.seo-spoed { margin-top: 20px; display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.5; color: var(--on-dark-2); }
-.seo-spoed svg { flex: none; margin-top: 2px; color: var(--amber); }
-#offerte { scroll-margin-top: 72px; }
-.seo-spoed a { color: var(--amber); font-weight: 800; text-decoration: none; }
-.seo-spoed a:hover { text-decoration: underline; }
-.seo-card .seo-card__spoed { font-size: 14px; margin-top: 4px; }
-.seo-card .seo-card__spoed a { font-weight: 800; }
-.address { font-style: normal; }
-
-/* ---------- Language menu on landing pages (no JS: <details>) ---------- */
-.lang--details > summary { list-style: none; cursor: pointer; }
-.lang--details > summary::-webkit-details-marker { display: none; }
-.lang--details[open] .lang__menu { display: block; }
-.lang--details .lang__btn span { font-weight: 800; font-size: 13px; }
-
-/* Long words in a heading (Aardlekschakelaar, Sicherungskasten) get a hyphen on the smallest phones instead of running off the screen */
-@media (max-width: 340px) { .seo-body > * { min-width: 0; } }
-@media (max-width: 374px) { .h-page, .prose h2 { -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 15 6 5; } }
-
-/* ---------- Look of the homepage (Dec 2026): shapes, colours and spacing only ---------- */
-.checks { gap: 0; border-bottom: 1px solid var(--lijn); }
-.checks li { padding: 14px 0; border-top: 1px solid var(--lijn); }
-.steps-list { gap: 0; }
-.steps-list li { min-height: 44px; padding-block: 9px 22px; padding-inline-start: 64px; }
-.steps-list li::before { width: 44px; height: 44px; background: var(--ink); color: var(--paper); z-index: 1; }
-.steps-list li::after { content: ''; position: absolute; inset-inline-start: 20.5px; top: 0; bottom: 0; width: 3px; background: #cdc6b6; }
-.steps-list li:last-child::before { background: var(--amber); color: var(--ink); }
-.steps-list li:last-child::after { display: none; }
-.note-box { border: 1px solid var(--amber-rand); border-inline-start-width: 1px; border-radius: 18px; }
-
-.seo-card { border: 1px solid #26262c; border-radius: 22px; background: linear-gradient(155deg, #17171b, #0e0e10); box-shadow: 0 16px 40px rgba(12,12,13,.16); }
-
-.tile { border-color: var(--lijn); border-radius: 18px; }
-.tile:hover { border-color: #cac4b5; box-shadow: 0 14px 36px rgba(12,12,13,.07); }
-.tile__icon { width: 54px; height: 54px; border-radius: 13px; }
-.areas li { display: inline-flex; align-items: center; min-height: 44px; border: 1.5px solid var(--lijn); background: transparent; }
-.areas li:has(a) { border-color: var(--rand); background: #fff; }
-.areas li:has(a):hover { border-color: var(--ink); background: var(--amber-soft); }
-.areas li a:hover { color: var(--ink); }
-
-.vragenblok { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: 24px 56px; align-items: start; }
-.vragenblok > * + * { margin-top: 0; }
-.faq { display: flex; flex-direction: column; gap: 8px; margin-top: 0; border-top: 0; }
-.faq details { border: 1px solid var(--lijn); border-radius: 14px; background: #fff; }
-.faq details[open] { border-color: #d8c59b; box-shadow: 0 10px 28px rgba(12,12,13,.05); }
-.faq summary { min-height: 60px; padding: 12px 20px; }
-.faq summary::after { width: 28px; height: 28px; border: 0; font-size: 28px; font-weight: 500; }
-.faq details p { padding: 0 20px 18px; }
-@media (max-width: 960px) { .vragenblok { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 640px) { .faq summary { padding: 12px 16px; } .faq details p { padding: 0 16px 18px; } }
-
-/* Eigen werk: foto met plaats en wat er gedaan is */
-.werkfoto { margin: 36px 0; display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; overflow: hidden; border: 1px solid var(--line); border-radius: 22px; background: #fff; }
-.werkfoto--staand { grid-template-columns: 280px 1fr; }
-.werkfoto img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.werkfoto figcaption { display: grid; gap: 10px; padding: 28px; }
-.werkfoto__waar { font-size: 14px; font-weight: 700; line-height: 1.4; color: var(--muted); }
-.werkfoto__kop { font-family: var(--serif); font-weight: 400; font-size: 27px; line-height: 1.18; color: var(--ink); }
-.werkfoto__zin { font-size: 17px; line-height: 1.6; color: var(--text-2); }
-@media (max-width: 640px) {
-  .werkfoto, .werkfoto--staand { grid-template-columns: 1fr; }
-  .werkfoto figcaption { padding: 22px 20px 24px; }
+/* ---------- phone ---------- */
+.prose h2,.tile__tekst{overflow-wrap:break-word}
+@media (max-width:400px){.prose h2,.tile__tekst{-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:14 5 5}}
+@media (max-width:640px){
+  .prose h2{margin-top:42px}.prose>*+*{margin-top:14px}
+  .kiezer .note-box{margin-inline:-8px;margin-bottom:14px;padding:16px}
+  .werkfoto{grid-template-columns:minmax(0,1fr);margin:26px 0}.werkfoto figcaption{padding:18px}
+  .seo-card{margin-inline:-8px;padding:22px 16px;border-radius:20px}
+  .tiles{display:block;overflow:hidden;border:1px solid var(--lijn);border-radius:18px;background:#fff}
+  .tile{min-height:66px;padding:11px 14px;border:0;border-bottom:1px solid var(--lijn);border-radius:0}.tile:hover{transform:none;box-shadow:none}.tile:last-child{border-bottom:0}
+  .tile .tegel{width:44px;height:44px;border-radius:11px}.tile .tegel svg{width:27px;height:27px}
+  .meer .kop2~.kop2{margin-top:40px}
 }
-
-/* Sources of the figures: still there, but folded, so the page reads as an offer and not as an article */
-.bronnen { margin-top: 18px; }
-.bronnen summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 16px; font-weight: 700; color: var(--muted); cursor: pointer; list-style: none; }
-.bronnen summary::-webkit-details-marker { display: none; }
-.bronnen summary::after { content: '+'; font-size: 22px; font-weight: 500; line-height: 1; }
-.bronnen[open] summary::after { content: '–'; }
-.bronnen summary:hover { color: var(--ink); }
-.prose .bronnen p { margin-top: 4px; font-size: 16px; line-height: 1.65; }

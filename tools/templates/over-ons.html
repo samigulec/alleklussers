@@ -1,58 +1,60 @@
-  <div class="page-head on-dark">
-    <div class="wrap page-head__split">
-      <div>
-        <p class="eyebrow eyebrow--dash" data-i18n="about.eyebrow">Over ons</p>
-        <h1 class="h-page" id="about-page-title" data-i18n="about.title">Wij regelen uw elektra. <em>U blijft zorgeloos.</em></h1>
-        <p class="lede" data-i18n="about.lede">Wij zijn uw betrouwbare elektrotechnisch specialist voor particulieren en bedrijven. Met veilige installaties, snelle communicatie en netjes werk zorgen wij voor zekerheid in elke situatie.</p>
+  <!-- Title block: the same as on the homepage -->
+  <section class="held held--blad donker" aria-labelledby="about-page-title">
+    <div class="w held__grid">
+      <nav class="crumbs crumbs--kort" aria-label="Kruimelpad" data-i18n-attr="aria-label:lp.crumbs"><a href="{{url:home}}" data-i18n="nav.home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page" data-i18n="nav.about">Over ons</span></nav>
+      <div class="held__in">
+        <p class="held__oog" data-i18n="about.eyebrow">Over ons</p>
+        <h1 class="regels" id="about-page-title" data-i18n="about.title">Wij regelen uw elektra. <em>U blijft zorgeloos.</em></h1>
+        <p class="held__intro" data-i18n="about.lede">Wij zijn uw betrouwbare elektrotechnisch specialist voor particulieren en bedrijven. Met veilige installaties, snelle communicatie en netjes werk zorgen wij voor zekerheid in elke situatie.</p>
+        <div class="held__knoppen"><a class="knop knop--amber" href="tel:+31685484000" data-cta="hero"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#u-bel"/></svg><span><span data-i18n="lp.call">Bel direct</span>: <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a><a class="knop knop--donker" href="https://wa.me/31685484000?text=Hallo%20AlleKlussers%2C%20ik%20heb%20een%20vraag%20over%20elektra.%20Het%20gaat%20om%3A%20" data-i18n-attr="href:wa.href" data-cta="hero" target="_blank" rel="noopener noreferrer"><svg class="ic" width="24" height="24" aria-hidden="true"><use href="#u-wa"/></svg>WhatsApp</a><a class="knop knop--donker" href="#offerte" data-i18n="cta.quote">Offerte aanvragen</a></div>
+        {{BLOK:feiten}}
       </div>
-      <div class="page-head__photo">
-        <img src="/img/overons-v2-800.webp" srcset="/img/overons-v2-800.webp 800w, /img/overons-v2.webp 1152w" sizes="(max-width: 900px) 100vw, 45vw" width="800" height="600" fetchpriority="high" alt="Elektricien van AlleKlussers bij een groepenkast" data-i18n-attr="alt:about.photoAlt" />
-      </div>
+      <div class="held__kader"><img class="foto-man" src="/img/overons-v2-800.webp" srcset="/img/overons-v2-800.webp 800w, /img/overons-v2.webp 1152w" sizes="(max-width: 900px) 100vw, 420px" width="1152" height="864" alt="Elektricien van AlleKlussers bij een groepenkast" data-i18n-attr="alt:about.photoAlt" fetchpriority="high">{{BLOK:stempel}}</div>
     </div>
-  </div>
+  </section>
 
-  <section class="section" aria-label="AlleKlussers">
-    <div class="wrap">
-      <dl class="facts facts--4" style="margin-top: 0">
-        <div class="fact"><dt data-i18n="about.approach">Aanpak</dt> <dd>1</dd> <dd class="fact__sub" data-i18n="about.approachSub">Eén aanspreekpunt voor uw elektra.</dd></div>
-        <div class="fact"><dt data-i18n="stat.projects">Projecten</dt> <dd>120+</dd> <dd class="fact__sub" data-i18n="about.projectsSub">Uitgevoerd door onze vaste elektricien.</dd></div>
-        <div class="fact"><dt data-i18n="about.langs">Talen</dt> <dd class="fact__small">NL · EN · TR · AR · PL · DE</dd> <dd class="fact__sub" data-i18n="about.langsSub">Duidelijke communicatie voor elke klant.</dd></div>
-        <div class="fact"><dt data-i18n="foot.company">Bedrijf</dt> <dd class="fact__small" data-i18n="lp.z4">Een bedrijf uit Rotterdam</dd> <dd class="fact__sub"><bdi dir="ltr">2e Pioenstraat 5, KvK 99149680</bdi></dd></div>
+  <section class="w kiezer" aria-label="AlleKlussers"><div class="kiezer__kaart">
+      <dl class="feiten">
+        <div class="feit"><dt data-i18n="about.approach">Aanpak</dt> <dd class="feit__groot">1</dd> <dd class="feit__zin" data-i18n="about.approachSub">Eén aanspreekpunt voor uw elektra.</dd></div>
+        <div class="feit"><dt data-i18n="stat.projects">Projecten</dt> <dd class="feit__groot">120+</dd> <dd class="feit__zin" data-i18n="about.projectsSub">Uitgevoerd door onze vaste elektricien.</dd></div>
+        <div class="feit"><dt data-i18n="about.langs">Talen</dt> <dd class="feit__groot feit__groot--tekst">NL&nbsp;· EN&nbsp;· TR&nbsp;· AR&nbsp;· PL&nbsp;· DE</dd> <dd class="feit__zin" data-i18n="about.langsSub">Duidelijke communicatie voor elke klant.</dd></div>
+        <div class="feit"><dt data-i18n="foot.company">Bedrijf</dt> <dd class="feit__groot feit__groot--tekst" data-i18n="lp.z4">Een bedrijf uit Rotterdam</dd> <dd class="feit__zin"><bdi dir="ltr">2e Pioenstraat 5, KvK&nbsp;99149680</bdi></dd></div>
       </dl>
-    </div>
-  </section>
+  </div></section>
 
-  <section class="section" style="padding-top: 0" aria-label="Werk" data-i18n-attr="aria-label:aria.work">
-    <div class="wrap about">
-      <div class="about__photo">
-        <img src="/img/werk-v2-800.webp" srcset="/img/werk-v2-800.webp 800w, /img/werk-v2.webp 1152w" sizes="(max-width: 960px) 100vw, 50vw" width="800" height="600" loading="lazy" alt="Elektricien van AlleKlussers monteert een stopcontact" data-i18n-attr="alt:alt.werk" />
+  <!-- What people can count on, with one real review -->
+  <section class="zand" aria-labelledby="zeker-title">
+    <div class="w deel zeker">
+      <div class="zeker__punten">
+        <h2 class="kop2" id="zeker-title" data-i18n="lp.zeker">Hier kunt u op <em>rekenen.</em></h2>
+        <ul>
+          <li><span class="tegel"><svg width="32" height="32" aria-hidden="true"><use href="#k-prijs"/></svg></span><div><strong data-i18n="trust.prices">Transparante prijzen</strong> <span data-i18n="trust.pricesSub">Geen verrassingen achteraf.</span></div></li>
+          <li><span class="tegel"><svg width="32" height="32" aria-hidden="true"><use href="#k-praat"/></svg></span><div><strong data-i18n="trust.advice">Advies via WhatsApp</strong> <span data-i18n="trust.adviceSub">Snel antwoord op al uw vragen.</span></div></li>
+          <li><span class="tegel"><svg width="32" height="32" aria-hidden="true"><use href="#k-schild"/></svg></span><div><strong data-i18n="trust.install">Vakkundige installatie</strong> <span data-i18n="trust.installSub">Veilig, netjes en volgens de norm.</span></div></li>
+          <li><span class="tegel"><svg width="32" height="32" aria-hidden="true"><use href="#k-klok"/></svg></span><div><strong data-i18n="top.247">Spoed 24/7 bereikbaar</strong> <span data-i18n="trust.247Sub">Hulp wanneer u het nodig hebt.</span></div></li>
+          <li><span class="tegel"><svg width="32" height="32" aria-hidden="true"><use href="#k-huis"/></svg></span><div><strong data-i18n="trust.talk">Vrijblijvend gesprek</strong> <span data-i18n="trust.talkSub">Bij u thuis</span></div></li>
+          <li><span class="tegel"><svg width="32" height="32" aria-hidden="true"><use href="#k-brief"/></svg></span><div><strong data-i18n="trust.reply24">Offerte binnen 24 uur</strong> <span data-i18n="trust.reply24Sub">Spoed? Bel of app direct</span></div></li>
+        </ul>
       </div>
-      <ul class="trust" style="grid-template-columns: 1fr 1fr; gap: 28px">
-        <li><span class="trust__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-tag"/></svg></span><div><strong data-i18n="trust.prices">Transparante prijzen</strong> <span data-i18n="trust.pricesSub">Geen verrassingen achteraf.</span></div></li>
-        <li><span class="trust__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-chat"/></svg></span><div><strong data-i18n="trust.advice">Advies via WhatsApp</strong> <span data-i18n="trust.adviceSub">Snel antwoord op al uw vragen.</span></div></li>
-        <li><span class="trust__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-shield"/></svg></span><div><strong data-i18n="trust.install">Vakkundige installatie</strong> <span data-i18n="trust.installSub">Veilig, netjes en volgens de norm.</span></div></li>
-        <li><span class="trust__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-clock"/></svg></span><div><strong data-i18n="top.247">Spoed 24/7 bereikbaar</strong> <span data-i18n="trust.247Sub">Hulp wanneer u het nodig hebt.</span></div></li>
-        <li><span class="trust__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-house"/></svg></span><div><strong data-i18n="trust.talk">Vrijblijvend gesprek</strong> <span data-i18n="trust.talkSub">Bij u thuis</span></div></li>
-        <li><span class="trust__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-mail"/></svg></span><div><strong data-i18n="trust.reply24">Offerte binnen 24 uur</strong> <span data-i18n="trust.reply24Sub">Spoed? Bel of app direct</span></div></li>
-      </ul>
+      <figure class="review klant">
+        <p class="klant__cijfer"><svg class="sterren" width="130" height="26" viewBox="0 0 130 26" aria-hidden="true"><use href="#sterren"/></svg><span><b><span data-i18n="rev.num">4,8</span> / 5</b> <span data-i18n="h.google">op Google</span></span></p>
+        <blockquote data-i18n="rev.1">“Erg prettige en vriendelijke electricien, goede service en niet duur.”</blockquote>
+        <figcaption><b>Ruben</b><span data-i18n="rev.1.tag">Service</span>, <span data-i18n="rev.src">Google-review</span></figcaption>
+        <a class="tekstlink" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer" data-i18n="rev.google">Bekijk onze reviews op Google</a>
+      </figure>
     </div>
   </section>
 
-  <section class="section section--sand">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow" data-i18n="step.eyebrow">Werkwijze</p>
-          <h2 class="h-section" id="about-steps" data-i18n="step.title">In vier stappen <em>van vraag naar oplevering.</em></h2>
-        </div>
-      </div>
-      <ol class="steps">
-        <li><div class="step__num">1</div><h3 data-i18n="step.1">Kennismaking</h3> <p data-i18n="step.1.desc">U vertelt wat er moet gebeuren, telefonisch of vrijblijvend bij u thuis.</p></li>
-        <li><div class="step__num">2</div><h3 data-i18n="step.2">Voorstel</h3> <p data-i18n="step.2.desc">Binnen 24 uur een heldere offerte op maat. Geen verrassingen achteraf.</p></li>
-        <li><div class="step__num">3</div><h3 data-i18n="step.3">Uitvoering</h3> <p data-i18n="step.3.desc">Verzekerde vakmensen werken veilig, netjes en volgens NEN 1010.</p></li>
-        <li><div class="step__num"><svg width="26" height="26" aria-hidden="true"><use href="#i-check"/></svg></div><h3 data-i18n="step.4">Oplevering</h3> <p data-i18n="step.4.desc">We lopen alles samen na en laten de ruimte netjes achter. Zoals afgesproken.</p></li>
-      </ol>
-    </div>
-  </section>
+  <!-- How we work: the four steps of the homepage -->
+  <section aria-labelledby="about-steps"><div class="w deel deel--twee deel--stappen">
+    <img class="deel__foto breed" src="/img/werk-v2-800.webp" srcset="/img/werk-v2-800.webp 800w, /img/werk-v2.webp 1152w" sizes="(max-width: 900px) 1px, 600px" width="1152" height="864" alt="Elektricien van AlleKlussers monteert een stopcontact" data-i18n-attr="alt:alt.werk" loading="lazy" decoding="async">
+    <div><h2 class="kop2 kop2--klein kop2--regels" id="about-steps" data-i18n="step.title">In vier stappen <em>van vraag naar oplevering.</em></h2>
+      <ol class="stappen">
+          <li class="stap"><span class="stap__nr" aria-hidden="true">1</span><div><h3 data-i18n="step.1">Kennismaking</h3><p data-i18n="step.1.desc">U vertelt wat er moet gebeuren, telefonisch of vrijblijvend bij u thuis.</p></div></li>
+          <li class="stap"><span class="stap__nr" aria-hidden="true">2</span><div><h3 data-i18n="step.2">Voorstel</h3><p data-i18n="step.2.desc">Binnen 24 uur een heldere offerte op maat. Geen verrassingen achteraf.</p></div></li>
+          <li class="stap"><span class="stap__nr" aria-hidden="true">3</span><div><h3 data-i18n="step.3">Uitvoering</h3><p data-i18n="step.3.desc">Verzekerde vakmensen werken veilig, netjes en volgens NEN 1010.</p></div></li>
+          <li class="stap"><span class="stap__nr" aria-hidden="true">4</span><div><h3 data-i18n="step.4">Oplevering</h3><p data-i18n="step.4.desc">We lopen alles samen na en laten de ruimte netjes achter. Zoals afgesproken.</p></div></li>
+      </ol></div>
+  </div></section>
 
-  <div class="wrap" style="padding-block: var(--section)" data-strip></div>
+  {{BLOK:offerte}}

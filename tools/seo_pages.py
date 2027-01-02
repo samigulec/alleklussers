@@ -28,7 +28,6 @@ PHONE_HTML = '<bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi>'  # <bdi> keeps digit 
 PHONE_TEL = "+31685484000"
 WA = "https://wa.me/31685484000"
 EMAIL = "alleklussers@gmail.com"
-ADDRESS_HTML = "2e Pioenstraat 5<br />3073 EM Rotterdam"
 
 
 def av(name):
@@ -40,29 +39,19 @@ def av(name):
     with open(os.path.join(ROOT, "assets", name), "rb") as f:
         return hashlib.sha1(f.read()).hexdigest()[:10]
 
-ICONS = ["i-wa", "i-arrow", "i-check", "i-tag", "i-chat", "i-shield", "i-clock", "i-pin", "i-mail", "i-phone", "i-bel", "i-globe", "i-caret", "i-star"]
-
-
 def sprite():
+    """All icons; page() leaves out the ones a page does not use. u-* come from the homepage, k-* from shell.html."""
     src = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
-    out = []
-    for m in re.finditer(r'<symbol id="([a-z0-9-]+)".*?</symbol>', src, re.S):
-        sid = m.group(1)
-        if sid in ICONS or sid.startswith("k-"):
-            out.append(m.group(0))
-    have = " ".join(out)
-    if 'id="i-phone"' not in have:
-        out.append('<symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" '
-                   'stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>')
+    k = [m.group(0) for m in re.finditer(r'<symbol id="k-[a-z]+".*?</symbol>', src, re.S)]
     return ('<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>\n'
-            + "\n".join(out) + "\n</defs></svg>")
+            + build_site.home_iconen() + "\n" + "\n".join(k) + "\n</defs></svg>")
 
 
 def icon(name, size=18):
-    return f'<svg width="{size}" height="{size}" aria-hidden="true"><use href="#{name}"/></svg>'
+    return f'<svg class="ic" width="{size}" height="{size}" aria-hidden="true"><use href="#{name}"/></svg>'
 
 
-CHECK = icon("i-check", 18)
+CHECK = icon("u-ok", 24)
 
 # Service icon per page: the same drawings as on the homepage (symbols k-* in shell.html)
 TILE_ICON = {"vonk": "storing", "kastje": "kast", "lampje": "licht", "dosie": "stopcontact",
@@ -70,6 +59,7 @@ TILE_ICON = {"vonk": "storing", "kastje": "kast", "lampje": "licht", "dosie": "s
 
 
 from seo_content import AREAS_REGION, AREAS_ROTTERDAM, CITY_PAGES, INFO_PAGES, PAGES, WA_TEXT  # noqa: E402
+import build_site  # noqa: E402
 import doen  # noqa: E402
 
 ALL_PAGES = PAGES + CITY_PAGES + INFO_PAGES
@@ -128,6 +118,12 @@ class Site:
 
     def t(self, key):
         return self.T[key][self.lang]
+
+    def blok(self, naam):
+        """A block of the homepage (header, menu, reviews, footer ...) in this language: see BLOKKEN in build_site.py."""
+        if not hasattr(self, "_paden"):
+            self._paden = build_site.landing_paths()
+        return build_site.blok_af(naam, self.lang, self.T, self._paden)
 
     def page(self, nl):
         """The page in this language: the Dutch dict with the translated fields on top."""
@@ -197,18 +193,18 @@ HERO_ALT = {"bad": "alt.bath", "lamp": "alt.dine"}  # own projects: these get a 
 
 
 def hero_foto(p, t):
-    if p.get("notfound") or p.get("nl_slug") == "privacy":
-        return ""
+    """Every page has a photo in its title block, like the homepage."""
     soort = FOTO_PER_PAGINA.get(p["nl_slug"], "man" if p.get("city") else "kast")
     naam, b, h = HERO_FOTO[soort]
     alt = html.escape(t(HERO_ALT[soort])) if soort in HERO_ALT else ""
-    return (f'\n      <div class="kopfoto"><img src="/img/{naam}.webp" width="{b}" height="{h}" alt="{alt}" fetchpriority="high" /></div>')
+    return f'<img class="foto-{soort}" src="/img/{naam}.webp" width="{b}" height="{h}" alt="{alt}" fetchpriority="high" />'
 
 
-def titel_klasse(h1):
-    """One word of 16 letters or more (Aardlekschakelaar) does not fit a phone at full title size."""
-    woorden = re.split(r"[\s-]+", html.unescape(strip_tags(h1)))
-    return "h-page h-page--lang" if max(map(len, woorden)) >= 16 else "h-page"
+def titel_maat(h1):
+    """A title with a word of 13 letters or more (Aardlekschakelaar) gets its length, so home styles can make it fit on a phone."""
+    woorden = re.split(r"[\s\u00ad-]+", html.unescape(strip_tags(h1)))
+    lang = max(map(len, woorden))
+    return f' class="lang-woord" style="--letters:{lang}"' if lang >= 13 else ""
 
 
 def tiles(site, exclude=None):
@@ -217,9 +213,9 @@ def tiles(site, exclude=None):
         if p.get("hub") or p.get("city") or p["nl_slug"] == exclude:
             continue
         items.append(
-            f'<a class="tile" href="{site.page_url(p)}"><span class="tile__icon">'
+            f'<a class="tile" href="{site.page_url(p)}"><span class="tegel">'
             f'<svg width="32" height="32" aria-hidden="true"><use href="#k-{TILE_ICON[p["char"]]}"/></svg></span>'
-            f'<span><strong>{p["short"]}</strong><span class="tile__sub">{p["sub"]}</span></span></a>')
+            f'<span class="tile__tekst"><strong>{p["short"]}</strong><span class="tile__sub">{p["sub"]}</span></span>{icon("u-pijl", 22)}</a>')
     return '<div class="tiles">' + "".join(items) + "</div>"
 
 
@@ -310,8 +306,12 @@ def jsonld(p, site):
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=2)
 
 
-def footer_services(site):
-    return "".join(f'<li><a href="{site.page_url(p)}">{p["short"]}</a></li>' for p in site.pages)
+def footer_services(site, lijst):
+    """The homepage's list of services in the footer, each link with the name it has always had on these pages."""
+    namen = {site.page_url(p): p["short"] for p in site.pages}
+    uit = re.sub(r'(<li><a href="([^"]+)">).*?(</a></li>)', lambda m: m.group(1) + namen.pop(m.group(2), strip_tags(m.group(0))) + m.group(3), lijst, flags=re.S)
+    assert not namen, f"service pages missing in the footer of the homepage: {list(namen)}"
+    return uit
 
 
 def wa_link(p):
@@ -334,25 +334,17 @@ def quote_section(p, site):
     if msg.endswith(":"):  # the visitor finishes this one
         msg += " …"
     return f"""
-  <section class="section section--dark on-dark" id="offerte" aria-labelledby="offerte-title">
-    <div class="wrap contact">
-      <div>
-        <p class="eyebrow">{t("cta.quote")}</p>
-        <h2 class="h-section" id="offerte-title">{t("contact.title")}</h2>
-        <p class="lede">{t("lp.formLede")}</p>
-      </div>
-      <div class="qform">
-        <p class="qform__bericht">{html.escape(msg)}</p>
-        <a class="btn btn--wa" href="{link}" data-cta="contact" target="_blank" rel="noopener noreferrer">{icon("i-wa", 22)}<span>{t("h.wa")}</span></a>
-        <p class="qform__uitleg">{t("h.waUitleg")}</p>
-        <div class="qform__bel">
-          <p>{t("lp.liever")}</p>
-          <a class="btn btn--line" href="tel:{PHONE_TEL}" data-cta="contact">{icon("i-bel", 20)}{PHONE_HTML}</a>
-        </div>
-        <p class="qform__zeker"><span>{t("h.sure1")}</span> <span>{t("h.sure2")}</span></p>
-      </div>
+  <section class="donker" id="offerte" aria-labelledby="offerte-title"><div class="w deel deel--offerte">
+    <h2 class="kop2 kop2--groot" id="offerte-title">{t("contact.title")}</h2>
+    <p class="offerte__intro">{t("lp.formLede")}</p>
+    <ul class="offerte__contact"><li><a href="tel:{PHONE_TEL}" data-cta="contact">{icon("u-bel", 30)}<span><b>{PHONE_HTML}</b><span>{t("h.c1")}</span></span></a></li><li><a href="mailto:{EMAIL}" data-cta="contact">{icon("u-mail", 30)}<span><b>{EMAIL}</b><span>{t("contact.email")}</span></span></a></li></ul>
+    <div class="qform">
+      <p class="qform__bericht">{html.escape(msg)}</p>
+      <a class="knop knop--wa" href="{link}" data-cta="contact" target="_blank" rel="noopener noreferrer">{icon("u-wa", 26)}<span>{t("h.wa")}</span></a>
+      <p class="qform__uitleg">{t("h.waUitleg")}</p>
+      <p class="qform__zeker"><span>{t("h.sure1")}</span> <span>{t("h.sure2")}</span></p>
     </div>
-  </section>"""
+  </div></section>"""
 
 
 # Sources stay on the page, but folded: a customer wants to know what we do, not where a figure comes from.
@@ -380,36 +372,38 @@ def intro(p, site, body):
         m = WAARSCHUWING.match(body)
         if m:
             let_op, body = f"\n    {m[1]}", "\n" + body[m.end():]
-    wat = "".join(f'<li><span class="doen__ic">{doen.ICOON[ic]}</span><div><strong>{x[lang][0]}</strong> <span>{x[lang][1]}</span></div></li>' for ic, x in rijen)
+    wat = "".join(f'<li><span class="tegel">{doen.ICOON[ic]}</span><div><strong>{x[lang][0]}</strong> <span>{x[lang][1]}</span></div></li>' for ic, x in rijen)
     k = doen.koop(p, lang)
     koop = f"""
       <p class="doen__koop">{doen.ICOON["tas"]}<span><strong>{k[0]}</strong> {k[1]}</span></p>""" if k else ""
-    zeker = "".join(f'<li>{icon(ic, 24)}<div><strong>{kop}</strong> <span>{zin}</span></div></li>' for ic, kop, zin in (
-        ("i-tag", t("lp.b1"), t("h.sure1")),
-        ("i-clock", t("lp.z2"), t("lp.z2s")),
-        ("i-shield", t("top.insured"), t("lp.z3s")),
-        ("i-pin", t("lp.z4"), '<bdi dir="ltr">2e Pioenstraat 5, KvK 99149680</bdi>')))
+    zeker = "".join(f'<li><span class="tegel"><svg width="32" height="32" aria-hidden="true"><use href="#k-{ic}"/></svg></span><div><strong>{kop}</strong> <span>{zin}</span></div></li>' for ic, kop, zin in (
+        ("prijs", t("lp.b1"), t("h.sure1")),
+        ("klok", t("lp.z2"), t("lp.z2s")),
+        ("schild", t("top.insured"), t("lp.z3s")),
+        ("plek", t("lp.z4"), '<bdi dir="ltr">2e Pioenstraat 5, KvK&nbsp;99149680</bdi>')))
     n = doen.REVIEW.get(p["nl_slug"], 1)
-    ster = icon("i-star", 20) * 5
     return f"""
-  <div class="intro">
-    <div class="wrap">{let_op}
-    <section class="doen" aria-labelledby="doen-title">
+  <section class="w kiezer" aria-labelledby="doen-title">{let_op}
+    <div class="kiezer__kaart doen">
       <h2 id="doen-title">{t("lp.doen")}</h2>
       <ul>{wat}</ul>{koop}
-    </section>
-    <section class="zeker" aria-labelledby="zeker-title">
-      <h2 id="zeker-title">{t("lp.zeker")}</h2>
-      <ul>{zeker}</ul>
-      <figure class="klant">
-        <p class="klant__cijfer"><span class="klant__ster" aria-hidden="true">{ster}</span> <span><bdi dir="ltr"><b>{t("rev.num")} / 5</b></bdi> {t("h.google")}</span></p>
-        <blockquote>{t(f"rev.{n}")}</blockquote>
-        <figcaption>{REVIEW_NAMES[n - 1]} · {t("rev.src")}</figcaption>
-        <a href="{MAPS_URL}" target="_blank" rel="noopener noreferrer">{t("rev.google")}</a>
-      </figure>
-    </section>
     </div>
-  </div>
+  </section>
+
+  <section class="zand" aria-labelledby="zeker-title">
+    <div class="w deel zeker">
+      <div class="zeker__punten">
+        <h2 class="kop2" id="zeker-title">{t("lp.zeker")}</h2>
+        <ul>{zeker}</ul>
+      </div>
+      <figure class="review klant">
+        <p class="klant__cijfer"><svg class="sterren" width="130" height="26" viewBox="0 0 130 26" aria-hidden="true"><use href="#sterren"/></svg><span><bdi dir="ltr"><b>{t("rev.num")} / 5</b></bdi> {t("h.google")}</span></p>
+        <blockquote>{t(f"rev.{n}")}</blockquote>
+        <figcaption><b>{REVIEW_NAMES[n - 1]}</b>{t(f"rev.{n}.tag")}, {t("rev.src")}</figcaption>
+        <a class="tekstlink" href="{MAPS_URL}" target="_blank" rel="noopener noreferrer">{t("rev.google")}</a>
+      </figure>
+    </div>
+  </section>
 """, body
 
 
@@ -418,24 +412,8 @@ REVIEW_NAMES = ("Ruben", "Christian H.", "Brutus")
 
 
 def reviews_section(p, site):
-    """The three real Google reviews (same texts as the homepage, from i18n.json)."""
-    if p["nl_slug"] not in REVIEW_PAGES:
-        return ""
-    t = site.t
-    figs = "".join(
-        f'<figure class="review{" review--dark" if n == 2 else ""}"><span class="review__tag">{t(f"rev.{n}.tag")}</span>'
-        f'<blockquote>{t(f"rev.{n}")}</blockquote><figcaption>— {name} · {t("rev.src")}</figcaption></figure>'
-        for n, name in enumerate(REVIEW_NAMES, 1))
-    return f"""
-  <section class="section" aria-labelledby="rev-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="h-section" id="rev-title">{t("rev.title")}</h2>
-        <div class="rating"><strong><bdi dir="ltr">{t("rev.num")} / 5</bdi></strong> <a class="rating__link" href="https://maps.google.com/?cid=4191167344034971887" target="_blank" rel="noopener noreferrer">{t("rev.google")}</a></div>
-      </div>
-      <div class="reviews">{figs}</div>
-    </div>
-  </section>"""
+    """The three real Google reviews: the block of the homepage."""
+    return "\n  " + site.blok("reviews") if p["nl_slug"] in REVIEW_PAGES else ""
 
 
 def lang_menu(p, site):
@@ -447,7 +425,7 @@ def lang_menu(p, site):
         cur = ' aria-current="true"' if l == site.lang else ""
         rows.append(f'<a href="{href}" hreflang="{l}" lang="{l}"{cur}><span>{l.upper()}</span>{LANG_NAMES[l]}</a>')
     return (f'<details class="lang lang--details"><summary class="lang__btn" aria-label="{site.lang.upper()}, {site.t("lp.lang")}">'
-            f'{icon("i-globe", 16)}<span>{site.lang.upper()}</span>{icon("i-caret", 12)}</summary>'
+            f'{icon("u-globe", 16)}<span>{site.lang.upper()}</span>{icon("u-caret", 12)}</summary>'
             f'<div class="lang__menu">' + "".join(rows) + "</div></details>")
 
 
@@ -510,11 +488,12 @@ def page(p, sprite_svg, site=None):
     t = site.t
     lang = site.lang
     url = f"{BASE}{site.page_url(p)}"
-    wa = html.escape(wa_link(p))
+    wa = wa_link(p)
+    wa = html.escape(t("wa.href") if wa == WA else wa)  # a page without its own message gets the general one
     body = site.resolve(p["body"].format(check=CHECK, tiles=tiles(site), areas=areas(site)))
     body = bronnen_dicht(beeld(p, lang, body))
     begin, body = intro(p, site, body)
-    faq = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in p["faq"])
+    faq = "".join(f"<details><summary>{html.escape(q)}{icon('u-plus', 26)}</summary><p>{html.escape(a)}</p></details>" for q, a in p["faq"])
 
     home = site.core("home")
     crumbs = f'<a href="{home}">{t("nav.home")}</a> <span aria-hidden="true">/</span> '
@@ -528,43 +507,37 @@ def page(p, sprite_svg, site=None):
         extra = ""
     elif p.get("city"):
         extra = f"""
-  <section class="section">
-    <div class="wrap prose">
-      <h2>{t("lp.ourSvc")}</h2>
+  <section class="zand"><div class="w deel meer">
+      <h2 class="kop2">{t("lp.ourSvc")}</h2>
       {tiles(site)}
-      <h2>{t("lp.nearby")}</h2>
+      <h2 class="kop2">{t("lp.nearby")}</h2>
       <p>{t("lp.areaText")}</p>
       {areas(site)}
-    </div>
-  </section>"""
+  </div></section>"""
     elif not p.get("hub"):
         extra = f"""
-  <section class="section">
-    <div class="wrap prose">
-      <h2>{t("lp.other")}</h2>
+  <section class="zand"><div class="w deel meer">
+      <h2 class="kop2">{t("lp.other")}</h2>
       {tiles(site, exclude=p["nl_slug"])}
-      <h2>{t("lp.area")}</h2>
+      <h2 class="kop2">{t("lp.area")}</h2>
       <p>{t("lp.areaText")}</p>
       {areas(site)}
-    </div>
-  </section>"""
+  </div></section>"""
 
-    hint = "" if p.get("plain") else f'      <p class="seo-hint">{t("lp.hint")}</p>\n'
+    hint = "" if p.get("plain") else f'\n        <p class="held__tip">{t("lp.hint")}</p>'
     foto = hero_foto(p, site.t)
     kaart_kop, kaart_tekst = ("lp.formSpoed", "lp.spoedText") if p.get("spoed") else ("lp.cardTitle", "lp.cardText")
     # Pages without the introduction (privacy, not found) keep the three promises in the side card
     plus_kaart = "" if begin else f"""        <ul>
-          <li>{icon("i-tag", 24)}{t("lp.b1")}</li>
-          <li>{icon("i-clock", 24)}{t("trust.reply24")}</li>
-          <li>{icon("i-shield", 24)}{t("lp.b3")}</li>
+          <li>{icon("u-ok", 22)}{t("lp.b1")}</li>
+          <li>{icon("u-ok", 22)}{t("trust.reply24")}</li>
+          <li>{icon("u-ok", 22)}{t("lp.b3")}</li>
         </ul>
 """
     faq_section = "" if not p["faq"] else f"""
-  <section class="section section--sand">
-    <div class="wrap prose vragenblok">
-      <h2>{t("lp.faq")}</h2>
-      <div class="faq">{faq}</div>
-    </div>
+  <section class="w deel deel--vragen" aria-labelledby="vragen-title">
+    <div class="vragen__kop"><h2 class="kop2" id="vragen-title">{t("lp.faq")}</h2><p class="niet-tel">{t("h.faq.sub")}</p><a class="knop knop--zwart breed" href="tel:{PHONE_TEL}" data-cta="faq">{icon("u-bel", 22)}{PHONE_HTML}</a></div>
+    <div class="vragen">{faq}</div>
   </section>"""
     title = html.escape(p["title"])
     desc = html.escape(p["desc"])
@@ -592,16 +565,31 @@ def page(p, sprite_svg, site=None):
     call = f'{t("lp.call")}'
     bel = f'<span>{call}: {PHONE_HTML}</span>'
     # Calling first, WhatsApp next to it, like the homepage (owner, 22 Dec 2026)
-    hero_actions = (f'<a class="btn btn--amber" href="tel:{PHONE_TEL}" data-cta="hero">{icon("i-bel")}{bel}</a>\n'
-                    f'        <a class="btn btn--ghost" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="hero">{icon("i-wa")}WhatsApp</a>\n'
-                    f'        <a class="btn btn--ghost" href="{quote}" data-cta="hero">{t("cta.quote")}</a>')
-    dok = (f'<nav class="hulp" id="hulp" aria-label="{t("lp.quick")}">\n'
-           f'  <a class="hulp__knop hulp__bel" href="tel:{PHONE_TEL}" data-cta="float" aria-label="{call}"><span class="hulp__ic">{icon("i-bel", 22)}</span></a>\n'
-           f'  <a class="hulp__knop hulp__wa" href="{wa}" data-cta="fab" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><span class="hulp__ic">{icon("i-wa", 24)}</span></a>\n'
-           f'</nav>')
-    scripts = (f'<script src="/assets/track.js?v={av("track.js")}" defer></script>\n'
-               f'<script src="/assets/dok.js?v={av("dok.js")}" defer></script>')
-    langmenu = "" if notfound else "\n      " + lang_menu(p, site)
+    hero_actions = (f'<a class="knop knop--amber" href="tel:{PHONE_TEL}" data-cta="hero">{icon("u-bel", 22)}{bel}</a>'
+                    f'<a class="knop knop--donker" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="hero">{icon("u-wa", 24)}WhatsApp</a>'
+                    f'<a class="knop knop--donker" href="{quote}" data-cta="hero">{t("cta.quote")}</a>')
+    # The homepage's own blocks, with the WhatsApp message of this page
+    def blok(naam):
+        return site.blok(naam).replace(f'href="{html.escape(t("wa.href"))}"', f'href="{wa}"')
+    actief = not p.get("plain") and not notfound
+    diensten = site.page_url(site.pages[0])
+    kop = blok("kop").replace('href="#offerte"', f'href="{quote}"')
+    menu = blok("menu").replace(' id="mobile-menu"', "")
+    if actief:
+        kop = kop.replace(f'<a class="nav__link" href="{diensten}"', f'<a class="nav__link is-active" href="{diensten}"', 1)
+        menu = menu.replace(f'<a href="{diensten}">', f'<a class="is-active" href="{diensten}">', 1)
+    # No script needed for the language list and the phone menu on these pages (<details>)
+    kop, n1 = re.subn(r'<div class="lang" data-lang>.*?</div></div>', lambda m: "" if notfound else lang_menu(p, site), kop, count=1, flags=re.S)
+    kop, n2 = re.subn(r'<button type="button" class="burger".*?</button>', lambda m: (
+        '<details class="seo-nav" ontoggle="var h=document.getElementById(\'header\');if(h)document.documentElement.style.setProperty(\'--header-h\',h.getBoundingClientRect().bottom+\'px\');document.body.classList.toggle(\'no-scroll\',this.open)">'
+        f'<summary class="burger" aria-label="{t("nav.menu")}"><span></span></summary>{menu}</details>'), kop, count=1, flags=re.S)
+    assert (n1, n2) == (1, 1), "header of the homepage has changed: check page()"
+    # Footer: the links to the service pages keep the names they have on these pages
+    voet, n3 = re.subn(r'(<ul id="f-svc-lijst">)(.*?)(</ul>)', lambda m: m.group(1) + footer_services(site, m.group(2)) + m.group(3), blok("voet"), count=1, flags=re.S)
+    assert n3 == 1, "footer of the homepage has changed: check page()"
+    scripts = (f'<script src="/assets/dok.js?v={av("dok.js")}" defer></script>\n'
+               f'<script src="/assets/track.js?v={av("track.js")}" defer></script>')
+    fonts = build_site.home_fonts(lang)
     ar_font = (f'\n  <link rel="preload" as="style" href="/assets/fonts-ar.css?v={av("fonts-ar.css")}" '
                f'onload="this.onload=null;this.rel=\'stylesheet\'" />') if lang in RTL else ""
     out = f"""<!DOCTYPE html>
@@ -612,6 +600,7 @@ def page(p, sprite_svg, site=None):
   <title>{title}</title>
   <meta name="description" content="{desc}" />
   {head_meta}{alt_links}
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
@@ -625,157 +614,63 @@ def page(p, sprite_svg, site=None):
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#0c0c0d" />
 {ld}  <script type="speculationrules">{{"prefetch":[{{"where":{{"and":[{{"href_matches":"/*"}},{{"not":{{"href_matches":"/"}}}},{{"not":{{"selector_matches":"[target=_blank]"}}}}]}},"eagerness":"moderate"}}]}}</script>
-  <link rel="preload" as="style" href="/assets/fonts.css?v={av("fonts.css")}" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link rel="stylesheet" href="/assets/fonts.css?v={av("fonts.css")}" /></noscript>{ar_font}
+{fonts}{ar_font}
+  <link rel="stylesheet" href="/assets/home.css?v={av("home.css")}" />
   <link rel="stylesheet" href="/assets/site.css?v={av("site.css")}" />
   <link rel="stylesheet" href="/assets/seo.css?v={av("seo.css")}" />
 </head>
-<body class="seo">
+<body class="pagina">
 
 {sprite_svg}
 
 <a class="skip" href="#main">{t("nav.skip")}</a>
 
-<div class="topbar">
-  <div class="wrap">
-    <div class="topbar__group">
-      <span class="topbar__item"><span class="dot dot--pulse" aria-hidden="true"></span><span>{t("top.247")}</span></span>
-      <span class="topbar__item topbar__hide-md">{t("top.insured")}</span>
-      <span class="topbar__item topbar__hide-md">{t("top.nen")}</span>
-    </div>
-    <div class="topbar__group">
-      <a class="topbar__google" href="{MAPS_URL}" target="_blank" rel="noopener noreferrer">{icon("i-star", 15)}<span><b>{t("rev.num")}</b> {t("h.google")}</span></a>
-      <a class="topbar__tel topbar__hide-sm" href="tel:{PHONE_TEL}" data-cta="topbar">{icon("i-phone", 14)}<span>{t("h.call")} <bdi dir="ltr">06&nbsp;8548&nbsp;4000</bdi></span></a>
-      <a class="topbar__wa topbar__hide-sm" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="topbar">{icon("i-wa", 15)}<span>WhatsApp</span></a>
-    </div>
-  </div>
-</div>
-
-<header class="header" id="header">
-  <div class="wrap">
-    <a class="brand" href="{home}" aria-label="{t("nav.brand")}">
-      <img src="/img/logo-dark.png" alt="AlleKlussers" width="360" height="90" />
-    </a>
-    <nav class="nav" aria-label="{t("nav.main")}">
-      <a class="nav__link" href="{home}">{t("nav.home")}</a>
-      <a class="nav__link{' is-active' if not p.get('plain') and not notfound else ''}" href="{site.page_url(site.pages[0])}">{t("nav.services")}</a>
-      <a class="nav__link" href="{site.core("projecten")}">{t("nav.projects")}</a>
-      <a class="nav__link" href="{site.core("over-ons")}">{t("nav.about")}</a>
-      <a class="nav__link" href="{site.core("contact")}">{t("nav.contact")}</a>
-    </nav>
-    <div class="header__actions">{langmenu}
-      <a class="btn btn--ink btn--sm header__cta" href="{quote}">{t("cta.quote")}</a>
-      <details class="seo-nav" ontoggle="var h=document.getElementById('header');if(h)document.documentElement.style.setProperty('--header-h',h.getBoundingClientRect().bottom+'px');document.body.classList.toggle('no-scroll',this.open)">
-        <summary class="burger" aria-label="{t("nav.menu")}"><span></span></summary>
-        <div class="mobile-menu">
-          <nav aria-label="{t("nav.mobile")}">
-            <a href="{home}"><span>{t("nav.home")}</span>{icon("i-arrow", 22)}</a>
-            <a{' class="is-active"' if not p.get('plain') and not notfound else ''} href="{site.page_url(site.pages[0])}"><span>{t("nav.services")}</span>{icon("i-arrow", 22)}</a>
-            <a href="{site.core("projecten")}"><span>{t("nav.projects")}</span>{icon("i-arrow", 22)}</a>
-            <a href="{site.core("over-ons")}"><span>{t("nav.about")}</span>{icon("i-arrow", 22)}</a>
-            <a href="{site.core("contact")}"><span>{t("nav.contact")}</span>{icon("i-arrow", 22)}</a>
-          </nav>
-          <div class="mobile-menu__foot">
-            <a class="btn btn--ink btn--block" href="{quote}">{t("cta.quote")}</a>
-            <a class="btn btn--line btn--block" href="{wa}" data-cta="mobile-menu" target="_blank" rel="noopener noreferrer">{icon("i-wa", 18)}<bdi dir="ltr">WhatsApp {PHONE_DISPLAY}</bdi></a>
-            <a class="btn btn--line btn--block" href="mailto:{EMAIL}">{icon("i-mail", 18)}{EMAIL}</a>
-          </div>
-        </div>
-      </details>
-    </div>
-  </div>
-</header>
+{kop}
 
 <main id="main" tabindex="-1">
 
-  <div class="page-head on-dark{" page-head--foto" if foto else ""}">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="{t("lp.crumbs")}">{crumbs}</nav>{foto}
-      <div class="page-head__tekst">
-      <p class="eyebrow eyebrow--dash">{p["eyebrow"]}</p>
-      <h1 class="{titel_klasse(p["h1"])}">{p["h1"]}</h1>
-      <p class="lede">{p["lede"]}</p>
-      <div class="seo-actions">
-        {hero_actions}
+  <section class="held held--blad donker" aria-labelledby="titel">
+    <div class="w held__grid">
+      <nav class="crumbs" aria-label="{t("lp.crumbs")}">{crumbs}</nav>
+      <div class="held__in">
+        <p class="held__oog">{p["eyebrow"]}</p>
+        <h1{titel_maat(p["h1"])} id="titel">{p["h1"]}</h1>
+        <p class="held__intro">{p["lede"]}</p>
+        <div class="held__knoppen">{hero_actions}</div>{hint}
+        {site.blok("feiten")}
       </div>
-{hint}      </div>
+      <div class="held__kader">{foto}{site.blok("stempel")}</div>
     </div>
-  </div>
+  </section>
 {begin}
-  <section class="section">
-    <div class="wrap seo-body">
+  <section><div class="w deel artikel">
       <div class="prose">
 {body}
       </div>
       <aside class="seo-card" aria-label="{t("nav.contact")}">
         <h2>{t(kaart_kop)}</h2>
         <p>{t(kaart_tekst)}</p>
-        <a class="btn btn--amber btn--block" href="tel:{PHONE_TEL}" data-cta="card">{icon("i-bel")}{bel}</a>
-        <a class="btn btn--ghost btn--block" href="{wa}" data-cta="card" target="_blank" rel="noopener noreferrer">{icon("i-wa")}{t("lp.waUs")}</a>
-        <a class="btn btn--ghost btn--block" href="mailto:{EMAIL}" data-cta="card">{icon("i-mail")}{EMAIL}</a>
+        <a class="knop knop--amber" href="tel:{PHONE_TEL}" data-cta="card">{icon("u-bel", 20)}{bel}</a>
+        <a class="knop knop--wa" href="{wa}" data-cta="card" target="_blank" rel="noopener noreferrer">{icon("u-wa", 22)}{t("lp.waUs")}</a>
+        <a class="knop knop--donker" href="mailto:{EMAIL}" data-cta="card">{icon("u-mail", 20)}{EMAIL}</a>
 {plus_kaart}      </aside>
-    </div>
-  </section>
-{reviews_section(p, site)}{form_section}
-{faq_section}
+  </div></section>
+{reviews_section(p, site)}{faq_section}
 {extra}
-  <section class="section section--dark on-dark">
-    <div class="wrap seo-cta">
-      <h2 class="h-section">{t("lp.cta")}</h2>
-      <div class="seo-actions" style="margin-top: 0">
-        <a class="btn btn--amber" href="tel:{PHONE_TEL}" data-cta="bottom">{icon("i-bel")}{bel}</a>
-        <a class="btn btn--ghost" href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="bottom">{icon("i-wa")}{t("lp.waUs")}</a>
-      </div>
-    </div>
-  </section>
+{form_section}
 
 </main>
 
-<footer class="footer">
-  <div class="wrap footer__grid">
-    <div class="footer__brand">
-      <img src="/img/logo-light.png" alt="AlleKlussers" width="360" height="90" loading="lazy" />
-      <p>{t("hero.lede")}</p>
-    </div>
-    <nav aria-labelledby="f-svc">
-      <h2 id="f-svc">{t("lp.footSvc")}</h2>
-      <ul>{footer_services(site)}</ul>
-    </nav>
-    <nav aria-labelledby="f-co">
-      <h2 id="f-co">{t("foot.company")}</h2>
-      <ul>
-        <li><a href="{home}">{t("nav.home")}</a></li>
-        <li><a href="{site.core("projecten")}">{t("nav.projects")}</a></li>
-        <li><a href="{site.core("over-ons")}">{t("nav.about")}</a></li>
-        <li><a href="{contact}">{t("nav.contact")}</a></li>
-        <li><a href="{site.url("privacy")}">{t("nav.privacy")}</a></li>
-        <li><a href="#cookies" data-consent-open>{t("nav.cookies")}</a></li>
-      </ul>
-    </nav>
-    <div>
-      <h2>{t("nav.contact")}</h2>
-      <ul>
-        <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
-        <li><a href="{wa}" target="_blank" rel="noopener noreferrer" data-cta="footer"><bdi dir="ltr">WhatsApp</bdi> {PHONE_HTML}</a></li>
-        <li><a href="tel:{PHONE_TEL}" data-cta="footer">{t("foot.spoed")} {PHONE_HTML}</a></li>
-        <li><address class="address">{ADDRESS_HTML}</address></li>
-      </ul>
-    </div>
-  </div>
-  <div class="wrap footer__bottom">
-    <span>© {datetime.date.today().year} AlleKlussers · {t("foot.part")}</span>
-    <span>KvK 99149680 · BTW NL868827885B01</span>
-  </div>
-</footer>
+{voet}
 
-{dok}
+{blok("hulp")}
 
 {scripts}
 
 </body>
 </html>
 """
-    return out
+    return build_site.snoei(out)
 
 
 def differs_from_commit(url):

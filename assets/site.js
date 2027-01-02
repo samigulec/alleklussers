@@ -22,21 +22,6 @@
     if (AK.hash[h]) { location.replace(AK.hash[h]); return; }
   }
 
-  /* ---------- Templates ---------- */
-  function fill(selector, tplId, prefixAttr) {
-    var tpl = document.getElementById(tplId);
-    if (!tpl) return;
-    $$(selector).forEach(function (host) {
-      var html = tpl.innerHTML;
-      if (prefixAttr) html = html.replace(/\{p\}/g, 'q-' + host.getAttribute(prefixAttr));
-      host.innerHTML = html;
-    });
-  }
-  fill('[data-contact-links]', 'tpl-contact-links');
-  fill('[data-strip]', 'tpl-strip');
-  fill('[data-reviews]', 'tpl-reviews');
-  fill('[data-qform]', 'tpl-qform', 'data-qform');
-
   /* ---------- Language menu (links to the other language pages) ---------- */
   var langBox = $('[data-lang]');
   var langBtn = langBox && $('.lang__btn', langBox);
@@ -108,11 +93,6 @@
     });
     $$('a', menu).forEach(function (a) { a.addEventListener('click', closeMenu); });
   }
-  var scrolled = false;
-  window.addEventListener('scroll', function () {
-    var s = window.scrollY > 8;
-    if (s !== scrolled) { scrolled = s; header.classList.toggle('is-scrolled', s); }
-  }, { passive: true });
 
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
@@ -120,18 +100,6 @@
     closeMenu();
     closeLightbox();
   });
-
-  /* ---------- Reveal on scroll ---------- */
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
-      });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    $$('.reveal').forEach(function (el) { io.observe(el); });
-  } else {
-    $$('.reveal').forEach(function (el) { el.classList.add('is-in'); });
-  }
 
   /* ---------- Lightbox ---------- */
   var lb = $('#lightbox');
@@ -202,7 +170,7 @@
 
   /* ---------- Quote request via WhatsApp: the chosen subject is put in the message ---------- */
   var SERVICES = ['svc.1', 'svc.2', 'svc.3', 'svc.4', 'svc.5', 'svc.6', 'svc.7', 'other'];
-  var forms = $$('.qform');
+  var forms = $$('.qform').filter(function (f) { return $('[data-chips]', f); });
   // No service is preselected unless a card, a button (data-service) or the
   // link (?dienst=svc.3) says so.
   var preset = (location.search.match(/[?&]dienst=([a-z0-9.]+)/) || [])[1];

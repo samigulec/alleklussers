@@ -111,6 +111,59 @@ def apply_i18n(s, T, lang):
     return s
 
 
+# ---------------------------------------------------------------- blocks of the homepage on every page
+# Header, phone menu, reviews, quote block, footer, round buttons and icons have ONE source: tools/templates/home-nieuw.html.
+# Every other page takes them from there, so the pages cannot grow apart again (owner, 2 January 2027: all pages must look
+# like the same site). Change such a block only in home-nieuw.html.
+BLOKKEN = {
+    "kop": r'<div class="boven donker">.*?</header>',
+    "menu": r'<div class="mobile-menu" id="mobile-menu">.*?</div></div>',
+    "feiten": r'<ul class="held__feiten">.*?</ul>',
+    "stempel": r'<p class="held__stempel">.*?</p>',
+    "reviews": r'<section class="zand" id="reviews".*?</section>',
+    "offerte": r'<section class="donker" id="offerte".*?</section>',
+    "voet": r'<footer class="voet donker">.*?</footer>',
+    "hulp": r'<nav class="hulp" id="hulp".*?</nav>',
+}
+
+
+def home_bron():
+    return open(os.path.join(ROOT, "tools", "templates", "home-nieuw.html"), encoding="utf-8").read()
+
+
+def blok(naam):
+    """A block of the homepage, still with its data-i18n keys."""
+    gevonden = re.findall(BLOKKEN[naam], home_bron(), re.S)
+    if len(gevonden) != 1:
+        raise ValueError(f"homepage block {naam}: found {len(gevonden)} times")
+    return gevonden[0]
+
+
+def home_iconen():
+    """The small icons (u-*) and the stars of the homepage."""
+    return "\n".join(m.group(0) for m in re.finditer(r'<linearGradient id="g80".*?</linearGradient>|<symbol id="(?:u-[a-z]+|sterren)".*?</symbol>', home_bron(), re.S))
+
+
+def snoei(s):
+    """Keep only the icons that this page uses."""
+    gebruikt = set(re.findall(r'href="#([a-z0-9-]+)"', s))
+    s = re.sub(r'\s*<symbol id="([a-z0-9-]+)".*?</symbol>', lambda m: m.group(0) if m.group(1) in gebruikt else "", s, flags=re.S)
+    return s if "url(#g80)" in s else re.sub(r'<linearGradient id="g80".*?</linearGradient>\n?', "", s, flags=re.S)
+
+
+_AF = {}
+
+
+def blok_af(naam, lang, T, landing):
+    """The same block ready for a service page: texts and links in this language, without the keys."""
+    if (naam, lang) not in _AF:
+        s = resolve_links(apply_i18n(blok(naam), T, lang), lang, landing)
+        s = re.sub(r'\sdata-i18n(?:-attr)?="[^"]*"', "", s)
+        s = re.sub(r"(<span data-year>)\d{4}", lambda m: m.group(1) + str(datetime.date.today().year), s)
+        _AF[naam, lang] = s
+    return _AF[naam, lang]
+
+
 # ---------------------------------------------------------------- pages
 def page_url(pid, lang):
     return CORE[pid][lang]
@@ -297,9 +350,12 @@ def render(pid, lang, T, landing, av):
         shell = open(os.path.join(ROOT, "tools", "templates", "shell.html"), encoding="utf-8").read()
         body = open(os.path.join(ROOT, "tools", "templates", f"{pid}.html"), encoding="utf-8").read()
         s = shell.replace("{{BODY}}", body.rstrip("\n"))
-        # the service icons (k-*) in the shell are for the landing pages only
-        s = re.sub(r"<!-- Service icons.*?</defs></svg>\n", "", s, count=1, flags=re.S)
-        s = s.replace("{{HOMEFAQ}}", home_faq(lang))
+        for naam in BLOKKEN:
+            s = s.replace("{{BLOK:%s}}" % naam, blok(naam))
+        # large photos: only the projects page opens them
+        lichtbak = open(os.path.join(ROOT, "tools", "templates", "lichtbak.html"), encoding="utf-8").read() if "data-gallery" in body else ""
+        s = s.replace("{{LICHTBAK}}\n", lichtbak + "\n" if lichtbak else "")
+        s = s.replace("{{HOMEICONEN}}", home_iconen()).replace("{{HOMEFONTS}}", home_fonts(lang))
     s = apply_i18n(s, T, lang)
     s = s.replace("{{HEAD}}", build_head(pid, lang, T, av))
     s = s.replace("{{LANG}}", lang).replace("{{DIR}}", "rtl" if lang in RTL else "ltr")
@@ -317,7 +373,7 @@ def render(pid, lang, T, landing, av):
     left = re.findall(r"\{\{[^}]*\}\}", s)
     if left:
         raise ValueError(f"unresolved placeholders in {pid}/{lang}: {left[:5]}")
-    return s
+    return s if pid == "home" else snoei(s)
 
 
 def out_path(pid, lang):
